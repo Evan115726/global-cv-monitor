@@ -1,0 +1,29 @@
+name: Publish CV Monitor
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '47 1,13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: build
+        run: python3 pipeline/sync.py
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.build.outputs.publish == 'true'
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        if: steps.build.outputs.publish == 'true'
