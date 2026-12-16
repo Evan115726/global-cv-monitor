@@ -55,8 +55,12 @@ if __name__=='__main__':
         except HTTPError as exc:
             if exc.code!=404 or trigger!='push': raise
         else:
-            validate(prior,old)
-            old=prior
+            # A release may contain a verified archive newer than the running mirror.
+            if datetime.fromisoformat(prior['updatedAt']) < datetime.fromisoformat(old['updatedAt']):
+                validate(old,prior)
+            else:
+                validate(prior,old)
+                old=prior
     for attempt in range(3):
         try:
             feed=fetch(ORIGIN)
@@ -69,7 +73,7 @@ if __name__=='__main__':
                 feed=old
                 break
             time.sleep(5)
-    if trigger=='schedule' and feed['items']==old['items']:
+    if trigger=='schedule' and feed['items']==prior['items']:
         print('No news changes')
         raise SystemExit(0)
     NEWS.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n','utf-8')

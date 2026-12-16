@@ -13,6 +13,7 @@
 <body>
 <header><div class="wrap mast">
   <div class="brand"><img src="./logo.svg" width="48" height="48" alt=""><div><h1>全球商用车情报监测</h1><div class="updated" id="updated" role="status">正在读取资讯…</div></div></div>
+  <button id="saved" title="我的收藏" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i><span>我的收藏</span></button>
   <div class="search"><i data-icon="search"></i><input id="search" aria-label="搜索企业、国家或关键词" type="search" placeholder="搜索企业、国家或关键词" autocomplete="off" maxlength="100" enterkeyhint="search"><button id="clear" hidden aria-label="清空搜索"><i data-icon="x"></i></button></div>
 </div></header>
 <nav><div class="wrap navline">
@@ -20,10 +21,24 @@
 <button data-tab="cn"><i data-icon="ship"></i>中国出海</button>
 <button data-tab="world"><i data-icon="globe"></i>海外市场</button>
 <button data-tab="firm"><i data-icon="building"></i>企业追踪</button>
-<button id="saved" title="我的收藏" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i><span>我的收藏</span></button>
+
+<button data-tab="policy" aria-pressed="false"><i data-icon="law"></i>政策法规</button>
+<button data-tab="map" aria-pressed="false"><i data-icon="atlas"></i>出海地图</button>
 </div></nav>
 <main class="wrap layout">
  <section class="feed" aria-label="资讯列表">
+  <section class="card" id="policies" hidden></section>
+  <section class="card" id="geography" hidden>
+    <div class="atlasTitle"><h2>中国商用车企业海外布局</h2><button id="clearMap">重置地图</button></div>
+    <div id="atlasStats" aria-live="polite"></div>
+    <div id="atlasFields"></div>
+    <div id="mapView" role="group" aria-label="世界地图，可选择国家或放大查看">
+      <div id="land"></div><div id="pins"></div>
+      <div class="zoom"><button aria-label="放大地图" id="zoomIn">+</button><button aria-label="缩小地图" id="zoomOut">−</button><button aria-label="查看全球" title="查看全球" id="homeMap"><i data-icon="globe"></i></button></div>
+    </div>
+    <div class="caption"><span>数字表示国家数，点按展开。放大后可拖动。</span><span>国家示意位置 · Natural Earth</span></div>
+    <div id="locations"></div>
+  </section>
   <section id="tracker" class="card" hidden></section>
   <div class="feedbar">
     <div id="result" aria-live="polite"></div>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:18:13.046Z",
+  "updatedAt": "2026-12-16T05:39:23.825Z",
   "items": [
     {
       "id": "7d99c0cda8eb62bc",
@@ -252,6 +252,38 @@
         "客户订单",
         "充换电"
       ]
+    },
+    {
+      "id": "fa68e7c0ac100886",
+      "key": "荷兰东布拉班特新公交合同启动，宇通电动客车增至130辆",
+      "source": {
+        "url": "https://www.sustainable-bus.com/news/arriva-netherlands-yutong-irizar-electric-buses-oost-brabant/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "published": "2026-12-15",
+      "eventDate": "2026-12-13",
+      "companies": [
+        "宇通",
+        "Arriva",
+        "Irizar"
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ],
+      "title": "荷兰东布拉班特新公交合同启动，宇通电动客车增至130辆",
+      "summary": "Arriva荷兰公司于12月13日启动东布拉班特地区新一轮公交特许经营，期限为12.5年。运营启动时公布的新车包括宇通130辆及Irizar 39辆，高于年初披露的167辆订单。宇通车型中，U12为41辆、U13为45辆、U15为44辆。",
+      "region": "欧洲",
+      "image": "",
+      "related": [],
+      "outbound": true
     },
     {
       "id": "028821206e9a987e",
@@ -540,6 +572,37 @@
       ]
     },
     {
+      "id": "fd2a798deb2e7ca9",
+      "key": "速豹与DHL在荷兰启用欧洲备件物流中心",
+      "source": {
+        "url": "https://www.sustainabletruckvan.com/superpanther-dhl-cooperation-spare-parts-europe/",
+        "name": "Sustainable Truck & Van",
+        "official": false
+      },
+      "published": "2026-12-14",
+      "eventDate": null,
+      "companies": [
+        "速豹",
+        "DHL"
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "售后服务",
+        "零部件"
+      ],
+      "title": "速豹与DHL在荷兰启用欧洲备件物流中心",
+      "summary": "速豹与DHL将电动重卡运营合作延伸至售后配件供应。设在荷兰霍尔图姆汽车物流园区的欧洲备件中心已投入运行，首期分配约1300平方米仓储面积，备件已入库并开始配送。该网络计划服务荷兰、比利时、德国、奥地利、挪威和瑞士等市场的客户及服务伙伴。",
+      "region": "欧洲",
+      "image": "",
+      "related": [],
+      "outbound": true
+    },
+    {
       "id": "69a9d4fac7586bf0",
       "published": "2026-12-11",
       "eventDate": "2026-12-10",
@@ -686,38 +749,6 @@
       "local": true
     },
     {
-      "id": "5378c22f66202c35",
-      "published": "2026-12-09",
-      "eventDate": null,
-      "region": "非洲",
-      "countries": [
-        "埃及"
-      ],
-      "companies": [
-        "MAN",
-        "GASI"
-      ],
-      "products": [
-        "重卡",
-        "客车"
-      ],
-      "tags": [
-        "售后服务",
-        "渠道拓展"
-      ],
-      "title": "MAN 与埃及进口商在开罗附近启用3S中心",
-      "summary": "MAN 与当地进口商 GASI 在开罗附近的阿布拉瓦什启用综合服务中心，集中提供车辆销售、维修和备件供应。新网点与奥布尔和亚历山大等地的现有服务网点形成互补，方便卡车及客车客户安排检修，减少车辆等待维修及调拨零件的时间。",
-      "source": {
-        "url": "https://truckandfleetme.com/news/man-expands-egyptian-network-with-new-abu-rawash-service-centre/",
-        "name": "Truck & Fleet Middle East",
-        "official": false
-      },
-      "image": "https://truckandfleetme.com/wp-content/uploads/2026/12/800_20261124-man-pi-gasi-opening.jpg",
-      "related": [],
-      "key": "MAN 与埃及进口商在开罗附近启用3S中心",
-      "local": true
-    },
-    {
       "id": "a6def5fb4061f3f6",
       "published": "2026-12-09",
       "eventDate": null,
@@ -749,6 +780,36 @@
       "local": true
     },
     {
+      "id": "57f1ee1998118cb7",
+      "key": "奔驰GenH2氢燃料电池重卡完成客户运营测试",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/hydrogen-proven-in-real-world-operations-mercedes-benz-genh2-trucks-complete-customer-trials-successfully-53694940",
+        "name": "戴姆勒卡车",
+        "official": true
+      },
+      "published": "2026-12-08",
+      "eventDate": null,
+      "companies": [
+        "奔驰卡车"
+      ],
+      "countries": [
+        "德国"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ],
+      "title": "奔驰GenH2氢燃料电池重卡完成客户运营测试",
+      "summary": "奔驰卡车宣布，接近量产状态的GenH2燃料电池重卡原型车按计划完成客户测试。自2024年7月起，先后有10家企业在德国常规物流线路上使用测试车辆，包括亚马逊和豪瑞等客户。测试覆盖不同行业的实际运输场景，反馈将用于车辆改进及销售和服务流程准备。",
+      "region": "欧洲",
+      "image": "",
+      "related": [],
+      "outbound": false
+    },
+    {
       "id": "157f74ba85925941",
       "published": "2026-12-07",
       "eventDate": null,
@@ -776,6 +837,34 @@
       "related": [],
       "key": "福田在印尼交付超过1万辆欧马可轻卡",
       "local": true
+    },
+    {
+      "id": "32e27e13e6498ee5",
+      "key": "福田客车底盘在拉美配套当地整车厂，合作伙伴现场交车",
+      "source": {
+        "url": "https://foton-global.com/news/baic-foton-bus-chassis-debuts-at-latin-america-sustainable-transport-expo.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "published": "2026-12-07",
+      "eventDate": null,
+      "companies": [
+        "福田"
+      ],
+      "countries": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "战略合作"
+      ],
+      "title": "福田客车底盘在拉美配套当地整车厂，合作伙伴现场交车",
+      "summary": "福田披露，拉美合作伙伴在可持续交通展上展示使用福田客车底盘的整车，并向终端客户交车。合作采用福田提供底盘、当地伙伴完成整车制造和客户交付的方式。福田称相关底盘此前已在当地实现数百辆批量交付，公告未说明所在国家及本次展会交车数量。",
+      "region": "拉美",
+      "image": "",
+      "related": [],
+      "outbound": true
     },
     {
       "id": "11d271016e48c73c",
@@ -875,6 +964,41 @@
       "local": true
     },
     {
+      "id": "c296758acfafa1ba",
+      "key": "MAN与Flux合作开发电动TGE，计划在欧洲四国开放预订",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/man-and-flux-electrify-van/",
+        "name": "MAN",
+        "official": true
+      },
+      "published": "2026-12-02",
+      "eventDate": "2026-11-30",
+      "companies": [
+        "MAN",
+        "Flux Mobility"
+      ],
+      "countries": [
+        "德国",
+        "奥地利",
+        "瑞士",
+        "荷兰"
+      ],
+      "products": [
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "战略合作",
+        "新能源"
+      ],
+      "title": "MAN与Flux合作开发电动TGE，计划在欧洲四国开放预订",
+      "summary": "MAN与瑞士技术企业Flux Mobility于11月30日签署合作协议，计划从2027年3月起在德国、奥地利、瑞士和荷兰接受电动TGE订单。合作车型面向市政、急救、消防等用户，兼顾有效载荷与牵引能力，并提供四轮驱动和电动取力等配置，方便不同上装应用。",
+      "region": "欧洲",
+      "image": "",
+      "related": [],
+      "outbound": false
+    },
+    {
       "id": "61574b453337905d",
       "published": "2026-12-01",
       "eventDate": null,
@@ -936,6 +1060,80 @@
       "local": true
     },
     {
+      "id": "5378c22f66202c35",
+      "published": "2026-11-27",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "埃及"
+      ],
+      "companies": [
+        "MAN",
+        "GASI"
+      ],
+      "products": [
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "售后服务",
+        "渠道拓展"
+      ],
+      "title": "MAN 与埃及进口商在开罗附近启用3S中心",
+      "summary": "MAN 与当地进口商 GASI 在开罗附近的阿布拉瓦什启用综合服务中心，集中提供车辆销售、维修和备件供应。新网点与奥布尔和亚历山大等地的现有服务网点形成互补，方便卡车及客车客户安排检修，减少车辆等待维修及调拨零件的时间。",
+      "source": {
+        "name": "MAN",
+        "url": "https://press.mantruckandbus.com/corporate/man-strengthens-its-presence-in-egypt-with-new-service-center-and-customer-event/",
+        "official": true
+      },
+      "image": "https://truckandfleetme.com/wp-content/uploads/2026/12/800_20261124-man-pi-gasi-opening.jpg",
+      "related": [
+        {
+          "url": "https://truckandfleetme.com/news/man-expands-egyptian-network-with-new-abu-rawash-service-centre/",
+          "name": "Truck & Fleet Middle East",
+          "official": false,
+          "published": "2026-12-09"
+        }
+      ],
+      "key": "MAN 与埃及进口商在开罗附近启用3S中心",
+      "local": true
+    },
+    {
+      "source": {
+        "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-asigna-casi-150-millones-en-ayudas-a-la-movilidad-elec.html",
+        "name": "西班牙生态转型与人口挑战部",
+        "official": true
+      },
+      "published": "2026-11-27",
+      "eventDate": null,
+      "region": "欧洲",
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "西班牙生态转型与人口挑战部"
+      ],
+      "products": [
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "公开征询"
+      },
+      "title": "西班牙为充电网络安排近1.5亿欧元，拟将重型车充电站纳入支持",
+      "summary": "西班牙政府为MOVES充电网络计划安排1.4985亿欧元，资助细则和征集文件进入公开听证阶段。新方案拟把电动重型车充电站纳入支持范围，候选位置包括泛欧交通网的核心及综合公路网、城市节点和安全停车区。该金额覆盖轻型及重型车充电项目，尚非重型车项目的实际拨款额。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "4c8d8200e403a0df",
+      "key": "policy-2026-11-27-西班牙"
+    },
+    {
       "id": "6d9e20d2803c09b3",
       "published": "2026-11-26",
       "eventDate": null,
@@ -968,6 +1166,36 @@
       "local": true
     },
     {
+      "key": "volvo-culina-uk-order-1051-fh-aero",
+      "source": {
+        "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/nov/volvo-trucks-receives-record-order-in-the-uk.html",
+        "name": "沃尔沃卡车",
+        "official": true
+      },
+      "image": "",
+      "title": "英国Culina订购1,051辆沃尔沃FH Aero牵引车",
+      "summary": "英国物流企业Culina向沃尔沃卡车订购1,051辆FH Aero 6×2牵引车。该车队于2024年引入134辆同系列卡车，燃油经济性表现促成此次增购。车辆计划分三批交付，预计到2027年第二季度全部投入运营，单车年行驶里程预计为15万至26万公里。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-11-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Culina"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "客户订单"
+      ],
+      "id": "bfb2d3dabf4b8562"
+    },
+    {
       "id": "80551c00f5c5e0f1",
       "published": "2026-11-24",
       "eventDate": null,
@@ -996,6 +1224,159 @@
       "related": [],
       "key": "美国承运商 E&O ONE 计划分批采购375辆沃尔沃 VNL",
       "local": true
+    },
+    {
+      "key": "yutong-vmcv-swiss-47-framework",
+      "source": {
+        "url": "https://www.electrive.com/2026/11/24/switzerland-vmcv-orders-up-to-47-yutong-electric-buses/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "",
+      "title": "宇通中标瑞士 VMCV 电动客车框架项目，五年采购上限47辆",
+      "summary": "瑞士蒙特勒公交运营商VMCV选择宇通作为电动公交车及充电设施框架项目供应商。框架期五年，合同金额约3000万瑞士法郎，涵盖面向城市和郊区线路的中型、单体及铰接式电动客车。47辆是协议约定的采购上限，报道发布时尚未下达首批确定订单。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-11-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞士"
+      ],
+      "companies": [
+        "宇通",
+        "VMCV"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "充换电"
+      ],
+      "id": "3e9b16ad8ec1dd95"
+    },
+    {
+      "key": "za-faw-coega-745-production",
+      "published": "2026-11-19",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "一汽解放"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "属地化生产"
+      ],
+      "title": "一汽南非库哈工厂10月产量达745辆，创单月纪录",
+      "summary": "一汽南部非洲公司公布，库哈工厂10月下线745辆车，创该厂单月产量纪录，建厂以来累计产量超过2.7万辆。为弥补恶劣天气造成的生产损失，工厂增加人手、延长作业时间，并以发电机应对园区停电，调整散件到厂后的物流和生产线供料流程。",
+      "source": {
+        "url": "https://www.faw.co.za/stronger-together-faw-coega-plant-celebrates-record-production-and-puts-people-first/",
+        "name": "一汽卡车南部非洲公司",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "f82d3bff22a31566"
+    },
+    {
+      "key": "byd-br-fenatran-2026",
+      "source": {
+        "url": "https://www.byd.com/br/da-ultima-milha-as-60-toneladas-BYD-estreia-na-Fenatran-com-bateria-Blade-nos-caminhoes-e-aposta-no-transporte-pesado",
+        "name": "比亚迪巴西",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪在巴西展示纯电牵引车原型车及刀片电池卡车",
+      "summary": "比亚迪在圣保罗举行的巴西国际交通运输展上展示纯电牵引车原型车，用于研发更大载重的公路运输方案。同期展出的eT35和eT75均配备刀片电池，分别面向末端配送、城市及区域货运。比亚迪还针对饮料运输展示了eT23专用配置。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-11-12",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "id": "f233efdd2bcde500"
+    },
+    {
+      "key": "ci-sinotruk-training-spares-abidjan",
+      "published": "2026-11-12",
+      "eventDate": "2026-11-09",
+      "region": "非洲",
+      "countries": [
+        "科特迪瓦"
+      ],
+      "companies": [
+        "中国重汽",
+        "YESHI"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "售后服务",
+        "零部件"
+      ],
+      "title": "中国重汽在阿比让举行西非培训中心及配件专营店开业仪式",
+      "summary": "11月9日，中国重汽在科特迪瓦阿比让举办西非生态大会，为西非区域培训中心和配件专营店举行集体开业仪式。来自非洲多国的400余名客户代表参会。合作伙伴YESHI集团表示将继续在科特迪瓦与重汽合作，推进当地商用车服务体系建设。",
+      "source": {
+        "url": "https://sinotrukinternationalcdn.huazhi.cloud/sinotrukinternational/2026-11/12/article_2026111208330691726.html",
+        "name": "中国重汽国际",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "8bb4bd4d8424a1fe"
+    },
+    {
+      "key": "ng-lagos-ocel-11-yutong-e12",
+      "published": "2026-11-11",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "尼日利亚"
+      ],
+      "companies": [
+        "宇通",
+        "OCEL"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "title": "拉各斯交付首批11辆宇通E12纯电动客车",
+      "summary": "在拉各斯都市区交通管理局监督下，尼日利亚清洁能源企业OCEL在拉各斯州交付11辆宇通E12纯电动客车。这是该公司50辆电动客车部署计划的首批车辆。当地自2023年开始试运行宇通电动客车，宇通还为项目提供配套充电方案、运维支持和技术培训。",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news/2120348594233020416.shtml",
+        "name": "宇通客车非洲官网",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "ea593a7a0f80d6b8"
     },
     {
       "id": "9e05c8b50874416e",
@@ -1090,6 +1471,2936 @@
       "related": [],
       "key": "北汽重卡签约哈萨克斯坦经销商",
       "local": true
+    },
+    {
+      "key": "farizon-germany-warehouse-and-partnerships-2026",
+      "source": {
+        "url": "https://www.electrive.com/2026/09/21/geely-farizon-expands-partner-network-across-europe/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "",
+      "title": "远程确认德国备件仓库已运营，扩展欧洲改装和金融合作",
+      "summary": "吉利远程在汉诺威车展期间介绍欧洲服务体系进展，确认德国备件仓库已投入运营，并于2026年组建欧洲工程团队。合作网络新增AMF-Bruns、Allianz Partners和法国巴黎银行等伙伴，覆盖车辆改装、保险和融资业务。德国及法国子公司当时仍处于筹设计划阶段。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "吉利远程",
+        "AMF-Bruns",
+        "Allianz Partners",
+        "BNP Paribas"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "售后服务",
+        "战略合作"
+      ],
+      "id": "cf0d089c4193c931"
+    },
+    {
+      "key": "foton-cavan-beacon-hannover-2026",
+      "source": {
+        "url": "https://foton-global.com/news/baic-foton-officially-launches-the-cavan-beacon-in-hannover.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "image": "",
+      "title": "福田在德国发布 CAVAN BEACON 长途重卡，支持兆瓦充电",
+      "summary": "福田在德国汉诺威国际交通运输博览会上发布CAVAN BEACON新能源重卡。该车面向长途运输，所用平台兼容氢能和纯电两种动力。按福田公布的参数，纯电车型最高充电功率可达1.44兆瓦，电量从20%充至80%约需18分钟。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-18",
+      "eventDate": "2026-09-14",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "id": "0e4756a4434947c5"
+    },
+    {
+      "key": "chery-delivan-germany-portfolio-2026",
+      "source": {
+        "url": "https://www.delivan.global/news/detail-550.shtml",
+        "name": "DELIVAN",
+        "official": true
+      },
+      "image": "",
+      "title": "奇瑞 DELIVAN 在德国展示两款电动 VAN 和四种改装方案",
+      "summary": "奇瑞商用车旗下DELIVAN在汉诺威展示L1H1、L2H3两款电动VAN，以及与欧洲伙伴合作开发的冷藏、三向自卸等四种改装方案。品牌提出的“1+3”以整车为基础，另含车队互联、运营维护和定制改装三类服务。欧洲市场商业上市时间计划为2027年。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-15",
+      "eventDate": "2026-09-14",
+      "related": [
+        {
+          "url": "https://www.delivan.global/cn/news/detail-553.shtml",
+          "name": "DELIVAN 中文官网",
+          "official": true
+        }
+      ],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "奇瑞",
+        "GRUAU",
+        "SORTIMO"
+      ],
+      "products": [
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "产品发布",
+        "战略合作"
+      ],
+      "id": "302eb87873ce5a50"
+    },
+    {
+      "key": "volvo-tuve-electric-series-2026",
+      "source": {
+        "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/sep/volvo-starts-series-production-of-electric-trucks-with-up-to-700.html",
+        "name": "沃尔沃卡车",
+        "official": true
+      },
+      "image": "",
+      "title": "沃尔沃新一代纯电重卡在瑞典投产，长续航版最高可行驶700公里",
+      "summary": "沃尔沃宣布，新一代纯电动重卡已在瑞典哥德堡图韦工厂下线，生产布局还包括比利时根特工厂。FH Aero Electric长续航版采用电驱桥，支持兆瓦级充电，厂商标称单次充电最长续航700公里。同代FH、FM和FMX纯电动车型最长续航为470公里。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-09-14",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞典",
+        "比利时"
+      ],
+      "companies": [
+        "沃尔沃"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ],
+      "id": "bef2a370dc61cb31"
+    },
+    {
+      "key": "yutong-poland-pksnova-13",
+      "source": {
+        "url": "https://no.yutong.com/pressmedia/news/2099405135565426688.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰 PKS Nova 接收13辆宇通电动客车，U10 首次交付当地市场",
+      "summary": "波兰客运企业PKS Nova在比亚韦斯托克展示新引入的13辆宇通电动客车，由宇通在波兰的独家代理商Busnex Poland供应。其中7辆IC12E用于区域和城际客运，另有6辆U10补充区域客运网络。此次交车也是U10车型首次在波兰市场交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-12",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "宇通",
+        "PKS Nova",
+        "Busnex Poland"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "渠道拓展"
+      ],
+      "id": "13e1621b74c2950d"
+    },
+    {
+      "key": "yutong-norway-stokke-service-opening",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news/2099335008639651840.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在挪威启用欧洲首家综合服务中心，设2300平方米配件仓库",
+      "summary": "宇通在挪威斯托克启用其欧洲首家综合服务中心，集车辆交付、售后维修、合规检测、备件供应和专业培训于一体。该中心占地约38941平方米，建筑面积6074平方米，其中配件仓库面积2300平方米。新中心与现有当地合作伙伴及服务渠道互补，主要支持纯电客车车队运营。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-11",
+      "eventDate": "2026-09-08",
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "售后服务",
+        "零部件"
+      ],
+      "id": "635ed3b3d93f00bf"
+    },
+    {
+      "source": {
+        "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/adjustments-heavy-vehicle-zero-emissions-scheme.html",
+        "name": "新加坡陆路交通管理局",
+        "official": true
+      },
+      "published": "2026-09-02",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "新加坡"
+      ],
+      "companies": [
+        "新加坡陆路交通管理局"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2026-09-03"
+      },
+      "title": "新加坡调整零排放重型车补贴，3.5至7吨档降至1.5万新元",
+      "summary": "新加坡陆路交通管理局宣布，自2026年9月3日起，最大满载质量超过3.5吨且不超过7吨的零尾气排放重型车，激励金额从4万新元降至1.5万新元。超过7吨的合资格车辆仍可获4万新元。主管部门表示，较轻车型供给增加，与内燃机车型的成本差距正在缩小。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "c2e02f6dc4f18f75",
+      "key": "policy-2026-09-02-新加坡"
+    },
+    {
+      "key": "shacman-laos-x5000e-debut",
+      "source": {
+        "url": "https://www.shacman.com/news/press-release/electric-truck-laos/",
+        "name": "陕汽",
+        "official": true
+      },
+      "published": "2026-08-31",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "老挝"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "title": "陕汽X5000e纯电动重卡在老挝万象亮相",
+      "summary": "陕汽在万象发布X5000e纯电动重卡，面向老挝矿山、建材运输及跨境物流等作业场景。车型峰值功率580千瓦，配备400至600千瓦时可更换电池系统，支持双枪快充和换电。当地政府、行业协会、金融机构及主要车队的160多名代表参加了发布活动。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "9bc4c8666fce0175"
+    },
+    {
+      "key": "farizon-dragonsea-37-uk-lease",
+      "source": {
+        "url": "https://www.drivewayvehiclesolutions.co.uk/news-insights/dragonsea-fleet-electrification-strategy/",
+        "name": "Driveway Vehicle Solutions",
+        "official": true
+      },
+      "image": "",
+      "title": "英国物流企业 DragonSea 租赁接收37辆远程 SV 电动大 VAN",
+      "summary": "在伦敦和爱丁堡设有仓库的物流公司DragonSea已接收37辆远程SV电动大VAN，用于跨国搬家业务中的英国家庭物品运输。Driveway Vehicle Solutions为车队安排租赁，所选L1H1车型配备83千瓦时电池，货舱容积为6.95立方米，最大载荷1265公斤。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-08-21",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://farizonauto.co.uk/article/dragonsea-moves-to-electric-removals-with-37-farizon-sv-s",
+          "name": "远程英国",
+          "official": true
+        }
+      ],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "吉利远程",
+        "DragonSea",
+        "Driveway Vehicle Solutions"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "车辆交付",
+        "金融租赁"
+      ],
+      "id": "387e71eb9ab468a3"
+    },
+    {
+      "key": "sinotruk-malay-ckd-10000",
+      "source": {
+        "url": "https://www.chinavehicle.org/news/52208.html",
+        "name": "China Vehicles News",
+        "official": false
+      },
+      "published": "2026-07-31",
+      "eventDate": "2026-07-27",
+      "region": "东南亚",
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "中国重汽"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "属地化生产",
+        "售后服务"
+      ],
+      "title": "中国重汽在马来西亚累计组装1万辆CKD整车",
+      "summary": "中国重汽在马来西亚合作伙伴的工厂举行第1万辆全散件组装车下线仪式。据行业媒体报道，双方合作已有15年，在当地建立了涵盖交车、保养和售后的服务体系。中方后续将支持合作伙伴完善销售、服务和配件网络，优化组装生产线。该数字为当地累计下线量。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "f1f8c8d59f6f8f95"
+    },
+    {
+      "key": "smmt-uk-hgv-q2-2026",
+      "source": {
+        "url": "https://www.smmt.co.uk/hgv-market-down-while-zero-emission-uptake-holds-onto-slim-share/",
+        "name": "英国汽车制造商和贸易商协会（SMMT）",
+        "official": true
+      },
+      "image": "",
+      "title": "英国二季度重型货车新注册8,687辆，同比下降14.7%",
+      "summary": "英国汽车制造商和贸易商协会数据显示，2026年第二季度英国重型货车（HGV）新注册8,687辆。其中，铰接式货车3,832辆，同比下降12.4%，非铰接式货车4,855辆，下降16.4%。当季零排放货车注册量同比增长4.7%，达到90辆，占同期新注册货车的1.0%。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-07-12",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "SMMT"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "市场销量",
+        "新能源"
+      ],
+      "id": "13b203008308a391"
+    },
+    {
+      "key": "volvo-wacol-electric-australia-roll-off-july-2026",
+      "source": {
+        "url": "https://www.volvotrucks.com.au/en-au/news/press-releases/2026/jul/first-australian-made-electric-truck.html",
+        "name": "沃尔沃卡车澳大利亚",
+        "official": true
+      },
+      "image": "",
+      "title": "沃尔沃首批澳大利亚本土制造的纯电动卡车下线",
+      "summary": "7月8日，沃尔沃集团澳大利亚公司在昆士兰州瓦科尔工厂下线首批本地制造的纯电动卡车。该厂此前已有超过50年的卡车生产经验，沃尔沃为此引入海外专家培训当地生产团队。物流企业Linfox表示，将把首批澳大利亚制造的电动卡车部署到旗下车队。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-07-08",
+      "eventDate": "2026-07-08",
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Linfox"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ],
+      "id": "2e0829359521d19c"
+    },
+    {
+      "key": "foton-zenobe-woolworths-cefc-financing",
+      "source": {
+        "url": "https://www.cefc.com.au/media/media-release/cefc-commits-22-million-to-electric-truck-rollout-for-zenobe-australia/",
+        "name": "澳大利亚清洁能源金融公司",
+        "official": true
+      },
+      "published": "2026-07-02",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "福田",
+        "Zenobē",
+        "Woolworths"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "金融租赁",
+        "商业模式"
+      ],
+      "title": "澳大利亚CEFC拟为最多148辆福田T5电动卡车提供融资支持",
+      "summary": "澳大利亚清洁能源金融公司承诺提供最高2,200万澳元融资，支持Zenobē购置最多148辆福田T5纯电动卡车。车辆所有权由Zenobē保留，租给Woolworths用于生鲜杂货末端配送。项目涉及新南威尔士、维多利亚等五个州，计划在2027年完成全部部署。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "a5b5ef1d4b5ec6ad"
+    },
+    {
+      "key": "yutong-mexico-tournament-fleet-2026",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2065008340664193024.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通披露墨西哥客车运营规模，三座赛事城市在运车辆接近千辆",
+      "summary": "宇通在北美足球赛事开幕之际披露，旗下在墨西哥运营的客车接近2000辆，其中近1000辆分布在三座赛事举办城市。仅墨西哥城就有超过700辆电动客车承担公交服务。除E9、E12PRO等纯电车型外，12米和18米双源无轨电车也用于衔接地铁及快速公交线路。宇通另组建35人的保障团队。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-06-11",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ],
+      "id": "b386f0426a10d001"
+    },
+    {
+      "key": "milence-padborg-dk-opening-2026",
+      "source": {
+        "url": "https://milence.com/newsroom/milence-opens-first-charging-hub-in-padborg-denmark-strengthening-scandinavian-mediterranean-electric-freight-corridor/",
+        "name": "Milence",
+        "official": true
+      },
+      "image": "",
+      "title": "Milence在丹麦与德国交界处启用丹麦首座重卡充电站",
+      "summary": "Milence宣布，其在丹麦的首座公共重卡充电站已在帕兹堡附近开放。站点靠近丹德边境，服务往来北欧和中欧的长途电动卡车。一期配置4台CCS充电设备和4个充电车位，最高功率400千瓦。至此，Milence在欧洲9个国家运营的充电站增至37座。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-06-09",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "丹麦"
+      ],
+      "companies": [
+        "Milence"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "新能源"
+      ],
+      "id": "cb123948eb682519"
+    },
+    {
+      "key": "byd-emt-palma-23-delivered",
+      "source": {
+        "url": "https://www.electrive.com/2026/05/22/byd-delivers-23-new-electric-buses-to-mallorca/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪向西班牙帕尔马公交公司交付23辆电动客车",
+      "summary": "西班牙马略卡岛帕尔马公交运营商EMT Palma已接收比亚迪西班牙子公司BYD Motores Iberia供应的23辆12米纯电动单体客车，单价57.3万欧元。报道发布当周，已有9辆投入运营。该项目是当地首批68辆电动客车招标中的一个标段。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-05-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "比亚迪",
+        "EMT Palma",
+        "BYD Motores Iberia"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "a691aa5078f6b1bd"
+    },
+    {
+      "key": "foton-tunland-v7-malaysia-launch",
+      "source": {
+        "url": "https://paultan.org/2026/05/20/foton-tunland-v7-v9-in-malaysia-full-size-mild-hybrid-pick-up-with-ford-ram-styling-priced-fr-rm122k/",
+        "name": "Paul Tan's Automotive News",
+        "official": false
+      },
+      "published": "2026-05-20",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "售后服务"
+      ],
+      "title": "福田在马来西亚推出Tunland V7和V9两款轻混皮卡",
+      "summary": "福田在马来西亚推出Tunland V7和V9，起价分别为123,800和143,800林吉特。两款车型搭载2.0升涡轮增压柴油发动机及48伏轻混系统，额定载重895公斤，牵引能力3,500公斤。新车提供7年或20万公里质保，首批888名买家可享2,000林吉特优惠。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "ebedbf5efe076118"
+    },
+    {
+      "key": "xcmg-codelco-chile-700km-ev-trial",
+      "source": {
+        "url": "https://www.xcmg.com/aboutus/news-detail-1128807.htm",
+        "name": "徐工集团",
+        "official": true
+      },
+      "image": "",
+      "title": "徐工纯电重卡在智利北部近700公里矿区运输线上完成试运行",
+      "summary": "徐工披露，旗下纯电重卡在智利国家铜业公司丘基卡马塔矿区至梅希约内斯港的运输线路完成试运行，沿途涉及高海拔、长坡道、强风沙和大温差等工况。双方曾于2026年3月签署战略合作谅解备忘录。本次公开的近700公里为运输线路长度，未披露单次充电续航。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-05-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "徐工",
+        "智利国家铜业公司"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ],
+      "id": "5fff55481022ebc6"
+    },
+    {
+      "key": "yutong-poland-ic12e-drawsko-9",
+      "source": {
+        "url": "https://no.yutong.com/pressmedia/news/2055093783548268544.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通向波兰地方政府交付9辆 IC12E 纯电动城际客车",
+      "summary": "宇通向波兰德拉夫斯科波莫尔斯基地方政府交付9辆IC12E，车辆已用于区域客运。这款车型曾在布鲁塞尔世界客车博览会亮相，面向中长距离公交线路，增加了行李空间并调整车内布局。宇通公布的车型数据为最多载客59人、续航超过600公里。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-05-14",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "3801f08b01684b0f"
+    },
+    {
+      "key": "ug-sinotruk-howo-jinja",
+      "published": "2026-05-07",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "乌干达"
+      ],
+      "companies": [
+        "中国重汽"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "产品发布",
+        "售后服务"
+      ],
+      "title": "中国重汽在乌干达金贾推介HOWO厢式轻卡",
+      "summary": "中国重汽与当地经销商在乌干达金贾市举办轻卡推介会，面向城市末端配送和中短途运输客户展示HOWO 4×2厢式轻卡。当地物流企业和百余名中小企业代表到场。重汽同时介绍整车质保、跨境联保和服务包方案，未披露现场订单或交付数量。",
+      "source": {
+        "url": "https://sinotrukinternationalcdn.huazhi.cloud/sinotrukinternational/2026-05/07/article_2026050709251796222.html",
+        "name": "中国重汽国际",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "d1d5151794e32642"
+    },
+    {
+      "key": "foton-winning-zenobe-partnership",
+      "source": {
+        "url": "https://www.zenobe.com/news-and-events/zenobe-winnings-electric-truck-partnership/",
+        "name": "Zenobē",
+        "official": true
+      },
+      "published": "2026-05-05",
+      "eventDate": "2026-05-05",
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "福田",
+        "Zenobē",
+        "Winning Group"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "战略合作",
+        "商业模式"
+      ],
+      "title": "澳大利亚Winning Group计划引入10辆福田T5电动卡车",
+      "summary": "Zenobē与澳大利亚家电和物流企业Winning Group宣布合作部署30辆电动卡车，采用电动车即服务模式。其中10辆4.5吨级福田T5将在新南威尔士州使用现有充电设施。维多利亚州另计划部署20辆8.5吨级卡车并新建充电设施，该批车型规格尚待确定。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "dba07d06ad5ec8ae"
+    },
+    {
+      "key": "chery-delivan-birmingham-debut-2026",
+      "source": {
+        "url": "https://www.delivan.global/news/detail-270.shtml",
+        "name": "DELIVAN 官网转载 DEVIRSAATI",
+        "official": false
+      },
+      "image": "",
+      "title": "奇瑞商用车在英国伯明翰首发 DELIVAN 品牌",
+      "summary": "奇瑞商用车在英国伯明翰商用车展首次向全球展示DELIVAN品牌，展品包括面向城市物流的智能商用车展示车、微型货运和机器人货运概念车。品牌面向车队及末端配送场景，拟将整车与充电、远程信息处理、售后和质保服务结合。本次亮相属于概念展示阶段。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-04-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "奇瑞"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "id": "490b14974acde949"
+    },
+    {
+      "source": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/03/30/heavy-duty-vehicles-council-adopts-targeted-flexibility-for-manufacturers-to-comply-with-co2-targets/",
+        "name": "欧盟理事会",
+        "official": true
+      },
+      "published": "2026-03-30",
+      "eventDate": "2026-03-30",
+      "region": "欧洲",
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会"
+      ],
+      "products": [
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
+      },
+      "title": "欧盟调整重型车排放积分算法，城市公交不在调整范围内",
+      "summary": "欧盟理事会通过重型车二氧化碳排放标准修正案。2025至2029年，制造商车队排放低于自身年度特定目标即可累积积分，原先须低于更严格的线性减排轨迹。新算法适用于超过16吨的重型货车及超过7.5吨的部分客车，不涵盖城市公交，长期减排目标保持不变。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "478f1462948f2530",
+      "key": "policy-2026-03-30-欧盟"
+    },
+    {
+      "source": {
+        "url": "https://www.gov.uk/government/news/1-billion-to-cut-costs-for-businesses-drive-growth-and-clean-up-uk-roads",
+        "name": "英国交通部",
+        "official": true
+      },
+      "published": "2026-03-25",
+      "eventDate": "2026-03-25",
+      "region": "欧洲",
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "英国交通部"
+      ],
+      "products": [
+        "重卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      },
+      "title": "英国公布零排放卡车和VAN补贴，重卡最高可减免8.1万英镑",
+      "summary": "英国交通部公布总额10亿英镑的货车购置及场站充电支持方案。最高重量级零排放卡车可获购置成本最高40%的补贴，单车上限8.1万英镑，电动VAN优惠最高5000英镑。场站计划还支持厢式车、公路客车和重型货车充电设施，符合条件的项目最高可覆盖70%成本。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "d68a0b9fa638e538",
+      "key": "policy-2026-03-25-英国"
+    },
+    {
+      "key": "ud-trucks-thailand-quester-my26",
+      "source": {
+        "url": "https://www.udtrucks.com/thailand/news-and-stories/khaw/ud-trucks-epidtaw-quester-my2026-chuuekhruuexngynt-8-litr-350-aerngma",
+        "name": "UD Trucks泰国",
+        "official": true
+      },
+      "image": "",
+      "title": "UD卡车在泰国推出2026款Quester重卡，提供350马力动力配置",
+      "summary": "UD卡车在泰国推出2026款Quester重卡，主推8升350马力发动机搭配ESCOT自动机械变速箱的版本，面向短途与跨区域重载运输。该配置在厂商测试条件下每升燃油可行驶4.5公里。车辆还配备驾驶辅助功能，可根据发动机状态提示驾驶员调整换挡、制动及加速操作。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-02-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "泰国"
+      ],
+      "companies": [
+        "UD卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "产品上市"
+      ],
+      "id": "a1677b3131650b89"
+    },
+    {
+      "key": "yutong-t12e-dr-richard-austria-3",
+      "source": {
+        "url": "https://www.electrive.com/2026/02/26/three-battery-electric-yutong-coaches-deployed-in-austria/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "",
+      "title": "奥地利客运企业 Dr. Richard 投运3辆宇通纯电动旅游客车",
+      "summary": "奥地利私营客运企业Dr. Richard将首批3辆纯电动旅游客车投入运营，均为宇通T12E。其中2辆配置在维也纳场站，另1辆在萨尔茨堡运营，主要承担一日游、城市观光和接驳业务。每辆车最多搭载50名乘客，采用400千瓦时磷酸铁锂电池。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-02-26",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "奥地利"
+      ],
+      "companies": [
+        "宇通",
+        "Dr. Richard"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "028507337f5e287f"
+    },
+    {
+      "source": {
+        "url": "https://minister.infrastructure.gov.au/c-king/media-release/new-vehicle-emissions-standard-driving-wider-choice-and-competitive-prices-australians",
+        "name": "澳大利亚基础设施与交通部",
+        "official": true
+      },
+      "published": "2026-02-18",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "澳大利亚基础设施与交通部"
+      ],
+      "products": [
+        "皮卡",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      },
+      "title": "澳大利亚公布新车能效标准首期表现，约三分之二供应商优于目标",
+      "summary": "澳大利亚政府公布2025年新车能效标准执行情况。该标准覆盖乘用车和轻型商用车，皮卡也在披露的车型范围内。约三分之二受监管供应商的排放表现优于各自目标，形成1590万个可交易单位的净盈余。上述比例是所有受监管供应商的合计结果，未单列轻型商用车达标率。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "9cffcd42c14abc9b",
+      "key": "policy-2026-02-18-澳大利亚"
+    },
+    {
+      "key": "kw-jazeera-16-yutong-apron",
+      "published": "2026-02-13",
+      "eventDate": "2026-02-10",
+      "region": "中东",
+      "countries": [
+        "科威特"
+      ],
+      "companies": [
+        "宇通",
+        "Jazeera"
+      ],
+      "products": [
+        "客车",
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "市场进入"
+      ],
+      "title": "宇通向科威特半岛航空交付16辆机场摆渡车",
+      "summary": "2月10日，宇通向科威特半岛航空交付16辆机场摆渡车，首次进入该国机场摆渡车市场。针对当地夏季高温、沙尘和强紫外线等环境，宇通团队调研机场运行条件后，采用闭环车身结构和阴极电泳防腐工艺，以适应机场高频接驳作业。",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2029759178012233728.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "d9e374ef27ec7039"
+    },
+    {
+      "key": "solaris-warsaw-mza-option-79-2026",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/pdf/2393",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "",
+      "title": "华沙公交运营商行使增购权，追加79辆Solaris纯电动客车",
+      "summary": "波兰华沙公交运营商MZA行使2025年9月签订合同中的增购权，追加50辆18米铰接式和29辆12米Urbino纯电动客车，合同总量增至158辆。新订单采用与原批次相同的模块化驱动方案，车辆以插枪方式充电，预计2027年上半年交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-02-09",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris",
+        "MZA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "id": "5e12ad970d22a49c"
+    },
+    {
+      "key": "yutong-italy-winter-fleet-68",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/yutong-news/2026/2020689930304491520.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在意大利部署冬季赛事公交运力，28辆已交付、40辆待调配",
+      "summary": "宇通公布意大利米兰和科尔蒂纳丹佩佐冬季赛事期间的公共交通保障方案，涉及68辆新能源客车。其中20辆U12及8辆E12已相继交付并部署，另有40辆E7S将按需求调配。三种车型分别适应较长距离接驳和老城区狭窄街道等不同运行场景。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-02-06",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://www.electrive.com/2026/02/10/just-in-time-for-the-olympics-yutong-delivers-electric-buses-to-trentino/",
+          "name": "electrive",
+          "official": false
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "b577ea658b4bbe27"
+    },
+    {
+      "key": "dz-yutong-650-shipped",
+      "published": "2026-02-01",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "阿尔及利亚"
+      ],
+      "companies": [
+        "宇通",
+        "SARL Pungpu"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆发运",
+        "渠道拓展"
+      ],
+      "title": "宇通启动向阿尔及利亚发运650辆客车",
+      "summary": "宇通非洲官网披露，公司已启动向阿尔及利亚发运650辆客车，车辆将用于城市和城际客运网络更新。当地授权经销商SARL Pungpu负责车辆分销、商务协调与售后支持。公告提及发运仪式，并未确认这批车辆已全部抵达当地或投入运营。",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news/2017883444079628288.shtml",
+        "name": "宇通客车非洲官网",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "dda29fc5b3360da7"
+    },
+    {
+      "key": "shacman-vietnam-x5000-shipping",
+      "source": {
+        "url": "https://www.shacman.com/news/press-release/new-miles-new-milestones/",
+        "name": "陕汽",
+        "official": true
+      },
+      "published": "2026-01-21",
+      "eventDate": "2026-01-20",
+      "region": "东南亚",
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆发运"
+      ],
+      "title": "陕汽向越南发运100辆X5000牵引车",
+      "summary": "陕汽在西安产业园举行面向越南客户的发车仪式，100辆X5000牵引车编队启运。越南客户代表参加仪式，后续车辆将进入东南亚物流运输市场。此次披露的是发运数量，企业未公布车辆在越南当地的到货日期以及最终接收、上牌进度。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "5901a974a93df95e"
+    },
+    {
+      "key": "ae-dubai-rta-40-zhongtong-electric",
+      "published": "2026-01-18",
+      "eventDate": null,
+      "region": "中东",
+      "countries": [
+        "阿联酋"
+      ],
+      "companies": [
+        "中通",
+        "迪拜道路与交通管理局"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "title": "迪拜首批接收250辆新公交车，其中40辆为中通电动客车",
+      "summary": "迪拜道路与交通管理局宣布，在共计735辆公交车的采购合同下，首批250辆已抵达，其中包括40辆按海湾地区要求定制的中通电动客车。该型电动客车配备434千瓦时电池，单次充电续航最高280公里，采用功率为360千瓦的ABB充电设备。",
+      "source": {
+        "url": "https://www.wam.ae/en/article/byaghq9-rta-receives-250-new-buses-including-electric-ones",
+        "name": "阿联酋通讯社",
+        "official": false
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "0aa283ce6d6dbc78"
+    },
+    {
+      "key": "byd-metbus-santiago-950-fleet",
+      "source": {
+        "url": "https://www.byd.com/ar/news-list/byd-chile-buses",
+        "name": "比亚迪",
+        "official": true
+      },
+      "image": "",
+      "title": "智利圣地亚哥在运比亚迪电动公交车达到950辆",
+      "summary": "比亚迪与智利公交运营商Metbus完成新一批车队更新，94辆铰接式电动客车和30辆双层电动客车加入首都圣地亚哥客流较大的公交线路。更新后，圣地亚哥Red Movilidad公交系统内投入运营的比亚迪纯电动车辆累计达到950辆。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-01-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "比亚迪",
+        "Metbus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ],
+      "id": "684a8ab7d5b5976e"
+    },
+    {
+      "key": "gn-shacman-simandou-project",
+      "published": "2026-01-13",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "几内亚"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "项目用车"
+      ],
+      "title": "陕汽披露逾1300辆重卡参与几内亚西芒杜铁路项目",
+      "summary": "陕汽披露，在连接几内亚西芒杜铁矿和莫雷巴亚港的铁路项目中，超过1300辆陕汽重卡参与运输及施工保障。项目使用F3000自卸车、6×4牵引车和随车起重机等车型，承担矿区及沿线工程运输任务。该数字为项目用车规模，未披露同期新增订单量。",
+      "source": {
+        "url": "https://www.shacman.com/news/press-release/peak-efficiency-across-railway-corridor/",
+        "name": "陕汽国际",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "03e0d10c8c75af19"
+    },
+    {
+      "key": "dz-higer-3000-buses-dispatch",
+      "published": "2026-01-09",
+      "eventDate": "2026-01-08",
+      "region": "非洲",
+      "countries": [
+        "阿尔及利亚"
+      ],
+      "companies": [
+        "苏州金龙"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆发运"
+      ],
+      "title": "苏州金龙启动向阿尔及利亚发运3000辆客车，订单金额超15亿元",
+      "summary": "1月8日，苏州金龙在生产基地举行发运仪式，启动向阿尔及利亚出口3000辆海格客车，订单总金额超过15亿元。此次发运的新V系客车针对当地高温、多沙及复杂路况作了适应性开发，配备电子稳定控制系统、侧面外推式逃生窗和独立应急照明系统。",
+      "source": {
+        "url": "https://www.higer.com/hiyear2026/2009495776453804032.html",
+        "name": "苏州金龙",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "2964f1df2f018e90"
+    },
+    {
+      "key": "smmt-uk-lcv-2025-registration",
+      "source": {
+        "url": "https://www.smmt.co.uk/van-market-shrinks-in-2025-despite-ev-growth/",
+        "name": "英国汽车制造商和贸易商协会（SMMT）",
+        "official": true
+      },
+      "image": "",
+      "title": "英国2025年轻型商用车注册量下降10.3%，大VAN占66.7%",
+      "summary": "英国汽车制造商和贸易商协会公布，2025年英国3.5吨及以下轻型商用车新注册315,422辆。总重超过2.5吨且不超过3.5吨的大VAN注册210,262辆，同比下降9.8%。皮卡注册37,308辆，下降0.7%。福特Transit Custom以49,774辆居车型榜首。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-01-06",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "SMMT",
+        "福特"
+      ],
+      "products": [
+        "VAN",
+        "皮卡"
+      ],
+      "tags": [
+        "市场销量",
+        "竞争格局"
+      ],
+      "id": "242e880574c2be0c"
+    },
+    {
+      "key": "ma-yutong-723-tournament",
+      "published": "2025-12-21",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "摩洛哥"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ],
+      "title": "宇通在摩洛哥分批交付723辆客车，保障五座城市赛事交通",
+      "summary": "宇通在摩洛哥为非洲足球赛事配备723辆客车，服务范围覆盖丹吉尔、马拉喀什等五座城市。车辆自9月起分批交付，赛前已完成当地调试。宇通另安排百余人组成服务团队，在赛事期间开展每日整车检查，并与当地团队协同提供全天候响应。",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2003011352389619712.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "0f8e6f9ae9efb264"
+    },
+    {
+      "source": {
+        "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-do-cmn/2025/dezembro/cmn-aprova-linhas-de-financiamento-para-renovacao-sustentavel-da-frota-de-caminhoes",
+        "name": "巴西财政部",
+        "official": true
+      },
+      "published": "2025-12-19",
+      "eventDate": "2025-12-19",
+      "region": "拉美",
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "巴西财政部"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车辆融资"
+      ],
+      "policy": {
+        "phase": "已通过"
+      },
+      "title": "巴西批准卡车更新融资规则，覆盖新车及符合条件的二手车",
+      "summary": "巴西国家货币委员会通过第5277号决议，为更新国内卡车车队设定融资规则。项目支持购买新卡车及符合条件的较新二手卡车，资金包括临时措施授权的最高60亿雷亚尔和巴西国家经济社会发展银行自有资金。贷款由该行认可的金融机构间接发放，承办机构承担全部信贷风险。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "c8717debfe6b0553",
+      "key": "policy-2025-12-19-巴西"
+    },
+    {
+      "key": "daimler-delijn-belgium-80-ecitaro-framework500",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/major-order-for-500-electric-buses-daimler-buses-signs-new-framework-agreement-53300626",
+        "name": "戴姆勒卡车集团",
+        "official": true
+      },
+      "image": "",
+      "title": "比利时De Lijn签订500辆电动客车框架协议，首批订购80辆",
+      "summary": "比利时弗拉芒大区公交运营商De Lijn与戴姆勒客车于12月中旬签订覆盖500辆纯电动客车的框架协议。首批已确认订单为80辆奔驰eCitaro，按签约时计划于2027年初开始交付。De Lijn自2022年起只采购电动公交车，目标最迟于2035年实现车队运行零尾气排放。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2025-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "戴姆勒客车",
+        "De Lijn"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "id": "28dfa7ff9326082b"
+    },
+    {
+      "key": "byd-delijn-268-b12-order",
+      "source": {
+        "url": "https://www.bydeurope.com/article/467",
+        "name": "比亚迪欧洲",
+        "official": true
+      },
+      "image": "",
+      "title": "比利时公交运营商 De Lijn 增订268辆比亚迪电动客车",
+      "summary": "比利时弗拉芒大区公交运营商De Lijn向比亚迪追加订购268辆B12.b纯电动客车。该批采购属于双方2023年签订的12米级电动客车框架协议，追加后累计订单达到500辆的协议上限。比亚迪预计从2027年第二季度起分批交付本次增订车辆。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "比亚迪",
+        "De Lijn"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "id": "8ef050c3777cd0af"
+    },
+    {
+      "key": "singapore-lta-660-bus-tenders-2025",
+      "source": {
+        "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/12/news-releases/more-electric-buses-to-be-deployed-from-end-2026.html",
+        "name": "新加坡陆路交通管理局",
+        "official": true
+      },
+      "published": "2025-12-15",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "新加坡"
+      ],
+      "companies": [
+        "比亚迪",
+        "宇通",
+        "中通",
+        "中车",
+        "新加坡陆路交通管理局"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "title": "新加坡授予660辆电动公交车采购合同，比亚迪获210辆订单",
+      "summary": "新加坡陆路交通管理局公布6份采购合同，涉及360辆单层和300辆双层电动公交车。比亚迪获160辆单层和50辆双层订单，宇通联合体获100辆单层订单。其余合同由分别与中车、中通合作的当地企业获得。车辆计划从2026年底起逐步投入运营，替换到期退役的柴油公交车。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "3890e7d955f2319d"
+    },
+    {
+      "key": "zenobe-sydney-charging-foton",
+      "source": {
+        "url": "https://www.cefc.com.au/media/media-release/australia-s-multi-user-electric-truck-charging-hub-opens-in-sydney-powering-woolworths-delivery-trucks/",
+        "name": "澳大利亚清洁能源金融公司",
+        "official": true
+      },
+      "published": "2025-12-10",
+      "eventDate": "2025-12-10",
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "福田",
+        "Zenobē",
+        "Woolworths"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "充换电",
+        "商业模式"
+      ],
+      "title": "悉尼共享电动卡车充电站启用，服务Woolworths福田配送车队",
+      "summary": "Zenobē在悉尼马斯科特启用面向多家车队的场外充电站，配备22台直流快充设备，可停放44辆轻型商用车。主要租户Woolworths从投运首日租用约一半车位，为福田供应的电动配送车辆补能。其他悉尼及周边运营商也可使用剩余容量。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "795507f006a389ff"
+    },
+    {
+      "key": "byd-ebs-zeeland-73-ebuses",
+      "source": {
+        "url": "https://www.ebs-ov.nl/ebs-bestelt-73-elektrische-bussen-voor-zeeland/",
+        "name": "荷兰 EBS",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰 EBS 为泽兰省订购73辆比亚迪纯电动客车",
+      "summary": "荷兰公交运营商EBS宣布，为泽兰省公共交通业务订购73辆比亚迪纯电动客车，包括64辆12米车型和9辆15米车型。车内布局参考了乘客、驾驶员和相关组织的意见。按采购公告，首批车辆计划于2026年夏季交付，车队拟于同年12月起在当地运营。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-11-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "比亚迪",
+        "EBS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "id": "742b67052096da6e"
+    },
+    {
+      "source": {
+        "url": "https://cinea.ec.europa.eu/news-events/news/eu-awards-over-eu600-million-alternative-fuel-projects-boost-zero-emission-mobility-2025-11-17_en?etrans=fr&prefLang=pl",
+        "name": "欧盟气候、基础设施与环境执行局",
+        "official": true
+      },
+      "published": "2025-11-17",
+      "eventDate": null,
+      "region": "欧洲",
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟气候、基础设施与环境执行局"
+      ],
+      "products": [
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      },
+      "title": "欧盟资助替代燃料基础设施，拟为重型车建设586个兆瓦级充电点",
+      "summary": "欧盟宣布为24个成员国的70个替代燃料基础设施项目提供超过6亿欧元资助，覆盖公路、水运和航空等领域。重型车充电部分计划建设2000个350千瓦充电点和586个1兆瓦充电点。获资助项目还包括38座面向汽车、卡车及客车的加氢站，公布数字为计划建设规模。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "919c22cad068484e",
+      "key": "policy-2025-11-17-欧盟"
+    },
+    {
+      "source": {
+        "url": "https://www.gov.za/news/media-statements/western-cape-mobility-invites-applications-smart-truck-permits-carry-higher",
+        "name": "南非西开普省政府",
+        "official": true
+      },
+      "published": "2025-10-30",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "南非西开普省政府"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2025-11-01"
+      },
+      "title": "南非西开普省开放高载重卡车许可申请，按18项性能标准评估",
+      "summary": "南非西开普省交通部门宣布，符合性能标准的重型车辆可从2025年11月1日起在线申请智能卡车许可，在获批条件下提高有效载荷。评估涵盖车辆稳定性、制动及转弯等18项性能指标，旨在兼顾运输效率、道路安全和桥梁保护。该项许可适用于西开普省公布的政策范围。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "3f4e1277d3c52415",
+      "key": "policy-2025-10-30-南非"
+    },
+    {
+      "key": "yutong-punjab-400-evbus-delivery",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1980192996922101760.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "published": "2025-10-17",
+      "eventDate": null,
+      "region": "南亚",
+      "countries": [
+        "巴基斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "售后服务"
+      ],
+      "title": "宇通向巴基斯坦交付400辆纯电动公交车，覆盖旁遮普省19座城市",
+      "summary": "宇通披露，已向巴基斯坦交付400辆纯电动公交车，车辆正在旁遮普省19座城市陆续投入运营。该批车辆包括E12PRO和E9两款车型，动力电池配备氮气保护系统。针对高峰期客流，E12PRO采用双中门设计。宇通在当地以直营模式提供售后服务。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "7b40efe53dbbcd83"
+    },
+    {
+      "key": "yutong-uzbekistan-tashkent-202-delivery",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1980197758245670912.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "published": "2025-10-14",
+      "eventDate": "2025-10-13",
+      "region": "中亚及独联体",
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "宇通",
+        "中国进出口银行"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "title": "乌兹别克斯坦塔什干接收202辆宇通纯电动公交车",
+      "summary": "塔什干公交公司在第二车场举行交车仪式，接收202辆宇通E12PRO纯电动公交车。中国进出口银行为该项目提供融资。新车用于更新乌兹别克斯坦首都公共交通车队，车内配置空调、USB充电接口和轮椅无障碍设施。当地交通部门将公交电动化列为国家绿色交通建设的一部分。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "346ec968c0e358ed"
+    },
+    {
+      "key": "yutong-turkmenistan-700-buses",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1978367262196895744.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "published": "2025-09-30",
+      "eventDate": null,
+      "region": "中亚及独联体",
+      "countries": [
+        "土库曼斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ],
+      "title": "宇通向土库曼斯坦交付700辆公交车，在阿什哈巴德投入运营",
+      "summary": "宇通披露，交付土库曼斯坦的700辆新公交车已在首都阿什哈巴德投入运营。该批车辆车长12米，符合欧五排放标准，配备空调、车载无线网络和USB接口。车辆还配有轮椅坡道，方便行动不便的乘客上下车。当地政府、社区代表及多国驻土使节参加了交接仪式。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "7fd41be2ee3c0574"
+    },
+    {
+      "key": "byd-azerbaijan-aeaf-bakubus-first",
+      "source": {
+        "url": "https://economy.gov.az/en/post/2939/assembly-of-electric-buses-in-azerbaijan-successfully-continues",
+        "name": "阿塞拜疆经济部",
+        "official": true
+      },
+      "published": "2025-09-29",
+      "eventDate": null,
+      "region": "中亚及独联体",
+      "countries": [
+        "阿塞拜疆"
+      ],
+      "companies": [
+        "比亚迪",
+        "AEAF",
+        "BakuBus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "车辆交付"
+      ],
+      "title": "比亚迪阿塞拜疆合作工厂向BakuBus交付首辆本地组装电动公交车",
+      "summary": "阿塞拜疆经济部宣布，AEAF与比亚迪在苏姆盖特工业园合作生产的首辆纯电动公交车已交付当地运营商BakuBus。首批车辆采用半散件组装方式生产。交付的首辆车长12米，载客量为82人，官方公布的单次充电续航为350公里。合作方还计划扩展车型并引入电动卡车。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "28341e13b325496c"
+    },
+    {
+      "key": "sinotruk-vietnam-800truck-orders",
+      "source": {
+        "url": "https://www.cnhtc.com.cn/sinotruk/2025-09/23/article_2025092313294647689.html",
+        "name": "中国重汽",
+        "official": true
+      },
+      "published": "2025-09-23",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "中国重汽"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "客户订单",
+        "售后服务"
+      ],
+      "title": "中国重汽越南六城巡展获超800辆订单",
+      "summary": "中国重汽与越南经销商在当地六座城市开展巡展，展示重卡和工程车辆，并安排客户试驾和技术交流。企业披露，巡展期间获得超过800辆订单，未披露实际交付进度。中国重汽已在越南设立35个联保服务站点，并计划继续向更多城市延伸经销渠道和配件供应网络。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "b60d4db87c060bd6"
+    },
+    {
+      "key": "tz-foton-auman-107-delivered",
+      "published": "2025-08-21",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "坦桑尼亚"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付"
+      ],
+      "title": "福田在坦桑尼亚交付107辆欧曼自动挡牵引车",
+      "summary": "福田向坦桑尼亚客户交付107辆欧曼自动挡牵引车，其中100辆用于危化品运输，另7辆用于快消品运输。该批牵引车为430马力车型，配备康明斯发动机和采埃孚自动变速器。福田针对当地路况进行了适应性开发和强化，以满足多种路况下的运输需求。",
+      "source": {
+        "url": "https://www.autothinker.net/Home/Index/sentimentdetail/type/sentiment/id/2720.html",
+        "name": "科瑞智库",
+        "official": false
+      },
+      "outbound": true,
+      "related": [
+        {
+          "url": "https://www.foton.com.cn/newsDetail5b8e69.html",
+          "name": "福田汽车",
+          "official": true
+        }
+      ],
+      "image": "",
+      "id": "6ad035a692de04dc"
+    },
+    {
+      "key": "bharatbenz-india-hx-construction-mining-2025",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-brand-bharatbenz-introduces-new-models-for-indias-construction-and-mining-sector-53158474",
+        "name": "戴姆勒卡车集团",
+        "official": true
+      },
+      "image": "",
+      "title": "BharatBenz在印度推出工程和矿用重卡，新增9立方米搅拌车",
+      "summary": "戴姆勒印度商用车公司推出多款BharatBenz重卡，面向建筑施工和矿区运输。工程用HX系列包括2828C HX和3532C HX，提供280马力和320马力两种动力配置，配备坡道起步辅助和驾驶员状态监测系统。产品线还新增容量为9立方米的2828C混凝土搅拌车。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2025-08-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "BharatBenz",
+        "戴姆勒印度商用车"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "产品上市"
+      ],
+      "id": "2143e9271d95e1d4"
+    },
+    {
+      "key": "ao-shacman-x3000-filda-launch",
+      "published": "2025-08-04",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "安哥拉"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "产品发布",
+        "市场进入"
+      ],
+      "title": "陕汽在安哥拉发布X3000系列，首批区域供货已售罄",
+      "summary": "陕汽在安哥拉罗安达国际贸易展期间发布X3000系列，展出牵引车、自卸车及专用车三种车型，分别面向长途物流、工程建设及市政服务等应用场景。陕汽称，西南非市场首批X3000车辆已售罄，第二批已在生产中，未披露批次数量或单个国家销量。",
+      "source": {
+        "url": "https://www.shacman.com/news/press-release/xseries-debut-filda/",
+        "name": "陕汽国际",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "0a82d81612925bf1"
+    },
+    {
+      "key": "deepway-etrucks-nz",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/etrucks-secures-deepway-distribution-unveils-255000-electric-semi-for-nz-market",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "published": "2025-07-29",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "深向",
+        "Etrucks"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "渠道拓展",
+        "新能源"
+      ],
+      "title": "Etrucks获得深向新西兰经销权，将引入6×4纯电动牵引车",
+      "summary": "新西兰经销商Etrucks获得深向电动卡车经销权，拟引入Deepway Star纯电动牵引车。该车搭载600千瓦时宁德时代电池，列车总质量49吨。经销商公布的售价为25.5万新西兰元，已考虑当地低排放重型车基金支持，未含商品及服务税。约400公里的预计续航尚待当地实测。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "abfed3694fec0660"
+    },
+    {
+      "key": "mercedes-axor-brazil-launch-2025",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/mercedes-benz-trucks-introduces-new-extra-heavy-truck-axor-for-brazilian-market-53147628",
+        "name": "戴姆勒卡车集团",
+        "official": true
+      },
+      "image": "",
+      "title": "奔驰卡车在巴西推出两款新一代Axor重卡",
+      "summary": "奔驰卡车巴西子公司面向中长途公路货运及物流市场推出Axor 2038 4×2和Axor 2545 6×2两款重卡。新车提供62吨和68吨两种列车额定总质量，可匹配四轴半挂车。动力系统采用13升OM 460发动机，提供380和450马力两种选择，匹配12挡自动机械变速箱。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2025-07-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "奔驰卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "产品上市"
+      ],
+      "id": "424b2907912b2992"
+    },
+    {
+      "key": "sa-aramco-yutong-110-c13pro",
+      "published": "2025-07-11",
+      "eventDate": null,
+      "region": "中东",
+      "countries": [
+        "沙特阿拉伯"
+      ],
+      "companies": [
+        "宇通",
+        "沙特阿美"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ],
+      "title": "宇通向沙特阿美交付110辆定制客车并投入运营",
+      "summary": "宇通披露，为沙特阿美定制的110辆C13PRO客车已投入运营，服务于员工及家属出行。针对当地夏季路面温度可超过60℃的工况，车辆配有可自动调整冷却效率的电子风扇，并采用前独立悬架、座椅占用传感器和儿童遗留检测系统。",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1945042961930784768.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "219b136c96afcb16"
+    },
+    {
+      "key": "ly-foton-first-bus-shipment",
+      "published": "2025-07-11",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "利比亚"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "市场进入",
+        "车辆发运"
+      ],
+      "title": "福田客车首次进入利比亚市场，首批车辆启运",
+      "summary": "利比亚经销商首次采购的福田客车已启程发往当地，福田由此将客车业务拓展到这一北非市场。首款导入车型采用康明斯ISF3.8发动机、采埃孚手动变速箱和强化底盘，配备顶置独立空调及25+1座椅。报道未披露本批发运数量及到港日期。",
+      "source": {
+        "url": "https://www.chinabuses.com/overseas/2025/0711/article_114963.html",
+        "name": "客车网",
+        "official": false
+      },
+      "outbound": true,
+      "related": [
+        {
+          "url": "https://www.foton.com.cn/newsDetailb4f8ec.html",
+          "name": "福田汽车",
+          "official": true
+        }
+      ],
+      "image": "",
+      "id": "6c0cf1194cf62111"
+    },
+    {
+      "source": {
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2143995&lang=2&reg=48",
+        "name": "印度政府新闻局",
+        "official": true
+      },
+      "published": "2025-07-11",
+      "eventDate": null,
+      "region": "南亚",
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "印度政府新闻局"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      },
+      "title": "印度首次推出电动卡车直接购置激励，单车最高96万卢比",
+      "summary": "印度重工业部在PM E-DRIVE计划下推出电动卡车激励，面向符合条件的N2、N3类车型，铰接式车辆只补贴N3类牵引车头。补贴按车辆总质量分档，单车上限为96万卢比，购车环节直接抵扣。申请人须报废旧卡车，方案预计支持约5600辆电动卡车。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "28ff8a61fb005382",
+      "key": "policy-2025-07-11-印度"
+    },
+    {
+      "key": "stellantis-atessa-cargobox-bev-2025",
+      "source": {
+        "url": "https://www.media.stellantis.com/uk-en/corporate/press/stellantis-pro-one-announces-start-of-production-at-italy-s-atessa-plant-of-new-versions-of-large-van-cargo-box-and-recreational-vehicles",
+        "name": "Stellantis",
+        "official": true
+      },
+      "image": "",
+      "title": "Stellantis在意大利投产纯电大VAN改装的Cargo Box车型",
+      "summary": "Stellantis商用车业务部门Pro One宣布，意大利阿泰萨工厂的CustomFit中心已启动纯电Cargo Box车型生产。该厂约50%的产量按客户需求定制，原厂改装还能与全球超过550家认证伙伴的方案结合。大VAN系列新增22千瓦充电选项，厂商公布的充满时间为6小时。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2025-07-03",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "Stellantis"
+      ],
+      "products": [
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ],
+      "id": "48d3b52135383c3a"
+    },
+    {
+      "key": "yutong-ncg-sri-lanka-cc",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1934852867890483200.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "published": "2025-06-17",
+      "eventDate": null,
+      "region": "南亚",
+      "countries": [
+        "斯里兰卡"
+      ],
+      "companies": [
+        "宇通",
+        "NCG Holdings"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "产品发布",
+        "战略合作"
+      ],
+      "title": "宇通与NCG在斯里兰卡发布C系列高端客车",
+      "summary": "宇通与NCG Holdings在科伦坡发布C系列高端客车，面向斯里兰卡旅游及公共客运需求。此次展示的旗舰车型C12 PRO针对当地气候和运营条件进行了适配。宇通自2010年进入斯里兰卡市场，曾于2013年为英联邦政府首脑会议交付100辆客车。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "54123c468bd40f3c"
+    },
+    {
+      "source": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/05/27/co2-emissions-in-cars-council-gives-final-approval-to-additional-flexibility-for-carmakers/",
+        "name": "欧盟理事会",
+        "official": true
+      },
+      "published": "2025-05-27",
+      "eventDate": "2025-05-27",
+      "region": "欧洲",
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
+      },
+      "title": "欧盟允许厢式车制造商按三年平均表现考核碳排放",
+      "summary": "欧盟理事会完成对新乘用车和轻型厢式车二氧化碳标准定向修订的最终审批。制造商在2025年、2026年和2027年的特定排放目标将按三年平均表现评估，原先按年独立考核。修订为车企调整产品组合提供了时间，法规规定在欧盟官方公报公布后第20天生效。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "f2b6a530e649ef21",
+      "key": "policy-2025-05-27-欧盟"
+    },
+    {
+      "key": "ud-trucks-dp-world-south-africa-8-croner-2025",
+      "source": {
+        "url": "https://www.udtrucks.com/southafrica/news-and-stories/ud-trucks-southern-africa-underscores-its-partnership-dp-world-handover-8-new",
+        "name": "UD Trucks南部非洲",
+        "official": true
+      },
+      "image": "",
+      "title": "UD卡车在南非向DP World交付8辆Croner，配套5年维保",
+      "summary": "UD卡车南部非洲公司宣布，已向长期合作客户迪拜环球港务集团（DP World）交付8辆带有客户专属涂装的Croner H43卡车。当地经销商Magnis UD Trucks Pretoria East参与交付。该笔交易包含UD Trust Ultimate五年综合维保计划，覆盖交车后的维护服务。",
+      "region": "非洲",
+      "outbound": false,
+      "published": "2025-05-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "UD卡车",
+        "DP World"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ],
+      "id": "87d23209c2261b08"
+    },
+    {
+      "key": "foton-brazil-local-light-truck-2025",
+      "source": {
+        "url": "https://www.imsilkroad.com/news/p/535259.html",
+        "name": "新华丝路",
+        "official": false
+      },
+      "image": "",
+      "title": "福田首辆巴西本地生产轻卡下线，一期规划年产2000辆",
+      "summary": "福田在圣保罗举行拉美合作伙伴大会，宣布首辆巴西本地生产的轻卡下线。福田与当地合作伙伴共建的工厂占地19.7万平方米，具备生产中卡和轻卡的能力。福田生产线规划年产5000辆，其中一期规划年产2000辆，后续拟扩展到重卡和皮卡。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2025-04-10",
+      "eventDate": "2025-04-08",
+      "related": [
+        {
+          "url": "https://www.foton.com.cn/newsDetail6866e3.html",
+          "name": "福田汽车",
+          "official": true
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "海外建厂"
+      ],
+      "id": "f5926ea504acc40f"
+    },
+    {
+      "key": "farizon-sv-h9e-au-launch",
+      "source": {
+        "url": "https://www.alj.com/en/news/jameel-motors-introduces-farizon-auto-to-australian-market/",
+        "name": "Abdul Latif Jameel",
+        "official": true
+      },
+      "published": "2025-04-07",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "吉利远程",
+        "Jameel Motors"
+      ],
+      "products": [
+        "VAN",
+        "中轻卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ],
+      "title": "远程在澳大利亚推出SV纯电动VAN和H9E卡车",
+      "summary": "Jameel Motors澳大利亚公司宣布吉利远程品牌正式进入当地市场。首发的SV纯电动厢式货车采用隐藏式B柱设计，提供三种配置，按经销商公布的数据，最高续航为376公里。同期发布的H9E电动卡车系列覆盖4.5吨至8吨车型，面向城市配送等商用场景。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "3249bb2b7debefa4"
+    },
+    {
+      "key": "fuso-swiss-tit-imhof-ecanter-container-2025",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-brand-fuso-ecanter-electrifies-fleet-of-swiss-transport-and-waste-disposal-company-tit-imhof-53038165",
+        "name": "戴姆勒卡车集团",
+        "official": true
+      },
+      "image": "",
+      "title": "瑞士TIT Imhof引入8.55吨纯电动摆臂式垃圾车",
+      "summary": "瑞士运输及废弃物处理企业TIT Imhof已将一辆三菱扶桑eCanter 9C18e投入垃圾箱转运，负责向客户运送空箱并将满箱送回处理中心。车辆总重8.55吨，有效载荷3.3吨，配备中等容量电池，单次充电最高续航140公里，通常夜间在场站使用直流设备充电。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2025-04-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞士"
+      ],
+      "companies": [
+        "三菱扶桑",
+        "TIT Imhof"
+      ],
+      "products": [
+        "中轻卡",
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "1331e466fc336252"
+    },
+    {
+      "key": "farizon-supervan-launch-nz",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/64363",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "published": "2025-03-31",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "吉利远程",
+        "JW Group"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ],
+      "title": "奥克兰经销商JW Group在新西兰推出远程SuperVan",
+      "summary": "奥克兰商用电动车经销商JW Group在新西兰正式推出吉利远程SuperVan。当地版本提供83千瓦时和106千瓦时两种磷酸铁锂电池，公布的最高续航里程为350公里。车辆总质量为3,500公斤，采用隐藏式B柱及侧滑门设计，驾驶员可在车内查看载重监测信息。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "e7e0ab5731448b97"
+    },
+    {
+      "key": "byd-azerbaijan-aeaf-plant-plans",
+      "source": {
+        "url": "https://www.economy.gov.az/en/post/2594/sumqayit-kimya-senaye-parkinda-yeni-rezident",
+        "name": "阿塞拜疆经济部",
+        "official": true
+      },
+      "published": "2025-03-19",
+      "eventDate": null,
+      "region": "中亚及独联体",
+      "countries": [
+        "阿塞拜疆"
+      ],
+      "companies": [
+        "比亚迪",
+        "AEAF"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ],
+      "title": "比亚迪阿塞拜疆客车合作项目落户苏姆盖特，规划年产500辆",
+      "summary": "阿塞拜疆经济部公告显示，负责比亚迪电动公交车本地生产的AEAF已获苏姆盖特化工园区入驻资格。项目计划投资超过2,900万马纳特，预计雇用600人。工厂规划年产500辆，初期生产12米级K9UD车型，以满足国内需求为主，后续再考虑出口。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "d8380c044f1a1caa"
+    },
+    {
+      "key": "milence-immingham-uk-open-2025",
+      "source": {
+        "url": "https://milence.com/newsroom/powering-the-uks-electric-transport-transition-milence-opens-its-first-uk-charging-hub-in-immingham/",
+        "name": "Milence",
+        "official": true
+      },
+      "image": "",
+      "title": "Milence在英国伊明厄姆港启用首座公共重卡充电站",
+      "summary": "Milence在伊明厄姆港区开放其英国首座公共重卡充电站。项目一期配置4台CCS充电设备，覆盖8个充电车位，最高输出功率400千瓦。开站时公布的默认电价为每千瓦时0.399英镑，不含增值税。站点邻近A180公路，可衔接英国与北欧之间的港口货运线路。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2025-03-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "Milence"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "新能源"
+      ],
+      "id": "7845ea7ea9221b78"
+    },
+    {
+      "key": "farizon-sv-orderbook-uk-2025",
+      "source": {
+        "url": "https://www.electrive.com/2025/02/27/farizon-sv-electric-vans-go-on-sale-in-uk/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "",
+      "title": "远程 SV 在英国开放订购，交由 Jameel Motors UK 分销",
+      "summary": "吉利远程在英国开放SV纯电动大VAN订购，由Jameel Motors UK负责当地分销，首批交付当时计划于2025年第二季度启动。英国市场提供五种车身尺寸，电池容量包括67、83和106千瓦时，其中106千瓦时版本限最大车身规格。不同版本货舱容积从6.95至13立方米。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-02-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "吉利远程",
+        "Jameel Motors UK"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品上市",
+        "渠道拓展"
+      ],
+      "id": "927387dd53548623"
+    },
+    {
+      "key": "farizon-jameel-distribution-au",
+      "source": {
+        "url": "https://alj.com/en/news/jameel-motors-and-geely-farizon-enter-australian-market-with-distribution-of-new-energy-vehicles/",
+        "name": "Abdul Latif Jameel",
+        "official": true
+      },
+      "published": "2025-01-09",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "吉利远程",
+        "Jameel Motors"
+      ],
+      "products": [
+        "VAN",
+        "中轻卡"
+      ],
+      "tags": [
+        "渠道拓展",
+        "市场进入"
+      ],
+      "title": "吉利远程与Jameel Motors签署澳大利亚经销协议",
+      "summary": "吉利远程与Jameel Motors签署面向澳大利亚市场的经销协议。双方计划由Jameel Motors率先引入远程SV纯电动厢式货车，以及4.5吨和8吨两个版本的H9E卡车，目标是在2025年上半年开放销售。此次签约也是双方跨国新能源商用车分销合作的一部分。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "8dec61e878fa4079"
+    },
+    {
+      "key": "qa-yutong-mowasalat-kd-groundbreaking",
+      "published": "2024-12-17",
+      "eventDate": "2024-12-15",
+      "region": "中东",
+      "countries": [
+        "卡塔尔"
+      ],
+      "companies": [
+        "宇通",
+        "Mowasalat"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ],
+      "title": "宇通与卡塔尔国家运输公司合建电动客车组装厂，初期设计年产300辆",
+      "summary": "12月15日，宇通与卡塔尔国家运输公司Mowasalat在乌姆胡尔自由区举行电动客车散件组装厂奠基仪式。工厂规划面积约5.3万平方米，拟在当地研发、生产E7S、E9等车型。项目初期设计年产300辆，后续可扩至1000辆，均为规划产能。",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news/1870007368541147136.shtml",
+        "name": "宇通客车非洲官网",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "c3cbb11cb7116d79"
+    },
+    {
+      "key": "isuzu-nrr-ev-redbull-ca-2024",
+      "source": {
+        "url": "https://isuzucv.com/app/press/doc/10828",
+        "name": "五十铃美国商用车",
+        "official": true
+      },
+      "image": "",
+      "title": "五十铃首辆量产NRR-EV在美国加州投入饮料配送",
+      "summary": "五十铃美国商用车公司宣布，首辆量产NRR-EV由红牛北美投入南加州饮料配送。该车属于美国Class 5级别，采用100千瓦时电池，装配全铝饮料货厢后载重约9,000磅，满载预计续航约100英里。实际续航会受到驾驶习惯、驾驶室舒适设备使用情况和制动能量回收设置的影响。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2024-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "五十铃",
+        "红牛北美"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "cf9aba88e5b1d0d2"
+    },
+    {
+      "key": "foton-cp-thailand-localization",
+      "source": {
+        "url": "https://foton-global.com/news/foton-rolls-out-its-1-millionth-overseas-vehicle-in-thailand.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "published": "2024-11-27",
+      "eventDate": "2024-11-27",
+      "region": "东南亚",
+      "countries": [
+        "泰国"
+      ],
+      "companies": [
+        "福田",
+        "正大集团"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ],
+      "title": "福田正大泰国工厂揭幕，本地制造重卡下线",
+      "summary": "福田与正大集团合作建设的泰国工厂在曼谷举行揭幕及重卡下线仪式。工厂占地3.7万平方米，产品覆盖重卡、轻卡、小型卡车和客车。福田计划以泰国为生产基地向东盟及周边市场拓展，并逐步导入新能源商用车产品。双方于2019年成立合资企业。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "0fb0b85733fae391"
+    },
+    {
+      "key": "byd-shark-panama-launch-2024",
+      "source": {
+        "url": "https://www.byd.com/us/news-list/BYD-Introduces-Innovative-Hybrid-Pickup-Truck-BYD-SHARK-to-Panama.html",
+        "name": "比亚迪",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪在巴拿马推出 SHARK 插电混动皮卡",
+      "summary": "继在墨西哥全球首发后，比亚迪将SHARK皮卡引入巴拿马，借该车型进入当地混合动力汽车市场。按厂商披露的NEDC测试口径，这款皮卡综合续航为840公里，纯电续航为100公里。比亚迪在当地发布时把城市通勤和长距离出行列为两类目标使用场景。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-09-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴拿马"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ],
+      "id": "5a7ed7ef6b2a011b"
+    },
+    {
+      "key": "byd-uruguay-cutcsa-100-k9ud",
+      "source": {
+        "url": "https://www.byd.com/us/news-list/BYD-Delivers-100-12-Meter-Fully-Electric-Buses-to-Uruguayan-Transit-Operator-CUTCSA",
+        "name": "比亚迪",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪在青岛向乌拉圭公交运营商 CUTCSA 交付100辆电动客车",
+      "summary": "比亚迪在青岛工厂向乌拉圭公交运营商CUTCSA交付100辆K9UD纯电动客车。该车型车长12米，针对乌拉圭市场需求定制。运营商表示，计划通过持续合作在2040年前实现车队全面电动化。此次公开的交付节点为工厂交车仪式，未披露当地上线运营日期。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-09-24",
+      "eventDate": "2024-09-19",
+      "related": [],
+      "countries": [
+        "乌拉圭"
+      ],
+      "companies": [
+        "比亚迪",
+        "CUTCSA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ],
+      "id": "a3ff75a498827074"
+    },
+    {
+      "source": {
+        "url": "https://www.beehive.govt.nz/release/driving-uptake-low-emission-heavy-vehicles",
+        "name": "新西兰政府",
+        "official": true
+      },
+      "published": "2024-09-20",
+      "eventDate": null,
+      "region": "澳新",
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "新西兰政府"
+      ],
+      "products": [
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      },
+      "title": "新西兰推出低排放重型车基金，购置或改装最高可获25%支持",
+      "summary": "新西兰政府宣布启动低排放重型车辆基金，2024年度预算确认安排2775万新西兰元用于减轻企业的前期投入。按公布方案，购买低排放及零排放重型车辆最高可获购车成本25%的支持。将既有高排放重型车辆改装为低排放动力的企业，也可申请最高相当于改装费用25%的支持。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "33ad7811e899e26a",
+      "key": "policy-2024-09-20-新西兰"
+    },
+    {
+      "key": "saic-maxus-eterron9-2024-launch",
+      "source": {
+        "url": "https://www.saicmotor.com/m/xwzx/xwk/2024/60073.shtml",
+        "name": "上汽集团",
+        "official": true
+      },
+      "image": "",
+      "title": "上汽大通在汉诺威发布中大型纯电四驱皮卡 eTerron 9",
+      "summary": "上汽大通在德国汉诺威车展推出基于星际GST平台的中大型纯电皮卡eTerron 9，进一步扩充在欧洲展示的电动皮卡产品线。该车在挪威进行过道路测试，采用双电机四驱，综合峰值功率达325千瓦。空气悬架可调节车身高度，便于装卸货物。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-09-18",
+      "eventDate": "2024-09-16",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "上汽大通"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "id": "9cbdb2ad4dc82383"
+    },
+    {
+      "key": "byd-evali-iaa-2024",
+      "source": {
+        "url": "https://www.bydeurope.com/article/465",
+        "name": "比亚迪欧洲",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪公布欧洲版 E-VALI 电动大 VAN 和 EYT 2.0 场内牵引车",
+      "summary": "比亚迪公布德国汉诺威商用车展参展阵容，专为欧洲市场开发的E-VALI纯电动大VAN设3.5吨和4.25吨两个级别，面向末端物流和包裹配送，官方公布续航按版本为220至250公里。同步推出的EYT 2.0纯电动场内牵引车面向港口、货运站和配送中心。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-09-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ],
+      "id": "e9ca352f82e8a8f5"
+    },
+    {
+      "key": "tr-victory-electric-100-handover",
+      "published": "2024-08-21",
+      "eventDate": "2024-08-20",
+      "region": "中东",
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "成功汽车"
+      ],
+      "products": [
+        "微卡",
+        "VAN"
+      ],
+      "tags": [
+        "车辆交付",
+        "产品上市"
+      ],
+      "title": "成功汽车在土耳其向合作伙伴交付首批100辆纯电动商用车",
+      "summary": "8月20日，成功汽车在土耳其举行面向欧洲市场的新品发布会，向当地合作伙伴交付首批100辆新能源汽车，包括纯电动微卡和厢式货车。为配合新车上市，公司派出销售和技术团队协助代理商开展交车前检查，并组织车型参数和维护方法培训。",
+      "source": {
+        "url": "https://m.chinatruck.org/news/11_120302.html",
+        "name": "卡车网",
+        "official": false
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "59bfa4a15fd8f3e3"
+    },
+    {
+      "key": "za-byd-golden-arrow-120-order",
+      "published": "2024-07-23",
+      "eventDate": null,
+      "region": "非洲",
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "比亚迪",
+        "Golden Arrow"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ],
+      "title": "南非公交运营商Golden Arrow向比亚迪订购120辆电动客车",
+      "summary": "比亚迪宣布与南非公交运营商Golden Arrow签订120辆电动客车采购订单。车辆长12.5米，配备65个座位、磷酸铁锂电池及六合一控制器。双方自2021年起开展道路测试，考察了模拟高峰客流载荷和开普敦陡坡等工况下的车辆表现。",
+      "source": {
+        "url": "https://www.byd.com/za/news-list/south-africa-electric-bus-deal",
+        "name": "比亚迪南非官网",
+        "official": true
+      },
+      "outbound": true,
+      "related": [],
+      "image": "",
+      "id": "c98242b15ff386f7"
+    },
+    {
+      "key": "yutong-ph-ceres-185-coaches",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1813463718743379968.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "published": "2024-07-12",
+      "eventDate": null,
+      "region": "东南亚",
+      "countries": [
+        "菲律宾"
+      ],
+      "companies": [
+        "宇通",
+        "CERES Liner"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ],
+      "title": "菲律宾客运企业CERES Liner接收185辆宇通客车",
+      "summary": "菲律宾客运运营商CERES Liner确认车队已接收185辆宇通客车，包含131辆C11和54辆C8。运营商计划将C11用于长途客运，C8服务中短途线路，以匹配不同线路的载客和运营需求。宇通表示将为这批车辆提供后续维修保养和技术支持。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "d924c89c6aa9684c"
+    },
+    {
+      "key": "foton-colombia-tunland-v-2024",
+      "source": {
+        "url": "https://foton-global.com/news/full-size-hybrid-tunland-v-colombia-launched.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "image": "",
+      "title": "福田在哥伦比亚推出 TUNLAND V 混动皮卡",
+      "summary": "福田在哥伦比亚推出全尺寸混动皮卡TUNLAND V，发布现场展示了V9车型。该车搭载48伏涡轮增压柴油混动系统，配备2.0升欧康发动机和采埃孚8挡自动变速箱，峰值扭矩450牛米。车身长度为5617毫米，采用前双叉臂、后多连杆悬架。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-07-11",
+      "eventDate": "2024-07-11",
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ],
+      "id": "44e448b05c0e4d0f"
+    },
+    {
+      "key": "byd-azerbaijan-bus-framework",
+      "source": {
+        "url": "https://economy.gov.az/en/post/2108/byd-sirketi-ile-emekdasliga-dair-senedler-imzalanib",
+        "name": "阿塞拜疆经济部",
+        "official": true
+      },
+      "published": "2024-07-02",
+      "eventDate": null,
+      "region": "中亚及独联体",
+      "countries": [
+        "阿塞拜疆"
+      ],
+      "companies": [
+        "比亚迪",
+        "Electrify Azerbaijan"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产"
+      ],
+      "title": "阿塞拜疆与比亚迪签署电动公交车采购及本地生产框架协议",
+      "summary": "阿塞拜疆经济部、数字发展和交通部与比亚迪及当地企业Electrify Azerbaijan签署框架协议。协议涉及电动公交车采购、维保和属地化生产。根据经济部披露的合作计划，当地拟采购160辆电动公交车和100台充电设备，并从2025年起逐步推进零部件本地化。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "8b7d8ca64cd81056"
+    },
+    {
+      "key": "et-foton-100-auman-delivery",
+      "published": "2024-06-24",
+      "eventDate": "2024-06-22",
+      "region": "非洲",
+      "countries": [
+        "埃塞俄比亚"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "战略合作"
+      ],
+      "title": "福田在埃塞俄比亚交付100辆欧曼重卡，另签后续采购备忘录",
+      "summary": "6月22日，福田在亚的斯亚贝巴向一家从事运输、建筑和矿业的企业交付100辆欧曼重卡。该客户自2013年以来累计采购超过400辆福田汽车。双方另签了后续采购谅解备忘录，尚未披露正式订单数量。福田还宣布当地散件组装厂计划于7月投产。",
+      "source": {
+        "url": "https://www.auto-sight.com/a/xinche/2024/0624/5664.html",
+        "name": "汽车大观",
+        "official": false
+      },
+      "outbound": true,
+      "related": [
+        {
+          "url": "https://www.foton.com.cn/newsDetailac4c87.html",
+          "name": "福田汽车",
+          "official": true
+        }
+      ],
+      "image": "",
+      "id": "630dd08431518403"
+    },
+    {
+      "key": "foton-saopaulo-2024-launch",
+      "source": {
+        "url": "https://foton-global.com/news/foton-brazil-unveils-new-strategy.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "image": "",
+      "title": "福田在巴西发布新款轻卡及混动皮卡，提出扩网目标",
+      "summary": "福田在圣保罗举行巴西市场大会，发布搭载采埃孚变速箱的欧马可S 315轻卡，以及采用柴油混动技术的TUNLAND V系列皮卡。公司当时计划在2024年底前将巴西经销商增至50家，未来五年拓展至100家以上，并逐步引入重卡和更多新能源车型。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-06-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "tags": [
+        "产品发布",
+        "渠道拓展"
+      ],
+      "id": "2d564a3d5465fea4"
+    },
+    {
+      "key": "byd-shark-mexico-launch-20240514",
+      "source": {
+        "url": "https://www.byd.com/us/news-list/BYD-Launches-its-First-Pickup-Truck-BYD-SHARK-in-Mexico",
+        "name": "比亚迪",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪首款皮卡 SHARK 在墨西哥城全球首发并上市",
+      "summary": "比亚迪在墨西哥城正式推出首款皮卡SHARK，首次将全球新车首发活动设在中国以外。该车面向全球市场开发，采用DMO超级混动越野平台，配备1.5T发动机和电动四驱系统，轴距为3260毫米。墨西哥成为该款插电式混合动力皮卡的首发市场。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-05-14",
+      "eventDate": "2024-05-14",
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ],
+      "id": "62ba09d97bc2a6f7"
+    },
+    {
+      "source": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/13/heavy-duty-vehicles-council-signs-off-on-stricter-co2-emission-standards/pdf/",
+        "name": "欧盟理事会",
+        "official": true
+      },
+      "published": "2024-05-13",
+      "eventDate": "2024-05-13",
+      "region": "欧洲",
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
+      },
+      "title": "欧盟通过重型车减排新规，2035年新城市公交零排放目标为100%",
+      "summary": "欧盟理事会通过重型车二氧化碳排放标准修订案。按该次通过的文本，适用的中重型卡车和公路客车自2030年、2035年和2040年起分别执行45%、65%和90%的减排目标。新城市公交单独设置零排放占比目标，2030年为90%，2035年为100%。城际客车按公路客车规则核算。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "f73ee866b2695128",
+      "key": "policy-2024-05-13-欧盟"
+    },
+    {
+      "source": {
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/04/12/euro-7-council-adopts-new-rules-on-emission-limits-for-cars-vans-and-trucks/",
+        "name": "欧盟理事会",
+        "official": true
+      },
+      "published": "2024-04-12",
+      "eventDate": "2024-04-12",
+      "region": "欧洲",
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会"
+      ],
+      "products": [
+        "VAN",
+        "重卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
+      },
+      "title": "欧盟通过欧七标准，制动颗粒物和电池耐久性纳入监管",
+      "summary": "欧盟理事会正式通过欧七排放法规。轻型厢式车沿用欧六尾气限值，并收紧固体颗粒要求。重型客车与卡车适用更严的污染物限值，新增氧化亚氮管控。法规也覆盖制动颗粒、轮胎磨损及电池耐久性。自法规生效起，新型式厢式车与新型式卡客车分别有30个月和48个月的过渡期。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "cca679352952fee9",
+      "key": "policy-2024-04-12-欧盟"
+    },
+    {
+      "source": {
+        "url": "https://www.transportation.gov/briefing-room/biden-harris-administration-announces-availability-15-billion-federal-funding",
+        "name": "美国交通部",
+        "official": true
+      },
+      "published": "2024-02-08",
+      "eventDate": "2024-02-08",
+      "region": "北美",
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "美国交通部"
+      ],
+      "products": [
+        "客车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "开放申请"
+      },
+      "title": "美国联邦公交管理局公布约15亿美元车辆及场站资助计划",
+      "summary": "美国交通部宣布，2024财年两项公交资助计划合计可提供约15亿美元。低排放或零排放项目获授权11亿美元，支持运营方采购或租赁美国制造的公交车，并配套充电设备及设施。另有3.9亿美元用于公交车辆和设施项目，范围包括公交车与厢式车的采购、翻修及场站建设。",
+      "related": [],
+      "image": "",
+      "outbound": false,
+      "id": "90905c4f4220c1b8",
+      "key": "policy-2024-02-08-美国"
+    },
+    {
+      "key": "foton-indomobil-indonesia-deal",
+      "source": {
+        "url": "https://foton-global.com/newsDetaildbdb5735.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "published": "2024-02-06",
+      "eventDate": "2024-01-26",
+      "region": "东南亚",
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "福田",
+        "Indomobil"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产",
+        "渠道拓展"
+      ],
+      "title": "福田与Indomobil在雅加达签约，推进印尼电动商用车组装与销售",
+      "summary": "福田汽车与Indomobil在印度尼西亚雅加达签署战略合作协议。根据双方公布的安排，Indomobil第一阶段将负责福田电动车的本地组装，并在印尼经销福田全系列商用车。双方还计划设立合资生产和销售公司，逐步提升当地配套比例，并向其他东盟市场拓展。",
+      "related": [],
+      "image": "",
+      "outbound": true,
+      "id": "634bf36fdfb75773"
+    },
+    {
+      "key": "byd-ride-creator-hvip-202401",
+      "source": {
+        "url": "https://ride.co/byd-ride-type-c-the-creator-welcomed-into-california-hvip-voucher-program-by-carb/",
+        "name": "RIDE",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪与 RIDE 的 Creator 纯电动校车获美国加州购车补贴资格",
+      "summary": "据RIDE发布的公告，美国加州空气资源委员会确认，BYD与RIDE的C型纯电动校车Creator符合加州HVIP购车补贴项目资格。当时公布的基础补贴额度为每辆12万美元，可与其他激励措施叠加。此前同品牌A型和D型校车也已获得该项目资格。",
+      "region": "北美",
+      "outbound": true,
+      "published": "2024-01-03",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "比亚迪",
+        "RIDE"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "补贴",
+        "新能源"
+      ],
+      "id": "34a546977e379d42",
+      "policy": {
+        "phase": "车型获批"
+      }
     }
   ]
 }
