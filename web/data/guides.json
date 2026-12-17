@@ -121,6 +121,179 @@
       "id": "ad5dfb263a4b"
     },
     {
+      "brand": "中国重汽",
+      "country": "奥地利",
+      "city": "斯太尔",
+      "lat": 48.042,
+      "lon": 14.422,
+      "site": "Steyr Automotive 斯太尔工厂",
+      "facilityId": "at-steyr",
+      "mode": "SKD",
+      "products": [
+        "重卡"
+      ],
+      "status": "投产",
+      "partner": "中国重汽委托奥地利斯太尔汽车（Steyr Automotive）组装卡车，供应欧洲、中东及非洲市场。",
+      "models": "汕德卡（SITRAK）柴油及纯电动重卡",
+      "milestone": "2026年3月3日，首辆重汽卡车在斯太尔完成组装。现阶段采用半散件组装。双方计划随产量增长转向 CKD，并在当地制造和涂装驾驶室，尚未确认该阶段投产。",
+      "sources": [
+        {
+          "name": "斯太尔汽车·首车下线",
+          "url": "https://steyr-automotive.com/news-presse/single/sinotruk-produktion-startet-bei-steyr-automotive"
+        },
+        {
+          "name": "欧洲进口商 NOVUS·汕德卡车型",
+          "url": "https://novustruck.com/en/unternehmen"
+        },
+        {
+          "name": "斯太尔汽车·代工项目与工艺",
+          "url": "https://steyr-automotive.com/fahrzeugfertigung"
+        }
+      ],
+      "id": "at-steyr-sinotruk"
+    },
+    {
+      "brand": "速豹",
+      "country": "奥地利",
+      "city": "斯太尔",
+      "lat": 48.042,
+      "lon": 14.422,
+      "site": "Steyr Automotive 斯太尔工厂",
+      "facilityId": "at-steyr",
+      "mode": "SKD",
+      "products": [
+        "重卡"
+      ],
+      "status": "投产",
+      "partner": "速豹（SuperPanther）提供双电机电驱桥、高压电力电子系统和热管理系统，斯太尔汽车（Steyr Automotive）负责总装、调试及质量验收。",
+      "models": "eTopas 600 4×2 纯电动牵引车",
+      "milestone": "2026年7月27日，首辆 eTopas 600 量产车在斯太尔下线。斯太尔汽车随后确认已向 DHL、GRESS、TEMMEL 和 LONTEX 交付首批车辆。",
+      "sources": [
+        {
+          "name": "斯太尔汽车·量产及首批交付",
+          "url": "https://steyr-automotive.com/news-presse/single/superpanther-in-serie"
+        },
+        {
+          "name": "斯太尔汽车·代工项目与工艺",
+          "url": "https://steyr-automotive.com/fahrzeugfertigung"
+        }
+      ],
+      "id": "at-steyr-superpanther"
+    },
+    {
+      "brand": "福田",
+      "country": "越南",
+      "city": "朱莱（Chu Lai）",
+      "lat": 15.47,
+      "lon": 108.65,
+      "site": "THACO 朱莱卡车厂",
+      "mode": "本地组装",
+      "partner": "福田汽车提供生产技术，越南 THACO AUTO 在朱莱工业园组装卡车。",
+      "products": [
+        "中轻卡"
+      ],
+      "models": "福田、时代（Foton / Forland）卡车",
+      "status": "投产",
+      "milestone": "THACO 将福田列为卡车厂的技术转让方，出口记录显示其向柬埔寨出口了 Foton / Forland 卡车。厂方未在该记录中细分组装方式。",
+      "sources": [
+        {
+          "name": "THACO·技术合作方",
+          "url": "https://thacoauto.vn/thuong-hieu/thaco-truck"
+        },
+        {
+          "name": "THACO·出口记录",
+          "url": "https://www.thacoauto.vn/xuat-khau"
+        },
+        {
+          "name": "THACO·朱莱卡车厂",
+          "url": "https://thacoauto.vn/nha-may-tai-thaco"
+        }
+      ],
+      "id": "vn-chulai-foton"
+    },
+    {
+      "brand": "福田",
+      "country": "巴基斯坦",
+      "city": "卡拉奇",
+      "lat": 24.822,
+      "lon": 67.315,
+      "site": "Master Motor 卡西姆港工厂",
+      "mode": "本地组装",
+      "partner": "福田授权巴基斯坦 Master Motor Corporation（MMCL）在当地组装和制造卡车。",
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "models": "福田轻卡、重卡",
+      "status": "投产",
+      "milestone": "Master Motor 披露的福田授权生产范围覆盖轻型和重型卡车，厂址位于卡拉奇卡西姆港工业区。企业未单独披露福田生产线的产能及散件组装方式。",
+      "sources": [
+        {
+          "name": "Master Motor·授权生产范围",
+          "url": "https://mmcl.com.pk/about-us/"
+        },
+        {
+          "name": "Master 集团·汽车业务",
+          "url": "https://master.com.pk/pages/master-automotive"
+        }
+      ],
+      "id": "pk-karachi-foton"
+    },
+    {
+      "brand": "江淮",
+      "country": "哈萨克斯坦",
+      "city": "科斯塔奈（Kostanay）",
+      "lat": 53.216,
+      "lon": 63.63,
+      "site": "SaryarkaAvtoProm 商用车厂",
+      "mode": "CKD",
+      "partner": "江淮汽车与当地制造商 SaryarkaAvtoProm（СарыаркаАвтоПром）合作，在科斯塔奈生产 JAC 商用车。",
+      "products": [
+        "中轻卡"
+      ],
+      "models": "江淮卡车，当地产品资料包括 JAC N 系列",
+      "status": "投产",
+      "milestone": "2024年9月，江淮商用车 CKD 生产线正式投产。江淮称这是哈萨克斯坦首条卡车 CKD 生产线，未逐一列出采用该工艺的车型。",
+      "sources": [
+        {
+          "name": "江淮集团·CKD 生产线投产",
+          "url": "https://www.jac.com.cn/news/20250116/6012.html"
+        },
+        {
+          "name": "江淮哈萨克斯坦·生产企业及厂址",
+          "url": "https://jac-motors.kz/storage/products/June2022/tBHjrjYiIykvOMOeZB4d.pdf#page=24"
+        }
+      ],
+      "id": "kz-kostanay-jac"
+    },
+    {
+      "brand": "比亚迪",
+      "country": "法国",
+      "city": "博韦近郊阿洛讷（Allonne）",
+      "lat": 49.4,
+      "lon": 2.11,
+      "site": "阿洛讷纯电动客车组装厂",
+      "mode": "本地组装",
+      "partner": "比亚迪法国公司（BYD France）负责当地组装。首批客户为博韦城市共同体，车辆由 Transdev 运营。",
+      "products": [
+        "客车"
+      ],
+      "models": "12米纯电动公交车",
+      "status": "已停产",
+      "milestone": "2018年12月，比亚迪宣布向博韦城市共同体交付首批两辆法国本地组装的纯电动公交车。据法国《汽车报》报道，该工厂于2021年底关闭。",
+      "sources": [
+        {
+          "name": "比亚迪欧洲·首批车辆交付",
+          "url": "https://www.bydeurope.com/article/272"
+        },
+        {
+          "name": "法国 Journal Auto·工厂关闭",
+          "url": "https://journalauto.com/constructeurs/igor-makovetzki-ex-leasys-france-rejoint-le-constructeur-chinois-byd/"
+        }
+      ],
+      "id": "fr-allonne-byd"
+    },
+    {
       "brand": "福田",
       "country": "墨西哥",
       "city": "特拉霍穆尔科德苏尼加",

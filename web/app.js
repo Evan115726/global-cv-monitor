@@ -330,11 +330,16 @@ const localeSort=(a,b)=>a.localeCompare(b,'zh-CN');
 const stamps=()=>'<span class="checkedAt">资料核对 '+esc(book.reviewed)+'</span>';
 let groupIds=[];
 function detailsFor(p,nearby=[]){
+ // Link projects only when the manufacturer confirms a shared facility.
+ const shared=p.facilityId?points.filter(x=>x.facilityId===p.facilityId):[];
+ if(nearby.length<2&&shared.length>1)nearby=shared;
+ const sameSite=shared.length>1&&nearby.every(x=>x.facilityId===p.facilityId);
  const sources=p.sources.map(s=>link(s)).join('');
  const law=book.laws.some(x=>x.country===p.country);
  const related=data.filter(r=>r.cn&&r.countries.includes(p.country)&&r.companies.includes(p.brand));
  $('#plantDetail').innerHTML=`
-  ${nearby.length>1?'<div class="nearby">'+nearby.map(b=>'<button class="pill" data-near="'+b.id+'" aria-pressed="'+(b.id===p.id)+'">'+esc(b.brand+' · '+b.city)+'</button>').join('')+'</div>':''}
+  ${sameSite?'<div class="caption">同一工厂代工，点选品牌查看项目</div>':''}
+  ${nearby.length>1?'<div class="nearby">'+nearby.map(b=>'<button class="pill" data-near="'+b.id+'" aria-pressed="'+(b.id===p.id)+'">'+esc(sameSite?b.brand:b.brand+' · '+b.city)+'</button>').join('')+'</div>':''}
   <div class="plantMeta"><span>${icon('pin')}${esc(p.country)} · ${esc(p.city)}</span><b class="badge ${tone(p)}">${esc(markStatus(p))}</b></div>
   <h3>${esc(p.site.startsWith(p.brand)?p.site:p.brand+' · '+p.site)}</h3>
   <dl><dt>生产方式</dt><dd><strong>${esc(methodLabel(p))}</strong> · ${esc(p.products.join('、'))}</dd>
@@ -391,7 +396,7 @@ function drawAtlas(){
   <span><strong>${esc(b.brand)}</strong> · ${esc(b.country)}<small>${esc(b.city)}</small></span>
   <span>${esc(b.site)}</span><span>${esc(b.products.join(' / '))}</span>
   <span class="method">${esc(methodLabel(b))}</span><span class="badge ${tone(b)}">${esc(markStatus(b))}</span></button>`).join('')}</div>
-  <div class="methodNote"><strong>统计口径</strong>　按车企和生产项目建档，仅收录有公开制造或装配证据的地点。CKD 为全散件组装，SKD 为半散件组装，KD 表示来源未细分。仅确认本地组装的项目单列。已投产表示有投产记录，当前开工率请以企业披露为准。历史投产项目缺少近期生产信息。停产项目单独标示。仅统计已收录项目，资料核对于 ${esc(book.reviewed)}。</div>`;
+  <div class="methodNote"><strong>统计口径</strong>　仅收录有公开制造或装配证据的项目。同一工厂为多个车企代工时，按车企分列项目。CKD 为全散件组装，SKD 为半散件组装，KD 表示来源未细分。仅确认本地组装的项目单列。已投产表示有投产记录，当前开工率请以企业披露为准。历史投产项目缺少近期生产信息。停产项目单独标示。仅统计已收录项目，资料核对于 ${esc(book.reviewed)}。</div>`;
 }
 const missingBook='<div class="state">暂时无法读取资料，请刷新重试。</div>';
 function drawGuide(){
