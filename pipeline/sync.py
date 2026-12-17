@@ -46,6 +46,10 @@ def validate(feed,old):
                 raise ValueError('Invalid metadata')
     if not {r['id'] for r in old['items']}<=ids:raise ValueError('Incomplete history')
 
+def guide_keys(book):
+    return {(section, item[key]) for section, key in [('plants','id'),('laws','country')]
+            for item in book[section]}
+
 def validate_guides(book, previous):
     review=date.fromisoformat(book['reviewed'])
     if review < date.fromisoformat(previous['reviewed']) or review > datetime.now(timezone(timedelta(hours=8))).date():
@@ -60,11 +64,10 @@ def validate_guides(book, previous):
             link=urlsplit(src['url'])
             if link.scheme!='https' or not link.hostname or link.username or link.password:
                 raise ValueError('Invalid supporting URL')
-    for section,key in [('plants','id'),('laws','country')]:
-        entries=book[section]
-        ids={x[key] for x in entries}
-        if not ids or len(ids)!=len(entries) or not {x[key] for x in previous[section]}<=ids:
-            raise ValueError('Missing or duplicate guide entries')
+    keys=guide_keys(book)
+    if (not book['plants'] or not book['laws'] or
+            len(keys)!=len(book['plants'])+len(book['laws']) or not guide_keys(previous)<=keys):
+        raise ValueError('Missing or duplicate guide entries')
     for p in book['plants']:
         fields(p,'id','brand','site','country','city','partner','models','mode','status','milestone')
         if not re.fullmatch('[a-z0-9-]+',p['id']) or not (-90<=p['lat']<=90 and -180<=p['lon']<=180):
@@ -91,10 +94,15 @@ def sync_guides(trigger):
             if exc.code!=404:raise
         else:
             validate_guides(prior,prior)
-            if prior['reviewed']>=baseline['reviewed']:
+            # Multiple releases can share a review day. Only accept a snapshot
+            # that preserves every published project and country guide.
+            newer=prior['reviewed']>baseline['reviewed']
+            same_day=prior['reviewed']==baseline['reviewed']
+            if newer or (same_day and guide_keys(baseline)<=guide_keys(prior)):
                 validate_guides(prior,baseline)
                 baseline=prior
-            else:validate_guides(baseline,prior)
+            else:
+                validate_guides(baseline,prior)
     try:
         current=fetch(ORIGIN.replace('/news.json','/guides.json'))
         validate_guides(current,baseline)
