@@ -1,0 +1,1303 @@
+{
+  "reviewed": "2026-12-17",
+  "plants": [
+    {
+      "brand": "福田",
+      "country": "泰国",
+      "city": "曼谷都市圈",
+      "lat": 13.65,
+      "lon": 100.66,
+      "site": "福田正大泰国工厂",
+      "mode": "KD",
+      "partner": "北汽福田与泰国正大集团合资设立福田正大制造公司，负责当地生产",
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "models": "欧曼 EST 自动挡牵引车、出口印尼的轻卡等",
+      "status": "投产",
+      "milestone": "2024年11月工厂落成，单班年产能3000辆。2025年3月第2000辆重卡下线，2026年3月首批出口印尼的轻卡下线。",
+      "sources": [
+        {
+          "name": "福田国际泰国工厂介绍",
+          "url": "https://www.fotonmotor.com/news/foton-unveils-asia-pacific-strategy-in-thailand.html"
+        },
+        {
+          "name": "北汽福田重卡下线公告",
+          "url": "https://www.foton.com.cn/newsDetailbbe322.html"
+        },
+        {
+          "name": "北汽福田一季度海外业务",
+          "url": "https://www.foton.com.cn/webback/newcar/newsDetailba1341.html"
+        }
+      ],
+      "id": "777ba56c8d25"
+    },
+    {
+      "brand": "福田",
+      "country": "印度尼西亚",
+      "city": "纬达贝工业园",
+      "lat": 0.475,
+      "lon": 127.972,
+      "site": "福田广青新能源重卡工厂",
+      "mode": "本地组装",
+      "partner": "北汽福田负责研发、制造及运营，青山实业提供园区和产业配套，广新集团负责资金及供应链支持",
+      "products": [
+        "重卡"
+      ],
+      "models": "欧曼 eAUMAN 纯电动自卸重卡",
+      "status": "投产",
+      "milestone": "2026年12月8日工厂竣工投产，首辆纯电动自卸重卡下线，面向矿区运输、工业园区物流和港口作业。",
+      "sources": [
+        {
+          "name": "广新集团投产公告",
+          "url": "https://www.gdghg.com/xwzx/qydt/content/post_125057.html"
+        },
+        {
+          "name": "福田国际首车下线公告",
+          "url": "https://www.fotonmotor.com/news/baic-foton-global-commercial-vehicle-expansion.html"
+        }
+      ],
+      "id": "9ae6923584fd"
+    },
+    {
+      "brand": "福田",
+      "country": "菲律宾",
+      "city": "克拉克自由港区",
+      "lat": 15.18,
+      "lon": 120.54,
+      "site": "菲律宾克拉克组装厂",
+      "mode": "本地组装",
+      "partner": "联合亚洲汽车集团（UAAGI）旗下福田菲律宾公司（FMPI）运营组装厂",
+      "products": [
+        "中轻卡",
+        "重卡",
+        "客车"
+      ],
+      "models": "Harabas 轻型商用车、大型卡车及客车",
+      "status": "投产",
+      "milestone": "福田菲律宾公司于2016年投资12亿菲律宾比索建厂。2024年现场报道确认该厂组装多类商用车，全厂年产能为1.2万辆。",
+      "sources": [
+        {
+          "name": "福田菲律宾公司沿革",
+          "url": "https://www.foton.com.ph/about_us"
+        },
+        {
+          "name": "福田菲律宾周年回顾",
+          "url": "https://www.foton.com.ph/blogs/13"
+        },
+        {
+          "name": "《马尼拉公报》现场报道",
+          "url": "https://mb.com.ph/2024/8/29/foton-trucks-are-ready-for-a-new-era?.com="
+        }
+      ],
+      "id": "71dc40ee04fc"
+    },
+    {
+      "brand": "福田",
+      "country": "德国",
+      "city": "波鸿",
+      "lat": 51.48,
+      "lon": 7.31,
+      "site": "BROCK 清扫车厂",
+      "mode": "专用车改装",
+      "partner": "福田全资子公司BROCK Kehrtechnik负责清扫上装制造与安装",
+      "products": [
+        "专用车"
+      ],
+      "models": "BROCK卡车底盘式道路清扫车、纯电动清扫车",
+      "status": "投产",
+      "milestone": "2020年，BROCK从维滕迁入波鸿新基地。客户提供带驾驶室的卡车底盘，工厂负责加装清扫设备，生产车间面积超过1.5万平方米。",
+      "sources": [
+        {
+          "name": "德国鲁尔中部工商会实访",
+          "url": "https://www.ihk.de/bochum/servicenavigation/presse/neuer-inhalt-6052040"
+        },
+        {
+          "name": "北汽福田2026年半年报",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225532391.PDF#page=164"
+        }
+      ],
+      "id": "ad5dfb263a4b"
+    },
+    {
+      "brand": "福田",
+      "country": "墨西哥",
+      "city": "特拉霍穆尔科德苏尼加",
+      "lat": 20.474,
+      "lon": -103.446,
+      "site": "特拉霍穆尔科轻型车组装厂",
+      "mode": "SKD",
+      "partner": "LDR Solutions负责当地福田轻型商用车组装",
+      "products": [
+        "VAN",
+        "皮卡",
+        "微卡",
+        "中轻卡"
+      ],
+      "models": "View、Hi-Van、Tunland皮卡、TM3微卡、Aumark S3与Miler轻卡",
+      "status": "投产",
+      "milestone": "2026年9月披露的墨西哥国家统计局申报数据显示，该厂年内累计组装六款车型共1379辆，其中View为365辆，Tunland为342辆。",
+      "sources": [
+        {
+          "name": "Cluster Industrial产量明细",
+          "url": "https://clusterindustrial.com.mx/foton-ya-produce-vehiculos-en-tlajomulco-y-devuelve-a-jalisco-al-mapa-automotriz-mexicano/"
+        },
+        {
+          "name": "El Economista采访LDR负责人",
+          "url": "https://www.eleconomista.com.mx/amp/estados/ldr-solutions-proyecta-fabricar-100-000-vehiculos-ano-jalisco-20260616-818823.html"
+        },
+        {
+          "name": "Revista TyT工艺说明",
+          "url": "https://www.tyt.com.mx/nota/foton-mexico-logra-un-2024-de-construccion"
+        },
+        {
+          "name": "福田墨西哥车型分类",
+          "url": "https://guadalajara.foton.mx/producto?cat=VAN"
+        }
+      ],
+      "id": "d174b54f2a08"
+    },
+    {
+      "brand": "福田",
+      "country": "巴西",
+      "city": "南卡希亚斯",
+      "lat": -29.168,
+      "lon": -51.179,
+      "site": "南卡希亚斯卡车组装线",
+      "mode": "KD",
+      "partner": "Agrale提供厂区并与福田巴西公司合作组装卡车",
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "models": "Aumark S 315轻卡、Auman D 1722载货车（法定总重16吨）",
+      "status": "投产",
+      "milestone": "2025年4月投产，首车为Aumark S 315，设计年产能5000辆。福田投产公告称CKD，2026年11月运营负责人称现阶段采用SKD。",
+      "sources": [
+        {
+          "name": "福田巴西投产公告",
+          "url": "https://fotondobrasil.com.br/news/foton-anuncia-linha-de-montagem-de-caminhoes-em-caxias-do-sul-rs-11"
+        },
+        {
+          "name": "AutoData采访福田巴西运营负责人",
+          "url": "https://www.autodata.com.br/noticias/2026/11/13/foton-busca-fornecedores-para-ampliar-a-nacionalizacao-em-caxias-do-sul/140208/"
+        },
+        {
+          "name": "福田巴西Auman D产地说明",
+          "url": "https://www.fotondobrasil.com.br/news/foton-oferece-auman-d-1722-a-pronta-entrega-e-condicao-especial-de-financiamento-54"
+        }
+      ],
+      "id": "5795ff15e9f4"
+    },
+    {
+      "brand": "福田",
+      "country": "南非",
+      "city": "库哈经济特区",
+      "lat": -33.79,
+      "lon": 25.66,
+      "site": "北汽南非工厂福田产线",
+      "mode": "SKD",
+      "partner": "北汽南非工厂承担属地生产，具备焊装、涂装及总装能力",
+      "products": [
+        "重卡",
+        "皮卡"
+      ],
+      "models": "欧曼牵引车（SKD量产）、福田皮卡（CKD试产）",
+      "status": "投产",
+      "milestone": "2025年3月试装首辆欧曼重型牵引车，8月卡车SKD量产，9月皮卡CKD试产。两类产品的组装深度不同。",
+      "sources": [
+        {
+          "name": "北汽福田·南非工厂生产进度",
+          "url": "https://www.globenewswire.com/news-release/2026/11/01/3392783/0/en/manufacturing-and-quality-in-focus-baic-foton-africa-partners-tour-plant-and-experience-vehicles.html"
+        },
+        {
+          "name": "福田南非·皮卡试产",
+          "url": "https://www.fotonmargate.co.za/result/Articles/FOTON%E2%80%99S-FIRST-PRE-PRODUCTION-CKD-PICKUP-ROLLS-OFF-THE-LINE-IN-SOUTH-AFRICA-20950?DateFormat=dd+MMM+yyyy&HAF=False"
+        }
+      ],
+      "id": "b6017cde2f63",
+      "lines": [
+        {
+          "mode": "SKD",
+          "products": [
+            "重卡"
+          ]
+        },
+        {
+          "mode": "CKD",
+          "products": [
+            "皮卡"
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "福田",
+      "country": "肯尼亚",
+      "city": "蒙巴萨",
+      "lat": -4.011,
+      "lon": 39.593,
+      "site": "AVA 蒙巴萨组装厂",
+      "mode": "CKD",
+      "partner": "JAP集团旗下Mobikey Kenya与当地组装商AVA合作，AVA负责组装",
+      "products": [
+        "皮卡"
+      ],
+      "models": "Tunland 拓陆者皮卡及福田卡车（吨位未披露）",
+      "status": "投产",
+      "milestone": "2026年7月，AVA宣布首批福田卡车和皮卡完成组装。厂方列明皮卡为Tunland，卡车未按吨位细分。",
+      "sources": [
+        {
+          "name": "AVA·皮卡组装车型",
+          "url": "https://ava.co.ke/pickups"
+        },
+        {
+          "name": "AVA·首批福田车辆下线",
+          "url": "https://www.linkedin.com/posts/associated-vehicle-assemblers-ltd-_avaexcellence-vehicleassembly-ckdassembly-activity-7482685967145861120-06VG"
+        },
+        {
+          "name": "MarkLines·下线日期",
+          "url": "https://www.marklines.com/en/news/347669"
+        }
+      ],
+      "id": "7fd037904464"
+    },
+    {
+      "brand": "中国重汽",
+      "country": "马来西亚",
+      "city": "槟城州威北县双溪赖",
+      "lat": 5.47,
+      "lon": 100.42,
+      "site": "丰成集团豪瀚组装厂",
+      "mode": "CKD",
+      "partner": "丰成集团（HS Group）旗下 HS Assembly 负责豪瀚卡车本地组装",
+      "products": [
+        "重卡"
+      ],
+      "models": "豪瀚（HOHAN）系列重卡",
+      "status": "投产",
+      "milestone": "2026年7月27日，中国重汽与丰成集团合作组装的第1万辆豪瀚CKD卡车下线。双方合作已有15年。",
+      "sources": [
+        {
+          "name": "中国重汽国际下线公告",
+          "url": "https://sinotrukinternationalcdn.huazhi.cloud/sinotrukinternational/2026-07/30/article_2026073015312440759.html"
+        },
+        {
+          "name": "马来西亚汽车协会工厂名录",
+          "url": "https://maa.org.my/manufacturing.html"
+        },
+        {
+          "name": "Truck & Bus News 下线报道",
+          "url": "https://www.truckandbusnews.net/sinotruk-hs-group-celebrate-10000th-hohan-ckd-truck-milestone-malaysia/"
+        }
+      ],
+      "id": "b03dd7ff52f4"
+    },
+    {
+      "brand": "江淮",
+      "country": "越南",
+      "city": "顺安（Thuận An）",
+      "lat": 10.924,
+      "lon": 106.718,
+      "site": "越南顺安组装厂",
+      "mode": "本地组装",
+      "partner": "江汽投资持股51%的越南江淮汽车股份公司负责组装",
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "models": "江淮轻、中、重型卡车及客车",
+      "status": "投产",
+      "milestone": "越南当地政府2024年核发的环境许可证载明，工厂年产能为5000辆。工序包括货厢制作、驾驶室焊接喷漆、总装及防水检验。",
+      "sources": [
+        {
+          "name": "越南平阳省环境许可证",
+          "url": "https://stnmt.binhduong.gov.vn/documents/134064/0/14._GPMT_JAC_03.10_signed.pdf/0dd8d78a-033b-48f5-ee7d-1d33c365bdf4?t=1729041522699#page=1"
+        },
+        {
+          "name": "江淮汽车募集说明书",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202501/600418_20250114_GHRZ.pdf#page=66"
+        }
+      ],
+      "id": "f7ece69d7d03"
+    },
+    {
+      "brand": "江淮",
+      "country": "巴基斯坦",
+      "city": "卡拉奇卡西姆港",
+      "lat": 24.806,
+      "lon": 67.352,
+      "site": "Ghandhara 卡西姆港组装厂",
+      "mode": "CKD",
+      "partner": "巴基斯坦 Ghandhara Automobiles 组装江淮卡车和皮卡，同厂也组装东风及五十铃车型",
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "models": "江淮轻卡及 T9 Hunter、Frison 双排皮卡",
+      "status": "投产",
+      "milestone": "2017年起组装江淮轻卡，2025年引入双排皮卡。当地企业2026财年披露的单班年产能1.1万辆，涵盖江淮、东风和五十铃三个品牌。",
+      "sources": [
+        {
+          "name": "Ghandhara 2026财年业绩说明会",
+          "url": "https://ghandharaautomobiles.com.pk/uploads/files/CBS_Presentation_2026.pdf#page=6"
+        }
+      ],
+      "id": "79e1b688af21"
+    },
+    {
+      "brand": "宇通",
+      "country": "巴基斯坦",
+      "city": "卡拉奇",
+      "lat": 24.822,
+      "lon": 67.315,
+      "site": "宇通与 Master 客车组装厂",
+      "mode": "CKD",
+      "partner": "宇通提供技术许可，Master Motor Corporation 负责当地组装",
+      "products": [
+        "客车"
+      ],
+      "models": "9INE（C9）9米客车、NOVA 12.5米城际客车",
+      "status": "投产",
+      "milestone": "2016年2月首辆当地组装客车下线。2026年5月宇通公布首辆本地组装的9INE下线，工序覆盖焊接、涂装、总装和检验。",
+      "sources": [
+        {
+          "name": "宇通巴基斯坦9INE下线公告",
+          "url": "https://pk.yutong.com/pressmedia/news/2053746333919088640.shtml"
+        },
+        {
+          "name": "Master Motor 本地组装车型",
+          "url": "https://mmcl.com.pk/yutong-master/"
+        }
+      ],
+      "id": "71789780d004"
+    },
+    {
+      "brand": "东风小康",
+      "country": "印度尼西亚",
+      "city": "芝甘特现代工业园",
+      "lat": -6.19,
+      "lon": 106.35,
+      "site": "小康印尼芝甘特整车厂",
+      "mode": "整车制造",
+      "partner": "小康集团香港公司与印尼 Kaisar Motorindo Industri 合资设立 PT Sokonindo Automobile，负责生产",
+      "products": [
+        "VAN",
+        "微卡"
+      ],
+      "models": "Gelora E 纯电动厢式车、Super Cab 平头小货车",
+      "status": "投产",
+      "milestone": "工厂设有冲压、焊装、涂装和总装车间，整厂年产能上限5万辆。当地公司披露，自2017年推出至2025年12月，Super Cab 累计产量已达1.2万辆。",
+      "sources": [
+        {
+          "name": "印尼东风小康工厂介绍",
+          "url": "https://www.dfskmotors.co.id/p/aboutus.html"
+        },
+        {
+          "name": "印尼东风小康电动厢式车公告",
+          "url": "https://www.dfskmotors.co.id/PressRelease/uji-coba-kendaraan-niaga-dfsk.html"
+        },
+        {
+          "name": "印尼东风小康累计产量披露",
+          "url": "https://www.dfskmotors.co.id/PressRelease/293.html"
+        },
+        {
+          "name": "小康股份印尼工厂公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2018-04-17/1204642810.PDF#page=1"
+        }
+      ],
+      "id": "68d02079feb8"
+    },
+    {
+      "brand": "比亚迪",
+      "country": "匈牙利",
+      "city": "科马罗姆",
+      "lat": 47.743,
+      "lon": 18.119,
+      "site": "科马罗姆电动客车厂",
+      "mode": "整车制造",
+      "partner": "比亚迪匈牙利电动客车与卡车公司自营",
+      "products": [
+        "客车"
+      ],
+      "models": "B12系列12米纯电动公交车",
+      "status": "投产",
+      "milestone": "2017年电动客车厂投产，2025年累计生产第1000辆电动客车。布达佩斯公交系统采购的82辆B12均由该厂生产组装。",
+      "sources": [
+        {
+          "name": "匈牙利投资促进局",
+          "url": "https://hipa.hu/news/BYD-Hungary-truck-manufacturing-HIPA/"
+        },
+        {
+          "name": "人民日报工厂实访",
+          "url": "https://cpc.people.com.cn/n1/2026/0109/c64387-40641832.html"
+        },
+        {
+          "name": "比亚迪匈牙利运营主体",
+          "url": "https://en.byd.com/news/byd-etrucks-make-a-pure-electric-entry-into-hungary/"
+        }
+      ],
+      "id": "ce8423d63830"
+    },
+    {
+      "brand": "比亚迪",
+      "country": "西班牙",
+      "city": "圣地亚哥－德孔波斯特拉",
+      "lat": 42.88,
+      "lon": -8.545,
+      "site": "Castrosua圣地亚哥客车车身厂",
+      "mode": "车身制造",
+      "partner": "比亚迪提供电动底盘及动力系统，Castrosua负责NELEC车身制造与装配",
+      "products": [
+        "客车"
+      ],
+      "models": "BYD K9UD纯电动公交车（Castrosua NELEC车身）",
+      "status": "投产",
+      "milestone": "2023年5月双方发布首辆联合生产的12米电动公交车。2024年10月，运营商Arriva宣布在马德里公交网络引入21辆配备NELEC车身的K9UD。",
+      "sources": [
+        {
+          "name": "比亚迪联合生产公告",
+          "url": "https://www.byd.com/us/news-list/BYD-and-Castrosua-Launch-the-First-Jointly-Manufactured-eBus"
+        },
+        {
+          "name": "Arriva车队投运公告",
+          "url": "https://arriva.es/es/area-prensa/prensa/ver/arriva-consigue-que-todo-el-transporte-urbano-de-mostoles-sea-100-electrico"
+        },
+        {
+          "name": "Castrosua当地样车验证",
+          "url": "https://es.linkedin.com/posts/grupocastrosua_electromovilidad-visitas-desarrollandosoluciones-activity-7203285220505042944-7LJ2"
+        }
+      ],
+      "id": "260f24db9263"
+    },
+    {
+      "brand": "比亚迪",
+      "country": "美国",
+      "city": "兰开斯特（加州）",
+      "lat": 34.699,
+      "lon": -118.137,
+      "site": "RIDE兰开斯特电动商用车厂",
+      "mode": "整车制造",
+      "partner": "RIDE 负责客车制造与卡车总装，项目源于比亚迪美国商用车业务",
+      "products": [
+        "客车",
+        "中轻卡",
+        "重卡"
+      ],
+      "models": "Achiever系列纯电动校车、6F厢式货车、8TT及8Y牵引车",
+      "status": "投产",
+      "milestone": "2026年11月，RIDE宣布该厂累计制造的纯电动客车和卡车合计超过2000辆。当地生产校车和公交车，并完成中重型卡车总装。",
+      "sources": [
+        {
+          "name": "RIDE累计产量公告",
+          "url": "https://ride.co/ride-macon-bibb-delivery/"
+        },
+        {
+          "name": "RIDE卡车与总装地",
+          "url": "https://ride.co/trucks/"
+        },
+        {
+          "name": "RIDE校车生产公告",
+          "url": "https://ride.co/love-the-bus/"
+        }
+      ],
+      "id": "773f7774ace4"
+    },
+    {
+      "brand": "江淮",
+      "country": "墨西哥",
+      "city": "萨阿贡城",
+      "lat": 19.775,
+      "lon": -98.573,
+      "site": "Giant Motors萨阿贡城组装厂",
+      "mode": "SKD",
+      "partner": "Giant Motors Latinoamérica负责江淮汽车在墨西哥的组装与销售",
+      "products": [
+        "皮卡"
+      ],
+      "models": "Frison T9双排座皮卡（4×2、4×4）",
+      "status": "投产",
+      "milestone": "2024年5月，萨阿贡城工厂启用两条新组装线，其中一条专门生产Frison T9。工厂将动力总成装入来自中国的车身。",
+      "sources": [
+        {
+          "name": "墨西哥Excélsior工厂实访",
+          "url": "https://www.atraccion360.com/media/aa/files/2024/05/at24051101amergedcompressed.pdf#page=7"
+        },
+        {
+          "name": "Revista TyT车型与专线",
+          "url": "https://www.tyt.com.mx/nota/jac-lanza-en-mexico-la-frison-t9-en-dos-versiones-y-con-transmision-automatica"
+        },
+        {
+          "name": "江淮墨西哥工厂介绍",
+          "url": "https://blog.jac.mx/noticias-jac/jac-expansion-de-su-planta-de-ensamble-en-ciudad-sahagun-hidalgo"
+        }
+      ],
+      "id": "1ed484c959ce"
+    },
+    {
+      "brand": "比亚迪",
+      "country": "巴西",
+      "city": "坎皮纳斯",
+      "lat": -22.906,
+      "lon": -47.061,
+      "site": "坎皮纳斯电动客车底盘厂",
+      "mode": "底盘制造",
+      "partner": "比亚迪巴西公司自营，生产纯电动公交车底盘",
+      "products": [
+        "客车"
+      ],
+      "models": "D9W纯电动公交车底盘",
+      "status": "投产",
+      "milestone": "2015年，比亚迪在坎皮纳斯开设巴西首座电动客车底盘厂。2025年4月交付圣保罗市的17辆D9W采用该厂生产的底盘。",
+      "sources": [
+        {
+          "name": "比亚迪巴西可持续发展报告",
+          "url": "https://bydbrasil.com.br/wp-content/uploads/2025/08/BYD-Relatorio-de-Sustentabilidade-2025-Versao-final-portugues.pdf#page=26"
+        },
+        {
+          "name": "比亚迪巴西D9W交付公告",
+          "url": "https://bydbrasil.com.br/sao-paulo-recebe-17-novos-onibus-100-eletricos-da-byd-fabricados-em-campinas/"
+        }
+      ],
+      "id": "be0f6b2ca1a3"
+    },
+    {
+      "brand": "一汽解放",
+      "country": "南非",
+      "city": "库哈经济特区",
+      "lat": -33.79,
+      "lon": 25.66,
+      "site": "一汽南非库哈卡车厂",
+      "mode": "CKD",
+      "partner": "一汽集团与中非发展基金出资，FAW South Africa 负责组装",
+      "products": [
+        "重卡",
+        "中轻卡",
+        "专用车"
+      ],
+      "models": "15.180FL 载货车、JH6 28.500FT 牵引车及搅拌车",
+      "status": "投产",
+      "milestone": "2014年5月开始试生产，2022年第8000辆下线的是JH6牵引车。至2026年6月，全厂累计组装2.5万辆。",
+      "sources": [
+        {
+          "name": "一汽南非·累计产量",
+          "url": "https://www.faw.co.za/25-000-built-and-counting-faw-trucks-southern-africa-reaches-a-landmark-at-coega/"
+        },
+        {
+          "name": "一汽南非·工艺及车型",
+          "url": "https://www.faw.co.za/faw-trucks-sa-assembles-8-000th-unit-at-coega-plant/"
+        }
+      ],
+      "id": "2b7a737dfe14"
+    },
+    {
+      "brand": "中国重汽",
+      "country": "尼日利亚",
+      "city": "拉各斯州伊凯贾",
+      "lat": 6.61,
+      "lon": 3.34,
+      "site": "丹格特重汽西非组装厂",
+      "mode": "CKD",
+      "partner": "Dangote、中国重汽与Andaz合资，中国重汽供应散件，合资公司负责组装",
+      "products": [
+        "重卡"
+      ],
+      "models": "重型卡车，二期 CKD 工序对应中重卡驾驶室",
+      "status": "投产",
+      "milestone": "2024年6月二期中重卡驾驶室CKD线投产，覆盖焊装、电泳、喷涂和内饰装配。该工艺口径限于驾驶室产线。",
+      "sources": [
+        {
+          "name": "驻拉各斯总领馆·全散件生产线",
+          "url": "https://ng.mofcom.gov.cn/tpjj/art/2025/art_8a219f017fcc4dfc80d0ca6ed05ca61d.html"
+        },
+        {
+          "name": "中国卡车网·驾驶室二期",
+          "url": "https://www.chinatrucks.org/news/2024/0618/article_10648.html"
+        },
+        {
+          "name": "丹格特集团·合资分工",
+          "url": "https://www.dangote.com/lq-project/health-and-safety/"
+        },
+        {
+          "name": "当地媒体·伊凯贾工厂",
+          "url": "https://govbusinessjournal.com/dangote-sinotruk-rolls-out-nigerias-first-locally-assembled-electric-truck/"
+        }
+      ],
+      "id": "6ff1a3544dbd"
+    },
+    {
+      "brand": "金龙",
+      "country": "埃及",
+      "city": "新苏伊士市阿塔卡",
+      "lat": 29.88,
+      "lon": 32.42,
+      "site": "ATM Misr 阿塔卡客车厂",
+      "mode": "本地组装",
+      "partner": "ATM Misr投资建厂并组装，厦门金龙联合汽车提供技术与整车设备",
+      "products": [
+        "客车"
+      ],
+      "models": "客运大巴，面向海湾市场及朝觐运输",
+      "status": "投产",
+      "milestone": "2023年2月工厂启用，设计年产500辆客车。开业时ATM Misr与沙特经销商签署51辆客车供货协议。",
+      "sources": [
+        {
+          "name": "ATM Misr·工厂启用公告",
+          "url": "https://enterprise.press/wp-content/uploads/2023/02/ATM-Misr-x-King-Long-PRL-EN-V2.pdf#page=1"
+        },
+        {
+          "name": "新华社·客车厂投产",
+          "url": "https://dailynewsegypt.com/2023/03/03/chinese-saudi-companies-open-bus-assembly-plant-in-egypt/"
+        }
+      ],
+      "id": "727f57b15b0b"
+    },
+    {
+      "brand": "宇通",
+      "country": "哈萨克斯坦",
+      "city": "萨兰",
+      "lat": 49.8,
+      "lon": 72.83,
+      "site": "QazTehna 萨兰客车厂",
+      "mode": "CKD",
+      "partner": "宇通与哈萨克技术公司QazTehna合建，宇通转让生产技术，当地工厂生产",
+      "products": [
+        "客车"
+      ],
+      "models": "纯电动客车、欧Ⅴ公交车、城际和旅游客车",
+      "status": "投产",
+      "milestone": "2020年12月客车大总成组装车间启动，2021年6月CKD车间投产，具备焊接、涂装和整车装配能力。",
+      "sources": [
+        {
+          "name": "宇通集团·萨兰CKD工厂",
+          "url": "https://www.yutong.com.cn/news/new/1934601273957552128.shtml"
+        },
+        {
+          "name": "QazTehna·产线沿革",
+          "url": "https://qaztehna.kz/about/"
+        },
+        {
+          "name": "新华社·客车品类",
+          "url": "https://www.xinhuanet.com/silkroad/20250619/1aec8c202ada4fc8b667849e8700effd/c.html"
+        }
+      ],
+      "id": "5f4e55edb591"
+    },
+    {
+      "brand": "中国重汽",
+      "country": "哈萨克斯坦",
+      "city": "萨兰",
+      "lat": 49.8,
+      "lon": 72.83,
+      "site": "Saran Machinery 重卡厂",
+      "mode": "整车制造",
+      "partner": "中国重汽国际入股Saran Machinery，合资企业在萨兰生产重卡和专用底盘",
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "models": "HOWO、SITRAK，产品规划包括牵引车、自卸车、专用底盘及环卫车",
+      "status": "投产",
+      "milestone": "2026年12月15日哈方宣布新厂开业，具备驾驶室及底盘制造、焊接、涂装和检测能力。全厂设计年产1万台，含工程机械。",
+      "sources": [
+        {
+          "name": "哈萨克斯坦工业和建设部·新厂开业",
+          "url": "https://www.gov.kz/org/mps/press/news/details/1350350?lang=ru"
+        },
+        {
+          "name": "QazTehna·合资协议",
+          "url": "https://qaztehna.kz/news/sovmestnoe-predpriyatie-s-sinotruk-sozdano-v-kazahstane/?lang=en"
+        }
+      ],
+      "id": "bcb0d8d8785b"
+    },
+    {
+      "brand": "中国重汽",
+      "country": "乌兹别克斯坦",
+      "city": "撒马尔罕州詹拜区",
+      "lat": 39.7,
+      "lon": 67.09,
+      "site": "Uz Truck and Bus Motors 卡车厂",
+      "mode": "本地组装",
+      "partner": "中国重汽与乌兹别克汽车工业公司、德国曼恩合资，Uz Truck and Bus Motors负责组装",
+      "products": [
+        "重卡"
+      ],
+      "models": "豪沃V5重卡（乌兹别克斯坦定制版）",
+      "status": "投产",
+      "milestone": "2020年1月中国重汽入股当地合资公司。2023年9月第3000辆中国重汽卡车下线，车型为本地定制的豪沃V5。",
+      "sources": [
+        {
+          "name": "大众日报·豪沃V5下线",
+          "url": "https://news.iqilu.com/shandong/shandonggedi/20230907/5506143.shtml"
+        },
+        {
+          "name": "潍柴动力·第3000辆下线",
+          "url": "https://www.weichaipower.com/media_center/dlnews/202309/t20230908_95858.html"
+        },
+        {
+          "name": "Uz Truck and Bus Motors·厂址与股东",
+          "url": "https://uztbm.uz/sinotruk/ru/company/?VOICE=Y"
+        }
+      ],
+      "id": "6de6098eff74"
+    },
+    {
+      "brand": "福田",
+      "country": "墨西哥",
+      "city": "拉戈斯德莫雷诺",
+      "lat": 21.356,
+      "lon": -101.936,
+      "site": "拉戈斯德莫雷诺组装厂",
+      "mode": "SKD",
+      "partner": "LDR Solutions负责福田在墨西哥的本地组装及分销",
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "models": "Aumark S系列卡车、Auman EST-A牵引车及AUV客车底盘",
+      "status": "投产",
+      "milestone": "2019年启用。2021年披露的组装车型包括 Aumark S 和 Auman EST-A，AUV 客车底盘组装后送往车身厂。2026年企业介绍的墨西哥生产布局仍包括 Lagos 1 和 Lagos 2，两处在此合并展示。",
+      "sources": [
+        {
+          "name": "福田墨西哥工厂沿革",
+          "url": "https://foton.mx/noticias/detalles/c429804b-b473-11"
+        },
+        {
+          "name": "Revista TyT组装车型",
+          "url": "https://www.tyt.com.mx/nota/lo-que-debes-saber-planta-foton-mexico"
+        },
+        {
+          "name": "Revista TyT工艺说明",
+          "url": "https://www.tyt.com.mx/nota/foton-anuncia-su-tercera-planta-en-mexico-ahora-en-monterrey"
+        },
+        {
+          "name": "Vía Libre 2026年4月福田墨西哥生产布局",
+          "url": "https://www.revvialibre.com.mx/revista/abril_26.pdf#page=50"
+        }
+      ],
+      "id": "c957e9f519a2"
+    },
+    {
+      "brand": "一汽解放",
+      "country": "巴基斯坦",
+      "city": "卡拉奇",
+      "lat": 24.861,
+      "lon": 67.305,
+      "site": "Al-Haj 一汽组装厂",
+      "mode": "本地组装",
+      "partner": "巴基斯坦 Al-Haj FAW Motors 在卡拉奇国道沿线运营组装厂",
+      "products": [
+        "重卡",
+        "VAN",
+        "皮卡"
+      ],
+      "models": "牵引车、自卸车、X-PV 厢式车、Carrier 小型皮卡",
+      "status": "历史投产",
+      "milestone": "当地公司负责人确认，2011年开始组装卡车，随后增加厢式车和一吨级皮卡。巴基斯坦工程发展局2022年报仍列有该企业的生产记录。",
+      "sources": [
+        {
+          "name": "Al-Haj 一汽公司发布资料",
+          "url": "https://alhajfaw.com/uploads/files/English.pdf#page=1"
+        },
+        {
+          "name": "《商业纪事报》负责人访谈",
+          "url": "https://www.brecorder.com/news/4425167/"
+        },
+        {
+          "name": "巴基斯坦工程发展局2022年报",
+          "url": "https://engineeringpakistan.com/wp-content/uploads/2024/01/Annual-Report-2022.pdf#page=75"
+        }
+      ],
+      "id": "1e0bfa7e1ba4"
+    },
+    {
+      "brand": "江淮",
+      "country": "孟加拉国",
+      "city": "加济布尔县斯里普尔",
+      "lat": 24.22,
+      "lon": 90.41,
+      "site": "Energypac 工业园商用车组装厂",
+      "mode": "本地组装",
+      "partner": "Energypac Power Generation 与江淮合作设厂，承担当地组装",
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "models": "江淮轻型卡车、厢式货车及皮卡",
+      "status": "历史投产",
+      "milestone": "Energypac 2024/25财年年报披露商用车年产能1200辆。2025年12月江淮宣布由 Rancon 负责当地销售和售后，原厂后续生产情况待核实。",
+      "sources": [
+        {
+          "name": "Energypac 2024/25财年年报",
+          "url": "https://www.energypac.com/epgl/wp-content/uploads/2025/12/ANNUAL-REPORT_2024-2025.pdf#page=50"
+        },
+        {
+          "name": "Energypac 工业园介绍",
+          "url": "https://www.energypac.com/epgl/state-of-the-art-energypac-industrial-park/"
+        },
+        {
+          "name": "江淮孟加拉国经销合作公告",
+          "url": "https://jacmotors.com.bd/rancon-proudly-presents-jac/"
+        }
+      ],
+      "id": "8bd6e5f322b1"
+    },
+    {
+      "brand": "陕汽",
+      "country": "尼日利亚",
+      "city": "埃努古",
+      "lat": 6.48,
+      "lon": 7.58,
+      "site": "ANAMMCO 埃梅内组装厂",
+      "mode": "CKD",
+      "partner": "Transit Support Services（TSS）与ANAMMCO合作，使用其埃梅内厂组装陕汽重卡",
+      "products": [
+        "重卡"
+      ],
+      "models": "SHACMAN 重型卡车（丹格特车队用车）",
+      "status": "历史投产",
+      "milestone": "2015年1月首批陕汽CKD重卡下线。2021年丹格特集团采购该厂组装的400辆重卡，未确认近期连续生产情况。",
+      "sources": [
+        {
+          "name": "ANAMMCO·首批CKD下线",
+          "url": "https://anammco.com.ng/stg/chairman-anammco-address-roll-out-shacman-trucks/"
+        },
+        {
+          "name": "The Cable·2021年采购",
+          "url": "https://www.thecable.ng/dangote-buys-400-trucks-from-anammco-plant-in-enugu/"
+        },
+        {
+          "name": "丹格特集团·组装方",
+          "url": "https://www.dangote.com/lq-project/health-and-safety/"
+        }
+      ],
+      "id": "60ed413e87a7"
+    },
+    {
+      "brand": "福田",
+      "country": "哥伦比亚",
+      "city": "丰萨",
+      "lat": 4.717,
+      "lon": -74.211,
+      "site": "丰萨皮卡组装厂",
+      "mode": "CKD",
+      "partner": "Corbeta代理福田品牌，Dana旗下Transejes承接组装",
+      "products": [
+        "皮卡"
+      ],
+      "models": "Tunland（拓陆者）柴油皮卡",
+      "status": "已停产",
+      "milestone": "2015年8月工厂启用，采用中国进口的全散件组装Tunland皮卡。据当地行业媒体回顾，约2020年停止组装，五年间累计组装约1700辆。",
+      "sources": [
+        {
+          "name": "哥伦比亚投资促进机构",
+          "url": "https://investincolombia.com.co/es/recursos/foton-inaugura-en-colombia-la-primera-planta-de-ensamble-de-la-compania-en-el-continente"
+        },
+        {
+          "name": "波哥大区立大学工厂研究",
+          "url": "https://repository.udistrital.edu.co/server/api/core/bitstreams/958e1b1a-9f47-45e7-b18d-d978de9c080b/content#page=18"
+        },
+        {
+          "name": "Full Electric哥伦比亚回顾",
+          "url": "https://www.fullelectric.co/post/foton-colombia-20-anos-electricos"
+        }
+      ],
+      "id": "b20587de0d44"
+    },
+    {
+      "brand": "宇通",
+      "country": "卡塔尔",
+      "city": "乌姆豪尔海港自由区",
+      "lat": 25.08,
+      "lon": 51.61,
+      "site": "宇通与卡尔瓦电动客车厂",
+      "mode": "KD",
+      "partner": "宇通与卡塔尔交通公司Mowasalat（Karwa）合资，卡塔尔自由区管理局参与建设",
+      "products": [
+        "客车"
+      ],
+      "models": "规划生产E7S、E9、E11pro、D8E电动客车",
+      "status": "在建",
+      "milestone": "2024年12月奠基，规划焊装、涂装、总装和检测车间，初期设计年产300辆。原定2025年底完工，截至本次核对，未找到投产公告。",
+      "sources": [
+        {
+          "name": "宇通·卡塔尔KD工厂",
+          "url": "https://en.yutong.com/pressmedia/news/1870002812222574592.shtml"
+        },
+        {
+          "name": "卡塔尔交通部·项目奠基",
+          "url": "https://www.mot.gov.qa/en/news/MinisterLaysFoundationStoneforElectricBusPlantatUmAlHoul"
+        },
+        {
+          "name": "中国驻卡塔尔使馆·合资项目",
+          "url": "https://qa.china-embassy.gov.cn/dsxx/zyhd/202412/t20241219_11503535.htm"
+        }
+      ],
+      "id": "30908cb6b6ed"
+    }
+  ],
+  "laws": [
+    {
+      "country": "欧盟",
+      "focus": "欧七按车型分批实施，跨境轻型货运新增工时管理要求",
+      "topics": [
+        {
+          "title": "欧七型式认证",
+          "text": "N1类轻型货车新车型自2026年11月29日起执行欧七，新车注册一般自2027年11月29日起执行。N2、N3类货车及M2、M3类客车新车型自2028年5月29日起执行。",
+          "name": "欧盟法规库 EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260923"
+        },
+        {
+          "title": "跨境轻货车记录仪",
+          "text": "自2026年7月1日起，最大允许总质量（含挂车或半挂车）超过2.5吨且不超过3.5吨的轻型商用车，从事跨境营运货运或在他国境内承运时，通常须使用第二代第二版智能行驶记录仪，并遵守驾驶及休息时间规定。",
+          "name": "欧委会驾驶与休息时间执法指南",
+          "url": "https://transport.ec.europa.eu/system/files/2023-12/TRACE_II_Driving-Resting_Times_Enforcement_Guidance.pdf#page=30"
+        },
+        {
+          "title": "城市公交零排放目标",
+          "text": "欧盟对制造商新售城市公交车设定零排放占比目标，2030年达90%，2035年达100%。这一比例适用于法规覆盖的新城市公交车，既有车队无须按同一比例更换。",
+          "name": "欧盟委员会气候行动总司",
+          "url": "https://climate.ec.europa.eu/areas-action/transport-decarbonisation/road-transport/lorries-buses-and-coaches_en"
+        }
+      ],
+      "action": "轻型货车应分别核对认证和注册时间，跨境版提前配置记录仪。公交投标可按交付年份安排零排放车型产能。"
+    },
+    {
+      "country": "德国",
+      "focus": "货车收费看主车质量，零排放车型按吨位享受不同免征期",
+      "topics": [
+        {
+          "title": "货车通行费起征门槛",
+          "text": "自2024年7月1日起，技术允许最大总质量超过3.5吨、设计用于或实际用于公路货运的车辆原则上须缴费。带挂车时看主车是否超过3.5吨，主车恰好3.5吨仍免征。",
+          "name": "德国收费运营方 Toll Collect",
+          "url": "https://www.toll-collect.de/en/toll_collect/rund_um_die_maut/3_5_tonnen_maut/p1745_3_5_tonnen_maut.html"
+        },
+        {
+          "title": "零排放货车免征期",
+          "text": "符合零排放定义且技术允许最大总质量超过4.25吨的货车免缴通行费至2031年6月30日。技术允许最大总质量不超过4.25吨的零排放货车按现行规定长期免征。",
+          "name": "德国收费运营方 Toll Collect",
+          "url": "https://www.toll-collect.de/en/toll_collect/service/fragen___antworten/mautaenderungen_2023_und_2024/alternative_antriebe/p1745_alternative_antriebe.html"
+        },
+        {
+          "title": "周日及节假日限行",
+          "text": "周日和适用法定节假日0时至22时，营运货运中允许总质量超过7.5吨的货车及牵引挂车的货车原则上禁行，相关空驶也受限。符合条件的公铁联运接驳可例外。",
+          "name": "德国《道路交通条例》第30条",
+          "url": "https://www.gesetze-im-internet.de/stvo_2013/__30.html"
+        }
+      ],
+      "action": "为干线车队报价时按收费里程测算电动重卡的节省额，跨越2031年6月的租约应单独估算后续通行费。"
+    },
+    {
+      "country": "法国",
+      "focus": "重型车辆须标示盲区，货车排班还需核对周末和山区规定",
+      "topics": [
+        {
+          "title": "车身盲区标识",
+          "text": "允许总质量超过3.5吨的普通货车和客车须在车身两侧及后方设置清晰可见的盲区警示标识。农林车辆、冬季道路作业设备及特定道路管理救援车辆除外。",
+          "name": "法国《道路法典》R313-32-1条",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042534807"
+        },
+        {
+          "title": "全国货车限行时段",
+          "text": "允许总质量超过7.5吨的货车及货运组合车辆通常自周六22时至周日22时、法定节假日前夜22时至节日当天22时在全国路网禁行。法令列明的专用车辆和农用设备除外。",
+          "name": "法国法规库 Légifrance",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043418560"
+        },
+        {
+          "title": "山区冬季装备",
+          "text": "2026年11月1日至2027年3月31日，在指定山区，重型货车牵引挂车或半挂车时，即使已装冬季轮胎，也须携带能覆盖至少两个驱动轮的可拆卸防滑装置。",
+          "name": "法国公共服务网",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389"
+        }
+      ],
+      "action": "出口交付时按车身和挂车配置核查盲区标识。承接山区冬季运输的车队应随车备齐防滑装置，并为周末限行预留时间。"
+    },
+    {
+      "country": "荷兰",
+      "focus": "全国货车按里程收费，各城市另设零排放区和过渡期",
+      "topics": [
+        {
+          "title": "按里程缴费",
+          "text": "自2026年7月1日起，境内外超过3.5吨的N2、N3类货车原则上在几乎所有高速公路及部分省市道路按公里缴费。应缴费车辆在荷兰行驶时须始终开启车载收费设备。",
+          "name": "荷兰货车收费平台",
+          "url": "https://www.vrachtwagenheffing.nl/en/vwh-news/2026/the-netherlands-introduces-truck-toll-on-1-july-2026"
+        },
+        {
+          "title": "重卡费率变化",
+          "text": "技术最大总质量超过32吨的车辆，2026年9月至12月按优惠费率计费。二氧化碳排放1级且达欧六的车辆每公里0.156欧元，5级车为0.030欧元，2027年分别调至0.206和0.040欧元。",
+          "name": "荷兰货车收费平台",
+          "url": "https://www.vrachtwagenheffing.nl/en/you-will-pay-this-amount"
+        },
+        {
+          "title": "城市零排放区",
+          "text": "各市分批实施零排放区。欧五配送厢式车一般可通行至2026年底。欧六厢式卡车按首次登记时间分批退出，2017至2019年登记的可通行至2027年底，2020至2024年登记的可至2029年底。2017至2024年登记的欧六牵引车可通行至2029年底。",
+          "name": "荷兰政府企业服务网",
+          "url": "https://business.gov.nl/sustainable-business/sustainable-business-operations/zero-emission-zones-in-the-netherlands/"
+        }
+      ],
+      "action": "城配车按首次登记日期和途经城市确定更新顺序。干线重卡比较不同动力方案时，2027年起应改用新费率。"
+    },
+    {
+      "country": "英国",
+      "focus": "大不列颠放宽零排放轻货车驾照门槛，伦敦另设重卡许可",
+      "topics": [
+        {
+          "title": "B类驾照适用范围",
+          "text": "在英格兰、苏格兰和威尔士，B类驾照可驾驶最大允许总质量不超过4.25吨的零排放电动或氢动力厢式货车。普通汽柴油车型的相应上限一般为3.5吨。",
+          "name": "英国交通部",
+          "url": "https://www.gov.uk/government/publications/driving-an-electric-or-hydrogen-powered-vehicle/driving-an-electric-or-hydrogen-powered-vehicle"
+        },
+        {
+          "title": "境外重卡道路使用费",
+          "text": "非英国注册且总质量达到12吨的重型货车，行驶英国A类或M类主干道时通常须按使用日缴费。仅行驶次要道路可免缴，尾气零排放重卡目前也可豁免，宜随车携带证明。",
+          "name": "英国政府 GOV.UK",
+          "url": "https://www.gov.uk/guidance/how-to-use-the-hgv-levy-service"
+        },
+        {
+          "title": "伦敦重卡安全许可",
+          "text": "总质量超过12吨的货车进入大伦敦大部分地区前须取得重卡安全许可，全年全天执行。直接视野评级为0星、1星或2星的车辆须安装符合PSS要求的安全系统。",
+          "name": "伦敦交通局 TfL",
+          "url": "https://tfl.gov.uk/info-for/deliveries-in-london/delivering-safely/direct-vision-in-heavy-goods-vehicles"
+        }
+      ],
+      "action": "大不列颠城配项目可比较3.5吨与4.25吨电动厢式车的实际载重。伦敦重卡投标前应核实驾驶室视野评级及许可成本。"
+    },
+    {
+      "country": "西班牙",
+      "focus": "普通货运组合可达44吨，超长组合限于核准路线",
+      "topics": [
+        {
+          "title": "44吨组合车型",
+          "text": "五轴及以上的铰接式货车，以及三轴主车牵引两轴或三轴挂车的汽车列车，常规货运允许总质量上限提高至44吨。车辆仍须满足技术允许总质量及各轴轴荷限制。",
+          "name": "西班牙国家公报 BOE",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15231"
+        },
+        {
+          "title": "模块化汽车列车",
+          "text": "符合技术要求的模块化汽车列车最长32米、最重72吨。在主管部门核准的路网内无须逐次申领许可或提前申报行程，出发前仍须核实路段限制、施工及临时交通管制。",
+          "name": "西班牙交通总局 DGT",
+          "url": "https://www.dgt.es/nuestros-servicios/autorizaciones-obras-y-usos-excepcionales-de-la-via/autorizaciones-especiales-de-circulacion/autorizaciones-para-conjuntos-euromodulares-megacamiones/index.html"
+        },
+        {
+          "title": "货车与客车定期检验",
+          "text": "N2、N3类货车车龄不超过10年时每年检验一次，超过10年后每半年一次。M2、M3类客车的年检阶段为前5年，超过5年后改为每半年一次。",
+          "name": "西班牙国家公报 BOE",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841"
+        }
+      ],
+      "action": "干线牵引车应按主挂轴数组合核算净载重。采购72吨组合前先核查仓库出入口与核准路网之间的接驳路线。"
+    },
+    {
+      "country": "意大利",
+      "focus": "城外重卡按年度日历限行，米兰另有盲区预警要求",
+      "topics": [
+        {
+          "title": "城外货车限行日历",
+          "text": "2026年，最大允许总质量超过7.5吨的货车在规定节假日及交通高峰日受城外道路限行约束。持合规运输单证的入境车辆通常可延后4小时开始限行，出境车辆可提前2小时结束限行。",
+          "name": "意大利基础设施和交通部",
+          "url": "https://www.mit.gov.it/nfsmitgov/files/media/notizia/2025-12/DM_325.12-12-2025%20calendario%20mezzi%20pesanti%202026.pdf#page=2"
+        },
+        {
+          "title": "米兰B区盲区预警",
+          "text": "进入米兰B区的N2、N3类货车及M2、M3类客车，原则上须配置盲区预警系统，通过声音、视觉或触觉信号提醒驾驶人注意附近行人和骑行者。",
+          "name": "米兰市政府",
+          "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-01263/Obbligo-sensori-angolo-cieco-Area-B-per-veicoli"
+        },
+        {
+          "title": "车辆定期检验",
+          "text": "总质量超过3.5吨的货车和挂车以及公共汽车须每年检验。总质量不超过3.5吨的普通货车首次登记满4年时首检，此后每两年检验一次。",
+          "name": "意大利基础设施和交通部",
+          "url": "https://www.mit.gov.it/node/2789"
+        }
+      ],
+      "action": "面向米兰的车辆应在交付前核验盲区预警配置。跨境车队可将运输单证核验和节假日限行日历纳入调度流程。"
+    },
+    {
+      "country": "波兰",
+      "focus": "电子收费区分主车和挂车，暑期重货车另有周末限行",
+      "topics": [
+        {
+          "title": "电子收费登记",
+          "text": "行驶电子收费路段时，最大允许总质量超过3.5吨的机动车以及任何吨位的公共汽车原则上均须登记使用e-TOLL。小型客车应先核实是否按公共汽车类别登记。",
+          "name": "波兰国家税务局 e-TOLL",
+          "url": "https://etoll.gov.pl/en/registration-in-e-toll/"
+        },
+        {
+          "title": "轻型货车牵引挂车",
+          "text": "自2026年9月21日起，主车允许总质量不超过3.5吨的轻型货车牵引挂车时，无须通过e-TOLL缴费。原有账户中的未用余额可在该规定生效后6个月内申请退还。",
+          "name": "波兰国家税务局 e-TOLL",
+          "url": "https://etoll.gov.pl/en/news/abolition-of-the-electronic-toll-charge-in-the-e-toll-system-for-journeys-by-light-vehicles-with-a-trailer/"
+        },
+        {
+          "title": "暑期周末限行",
+          "text": "学校暑假规定时段内，允许总质量超过12吨的车辆或车辆组合通常在周五18至22时、周六8至14时、周日8至22时全国限行。公共汽车不在此限，部分特殊运输另有豁免。",
+          "name": "波兰道路运输总监察局",
+          "url": "https://www.gov.pl/web/gitd/zakazy-ruchu"
+        }
+      ],
+      "action": "轻型货运车队可按主车核定质量重新估算带挂运输成本。重卡车辆组合超过12吨时，暑期周末应单独排班。"
+    },
+    {
+      "country": "澳大利亚",
+      "focus": "重型新车按总质量执行排放标准，宽体货车另有安全配置要求",
+      "topics": [
+        {
+          "title": "重型车排放分批实施",
+          "text": "总质量超过3.5吨的客车和商用车执行相当于欧Ⅵ的ADR 80/04。首次获批并供澳的新车型自2024年11月1日起适用，既有车型继续供货自2025年11月1日起适用。已登记车辆无需改装。",
+          "name": "澳大利亚联邦基础设施与交通部",
+          "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-safety-environment/questions-and-answers-new-adr-8004"
+        },
+        {
+          "title": "宽体货车附加条件",
+          "text": "NB2及NC类货车若车宽超过2.50米、最高至2.55米，须符合附加安全标准，包括间接视野和制动要求。车道偏离预警与先进紧急制动要求对四轴及以上车辆和越野设计车辆有例外。",
+          "name": "澳大利亚联邦《货车安全指南》",
+          "url": "https://www.infrastructure.gov.au/sites/default/files/documents/guide-to-safer-freight-vehicles.pdf#page=4"
+        }
+      ],
+      "action": "为2.55米宽货厢选底盘时，先核对轴数和车辆类别，再把附加安全配置、排放认证及改装费用列入报价。"
+    },
+    {
+      "country": "巴西",
+      "focus": "重型车排放审批与有偿货运经营登记分别由环保和运输部门管理",
+      "topics": [
+        {
+          "title": "重型新车P8标准",
+          "text": "PROCONVE P8管控道路用重型新车的污染物和噪声排放。此前未取得车辆或发动机配置使用许可的新车型自2022年1月1日起执行，其他受管车辆自2023年1月1日起执行。",
+          "name": "巴西国家环境委员会第490号决议",
+          "url": "https://conama.mma.gov.br/?id=767&option=com_sisconama&task=arquivo.download#page=1"
+        },
+        {
+          "title": "有偿货运承运人登记",
+          "text": "开展有偿道路货运前，承运人须办理RNTRC登记。企业类承运人须拥有、借用或租赁至少一辆登记为营运用途的机动货车，并投保货运责任、货物灭失责任和车辆责任三类强制保险。",
+          "name": "巴西国家陆路运输局（ANTT）",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/cargas/rntrc-1/requisitos"
+        }
+      ],
+      "action": "出口重卡先核对P8认证文件。向有偿货运企业交车时，提前确认车辆登记用途，并为客户投保备齐车辆资料。"
+    },
+    {
+      "country": "美国",
+      "focus": "轻型联网车先看软硬件来源，州际货运还要核对登记与驾驶工时",
+      "topics": [
+        {
+          "title": "联网车辆准入 · 现行商务部规则",
+          "text": "对额定总重低于10,001磅的联网车辆，美国商务部按车型年分批限制与中国或俄罗斯有关的特定交易。2027车型年起涉及受限制造商销售及特定软件，2030车型年起涉及车联网系统硬件进口。无车型年的相关硬件自2029年1月1日起适用。",
+          "name": "美国商务部工业与安全局（BIS）",
+          "url": "https://www.bis.gov/connected-vehicles"
+        },
+        {
+          "title": "州际货运登记门槛",
+          "text": "从事州际商业货运时，单车或组合车的额定总重和实际总重取较大值，达到10,001磅（约4.54吨）即触发联邦USDOT编号登记要求。部分州对州内运输也有登记规定。",
+          "name": "美国联邦汽车运输安全管理局（FMCSA）",
+          "url": "https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number"
+        },
+        {
+          "title": "货运司机驾驶时限",
+          "text": "按联邦一般工时规则，货运司机连续休息10小时后最多驾驶11小时，开始工作后第14小时结束即须停止驾驶。符合规定的恶劣驾驶条件可使两项时限分别延长最多2小时。",
+          "name": "美国联邦汽车运输安全管理局（FMCSA）",
+          "url": "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations"
+        }
+      ],
+      "action": "评估皮卡、VAN 和轻卡时，先按额定总重、车型年、企业控制关系及软硬件来源核对适用范围。H.R.8730 的立法进展另见相关政策动态。州际运输还需核对组合总重，排班时计入装卸与补能时间。"
+    },
+    {
+      "country": "印度",
+      "focus": "中重卡驾驶室空调有强制标准，跨邦货运全国许可另设车龄门槛",
+      "topics": [
+        {
+          "title": "驾驶室强制空调",
+          "text": "2025年10月1日起生产的N2、N3类货车须配驾驶室空调，并按IS 14618标准测试。以可行驶底盘形式交付时，底盘厂须提供经型式批准的空调套件，供车身厂安装。",
+          "name": "印度道路运输和公路部G.S.R. 886(E)",
+          "url": "https://morth.nic.in/sites/default/files/notifications_document/10th%20GSR%20886%28E%29%208th%20december%202023%20AC%20Truck%20cabin.pdf#page=2"
+        },
+        {
+          "title": "全国货运许可车龄",
+          "text": "全国货运许可按首次登记日计算车龄，非多轴货车满12年、多轴货车满15年，未更换车辆的许可即失效。铰接车以牵引车首次登记日计算，核准总质量超过50吨的多轴挂车另有规定。",
+          "name": "印度《中央机动车规则》第88条",
+          "url": "https://cgtransport.gov.in/OLD/Notification/CMVR_1989.pdf#page=85"
+        }
+      ],
+      "action": "分阶段生产的底盘订单应写清空调供货及安装责任。跨邦车队更新计划需按轴型和首次登记日期逐车核算。"
+    },
+    {
+      "country": "新加坡",
+      "focus": "货车登记年限统一，零尾气排放重型车补贴按最大满载质量和拥车证批次区分",
+      "topics": [
+        {
+          "title": "货车分类与注销",
+          "text": "按最大满载质量，普通货车不超过3,500公斤为轻型，3,501至16,000公斤为重型，超过16,000公斤为超重型。登记货车使用年限为20年，届满须注销。工程机械无此年限。",
+          "name": "新加坡陆路交通管理局（LTA）",
+          "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/vehicle-types-and-registrations/commercial-vehicle/goods-vehicle-and-engineering-plant.html"
+        },
+        {
+          "title": "零排放重型车补贴",
+          "text": "凭2026年9月首轮竞标或以后取得的临时拥车证，在2028年底前登记的合资格零尾气排放货车，最大满载质量超3.5吨至7吨可获1.5万新元，超7吨可获4万新元，分两年三次发放。",
+          "name": "新加坡陆交局HVZES补贴条款",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/HVZES/T%26C_HVZES_Incentives.pdf#page=1"
+        }
+      ],
+      "action": "比较7吨及以上电动货车时，先查拥车证取得批次及额外注册费缴纳情况，再把三期补贴分别计入车队现金流。"
+    },
+    {
+      "country": "沙特阿拉伯",
+      "focus": "进口重卡按车型年份判断准入，在用商用货车的营运年限另有临时宽限",
+      "topics": [
+        {
+          "title": "进口重卡年限",
+          "text": "2026年7月公布的内阁第81号决定明确，进口总质量超过3.5吨的重型货运车辆，包括牵引车、挂车及半挂车，进口年限上限为5年，按车型年份计算。",
+          "name": "沙特《乌姆古拉公报》内阁第81号决定",
+          "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001342"
+        },
+        {
+          "title": "在用重卡临时宽限",
+          "text": "2026年10月公布的决定将商业重型货运单体货车和牵引车的超龄营运宽限期自原期限届满起再延长6个月，适用于对外承运及企业自运，车辆自制造之日起最多可使用22年。",
+          "name": "沙特《乌姆古拉公报》运输总局决定",
+          "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001988"
+        }
+      ],
+      "action": "进口二手车先核实车型年份。评估本地车队更新需求时按制造日期逐台建档，并单独标注临时宽限的到期风险。"
+    },
+    {
+      "country": "南非",
+      "focus": "商用车运营要同时核对驾驶许可类别和车辆适路性检测周期",
+      "topics": [
+        {
+          "title": "职业驾驶许可",
+          "text": "在公共道路营运的巴士司机，以及驾驶总质量超过3,500公斤货车的营运司机，除普通驾照外还须持职业驾驶许可（PrDP）。货车、客车和危险品车辆的最低持证年龄分别为18、21和25岁。",
+          "name": "南非政府职业驾驶许可指南",
+          "url": "https://www.gov.za/services/driving-licence/professional-driving-permit"
+        },
+        {
+          "title": "适路性检测频次",
+          "text": "车辆登记至车主名下前须通过适路性检测。重型载货车辆和公共运输车辆（巴士除外）每年续领车辆牌照前须检测一次，巴士则须每6个月检测一次，由车主安排送检。",
+          "name": "南非政府车辆适路性指南",
+          "url": "https://www.gov.za/services/services-residents/driving/roadworthiness/roadworthy-certificate"
+        }
+      ],
+      "action": "为公交和重载货运客户分别制定半年及年度检测前的维保计划。交车培训时核对驾驶员的准驾类别与职业许可。"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "focus": "公路车辆尺寸按车身和组合形式区分，国际货运另查行驶记录仪及检定凭证",
+      "topics": [
+        {
+          "title": "道路车辆外廓尺寸",
+          "text": "境内公路一般尺寸上限为单辆N类货车长12米，牵引车与挂车或半挂车组成的汽车列车长24米。车辆通常限宽2.55米，保温隔热车厢可宽至2.60米。",
+          "name": "哈萨克斯坦交通部道路运输问答",
+          "url": "https://www.gov.kz/org/transport/faq/4?lang=ru"
+        },
+        {
+          "title": "国际货运行驶记录仪",
+          "text": "哈萨克斯坦承运人申请国际公路货运准入时，车辆须通过强制技术检验，并配备行驶记录仪，持有效的定期检查和计量检定凭证。挂车和半挂车免于记录仪及其凭证要求。",
+          "name": "哈萨克斯坦交通主管部门第523号令",
+          "url": "https://zan.gov.kz/api/documents/60770/rus/download/pdf#page=3"
+        }
+      ],
+      "action": "冷链车选型先核实保温车厢和整列车尺寸。国际货运牵引车交付时，向当地承运人移交记录仪检验及检定文件。"
+    }
+  ]
+}

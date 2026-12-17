@@ -12,6 +12,7 @@ from sys import executable
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'public'
 NEWS=ROOT/'web/data/news.json'
+GUIDES=NEWS.with_name('guides.json')
 ORIGIN='https://cv-global-radar.vocal-vale-1436.chatgpt.site/data/news.json'
 PUBLIC='https://evan115726.github.io/global-cv-monitor/data/news.json'
 
@@ -32,7 +33,7 @@ def validate(feed,old):
         ids.add(r['id'])
         if not all(isinstance(r[k],str) and r[k] for k in ('title','summary','region')) or not 100<=len(r['summary'])<=200:
             raise ValueError('Bad summary')
-        for s in [r['source'],*r.get('related',[])]:
+        for s in [r['source'],*r.get('related',[]),*r.get('documents',[])]:
             link=urlsplit(s['url'])
             if link.scheme!='https' or not link.hostname or link.username or link.password:
                 raise ValueError('Bad source')
@@ -44,6 +45,64 @@ def validate(feed,old):
             if not isinstance(r[key],list) or not all(isinstance(value,str) for value in r[key]):
                 raise ValueError('Invalid metadata')
     if not {r['id'] for r in old['items']}<=ids:raise ValueError('Incomplete history')
+
+def validate_guides(book, previous):
+    review=date.fromisoformat(book['reviewed'])
+    if review < date.fromisoformat(previous['reviewed']) or review > datetime.now(timezone(timedelta(hours=8))).date():
+        raise ValueError('Invalid guide revision date')
+    def fields(obj,*names):
+        if not all(isinstance(obj[k],str) and obj[k].strip() for k in names):
+            raise ValueError('Missing guide field')
+    def refs(items):
+        if not isinstance(items,list) or not items:raise ValueError('Missing sources')
+        for src in items:
+            fields(src,'url','name')
+            link=urlsplit(src['url'])
+            if link.scheme!='https' or not link.hostname or link.username or link.password:
+                raise ValueError('Invalid supporting URL')
+    for section,key in [('plants','id'),('laws','country')]:
+        entries=book[section]
+        ids={x[key] for x in entries}
+        if not ids or len(ids)!=len(entries) or not {x[key] for x in previous[section]}<=ids:
+            raise ValueError('Missing or duplicate guide entries')
+    for p in book['plants']:
+        fields(p,'id','brand','site','country','city','partner','models','mode','status','milestone')
+        if not re.fullmatch('[a-z0-9-]+',p['id']) or not (-90<=p['lat']<=90 and -180<=p['lon']<=180):
+            raise ValueError('Invalid map marker')
+        for line in p.get('lines',[p]):
+            fields(line,'mode')
+            if not isinstance(line['products'],list) or not line['products'] or not all(isinstance(v,str) for v in line['products']):
+                raise ValueError('Invalid vehicle list')
+        if not isinstance(p['products'],list) or not p['products']:raise ValueError('Empty products')
+        refs(p['sources'])
+    for market in book['laws']:
+        fields(market,'country','focus','action')
+        refs(market['topics'])
+        for topic in market['topics']:fields(topic,'title','text')
+
+def sync_guides(trigger):
+    baseline=json.loads(GUIDES.read_text('utf-8'))
+    validate_guides(baseline,baseline)
+    prior=None
+    if trigger:
+        try:
+            prior=fetch(PUBLIC.replace('/news.json','/guides.json'))
+        except HTTPError as exc:
+            if exc.code!=404:raise
+        else:
+            validate_guides(prior,prior)
+            if prior['reviewed']>=baseline['reviewed']:
+                validate_guides(prior,baseline)
+                baseline=prior
+            else:validate_guides(baseline,prior)
+    try:
+        current=fetch(ORIGIN.replace('/news.json','/guides.json'))
+        validate_guides(current,baseline)
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        print('Retaining verified market guides:',type(exc).__name__)
+        current=baseline
+    GUIDES.write_text(json.dumps(current,ensure_ascii=False,indent=2)+'\n','utf-8')
+    return current!=prior
 
 if __name__=='__main__':
     old=json.loads(NEWS.read_text('utf-8'))
@@ -73,8 +132,9 @@ if __name__=='__main__':
                 feed=old
                 break
             time.sleep(5)
-    if trigger=='schedule' and feed['items']==prior['items']:
-        print('No news changes')
+    guides_changed=sync_guides(trigger)
+    if trigger=='schedule' and feed['items']==prior['items'] and not guides_changed:
+        print('No changes to the news, manufacturing atlas or market guides')
         raise SystemExit(0)
     NEWS.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n','utf-8')
     photos=ROOT/'web/photos.json'
@@ -97,6 +157,7 @@ if __name__=='__main__':
     run([executable,str(ROOT/'pipeline/build.py')],check=True)
     (OUT/'data').mkdir(exist_ok=True)
     (OUT/'data/news.json').write_bytes(NEWS.read_bytes())
+    (OUT/'data/guides.json').write_bytes(GUIDES.read_bytes())
     print('Verified',len(feed['items']),feed['updatedAt'])
     if os.getenv('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('publish=true',file=f)

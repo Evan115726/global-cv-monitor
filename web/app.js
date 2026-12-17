@@ -40,7 +40,7 @@ function results(f){
  const year=/^y\d{4}$/.test(f.period)?f.period.slice(1):'';
  const date=today(),start=+f.period?new Date(Date.parse(date)-(+f.period-1)*864e5).toISOString().slice(0,10):f.start;
  return data.filter(r=>
-   (!saved||marks.has(r.id))&&(tab==='cn'?r.cn:tab==='world'?!r.cn:tab==='map'?r.cn&&mapCompanies(r).length&&r.countries.some(c=>Object.hasOwn(geo,c)):tab==='policy'?isPolicy(r):true)&&
+   (!saved||marks.has(r.id))&&(tab==='cn'?r.cn:tab==='world'?!r.cn:tab==='policy'?isPolicy(r):true)&&
    (!year||r.published.startsWith(year))&&(!f.phase||policyPhase(r)===f.phase)&&
    (!f.region||r.region===f.region)&&(!f.country||r.countries.includes(f.country))&&
    (!f.company||includes(r,f.company))&&(!f.product||r.products.includes(f.product))&&
@@ -53,9 +53,8 @@ function select(key,name,ico,list,f){
 const periods=[['1','今天'],['7','近7天'],['30','近30天'],['90','近90天'],['365','近一年'],['custom','自定义日期']];
 function panel(){
  const f=state(),regions=Object.keys(catalog.regions),countries=uniq([...data.filter(x=>!f.region||x.region===f.region).flatMap(x=>x.countries),...(f.region?catalog.regions[f.region]:Object.values(catalog.regions).join(' ')).split(' ')]);
- $('#fields').innerHTML=select('region','全部区域','globe',regions,f)+select('country','全部国家','pin',countries,f)+select('company',tab==='map'?'全部中国车企':'全部企业或机构','building',tab==='map'?mapFirms():companyList(),f)+select('product','全部产品','truck',catalog.products,f)+select('period','全部时间','calendar',periods,f)+(f.period==='custom'?`<div class="dates"><label>从<input type="date" data-field="start" max="${f.end||today()}" value="${esc(f.start)}"></label><label>至<input type="date" data-field="end" min="${f.start}" max="${today()}" value="${esc(f.end)}"></label></div>`:'');
+ $('#fields').innerHTML=select('region','全部区域','globe',regions,f)+select('country','全部国家','pin',countries,f)+select('company','全部企业或机构','building',companyList(),f)+select('product','全部产品','truck',catalog.products,f)+select('period','全部时间','calendar',periods,f)+(f.period==='custom'?`<div class="dates"><label>从<input type="date" data-field="start" max="${f.end||today()}" value="${esc(f.start)}"></label><label>至<input type="date" data-field="end" min="${f.start}" max="${today()}" value="${esc(f.end)}"></label></div>`:'');
  let tags=uniq(['客户订单','车辆交付','产品上市','市场销量','海外建厂','政策法规','渠道拓展','充换电','售后服务',...catalog.events]);
- if(tab==='map')tags=uniq(['属地化生产','渠道拓展','售后服务','市场进入','客户订单','车辆交付','产品上市','战略合作','车辆发运',...tags]);
  if(tab==='policy')tags=uniq(['排放标准','补贴','运输准入','关税','充换电','车辆融资','供应链',...tags]);
  if(!expand)tags=uniq([...tags.slice(0,9),f.tag]);
  $('#tags').innerHTML=tags.map(t=>`<button class="pill" data-choose="tag" data-value="${esc(t)}" aria-pressed="${t===f.tag}">${esc(t)}</button>`).join('')+`<button class="expand" id="expand">${expand?'收起':'更多标签'}${icon(expand?'up':'down')}</button>`;
@@ -73,7 +72,7 @@ function link(src,name){return `<a class="source" href="${safe(src.url)}" target
 function mark(r,label=false){return `<button class="mark" data-mark="${r.id}" aria-pressed="${marks.has(r.id)}" aria-label="${marks.has(r.id)?'取消收藏':'收藏'}">${icon('bookmark')}${label?(marks.has(r.id)?'已收藏':'收藏'):''}</button>`}
 function chips(r){return `<div class="chipline">${[...r.products,...r.tags].map((t,i)=>`<button class="tag ${i<r.products.length?'product':''}" data-choose="${i<r.products.length?'product':'tag'}" data-value="${esc(t)}">${esc(t)}</button>`).join('')}</div>`}
 function photo(r){return r.image?`<img class="photo" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${r.local?'./thumbs/'+r.id+'.webp':safe(r.image)}">`:''}
-function summary(r){return `<p class="summary">${esc(r.summary).replace(/(?:约|超(?:过)?|近)?\d[\d,]*(?:\.\d+)?\s*(?:%|％|(?:亿|万|千)?(?:辆|台|座|个|套|家|欧元|美元|英镑|元|平方米|公里|千瓦时|千瓦|兆瓦|票|kW(?:h)?|MW|吨)|万|亿)/gi,'<strong>$&</strong>')}</p>`}
+function summary(r){return `<p class="summary">${esc(r.summary).replace(/(?:约|超(?:过)?|近)?\d[\d,]*(?:\.\d+)?\s*(?:%|％|(?:亿|万|千)?(?:辆|台|座|个|套|家|欧元|美元|英镑|元|平方米|公里|公斤|千瓦时|千瓦|兆瓦|票|kW(?:h)?|MW|吨)|万|亿)/gi,'<strong>$&</strong>')}</p>`}
 function card(r){
  const name=r.companies[0],location=r.countries.join('、')||r.region;
  return `<article class="card">
@@ -86,9 +85,22 @@ function detail(r){
  d.innerHTML=`<div class="line">${chips(r)}<button class="exit" id="exit" aria-label="关闭">${icon('x')}</button></div>
  <h2>${esc(r.title)}</h2><div class="record"><span>${r.source.published?'首次报道':'新闻发布'}　${r.published}</span><span>事件日期　${r.eventDate||'未确认'}</span></div>
  ${policyNote(r)}<div class="record"><span>${esc([r.region,...r.countries].join(' · '))}</span><span>${esc(r.companies.join('、'))}</span></div>
- ${photo(r)}${summary(r)}<div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div>`;
- if(!d.open)d.showModal();
+ ${photo(r)}${summary(r)}<div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.documents||[]).map(z=>link(z,(z.official?'核对文件 · ':'参考报道 · ')+z.name)).join('')}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div>`;
+ if(!d.open){
+  d.showModal();
+  if(tab==='policy'&&lawMode==='news')setHash('policy/news/'+r.id);
+ }
+
 }
+function showLinkedPolicy(){
+ const id=location.hash.match(/^#policy\/news\/([a-z0-9-]+)$/i)?.[1];
+ if(!id||!catalog||$('#details').open)return;
+ const row=data.find(item=>item.id===id&&isPolicy(item));
+ if(row)detail(row);
+}
+$('#details').addEventListener('close',()=>{
+ if(!$('#details').open&&location.hash.startsWith('#policy/news/'))setHash('policy/news');
+});
 function render(reset=true){
  if(!catalog)return;
  if(reset)limit=10;
@@ -99,23 +111,29 @@ function render(reset=true){
  let fields=Object.entries(filter).filter(([k,v])=>v&&k!=='start'&&k!=='end');
  $('#filters b').textContent=fields.length||'';
  $('#active').innerHTML=fields.map(([k,t])=>`<button class="pill" data-remove="${k}">${esc(k!=='period'?t:t==='custom'?(filter.start||'不限')+' 至 '+(filter.end||'不限'):periods.find(([id])=>t===id)[1])}${icon('x')}</button>`).join('');
- tracker();panel();
- const rows=results(filter);
+ const special=tab==='map'||(tab==='policy'&&lawMode==='guide');
+ $('.layout').classList.toggle('wide',special);
+ $('#right').hidden=$('#newsView').hidden=special;
  $('#geography').hidden=tab!=='map';
  $('#policies').hidden=tab!=='policy';
- if(tab==='map')drawAtlas(rows);
- if(tab==='policy')drawPolicies(rows);
+ const label=tab==='map'?'搜索车企、城市、合作方或车型':special?'搜索国家、法规或车型':'搜索企业、国家或关键词';
+ $('#search').placeholder=label;$('#search').setAttribute('aria-label',label);
+ if(tab==='map'){drawAtlas();return}
+ if(tab==='policy')drawPolicies();
+ if(special)return;
+ tracker();panel();
+ const rows=results(filter);
  $('#result').innerHTML=`${saved?'已收藏':'共'} <strong>${rows.length}</strong> 条资讯`;
  $('#list').innerHTML=rows.length?rows.slice(0,limit).map(card).join(''):`<div class="state"><strong>${saved&&!marks.size?'还没有收藏':'暂无匹配资讯'}</strong><p>${saved&&!marks.size?'点按卡片右上角的书签，保存在此浏览器。':'试试减少筛选条件或更换关键词。'}</p><button id="clearall">查看全部动态</button></div>`;
  $('#more').hidden=limit>=rows.length;$('#end').hidden=!rows.length||limit<rows.length;
 }
 function topFeed(){window.scrollTo({top:Math.min(scrollY,$('header').offsetHeight)})}
-function switchView(mode,fav=false){
- if((!fav && mode!==tab) || fav!==saved){
-  const url=location.pathname+location.search+(fav?'#saved':mode==='all'?'':'#'+mode);
-  try{history.pushState(null,'',url)}catch{}
- }
- tab=mode;saved=fav;allFirms=false;sort=-1;filter=defaults();$('#search').value='';render();topFeed()
+function switchView(mode,fav=false,options={}){
+ const url=location.pathname+location.search+(fav?'#saved':mode==='all'?'':mode==='policy'&&options.news?'#policy/news':'#'+mode);
+ if(url!==location.pathname+location.search+location.hash)try{history.pushState(null,'',url)}catch{}
+ route();
+ if(options.filters){Object.assign(filter,options.filters);render()}
+ topFeed();
 }
 function change(f,k,v){
  f[k]=v;
@@ -128,10 +146,16 @@ document.addEventListener('click',event=>{
  const n=event.target.closest('button,[data-id],dialog');if(!n||!catalog)return;
  const d=n.dataset;
  if(d.tab){switchView(d.tab);return}
- if(d.place){choosePlace(d.place);return}
- if(n.id==='clearMap'||n.id==='resetPolicy'){mapKey='';switchView(tab);return}
- if(n.id==='homeMap'){filter.country='';filter.region='';mapKey='';view={x:324,y:130,z:1};render();view={x:324,y:130,z:1};drawPins();return}
+ if(d.law){switchView('policy',false,{news:d.law==='news'});return}
+ if(n.id==='allPlants'||n.id==='clearMap'||n.id==='resetPolicy'){switchView(tab,false,{news:lawMode==='news'});return}
+ if(n.id==='homeMap'){view={x:324,y:130,z:1};drawPins();return}
  if(n.id==='zoomIn'||n.id==='zoomOut'){zoomBy(n.id==='zoomIn'?1.8:1/1.8);return}
+ if(d.factory){pickPlant(d.factory,true);return}
+ if(d.guide){switchView('policy');legal=d.guide;compare='';syncGuide();render();return}
+ if(d.reports){switchView('policy',false,{news:true,filters:{country:d.reports}});return}
+ if(d.brand){switchView('cn',false,{filters:{company:d.brand,country:d.market}});return}
+ if(d.scope){fac.mode=fac.mode===d.scope?'':d.scope;redrawPlants();return}
+ if(n.id==='resetGuides'){switchView('policy');return}
  if(d.company){switchView('firm');change(filter,'company',d.company);return}
  if(d.choose){if($('#details').open)$('#details').close();const f=state();change(f,d.choose,f[d.choose]===d.value?'':d.value);return}
  if(d.remove){change(filter,d.remove,'');return}
@@ -146,7 +170,7 @@ document.addEventListener('click',event=>{
  switch(n.id){
   case 'saved':switchView('all',!saved);break;
   case 'clearall':switchView('all');break;
-  case 'clear':$('#search').value='';render();$('#search').focus();break;
+  case 'clear':$('#search').value='';searchChanged();$('#search').focus();break;
   case 'sort':sort*=-1;render();break;
   case 'showfirms':allFirms=!allFirms;tracker();break;
   case 'more':limit+=10;render(false);break;
@@ -163,18 +187,25 @@ document.addEventListener('click',event=>{
 $('#sheet').addEventListener('cancel',e=>{e.preventDefault();closeSheet()});
 mobile.addEventListener('change',()=>{if(!mobile.matches&&$('#sheet').open)closeSheet()});
 $('#fields').addEventListener('change',e=>{if(e.target.dataset.field)change(state(),e.target.dataset.field,e.target.value)});
-$('#search').addEventListener('input',()=>render());
+function searchChanged(){
+ if(tab==='map')redrawPlants();
+ else {if(tab==='policy'&&lawMode==='guide'){compare='';setHash('policy')}render()}
+}
+$('#search').addEventListener('input',searchChanged);
 document.addEventListener('error',e=>{if(e.target.matches?.('img.photo')){e.target.closest('.content')?.classList.remove('withphoto');e.target.remove()}},true);
 addEventListener('scroll',()=>$('#up').hidden=scrollY<700,{passive:true});
 // Links to the independent views work in both hosted and downloaded editions.
 function route(){
- const key=location.hash.slice(1);
+ const [key,detail,other]=location.hash.slice(1).split('/');
+ lawMode=detail==='news'?'news':'guide';
+ legal=decode(detail)||'';compare=decode(other)||'';
+ fac={brand:'',country:'',mode:'',product:'',status:''};chosen=key==='map'?detail||'':'';
  saved=key==='saved';
  tab=['cn','world','firm','policy','map'].includes(key)?key:'all';
  filter=defaults();sort=-1;allFirms=false;$('#search').value='';mapKey='';
  if($('#details').open)$('#details').close();
  if($('#sheet').open)closeSheet();
- render();
+ render();showLinkedPolicy();
 }
 addEventListener('hashchange',route);
 const isPolicy=r=>r.tags.some(t=>['政策法规','补贴','关税','排放标准','运输准入'].includes(t));
@@ -188,28 +219,24 @@ function policyNote(r){
   (date?'<span>实施日 '+esc(date)+'</span>':'<span>发布时进展</span>')+'</div>';
 }
 const choose=(key,value,on,label)=>'<button class="pill" data-choose="'+key+'" data-value="'+esc(value)+'" aria-pressed="'+on+'">'+esc(label||value)+'</button>';
-function drawPolicies(rows){
+let book,fac,chosen,legal,compare,lawMode;
+const decode=v=>{try{return decodeURIComponent(v||'')}catch{return ''}};
+const queryParts=()=>$('#search').value.trim().toLowerCase().split(/\s+/);
+const matches=(r,q)=>q.every(term=>r.includes(term));
+function setHash(part){try{history.replaceState(null,'',location.pathname+location.search+'#'+part)}catch{}}
+function syncGuide(){setHash('policy/'+encodeURIComponent(legal)+(compare?'/'+encodeURIComponent(compare):''))}
+function drawPolicies(){
+ document.querySelectorAll('[data-law]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.law===lawMode));
+ $('#policies').classList.toggle('card',lawMode==='news');
+ if(lawMode==='guide'){drawGuide();return}
  const all=data.filter(isPolicy),topics=['排放标准','补贴','运输准入','充换电','车辆融资','关税','供应链'].filter(t=>all.some(r=>r.tags.includes(t)));
- $('#policies').innerHTML='<div class="atlasTitle"><h2>商用车政策法规</h2><button id="resetPolicy">重置</button></div>'+
- '<p>按首次发布日期排序。政策阶段和补贴金额反映发布时情况，点击标题可查原文。</p>'+
+ $('#legalBook').innerHTML='<p>政策阶段反映原文发布时的进展。<button id="resetPolicy">重置筛选</button></p>'+
  '<div class="policyTopics">'+choose('tag','',!filter.tag,'全部主题')+topics.map(t=>choose('tag',t,filter.tag===t)).join('')+'</div>'+
- '<div class="policyFields">'+select('country','全部市场','pin',uniq(all.filter(r=>!filter.region||filter.region===r.region).flatMap(r=>r.countries)),filter)+select('product','全部产品','truck',uniq(all.flatMap(r=>r.products)),filter)+select('phase','全部阶段','law',uniq(all.map(policyPhase)),filter)+'</div>';
+ '<div class="policyFields">'+select('country','全部市场','pin',uniq([filter.country,...all.filter(r=>!filter.region||filter.region===r.region).flatMap(r=>r.countries)]),filter)+select('product','全部产品','truck',uniq(all.flatMap(r=>r.products)),filter)+select('phase','全部阶段','law',uniq(all.map(policyPhase)),filter)+'</div>';
 }
-// Representative market locations on the same equirectangular projection as atlas.svg.
-// Only explicit country names in the archive become markers.
-const geo={
- 英国:[-2.7,53.7],法国:[2,46.6],德国:[10,51.2],波兰:[19.3,52],意大利:[12.3,43],土耳其:[35,39],西班牙:[-3.8,40.5],葡萄牙:[-8,39.6],比利时:[4.5,50.7],荷兰:[5.5,52.4],爱尔兰:[-8,53],挪威:[9,62],丹麦:[9,56],瑞典:[16,61],芬兰:[26,64],奥地利:[14,47.6],瑞士:[8.1,46.8],匈牙利:[19,47.2],希腊:[22,39],冰岛:[-19,65],捷克:[15.5,49.8],斯洛伐克:[19,48.7],塞尔维亚:[20.8,44.1],保加利亚:[25.2,42.7],罗马尼亚:[25,45.8],卢森堡:[6.1,49.8],拉脱维亚:[24.6,56.9],立陶宛:[24,55.3],爱沙尼亚:[25,58.6],斯洛文尼亚:[14.8,46.1],克罗地亚:[16.4,45.4],
- 澳大利亚:[134,-25],新西兰:[172,-42],印度尼西亚:[112,-7],泰国:[101,15],马来西亚:[102,4],越南:[108,15],老挝:[103.6,19],缅甸:[96,21],菲律宾:[122,13],新加坡:[103.82,1.35],文莱:[114.9,4.6],柬埔寨:[105,12.5],东帝汶:[126,-8.8],印度:[78,22],孟加拉国:[90,24],尼泊尔:[84,28],巴基斯坦:[69,30],斯里兰卡:[80.7,7.7],不丹:[90,27.5],马尔代夫:[73,4],
- 哈萨克斯坦:[67,48],乌兹别克斯坦:[64,41.5],土库曼斯坦:[58.8,39],阿塞拜疆:[47.7,40.4],塔吉克斯坦:[71,38.5],吉尔吉斯斯坦:[74,41.5],俄罗斯:[92,60],白俄罗斯:[28,53.5],格鲁吉亚:[43.5,42],亚美尼亚:[45,40],摩尔多瓦:[28.5,47],
- 阿联酋:[54,24],卡塔尔:[51.2,25.3],沙特阿拉伯:[44,23.5],科威特:[47.6,29.3],阿曼:[57,21],巴林:[50.5,26],以色列:[34.9,31.5],约旦:[36.8,31],黎巴嫩:[35.8,33.9],伊朗:[54,32],伊拉克:[44,33],
- 南非:[24,-29],埃及:[30,27],利比亚:[17,27],坦桑尼亚:[35,-6.5],几内亚:[-10.9,10.6],科特迪瓦:[-5.5,7.5],摩洛哥:[-6,32],阿尔及利亚:[2,28],尼日利亚:[8,9.5],埃塞俄比亚:[39,9],安哥拉:[17,-12],乌干达:[32,1.5],加纳:[-1,8],肯尼亚:[38,.4],突尼斯:[9,34],津巴布韦:[30,-19],莫桑比克:[35,-18],卢旺达:[30,-2],
- 美国:[-99,39],加拿大:[-110,55],墨西哥:[-102,23],巴西:[-52,-12],乌拉圭:[-56,-33],智利:[-71,-33],阿根廷:[-64,-36],巴拿马:[-80,8.5],哥伦比亚:[-74,4.5],秘鲁:[-75,-10],厄瓜多尔:[-78,-1.5],巴拉圭:[-58,-23],玻利维亚:[-65,-17],哥斯达黎加:[-84,10],委内瑞拉:[-66,7]
-};
-function mapCompanies(r){return r.companies.filter(c=>Object.hasOwn(catalog.china,c))}
-function mapFirms(){return companyList().filter(c=>Object.hasOwn(catalog.china,c)&&data.some(r=>includes(r,c)&&r.countries.some(k=>Object.hasOwn(geo,k))))}
 const stage=$('#mapView'),pins=$('#pins'),clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
 let points=[],mapKey='',view={x:324,y:130,z:1},drag=null;
-const project=name=>({name,x:324+geo[name][0]*1.8,y:150-geo[name][1]*1.8});
+const project=p=>({...p,x:324+p.lon*1.8,y:150-p.lat*1.8});
 const dimensions=()=>{const w=stage.clientWidth,h=stage.clientHeight;return {w,h,unit:Math.min(w/648,h/260)}};
 function focusMap(list,max=9){
  const {w,h,unit}=dimensions();
@@ -220,10 +247,6 @@ function focusMap(list,max=9){
 }
 function zoomBy(factor){
  view.z=clamp(view.z*factor,1,24);drawPins();
-}
-function choosePlace(country){
- if(!Object.hasOwn(geo,country))return;
- filter.country=filter.country===country?'':country;render();
 }
 function drawPins(){
  if($('#geography').hidden)return;
@@ -248,28 +271,32 @@ function drawPins(){
    g.list.push(p); g.x+=(x-g.x)/g.list.length;g.y+=(y-g.y)/g.list.length;
   }else groups.push({x,y,list:[p]});
  }
- const fragment=document.createDocumentFragment(),boxes=groups.map(g=>[g.x-9,g.y-9,g.x+9,g.y+9]);
+ const fragment=document.createDocumentFragment(),boxes=groups.map(g=>[g.x-14,g.y-14,g.x+14,g.y+14]);
  const blocked=(x,y,r,b)=>x<2||r>w-2||y<0||b>h||(r>w-46&&y<130)||boxes.some(t=>x<t[2]&&r>t[0]&&y<t[3]&&b>t[1]);
- groups.sort((a,b)=>b.list[0].n-a.list[0].n);
+ groups.sort((a,b)=>Number(b.list.some(p=>p.id===chosen))-Number(a.list.some(p=>p.id===chosen)));
  for(const {x,y,list} of groups){
-  const many=list.length>1,first=list[0],name=first.name;
+  const many=list.length>1,first=list[0],current=list.some(p=>p.id===chosen);
+  const name=first.brand+' · '+first.city.split(/[（(]/)[0];
   const el=document.createElement('button');
-  el.className='pin'+(many?' cluster':'')+(name===filter.country?' current':'');
+  el.className='pin '+(many?'cluster':tone(first))+(current?' current':'');
   el.style.left=x+'px';el.style.top=y+'px';
-  const hint=many?('放大查看 '+list.length+' 国 · '+list.map(e=>e.name).join('、')):name+' · '+first.n+' 条动态';
-  el.title=hint;el.setAttribute('aria-label',hint);
+  const hint=many?('展开 '+list.length+' 个项目 · '+list.map(e=>e.brand+e.city).join('、')):name+' · '+first.site;
+  el.title=hint;el.setAttribute('aria-label',hint);el.setAttribute('aria-pressed',current);
+  el.innerHTML='<b>'+(many?list.length:'')+'</b>';
   if(many){
-   el.innerHTML='<b>'+list.length+'</b>';
-   el.onclick=()=>{focusMap(list,24);drawPins()}
+   el.onclick=()=>{
+    focusMap(list,24);
+    groupIds=list.map(p=>p.id);
+    pickPlant(current?chosen:first.id,false);
+   };
   }else{
-   el.dataset.place=name;el.innerHTML='<b></b>';
-   const lw=name.length*13+10;
-   for(const [left,top] of [[x+10,y-10],[x-lw-10,y-10],[x-lw/2,y+9],[x-lw/2,y-29]]){
+   el.onclick=()=>{groupIds=[];pickPlant(first.id,false)};
+   const label=current||view.z>3?name:first.country,lw=label.length*13+10;
+   for(const [left,top] of [[x+11,y-10],[x-lw-11,y-10],[x-lw/2,y+13],[x-lw/2,y-33]]){
     if(blocked(left,top,left+lw,top+20))continue;
     boxes.push([left,top,left+lw,top+20]);
-    const tag=document.createElement('span');tag.textContent=name;
-    tag.style.left=(left-x+16)+'px';tag.style.top=(top-y+16)+'px';
-    el.append(tag);break;
+    const tag=document.createElement('span');tag.textContent=label;
+    tag.style.left=(left-x+16)+'px';tag.style.top=(top-y+16)+'px';el.append(tag);break;
    }
   }
   fragment.append(el);
@@ -289,47 +316,151 @@ stage.addEventListener('pointermove',e=>{
 stage.addEventListener('lostpointercapture',()=>drag=null);
 stage.addEventListener('pointercancel',()=>drag=null);
 if(window.ResizeObserver)new ResizeObserver(()=>drawPins()).observe(stage);
-function drawAtlas(rows){
- const available=results({...filter,country:''}),names=uniq(available.flatMap(r=>r.countries)).filter(k=>Object.hasOwn(geo,k));
- const active=filter.country?[filter.country]:names;
- points=active.filter(k=>Object.hasOwn(geo,k)).map(name=>({...project(name),n:rows.filter(r=>r.countries.includes(name)).length})).filter(p=>p.n).sort((a,b)=>b.n-a.n);
- const firms=uniq(rows.flatMap(mapCompanies)),dates=rows.map(r=>r.published).sort();
- $('#atlasStats').innerHTML='<span><strong>'+firms.length+'</strong> 家车企</span><span><strong>'+points.length+'</strong> 个国家</span><span><strong>'+rows.length+'</strong> 条动态</span>'+(dates.length?'<small>'+esc(dates[0].slice(0,7))+' 至 '+esc(dates.at(-1).slice(0,7))+'</small>':'');
- const tags=uniq(data.filter(r=>r.cn&&mapCompanies(r).length).flatMap(r=>r.tags));
- $('#atlasFields').innerHTML=select('company','全部车企','building',mapFirms(),filter)+select('country','全部国家','pin',uniq([filter.country,...names]),filter)+select('tag','全部事件','filter',uniq([filter.tag,...tags]),filter);
- const key=JSON.stringify([filter,$('#search').value,points.map(p=>p.name)]);
- if(mapKey!==key){
-  mapKey=key;
-  if(filter.country||filter.region||points.length<12)focusMap(points,filter.country?5:7);
+const methods=p=>p.lines?p.lines.map(x=>x.mode):[p.mode];
+const methodLabel=p=>methods(p).join(' / ');
+const isKD=p=>methods(p).some(x=>['KD','CKD','SKD'].includes(x));
+function matchesLine(p){
+ const lines=p.lines||[{mode:p.mode,products:p.products}];
+ return lines.some(l=>(!fac.product||l.products.includes(fac.product))&&
+  (!fac.mode||(fac.mode==='allKD'?['KD','CKD','SKD'].includes(l.mode):fac.mode===l.mode)));
+}
+const tone=p=>['历史投产','已停产'].includes(p.status)?'past':p.status!=='投产'?'plan':isKD(p)?'kd':'base';
+const markStatus=p=>p.status==='投产'?'已投产':p.status;
+const localeSort=(a,b)=>a.localeCompare(b,'zh-CN');
+const stamps=()=>'<span class="checkedAt">资料核对 '+esc(book.reviewed)+'</span>';
+let groupIds=[];
+function detailsFor(p,nearby=[]){
+ const sources=p.sources.map(s=>link(s)).join('');
+ const law=book.laws.some(x=>x.country===p.country);
+ const related=data.filter(r=>r.cn&&r.countries.includes(p.country)&&r.companies.includes(p.brand));
+ $('#plantDetail').innerHTML=`
+  ${nearby.length>1?'<div class="nearby">'+nearby.map(b=>'<button class="pill" data-near="'+b.id+'" aria-pressed="'+(b.id===p.id)+'">'+esc(b.brand+' · '+b.city)+'</button>').join('')+'</div>':''}
+  <div class="plantMeta"><span>${icon('pin')}${esc(p.country)} · ${esc(p.city)}</span><b class="badge ${tone(p)}">${esc(markStatus(p))}</b></div>
+  <h3>${esc(p.site.startsWith(p.brand)?p.site:p.brand+' · '+p.site)}</h3>
+  <dl><dt>生产方式</dt><dd><strong>${esc(methodLabel(p))}</strong> · ${esc(p.products.join('、'))}</dd>
+  <dt>合作与分工</dt><dd>${esc(p.partner)}</dd><dt>本地产品</dt><dd>${esc(p.models)}</dd></dl>
+  <p class="milestone">${esc(p.milestone)}</p>
+  <div class="proof">${sources}</div>
+  <div class="connections">${law?'<button data-guide="'+esc(p.country)+'">'+icon('law')+esc(p.country)+'法规</button>':''}
+  ${related.length?'<button data-brand="'+esc(p.brand)+'" data-market="'+esc(p.country)+'">企业在当地的动态 · '+related.length+'</button>':''}</div>`;
+}
+function pickPlant(id,locate){
+ const p=points.find(x=>x.id===id);if(!p)return;
+ chosen=id;
+ if(locate){groupIds=[];focusMap([p],5)}
+ setHash('map/'+p.id);
+ drawPins();
+ detailsFor(p,points.filter(t=>groupIds.includes(t.id)));
+ document.querySelectorAll('[data-factory]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.factory===id));
+ if(locate)$('#workbench').scrollIntoView({block:'start'});
+}
+function redrawPlants(){groupIds=[];chosen='';mapKey='';setHash('map');render()}
+function drawAtlas(){
+ if(!book){$('#workbench').hidden=true;$('#directory').innerHTML=missingBook;return}
+ const all=book.plants,q=queryParts();
+ const items=all.filter(p=>(!fac.brand||fac.brand===p.brand)&&(!fac.country||fac.country===p.country)&&
+  matchesLine(p)&&(!fac.status||fac.status===p.status)&&
+  matches([p.brand,catalog.china[p.brand],p.country,p.city,p.site,methodLabel(p),p.partner,p.models,p.milestone,p.products.join(' '),p.country==='印度尼西亚'?'印尼':'',p.status].join(' ').toLowerCase(),q));
+ points=items.map(project);
+ const keys=k=>uniq(all.map(p=>p[k])).sort(localeSort);
+ const count=k=>uniq(items.map(p=>p[k])).length;
+ const kdCount=items.filter(isKD).length;
+ $('#atlasStats').innerHTML=`<span><strong>${items.length}</strong> 个项目</span><span><strong>${count('brand')}</strong> 家车企</span><span><strong>${count('country')}</strong> 个国家</span><span><strong>${kdCount}</strong> 个 KD 项目</span>${stamps()}`;
+ $('#atlasFields').innerHTML=select('brand','全部车企','building',keys('brand'),fac)+
+  select('country','全部国家','pin',keys('country'),fac)+
+  select('product','全部产品','truck',uniq(all.flatMap(x=>x.products)),fac)+
+  select('mode','生产方式','filter',[['allKD','全部 KD'],...uniq(all.flatMap(methods)).sort(localeSort).map(m=>[m,m==='KD'?'KD（未细分）':m])],fac)+
+  select('status','项目进度','calendar',keys('status').map(t=>[t,t==='投产'?'已投产':t]),fac);
+ $('#workbench').hidden=!items.length;
+ if(!items.length){
+  $('#directory').innerHTML='<div class="state"><strong>没有匹配的基地</strong><p>可更换车型或清除筛选后再试。</p><button id="allPlants">查看所有基地</button></div>';return
+ }
+ const key=JSON.stringify([fac,q]);
+ if(key!==mapKey){
+  mapKey=key;groupIds=[];
+  const deep=items.find(p=>p.id===chosen);
+  if(deep)focusMap([project(deep)],4);
+  else if(fac.country||points.length<8)focusMap(points,5);
   else view={x:324,y:130,z:1};
  }
- drawPins();
- const overview=points.slice(0,6).map(p=>'<button class="placeBtn" data-place="'+esc(p.name)+'">'+esc(p.name)+'<b>'+p.n+'</b></button>').join('');
- const labels=uniq(rows.flatMap(r=>r.tags)).slice(0,5).map(t=>choose('tag',t,t===filter.tag)).join('');
- $('#locations').innerHTML=!rows.length?'<p>没有匹配的国家，试试重置地图或清空搜索。</p>':
- filter.country?'<div class="placeHead"><strong>'+esc(filter.country)+'</strong><button data-place="'+esc(filter.country)+'">全部国家</button></div><div class="places">'+firms.map(c=>choose('company',c,c===filter.company)).join('')+'</div><div class="places">'+labels+'</div>':
- '<div class="places"><span>动态较多</span>'+overview+'</div>';
+ const p=items.find(x=>x.id===chosen)||items[0];
+ chosen=p.id;drawPins();detailsFor(p,points.filter(t=>groupIds.includes(t.id)));
+ $('#directory').innerHTML=`<div class="placeHead"><h3>基地名录</h3><button data-scope="allKD" aria-pressed="${fac.mode==='allKD'}">${fac.mode==='allKD'?'查看全部方式':'只看 KD 项目'}</button></div>
+  <div class="directoryRows"><div class="directoryRow colNames"><span>车企与地点</span><span>工厂或项目</span><span>产品</span><span>生产方式</span><span>进度</span></div>
+  ${items.map(b=>`<button data-factory="${b.id}" class="directoryRow" aria-pressed="${b.id===chosen}">
+  <span><strong>${esc(b.brand)}</strong> · ${esc(b.country)}<small>${esc(b.city)}</small></span>
+  <span>${esc(b.site)}</span><span>${esc(b.products.join(' / '))}</span>
+  <span class="method">${esc(methodLabel(b))}</span><span class="badge ${tone(b)}">${esc(markStatus(b))}</span></button>`).join('')}</div>
+  <div class="methodNote"><strong>统计口径</strong>　按车企和生产项目建档，仅收录有公开制造或装配证据的地点。CKD 为全散件组装，SKD 为半散件组装，KD 表示来源未细分。仅确认本地组装的项目单列。已投产表示有投产记录，当前开工率请以企业披露为准。历史投产项目缺少近期生产信息。停产项目单独标示。仅统计已收录项目，资料核对于 ${esc(book.reviewed)}。</div>`;
 }
-for(const panelId of ['#atlasFields','#policies']){
- $(panelId).addEventListener('change',e=>{
-  const k=e.target.dataset.field;if(!k)return;
-  if(k!=='country'&&panelId==='#atlasFields'&&filter.country&&!results({...filter,[k]:e.target.value}).length)filter.country='';
-  filter[k]=e.target.value;render();
- });
+const missingBook='<div class="state">暂时无法读取资料，请刷新重试。</div>';
+function drawGuide(){
+ const target=$('#legalBook');
+ if(!book){target.innerHTML=missingBook;return}
+ const q=queryParts();
+ const choices=book.laws.filter(x=>matches([x.country,x.focus,x.action,...x.topics.map(t=>t.title+' '+t.text)].join(' ').toLowerCase(),q));
+ if(!choices.length){target.innerHTML='<div class="state"><strong>暂无相符的市场指南</strong><p>可按国家、车型或规则内容查找。</p><button id="resetGuides">查看全部指南</button></div>';return}
+ const main=choices.find(x=>x.country===legal)||choices[0];
+ legal=main.country;
+ if(legal===compare||!book.laws.some(x=>x.country===compare))compare='';
+ const second=book.laws.find(x=>x.country===compare);
+
+ const profile=x=>{
+  const reports=data.filter(r=>isPolicy(r)&&r.countries.includes(x.country));
+  const factoryCount=book.plants.filter(p=>p.country===x.country).length;
+  return `<section class="countryCard card">
+   <div class="countryTop"><div class="line"><h3>${esc(x.country)}</h3><span>${x.topics.length} 项要点</span></div><p>${esc(x.focus)}</p></div>
+   <div class="countryBody">${x.topics.map(t=>`<div class="lawItem"><h4>${esc(t.title)}</h4><p>${esc(t.text)}</p>${link(t)}</div>`).join('')}
+   <div class="implication"><strong>车型与运营建议</strong><p>${esc(x.action)}</p></div>
+   <div class="connections">${reports.length?'<button data-reports="'+esc(x.country)+'">'+icon('law')+'相关政策动态 · '+reports.length+'</button>':''}
+   ${factoryCount?'<button data-marketmap="'+esc(x.country)+'">'+icon('atlas')+'当地制造项目 · '+factoryCount+'</button>':''}</div></div>
+  </section>`;
+ };
+ target.innerHTML=`<div class="guideTools">
+  ${select('legal','选择市场','globe',choices.map(x=>x.country),{legal})}
+  ${select('compare','添加对比市场','stack',book.laws.map(x=>x.country).filter(v=>v!==legal),{compare})}
+  <div class="guideCount">${choices.length} 个市场 · ${stamps()}</div>
+ </div>
+ <div class="guideContent ${second?'comparing':''}">
+ <div class="countryIndex">${choices.map(x=>'<button data-guide="'+esc(x.country)+'" aria-pressed="'+(legal===x.country)+'">'+esc(x.country)+'</button>').join('')}</div>
+ ${profile(main)}${second?profile(second):''}</div>
+ <div class="methodNote">每条规则均附原文。城市限行按当地适用范围列示，实务中请按车型、注册日期和运营地区核对最新条文。国别指南按标注日期整理，后续进展见“政策动态”。</div>`;
 }
+$('#atlasFields').addEventListener('change',e=>{
+ const f=e.target.dataset.field;if(!f)return;
+ fac[f]=e.target.value;redrawPlants();
+});
+$('#plantDetail').addEventListener('click',e=>{
+ const b=e.target.closest('[data-near]');if(!b)return;
+ groupIds=[...$('#plantDetail').querySelectorAll('[data-near]')].map(n=>n.dataset.near);
+ pickPlant(b.dataset.near,false);
+});
+$('#policies').addEventListener('change',e=>{
+ const k=e.target.dataset.field,v=e.target.value;if(!k)return;
+ if(k==='legal'||k==='compare'){
+  if(k==='legal'){legal=v||book.laws[0].country;if(compare===legal)compare=''}
+  else compare=v;
+  syncGuide()
+ }else filter[k]=v;
+ render()
+});
+$('#policies').addEventListener('click',e=>{
+ const b=e.target.closest('[data-marketmap]');if(!b)return;
+ switchView('map');fac.country=b.dataset.marketmap;redrawPlants()
+});
 route();
 
 async function load(){
  const get=async n=>{let r=await fetch('./data/'+n+'.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);return r.json()};
  try{
-  const [c,news]=await Promise.all([get('catalog'),get('news')]);
-  catalog=c;
+  const [c,news,atlas]=await Promise.all([get('catalog'),get('news'),book||get('guides').catch(()=>null)]);
+  catalog=c;book=atlas;
   periods.splice(5,periods.length-6,...uniq(news.items.map(r=>r.published.slice(0,4))).sort().reverse().map(y=>['y'+y,y+'年']));
   const aliases={...c.china,...c.foreign};
-  data=news.items.filter(r=>/^[a-z0-9-]+$/i.test(r.id)&&r.published<=today()&&safe(r.source.url)).map(r=>({...r,cn:r.companies.some(x=>Object.hasOwn(c.china,x))||r.outbound===true,search:[r.title,r.summary,r.region,r.published,r.eventDate,...r.countries,...r.products,...r.companies,...r.companies.map(x=>aliases[x]),...r.tags,policyPhase(r),r.policy?.effective,r.source.name,r.countries.includes('印度尼西亚')?'印尼':'',r.products.includes('VAN')?'厢式车 大VAN':''].join(' ').toLowerCase()}));
+  data=news.items.filter(r=>/^[a-z0-9-]+$/i.test(r.id)&&r.published<=today()&&safe(r.source.url)).map(r=>({...r,cn:r.companies.some(x=>Object.hasOwn(c.china,x))||r.outbound===true,search:[r.title,r.summary,r.key,r.region,r.published,r.eventDate,...r.countries,...r.products,...r.companies,...r.companies.map(x=>aliases[x]),...r.tags,policyPhase(r),r.policy?.effective,r.source.name,...(r.documents||[]).map(z=>z.name),r.countries.includes('印度尼西亚')?'印尼':'',r.products.includes('VAN')?'厢式车 大VAN':''].join(' ').toLowerCase()}));
   const date=new Date(news.updatedAt),stamp=new Date(+date+28800000).toISOString().slice(0,16).replace('T',' ');
   $('#updated').textContent='更新于 '+stamp+' 北京时间';$('#updated').className='updated ready'+(Date.now()-date>864e5?' stale':'');
-  render(false)
+  render(false);showLinkedPolicy()
  }catch(err){
   if(!data.length){$('#updated').textContent='数据读取失败';$('#list').innerHTML='<div class="state">无法读取资讯，请检查连接。<p>本地预览需启动 HTTP 服务。</p><button id="retry">重新加载</button></div>';$('#retry').onclick=load}
  }

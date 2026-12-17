@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a2853">
-<meta name="description" content="全球商用车市场资讯与中国企业海外动态，按国家、企业、车型与事件查看公开报道和原文。">
+<meta name="description" content="全球商用车市场资讯与中国企业海外动态，查看海外生产基地、KD组装项目、国别法规及新闻原文。">
 <title>全球商用车情报监测</title>
 <link rel="icon" href="./logo.svg">
 <link rel="stylesheet" href="./styles.css">
@@ -27,18 +27,28 @@
 </div></nav>
 <main class="wrap layout">
  <section class="feed" aria-label="资讯列表">
-  <section class="card" id="policies" hidden></section>
-  <section class="card" id="geography" hidden>
-    <div class="atlasTitle"><h2>中国商用车企业海外布局</h2><button id="clearMap">重置地图</button></div>
-    <div id="atlasStats" aria-live="polite"></div>
-    <div id="atlasFields"></div>
-    <div id="mapView" role="group" aria-label="世界地图，可选择国家或放大查看">
+  <section id="policies" hidden>
+   <div class="atlasTitle"><h2>商用车政策法规</h2><div class="subnav"><button data-law="guide">国别指南</button><button data-law="news">政策动态</button></div></div>
+   <div id="legalBook"></div>
+  </section>
+  <section id="geography" hidden aria-label="中国商用车海外生产基地">
+   <div class="atlasTitle"><h2>中国商用车海外生产基地</h2><button id="clearMap">重置筛选</button></div>
+   <div id="atlasStats" aria-live="polite"></div>
+   <div id="atlasFields"></div>
+   <div id="workbench">
+    <div class="mapBlock">
+     <div id="mapView" role="group" aria-label="世界地图，点按基地查看详情，放大后可拖动">
       <div id="land"></div><div id="pins"></div>
       <div class="zoom"><button aria-label="放大地图" id="zoomIn">+</button><button aria-label="缩小地图" id="zoomOut">−</button><button aria-label="查看全球" title="查看全球" id="homeMap"><i data-icon="globe"></i></button></div>
+     </div>
+     <div class="legend"><span>生产与组装</span><span class="kd">KD 组装</span><span class="plan">筹建中</span><span class="past">历史记录</span></div>
+     <div class="caption">按城市或园区示意，数字代表聚合项目数，点按可展开。底图 © Natural Earth</div>
     </div>
-    <div class="caption"><span>数字表示国家数，点按展开。放大后可拖动。</span><span>国家示意位置 · Natural Earth</span></div>
-    <div id="locations"></div>
+    <div id="plantDetail" aria-live="polite"></div>
+   </div>
+   <section id="directory"></section>
   </section>
+  <div id="newsView">
   <section id="tracker" class="card" hidden></section>
   <div class="feedbar">
     <div id="result" aria-live="polite"></div>
@@ -51,6 +61,7 @@
   <div id="list"><div class="state">正在读取资讯…</div></div>
   <button id="more" hidden>加载更多</button>
   <p id="end" hidden>已显示全部资讯</p>
+  </div>
  </section>
  <aside id="right">
   <section id="panel" class="card">

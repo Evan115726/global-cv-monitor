@@ -194,3 +194,146 @@ article h2{font-size:1.11rem;line-height:1.48;display:inline}article h2 button{d
  #atlasFields,.policyFields{grid-template-columns:1fr 1fr}
  #atlasFields .field:first-child,.policyFields .field:last-child{grid-column:1/-1}
 }
+
+/* Manufacturing atlas and market guides */
+.layout.wide{display:block}
+.wide #geography,.wide #policies{padding:0;margin:0;overflow:visible}
+.wide .atlasTitle h2{font-size:1.36rem}
+.wide .atlasTitle{min-height:36px}
+.wide .atlasTitle>button,#resetPolicy{color:#145ac1;font-size:.91rem;font-weight:500}
+.wide #atlasStats{gap:7px 24px;margin:6px 0 16px}
+.checkedAt,.guideCount{font-size:.84rem;color:#5c708a}
+#atlasStats .checkedAt,.guideCount{margin-left:auto}
+.wide #atlasFields{grid-template-columns:repeat(5,minmax(0,1fr));margin:0 0 16px;gap:10px}
+.wide .field{height:44px!important;font-size:.95rem;border-radius:9px}
+.wide .field select{font-weight:500}
+#workbench{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(340px,1fr);border-radius:14px;border:1px solid #d9e3ed;overflow:hidden;background:white;scroll-margin-top:12px}
+.mapBlock{display:flex;flex-direction:column;min-width:0}
+#workbench #mapView{min-height:325px;height:auto;margin:0;flex:1;border:none;border-radius:0;background-color:#f0f7fc}
+.mapBlock .caption{font-size:.8rem;margin:6px 16px 12px;color:#5b728c}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;padding:12px 16px 0;border-top:1px solid var(--line);color:#435d7d;font-size:.86rem}
+.pin,.badge,.legend span{--hue:#1262d7;--tint:#eaf3ff}
+.kd{--hue:#007b79!important;--tint:#e1f6f2!important}
+.plan{--hue:#ae5b05!important;--tint:#fff3df!important}
+.past{--hue:#60708a!important;--tint:#edf0f5!important}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--hue);margin-right:6px}
+#pins .pin:not(.cluster) b{background:var(--hue)}
+#pins .pin.current b{box-shadow:0 0 0 3px #fff,0 0 0 5px #0e3a68}
+#pins .pin.cluster.current b{width:28px;height:28px;background:#123868}
+.pin.current span{background:#123868;color:#fff;text-shadow:none}
+.pin span{pointer-events:auto}
+#plantDetail{padding:21px 22px;border-left:1px solid var(--line);overflow-wrap:anywhere;min-width:0}
+.nearby{display:flex;max-height:128px;overflow:auto;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.plantMeta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.9rem;color:#436182}
+.plantMeta span{display:flex;align-items:center;gap:6px}
+.badge{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;color:var(--hue);background:var(--tint);padding:4px 9px;line-height:1.4;font-size:.845rem;border-radius:5px;font-weight:550;justify-self:start}
+#plantDetail h3{font-size:1.25rem;line-height:1.45;margin:12px 0}
+#plantDetail dl{display:grid;grid-template-columns:5.25em 1fr;gap:9px;font-size:.96rem;line-height:1.62;margin:0}
+#plantDetail dt{color:#586c85;font-size:.91rem}
+#plantDetail dd{margin:0;min-width:0}
+#plantDetail dd strong{color:#145abd}
+#plantDetail .milestone{margin:16px 0 9px;padding-top:13px;border-top:1px solid var(--line);font-size:1rem;line-height:1.7;color:#354c67}
+.proof,.connections{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap}
+.proof .source,.lawItem .source{color:#285e9a;font-size:.86rem}
+.connections:not(:empty){margin-top:14px}
+.connections button{color:#125bc2;font-size:.88rem;min-height:32px;font-weight:550}
+#directory{border:0;margin-top:24px}
+#directory .placeHead{margin-bottom:10px}
+#directory h3{font-size:1.12rem}
+.directoryRows{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.directoryRow{display:grid;grid-template-columns:1.4fr 1.65fr 1fr .8fr .5fr;gap:16px;text-align:left;align-items:center;padding:14px 21px;line-height:1.48;width:100%;font-size:.95rem;overflow-wrap:anywhere}
+.directoryRow+.directoryRow{border-top:1px solid var(--line)}
+.directoryRow small{display:block;font-size:.86rem;color:#556b86;margin-top:3px}
+.directoryRow[aria-pressed=true]{background:#f1f7ff;box-shadow:inset 3px 0 var(--blue);color:#134a90}
+.directoryRow:hover{background:#f6f9fe}
+.directoryRow.colNames{background:#edf3f9;color:#536983;font-size:.88rem;padding-top:10px;padding-bottom:10px}
+.methodNote{font-size:.86rem;color:#546d89;line-height:1.75;margin:16px 0 0}
+.subnav{display:flex;align-items:center;border-radius:9px;padding:3px;background:#e6eef7}
+.subnav button{font-weight:550;padding:4px 15px;color:#47617e;font-size:.91rem;min-height:34px;border-radius:6px}
+.subnav button[aria-pressed=true]{background:white;color:#0d57bb;box-shadow:0 1px 3px #1239661c}
+#legalBook{min-width:0}
+.guideTools{display:flex;align-items:center;gap:12px;margin:17px 0}
+.guideTools .field{width:225px}
+.guideContent{display:grid;grid-template-columns:224px minmax(0,1fr);align-items:start;gap:20px}
+.countryIndex{display:grid;gap:3px;grid-template-columns:1fr 1fr;align-self:start;background:white;border-radius:12px;padding:10px;border:1px solid var(--line)}
+.countryIndex button{padding:9px 2px;font-size:.92rem;color:#465f7c;border-radius:7px}
+.countryIndex button[aria-pressed=true]{background:#e7f1ff;color:#125dc7;font-weight:600}
+.countryIndex button:hover{background:#f1f5fc}
+.countryCard{overflow:hidden;min-width:0;overflow-wrap:anywhere}
+.countryTop{background:linear-gradient(112deg,#102e57,#205294);color:#fff;padding:20px 24px}
+.countryTop h3{font-size:1.42rem}
+.countryTop span{font-size:.87rem;color:#d7e8ff}
+#policies .countryTop p{font-size:1rem;margin:6px 0 0;color:#edf6ff}
+.countryBody{padding:0 24px 20px}
+.lawItem{padding:18px 0 15px}
+.lawItem+.lawItem{border-top:1px solid var(--line)}
+.lawItem h4{font-size:1.07rem;margin:0;line-height:1.54}
+#policies .lawItem p,#policies .implication p{margin:5px 0;font-size:1rem;line-height:1.77;color:#364d68}
+.implication{background:#eef8f7;border-radius:9px;border-left:3px solid #008784;padding:13px 16px;margin-top:3px}
+.implication strong{font-size:.94rem;color:#006c67}
+#policies .implication p{margin-bottom:0}
+.guideContent.comparing{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.comparing .countryIndex{display:none}
+@media(max-width:990px){
+ #workbench{grid-template-columns:minmax(0,1.45fr) 325px}
+ .wide #atlasFields{gap:7px}.wide #atlasFields .field i:first-child{display:none}
+ .wide #atlasFields select{padding-left:10px}
+ #plantDetail{padding:17px}.guideContent{grid-template-columns:185px 1fr;gap:14px}
+}
+@media(max-width:760px){
+ #workbench{display:block}
+ #workbench #mapView{flex:none;height:clamp(210px,53vw,355px);min-height:210px}
+ #plantDetail{border:none;border-top:1px solid var(--line)}
+ .wide #atlasFields{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:10px}
+ .wide #atlasFields .field{grid-column:span 2;height:40px!important}
+ .wide #atlasFields .field:nth-last-child(-n+2){grid-column:span 3}
+ .wide #atlasFields select{font-size:.9rem;padding-right:22px}
+ .wide #atlasFields .field i:last-child{right:6px}
+ .wide .atlasTitle h2{font-size:1.12rem}
+ .wide #atlasStats{gap:7px 12px;font-size:.86rem;margin:3px 0 10px}
+ .wide #atlasStats strong{font-size:1.08rem}
+ .wide #atlasStats .checkedAt{display:none}
+ .legend{font-size:.79rem;padding:10px 12px 0;gap:6px 11px}
+ .legend span:before{width:8px;height:8px;margin-right:4px}
+ .mapBlock .caption{font-size:.76rem;margin:6px 12px 9px;line-height:1.5}
+ .guideContent,.guideContent.comparing{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+ .guideTools{display:grid;grid-template-columns:1fr 1.25fr;gap:8px;margin:10px 0}
+ .guideCount{grid-column:1/-1;margin:0}
+ .guideTools .field{width:auto}
+ .guideTools .field select{font-size:.93rem;padding-left:11px;padding-right:23px}
+ .guideTools .field i:first-child{display:none}
+ .guideTools .field i:last-child{right:6px}
+ .countryIndex{display:none}
+ .countryTop{padding:15px 16px}.countryTop h3{font-size:1.25rem}
+ .countryBody{padding:0 16px 15px}
+ #policies .lawItem p,#policies .implication p{line-height:1.67}
+ .lawItem{padding:14px 0}
+ .subnav button{padding:3px 9px;font-size:.88rem}
+ #policies .atlasTitle{flex-wrap:wrap}
+ .directoryRow.colNames{display:none}
+ .directoryRow{grid-template-columns:1fr auto;gap:4px 9px;padding:13px 15px;font-size:.92rem}
+ .directoryRow span:first-child{font-size:1rem}
+ .directoryRow small{display:inline;margin-left:5px}
+ .directoryRow span:nth-child(2){grid-area:2/1;color:#415d7f}
+ .directoryRow span:nth-child(3){grid-area:3/1;color:#647a94;font-size:.85rem}
+ .directoryRow .badge{grid-area:1/2;justify-self:end}
+ .directoryRow .method{grid-area:2/2;color:#21446e;font-size:.87rem;text-align:right}
+}
+@media(max-width:430px){
+ .navline{display:grid;grid-template-columns:repeat(3,1fr);height:80px}
+ .navline button{font-size:.96rem;letter-spacing:0}
+ html{scroll-padding-top:88px}
+ .atlasTitle button,.wide .atlasTitle>button{font-size:.86rem}
+ .wide .atlasTitle h2{font-size:1.075rem}
+ .wide #atlasStats{gap:6px 10px}
+ .wide #atlasFields select{padding-left:7px;font-size:.89rem}
+ #plantDetail{padding:15px}
+ #plantDetail h3{font-size:1.16rem;margin:9px 0}
+ #plantDetail dl{font-size:.945rem;grid-template-columns:5.25em 1fr}
+}
+@media(max-width:355px){.wide .atlasTitle{flex-wrap:wrap}.wide #atlasStats{gap:6px;font-size:.8rem}.wide #atlasStats strong{font-size:1rem}.wide #atlasFields select{font-size:.84rem;padding-left:5px}.legend{gap:7px}.wide #policies .atlasTitle h2{font-size:1.04rem}}
+
+#details .sources div{max-width:100%;min-width:0}
+#details .sources a{white-space:normal;overflow-wrap:anywhere;text-align:left;line-height:1.6}
+#details .line{align-items:start}
+#details .exit{flex-shrink:0}
