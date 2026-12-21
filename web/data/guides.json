@@ -1,5 +1,6 @@
 {
   "reviewed": "2026-12-17",
+  "plantsReviewed": "2026-12-21",
   "plants": [
     {
       "brand": "福田",
@@ -873,7 +874,7 @@
       ],
       "models": "HOWO、SITRAK，产品规划包括牵引车、自卸车、专用底盘及环卫车",
       "status": "投产",
-      "milestone": "2026年12月15日哈方宣布新厂开业，具备驾驶室及底盘制造、焊接、涂装和检测能力。全厂设计年产1万台，含工程机械。",
+      "milestone": "2026年12月15日哈方宣布新厂开业，具备驾驶室及底盘制造、焊接、涂装和检测能力。全厂设计年产1万台，含工程机械。哈方同日披露已产80台设备，未单列卡车数量。",
       "sources": [
         {
           "name": "哈萨克斯坦工业和建设部·新厂开业",
@@ -884,7 +885,11 @@
           "url": "https://qaztehna.kz/news/sovmestnoe-predpriyatie-s-sinotruk-sozdano-v-kazahstane/?lang=en"
         }
       ],
-      "id": "bcb0d8d8785b"
+      "id": "bcb0d8d8785b",
+      "verifiedAt": "2026-12-21",
+      "verification": "政府开业公告确认已生产",
+      "capacity": "全厂设计年产最多1万台，含工程机械",
+      "region": "中亚及独联体"
     },
     {
       "brand": "中国重汽",
@@ -1111,6 +1116,892 @@
         }
       ],
       "id": "30908cb6b6ed"
+    },
+    {
+      "country": "阿尔及利亚",
+      "brand": "江淮",
+      "id": "dz-tamazoura-jac",
+      "city": "艾因泰穆尚特省塔马祖拉",
+      "lat": 35.413,
+      "lon": -0.66,
+      "site": "JAC 与 Emin Auto 轻卡厂",
+      "mode": "KD",
+      "products": [
+        "中轻卡"
+      ],
+      "status": "投产",
+      "partner": "Emin Auto 在塔马祖拉（Tamazoura）组织装配，江淮提供散件、技术支持和人员培训。",
+      "models": "JAC 1040 S 单排、双排轻卡，涵盖平板、自卸和冷藏等版本。",
+      "milestone": "2026 年 1 月江淮披露首车下线，9 月当地媒体报道批量组装启动。江淮通稿称奥兰，厂址按当地报道标至塔马祖拉，同一项目只计一次。",
+      "sources": [
+        {
+          "name": "江汽集团 · 首车下线",
+          "url": "https://www.jac.com.cn/news/20260114/9097.html"
+        },
+        {
+          "name": "Algérie Eco · 厂址与组装进度",
+          "url": "https://algerie-eco.com/2026/09/26/algerie-lusine-de-jac-demarre-lassemblage-de-camions/"
+        },
+        {
+          "name": "La Sentinelle · 车型与驾驶室",
+          "url": "https://lasentinelle.dz/index.php/2026/11/06/usine-jac-a-ain-temouchent-le-ministre-de-lindustrie-fait-le-point-sur-le-projet-demin-auto/"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "巴特纳",
+      "lat": 35.55,
+      "lon": 6.17,
+      "mode": "SKD",
+      "status": "投产",
+      "brand": "中国重汽",
+      "id": "dz-batna-sinotruk",
+      "site": "TIRSAM 巴特纳重卡厂",
+      "products": [
+        "重卡"
+      ],
+      "partner": "当地制造商 TIRSAM 在巴特纳凯希达工业区组装重卡，中国重汽（Sinotruk）提供车辆平台。",
+      "models": "10 吨以上重型卡车。",
+      "milestone": "2026 年 1 月当地报道确认 SKD 组装。8 月 TIRSAM 宣布累计第 3,000 辆重卡下线，并启动新焊装线项目。该数字为厂方累计下线量，尚未核实已切换至 CKD。",
+      "sources": [
+        {
+          "name": "Algérie Eco · 引述 TIRSAM 公告",
+          "url": "https://algerie-eco.com/2026/08/18/pdg-de-sinotruk-lusine-tirsam-deviendra-lune-des-plus-grandes-du-groupe-hors-de-chine/"
+        },
+        {
+          "name": "Autobip · 新焊装线",
+          "url": "https://www.autobip.dz/fr/actualite_auto/tirsam_sinotruk_en_visite_en_algerie_pour_celebrer_le_cap_des_3000_camions_le_lancement_d_une_nouvelle_ligne_de_soudure/23243"
+        },
+        {
+          "name": "Twala · 各品牌授权与工艺",
+          "url": "https://twala.info/fr/fil-actualite/tirsam-nouvel-acteur-de-lindustrie-mecanique-algerienne/"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "巴特纳",
+      "lat": 35.55,
+      "lon": 6.17,
+      "mode": "SKD",
+      "status": "投产",
+      "brand": "江铃",
+      "id": "dz-batna-jmc",
+      "site": "TIRSAM 江铃许可组装项目",
+      "products": [
+        "微卡",
+        "中轻卡"
+      ],
+      "partner": "据 Twala 报道，阿尔及利亚制造商 TIRSAM 获江铃（JMC）技术许可，在当地组装小型及轻中型卡车。",
+      "models": "微卡、轻卡及中卡，未披露具体型号。",
+      "milestone": "2026 年 1 月报道确认当地展会已展出 SKD 组装车辆。地图按 TIRSAM 所在地标示，未确认独立车间、单一品牌产量或 CKD 转产进度。",
+      "sources": [
+        {
+          "name": "Twala · 各品牌授权与工艺",
+          "url": "https://twala.info/fr/fil-actualite/tirsam-nouvel-acteur-de-lindustrie-mecanique-algerienne/"
+        },
+        {
+          "name": "Le National · 许可组装与展车",
+          "url": "https://lenational.dz/?p=56904"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "巴特纳",
+      "lat": 35.55,
+      "lon": 6.17,
+      "mode": "SKD",
+      "status": "投产",
+      "brand": "长安",
+      "id": "dz-batna-changan",
+      "site": "TIRSAM 长安许可组装项目",
+      "products": [
+        "微卡"
+      ],
+      "partner": "据 Twala 报道，TIRSAM 的城市微卡采用长安（Changan）技术许可，由当地企业实施组装。",
+      "models": "城市配送微卡，未披露具体型号。",
+      "milestone": "2026 年 1 月当地媒体披露 SKD 装配及授权关系。按 TIRSAM 所在地标示，未单独确认长安自建工厂或专用产线。",
+      "sources": [
+        {
+          "name": "Twala · 各品牌授权与工艺",
+          "url": "https://twala.info/fr/fil-actualite/tirsam-nouvel-acteur-de-lindustrie-mecanique-algerienne/"
+        },
+        {
+          "name": "Le National · 许可组装与展车",
+          "url": "https://lenational.dz/?p=56904"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "塞提夫",
+      "lat": 36.19,
+      "lon": 5.41,
+      "facilityId": "dz-setif-gmtrade",
+      "site": "GM Trade 塞提夫工厂",
+      "mode": "KD",
+      "status": "历史投产",
+      "brand": "陕汽",
+      "id": "dz-setif-shacman",
+      "products": [
+        "重卡"
+      ],
+      "partner": "陕汽与阿尔及利亚马祖兹集团（Mazouz）共同投资，当地 GM Trade 负责组装。",
+      "models": "SHACMAN 自卸重卡等载重汽车。",
+      "milestone": "2018 年 5 月 8 日首辆自卸车下线。当时预计年产 3,000 辆，转向 CKD 属后续计划。2019 年 9 月当地媒体报道散件通关受阻、工厂停工，尚未核实复产。",
+      "sources": [
+        {
+          "name": "新华社 · 合资与首车下线",
+          "url": "https://www.xinhuanet.com/world/2018-05/09/c_1122806393.htm"
+        },
+        {
+          "name": "陕西日报 · 工艺规划",
+          "url": "https://www.cnr.cn/sxpd/shgl/20180511/t20180511_524229092.shtml"
+        },
+        {
+          "name": "AutoNews DZ · 三个品牌停工记录",
+          "url": "https://www.autonews-dz.com/groupe-mazouz-7000-conteneurs-bloques-dans-les-zones-sous-douanes/"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "塞提夫",
+      "lat": 36.19,
+      "lon": 5.41,
+      "facilityId": "dz-setif-gmtrade",
+      "site": "GM Trade 塞提夫工厂",
+      "mode": "SKD",
+      "status": "历史投产",
+      "brand": "苏州金龙",
+      "id": "dz-setif-higer",
+      "products": [
+        "客车"
+      ],
+      "lines": [
+        {
+          "mode": "SKD",
+          "products": [
+            "客车"
+          ]
+        },
+        {
+          "mode": "CKD",
+          "products": [
+            "客车"
+          ]
+        }
+      ],
+      "partner": "苏州金龙海格（Higer）提供客车散件和工艺支持，马祖兹集团旗下 GM Trade 负责当地装配。",
+      "models": "海格 KLQ6108GA 客车，项目包括 SKD 和 CKD 两种装配方式。",
+      "milestone": "2018 年 10 月 24 日首辆客车下线。2019 年当地媒体报道工厂停工。2026 年 12 月披露拟于 2027 年恢复组装，尚无复产确认。",
+      "sources": [
+        {
+          "name": "海格客车 · 下线及工艺",
+          "url": "https://en.higer.com/marketingnews/info.aspx?itemid=3694"
+        },
+        {
+          "name": "TSA · 当地合作方",
+          "url": "https://www.tsa-algerie.com/le-groupe-mazouz-lance-la-vente-des-bus-higer-assembles-en-algerie/"
+        },
+        {
+          "name": "AutoNews DZ · 三个品牌停工记录",
+          "url": "https://www.autonews-dz.com/groupe-mazouz-7000-conteneurs-bloques-dans-les-zones-sous-douanes/"
+        },
+        {
+          "name": "AutoNews DZ · 复产计划",
+          "url": "https://www.autonews-dz.com/higer-mise-sur-le-montage-et-lintegration-locale/"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "city": "塞提夫",
+      "lat": 36.19,
+      "lon": 5.41,
+      "facilityId": "dz-setif-gmtrade",
+      "site": "GM Trade 塞提夫工厂",
+      "mode": "KD",
+      "status": "历史投产",
+      "brand": "奇瑞",
+      "id": "dz-setif-chery",
+      "products": [
+        "微卡",
+        "专用车"
+      ],
+      "partner": "奇瑞（Chery）与马祖兹集团合作，在 GM Trade 塞提夫工厂组装小型商用车。",
+      "models": "包括 Q22B 单排微卡、双排微卡和 Mini Frigo 小型冷藏车。",
+      "milestone": "2018 年当地已开放订购塞提夫组装的微卡。2019 年 9 月当地媒体报道工厂因散件供应中断停工，此后商用车复产情况未获确认。",
+      "sources": [
+        {
+          "name": "Autobip · 当地组装车型",
+          "url": "https://www.autobip.com/fr/actualite_auto/groupe_maazouz_les_mini_truck_chery_made_in_algerie_a_partir_de_995.000_da/5974"
+        },
+        {
+          "name": "AutoNews DZ · 三个品牌停工记录",
+          "url": "https://www.autonews-dz.com/groupe-mazouz-7000-conteneurs-bloques-dans-les-zones-sous-douanes/"
+        }
+      ]
+    },
+    {
+      "country": "阿尔及利亚",
+      "brand": "东风小康",
+      "id": "dz-zana-sokon",
+      "city": "巴特纳省扎纳贝达",
+      "lat": 35.81,
+      "lon": 6.13,
+      "site": "Sokon Algérie 客车与卡车基地",
+      "mode": "本地组装",
+      "products": [
+        "客车",
+        "综合商用车"
+      ],
+      "status": "在建",
+      "partner": "Sokon Algérie 在扎纳贝达（Zana Beida）建设装配、焊装和涂装设施，计划与中方合作开发当地品牌 HANOU。",
+      "models": "SOKON 品牌客车与卡车，具体车型和散件形式尚未披露。",
+      "milestone": "阿尔及利亚投资促进署 2026 年 10 月 17 日披露首条生产线进度为 95%，计划 2027 年 1 月投运。年产 6 万辆为项目整体规划，尚未确认投产。",
+      "sources": [
+        {
+          "name": "阿尔及利亚投资促进署 · 实地考察",
+          "url": "https://aapi.dz/ar/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D9%8A%D8%B9%D8%A7%D9%8A%D9%86-%D8%A8%D8%A8%D8%A7%D8%AA%D9%86%D8%A9-%D9%85%D8%B4%D8%B1/"
+        },
+        {
+          "name": "Algérie Eco · 生产线进度",
+          "url": "https://algerie-eco.com/2026/10/17/usine-sokon-a-batna-laapi-suit-lavancement-du-projet/"
+        }
+      ]
+    },
+    {
+      "country": "摩洛哥",
+      "city": "卡萨布兰卡",
+      "lat": 33.61,
+      "lon": -7.53,
+      "site": "Auto Hall 艾因塞巴工厂",
+      "facilityId": "ma-casa-autohall",
+      "mode": "本地组装",
+      "id": "ma-casa-foton",
+      "brand": "福田",
+      "products": [
+        "中轻卡"
+      ],
+      "status": "历史投产",
+      "partner": "福田通过 Auto Hall 集团的 Africa Motors 进入当地市场，在卡萨布兰卡 Aïn Sebaâ 工厂组装商用车。",
+      "models": "福田轻型商用车，另有欧马可 Aumark S 8.5 吨卡车试装。",
+      "milestone": "2022 年当地媒体确认已有轻型商用车在厂内组装。7 月 25 日启动欧马可样车试装，近期分车型产量未核实。",
+      "sources": [
+        {
+          "name": "Auto Hall · 组装业务报告",
+          "url": "https://www.autohall.ma/uploads/investisseurs/fichiers/644bd5d26600a.pdf#page=37"
+        },
+        {
+          "name": "Challenge · 工厂与车型",
+          "url": "https://archive.challenge.ma/video-usine-auto-hall-a-casablanca-une-nouvelle-ligne-de-montage-pour-les-camions-foton-243395/"
+        },
+        {
+          "name": "Le Matin · 欧马可试装",
+          "url": "https://lematin.ma/express/2022/auto-hall-demarre-montage-camions-chinois-foton/378910.html"
+        }
+      ]
+    },
+    {
+      "country": "摩洛哥",
+      "city": "卡萨布兰卡",
+      "lat": 33.61,
+      "lon": -7.53,
+      "site": "Auto Hall 艾因塞巴工厂",
+      "facilityId": "ma-casa-autohall",
+      "mode": "本地组装",
+      "id": "ma-casa-dfsk",
+      "brand": "东风小康",
+      "products": [
+        "微卡"
+      ],
+      "status": "投产",
+      "partner": "Auto Hall 在卡萨布兰卡工厂设置东风小康（DFSK）轻型商用车装配线，并负责当地销售。",
+      "models": "DFSK K01 轻型微卡。",
+      "milestone": "Auto Hall 2025 年度报告记载，泽纳塔公路工厂自 2019 年起引入 K01 装配线。该厂也组装其他品牌，未将整厂产能归入东风小康。",
+      "sources": [
+        {
+          "name": "Auto Hall · 2025 年报",
+          "url": "https://financialfilings.com/filings/auto-hall/annual-report/2026/73962399/"
+        },
+        {
+          "name": "Auto Hall · 组装业务报告",
+          "url": "https://www.autohall.ma/uploads/investisseurs/fichiers/644bd5d26600a.pdf#page=37"
+        },
+        {
+          "name": "Challenge · 同厂产线",
+          "url": "https://archive.challenge.ma/video-usine-auto-hall-a-casablanca-une-nouvelle-ligne-de-montage-pour-les-camions-foton-243395/"
+        }
+      ]
+    },
+    {
+      "country": "摩洛哥",
+      "city": "贝尔希德",
+      "lat": 33.26,
+      "lon": -7.58,
+      "site": "SORIAC 贝尔希德工厂",
+      "facilityId": "ma-berrechid-soriac",
+      "status": "投产",
+      "id": "ma-berrechid-shacman",
+      "brand": "陕汽",
+      "mode": "本地组装",
+      "products": [
+        "重卡"
+      ],
+      "partner": "陕汽（SHACMAN）通过 Premium 集团旗下 Bérenger 与当地装配商 SORIAC 合作。",
+      "models": "陕汽 X6000 重型卡车。",
+      "milestone": "SORIAC 将陕汽装配合作列入 2023 年项目。当地媒体随后报道首辆 X6000 从贝尔希德工厂下线，装配深度未细分。",
+      "sources": [
+        {
+          "name": "SORIAC · 合作记录",
+          "url": "https://soriac.ma/partners/"
+        },
+        {
+          "name": "Yabiladi · X6000 下线",
+          "url": "https://www.yabiladi.com/articles/details/158767/camion-shacman-echec-algerien-renouveau.html"
+        },
+        {
+          "name": "SORIAC · 厂址",
+          "url": "https://www.soriac.ma/about/"
+        }
+      ]
+    },
+    {
+      "country": "摩洛哥",
+      "city": "贝尔希德",
+      "lat": 33.26,
+      "lon": -7.58,
+      "site": "SORIAC 贝尔希德工厂",
+      "facilityId": "ma-berrechid-soriac",
+      "status": "投产",
+      "id": "ma-berrechid-forland",
+      "brand": "福田",
+      "mode": "CKD",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "福田时代（FORLAND）与 GBH 集团旗下 Bamy Trucks Maroc 合作，由 SORIAC 承接当地装配。",
+      "models": "FORLAND 轻型商用车及卡车，已组装车型未逐一公布。",
+      "milestone": "SORIAC 记录显示，双方于 2024 年达成合作。GBH 确认已有多款车在摩洛哥组装，当地媒体披露采用 CKD 工艺。",
+      "sources": [
+        {
+          "name": "SORIAC · 合作记录",
+          "url": "https://soriac.ma/partners/"
+        },
+        {
+          "name": "GBH · 当地组装",
+          "url": "https://www.gbh.fr/fr/nos-actualites/gbh-se-developpe-sur-le-secteur-du-transport-au-maroc"
+        },
+        {
+          "name": "Challenge · CKD 工艺",
+          "url": "https://www.challenge.ma/vehicules-utilitaires-et-camions-le-chinois-forland-motors-debarque-au-maroc-297509/"
+        },
+        {
+          "name": "SORIAC · 厂址",
+          "url": "https://www.soriac.ma/about/"
+        }
+      ]
+    },
+    {
+      "id": "ke-tatu-howo",
+      "brand": "中国重汽",
+      "country": "肯尼亚",
+      "city": "塔图城",
+      "lat": -1.15,
+      "lon": 36.93,
+      "site": "Stecol 塔图城组装厂",
+      "mode": "CKD",
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "status": "投产",
+      "partner": "Stecol Corporation 在内罗毕附近的塔图城（Tatu City）运营工厂，以中国重汽 HOWO 品牌进行散件组装。",
+      "models": "HOWO TX 牵引车、NX 自卸车、轻型自卸车、载货车及轻卡。",
+      "milestone": "园区运营方 Rendeavour 确认工厂采用全散件组装，产品面向东非市场。未披露各车型年产量。",
+      "sources": [
+        {
+          "name": "Rendeavour · 工厂工艺及车型",
+          "url": "https://www.rendeavour.com/customers/stecol-corporation/"
+        }
+      ]
+    },
+    {
+      "country": "肯尼亚",
+      "city": "蒂卡",
+      "lat": -1.04,
+      "lon": 37.07,
+      "site": "KVM 蒂卡电动客车厂",
+      "facilityId": "ke-thika-kvm",
+      "products": [
+        "客车"
+      ],
+      "id": "ke-thika-kinglong",
+      "brand": "金龙",
+      "mode": "CKD",
+      "status": "投产",
+      "partner": "厦门金龙（King Long）开发车辆，BasiGo 与肯尼亚车辆制造公司（KVM）组织当地生产。",
+      "models": "KL-9 纯电动城市客车。",
+      "milestone": "2025 年 9 月 BasiGo 公布 KL-9 合作项目，金龙确认首辆当地组装车已完成。每月 20 辆为三方扩产目标。",
+      "sources": [
+        {
+          "name": "BasiGo · KL-9 首车与 CKD 计划",
+          "url": "https://www.basi-go.com/in-the-news/basigo-partners-with-king-long-bus-company-to-launch-the-kl-9-a-next-generation-electric-city-bus-for-the-kenyan-market"
+        },
+        {
+          "name": "BasiGo · 蒂卡装配线",
+          "url": "https://www.basi-go.com/in-the-news/cabinet-secretary-rebecca-miano-launches-kenyas-first-dedicated-high-volume-assembly-line-for-electric-buses"
+        }
+      ]
+    },
+    {
+      "country": "肯尼亚",
+      "city": "蒂卡",
+      "lat": -1.04,
+      "lon": 37.07,
+      "site": "KVM 蒂卡电动客车厂",
+      "facilityId": "ke-thika-kvm",
+      "products": [
+        "客车"
+      ],
+      "id": "ke-thika-chtc",
+      "brand": "恒天汽车",
+      "mode": "KD",
+      "status": "历史投产",
+      "partner": "恒天汽车（CHTC Motor）供应散件，BasiGo 与 KVM 在蒂卡完成装配。",
+      "models": "E9 Kubwa 九米纯电动公交车。",
+      "milestone": "BasiGo 确认 2024 年 2 月完成首批两辆 E9 Kubwa 的当地装配。此后同厂组装的金龙 KL-9 另列，未将其计入恒天产量。",
+      "sources": [
+        {
+          "name": "BasiGo · 散件供应方",
+          "url": "https://www.basi-go.com/in-the-news/basigo-completes-first-locally-assembled-electric-buses-in-kenya"
+        },
+        {
+          "name": "BasiGo · 蒂卡装配线",
+          "url": "https://www.basi-go.com/in-the-news/cabinet-secretary-rebecca-miano-launches-kenyas-first-dedicated-high-volume-assembly-line-for-electric-buses"
+        }
+      ]
+    },
+    {
+      "id": "sn-thies-kinglong",
+      "brand": "金龙",
+      "country": "塞内加尔",
+      "city": "捷斯",
+      "lat": 14.79,
+      "lon": -16.93,
+      "site": "Senbus Industries 捷斯组装厂",
+      "mode": "CKD",
+      "products": [
+        "客车"
+      ],
+      "status": "历史投产",
+      "partner": "厦门金龙（King Long）提供散件与制造技术，塞内加尔 Senbus Industries 在捷斯（Thiès）组装公交车。",
+      "models": "城市公交客车。",
+      "milestone": "2009 年项目共订购 406 辆，其中 402 套为 CKD 散件，另有 4 辆整车。当地首辆组装车于 10 月 13 日下线，未确认目前仍按该项目生产。",
+      "sources": [
+        {
+          "name": "金龙客车 · 订单构成",
+          "url": "https://www.king-long.com/col11/2516"
+        },
+        {
+          "name": "AFIG · Senbus 合作与厂址",
+          "url": "https://french.afigfunds.com/portfolio/fr-senbus-industries/"
+        },
+        {
+          "name": "新浪汽车 · 首车下线",
+          "url": "https://auto.sina.com.cn/automobile/2009-10-15/0818530295.shtml"
+        }
+      ]
+    },
+    {
+      "id": "gh-tema-sinotruk",
+      "brand": "中国重汽",
+      "country": "加纳",
+      "city": "特马",
+      "lat": 5.67,
+      "lon": 0.01,
+      "site": "Zonda Tec 特马组装厂",
+      "mode": "本地组装",
+      "products": [
+        "重卡"
+      ],
+      "status": "投产",
+      "partner": "中国重汽（Sinotruk）与加纳 Zonda Tec Ghana 合作，由当地企业实施卡车组装。",
+      "models": "重型卡车等多款载货车辆。",
+      "milestone": "加纳财政部 2020 年报告确认中国重汽已通过 Zonda Tec 进行本地组装。2026 年 9 月特马工厂三期投用，整厂扩建产能涉及多个品牌。",
+      "sources": [
+        {
+          "name": "加纳财政部 · 组装合作",
+          "url": "https://mofep.gov.gh/sites/default/files/news/2020_SDGs_Budget_Report.pdf#page=45"
+        },
+        {
+          "name": "加纳新闻署 · 工厂扩建",
+          "url": "https://www.isd.gov.gh/president-mahama-commissions-phase-three-of-zonda-tec-vehicle-assembly-plant/"
+        },
+        {
+          "name": "加纳通讯社 · 厂址与投用",
+          "url": "https://gna.org.gh/2026/09/mahama-commissions-phase-iii-of-zonda-tech-automobile-assembly-plant/"
+        }
+      ]
+    },
+    {
+      "id": "gb-falkirk-byd",
+      "brand": "比亚迪",
+      "country": "英国",
+      "city": "苏格兰福尔柯克",
+      "lat": 56,
+      "lon": -3.78,
+      "site": "Alexander Dennis 福尔柯克工厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "比亚迪（BYD）与英国 Alexander Dennis（ADL）合作，由 ADL 在福尔柯克制造纯电动客车。",
+      "models": "Enviro200EV 单层公交车、Enviro400EV 双层公交车。",
+      "milestone": "ADL 于 2018 年 5 月公布向诺丁汉郡交付的两辆单层车，2021 年 6 月公布为 Lothian 制造的四辆双层车。仅计入已确认在该厂生产的合作车型。",
+      "sources": [
+        {
+          "name": "ADL · 单层客车交付",
+          "url": "https://www.alexander-dennis.com/first-10-8m-byd-alexander-dennis-enviro200ev-in-provincial-specification-for-nottinghamshire-county-council/"
+        },
+        {
+          "name": "ADL · 双层客车生产",
+          "url": "https://www.alexander-dennis.com/lothian-buses-first-byd-alexander-dennis-enviro400ev-electric-double-deckers-are-funded-by-sp-energy-networks/"
+        }
+      ]
+    },
+    {
+      "id": "es-linares-zna",
+      "brand": "东风",
+      "country": "西班牙",
+      "city": "利纳雷斯",
+      "lat": 38.1,
+      "lon": -3.63,
+      "site": "Santana Factory 皮卡总装厂",
+      "mode": "SKD",
+      "products": [
+        "皮卡"
+      ],
+      "status": "投产",
+      "partner": "Santana Motors 与东风旗下合资企业郑州日产（ZNA）、安徽 Coronet 合作，由 Santana 在利纳雷斯完成总装，使用当地品牌销售。",
+      "models": "Santana 400 D 柴油皮卡、400 PHEV 插混皮卡，与东风 Z9 有技术渊源。",
+      "milestone": "2025 年 12 月 5 日新工厂启用。西班牙媒体披露 Santana 400 采用 SKD 组装，按平台合作项目收录。",
+      "sources": [
+        {
+          "name": "哈恩企业家协会 · 工厂启用",
+          "url": "https://ajeandalucia.org/jaen/2025/12/06/inauguracion-santana-motor-linares-aje-jaen/"
+        },
+        {
+          "name": "Motor.es · 中方合作与工艺",
+          "url": "https://www.motor.es/pruebas-coches/prueba-santana-400-2025111470.html"
+        },
+        {
+          "name": "Santana · 车型目录",
+          "url": "https://www.santanacars.com/es-es/inicio"
+        }
+      ]
+    },
+    {
+      "id": "co-cota-byd",
+      "brand": "比亚迪",
+      "country": "哥伦比亚",
+      "city": "昆迪纳马卡省科塔",
+      "lat": 4.81,
+      "lon": -74.1,
+      "site": "Marcopolo Superpolo 科塔车身厂",
+      "mode": "车身制造",
+      "products": [
+        "客车"
+      ],
+      "status": "投产",
+      "partner": "比亚迪供应电动底盘、电池、电机和控制系统，Marcopolo Superpolo 在科塔（Cota）制造车身、安装内饰并完成总装。",
+      "models": "波哥大 TransMiZonal 纯电动公交车。",
+      "milestone": "2026 年 4 月报道确认首批 68 辆公交车采用当地车身。整个采购项目涉及 711 辆，未将全部订单计为科塔工厂已完成量。",
+      "sources": [
+        {
+          "name": "Superpolo · 科塔厂址",
+          "url": "https://superpolo.com.co/quienes-somos/"
+        },
+        {
+          "name": "electrive · 生产分工与首批车辆",
+          "url": "https://www.electrive.com/es/2026/04/01/bogota-recibe-los-primeros-autobuses-electricos-de-produccion-local/"
+        },
+        {
+          "name": "波哥大市政府 · 采购项目",
+          "url": "https://bogota.gov.co/mi-ciudad/movilidad/711-nuevos-buses-electricos-de-transmilenio-llegan-bogota-en-2026"
+        }
+      ]
+    },
+    {
+      "id": "co-pereira-yutong",
+      "brand": "宇通",
+      "country": "哥伦比亚",
+      "city": "佩雷拉",
+      "lat": 4.81,
+      "lon": -75.69,
+      "site": "Busscar 佩雷拉客车组装项目",
+      "mode": "本地组装",
+      "products": [
+        "客车"
+      ],
+      "status": "历史投产",
+      "partner": "宇通（Yutong）与哥伦比亚客车制造商 Busscar 合作，车辆在佩雷拉完成组装。",
+      "models": "波哥大一体化公共交通系统（SITP）首辆纯电动公交车。",
+      "milestone": "2019 年 12 月波哥大市政府披露该车已在佩雷拉组装并抵达首都。现有资料只确认这辆车的制造分工，未将后续车队订单归入该厂。",
+      "sources": [
+        {
+          "name": "波哥大市政府 · 组装地点与运营方",
+          "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio/buses-electricos-del-sitp-en-bogota"
+        }
+      ]
+    },
+    {
+      "id": "ca-newmarket-byd",
+      "brand": "比亚迪",
+      "country": "加拿大",
+      "city": "安大略省纽马克特",
+      "lat": 44.06,
+      "lon": -79.46,
+      "site": "比亚迪纽马克特客车组装厂",
+      "mode": "本地组装",
+      "products": [
+        "客车"
+      ],
+      "status": "历史投产",
+      "partner": "比亚迪在纽马克特（Newmarket）设立加拿大首座客车组装厂，负责当地总装。多伦多公车局（TTC）为采购方。",
+      "models": "K9M 型 40 英尺纯电动公交车。",
+      "milestone": "比亚迪确认多伦多公车局订购 10 辆 K9M，其中首批两辆经纽马克特工厂总装后交付。尚未核实该项目近期的持续生产情况。",
+      "sources": [
+        {
+          "name": "比亚迪 · 加拿大建厂",
+          "url": "https://en.byd.com/news/byd-opens-first-canadian-bus-assembly-plant/"
+        },
+        {
+          "name": "比亚迪 · 订单与首批交付",
+          "url": "https://en.byd.com/news/byd-rolls-out-first-of-10-zero-emission-buses-for-toronto-transit-commission/"
+        }
+      ]
+    },
+    {
+      "id": "vn-hungyen-howo",
+      "brand": "中国重汽",
+      "country": "越南",
+      "city": "兴安省浦诺 B 工业园",
+      "lat": 20.93,
+      "lon": 106.04,
+      "site": "TMT Motors 九龙汽车厂",
+      "mode": "本地组装",
+      "products": [
+        "重卡"
+      ],
+      "status": "投产",
+      "partner": "中国重汽（Sinotruk）与越南 TMT Motors 合作，TMT 在兴安省 Phố Nối B 工业园的 Cửu Long 工厂组装并销售 HOWO 卡车。",
+      "models": "HOWO V7G 系列 6×4 和 8×4 自卸重卡。",
+      "milestone": "2023 年 4 月 21 日，TMT 在工厂向 LICOGI 18.3 交付 10 辆由其组装的 HOWO 8×4 自卸车。该数字为单次交付量。",
+      "sources": [
+        {
+          "name": "TMT · 中国重汽合作与组装线",
+          "url": "https://tmt-vietnam.com/tmt-chuc-le-ky-ket-hop-tac-doc-quyen-san-xuat-lap-rap-va-phan-phoi-xe-tai-voi-sinotruk-khanh-thanh-0/"
+        },
+        {
+          "name": "TMT · 工厂交付记录",
+          "url": "https://tmt-vietnam.com/tmt-motors-ban-giao-lo-xe-ben-cho-licogi-18-3/"
+        },
+        {
+          "name": "TMT · 车型与厂址",
+          "url": "https://tmt-vietnam.com/tmt-howo-v7g/"
+        }
+      ]
+    },
+    {
+      "id": "pk-karachi-changan",
+      "brand": "长安",
+      "country": "巴基斯坦",
+      "city": "卡拉奇",
+      "lat": 24.83,
+      "lon": 67.33,
+      "site": "Master Changan 卡拉奇工厂",
+      "mode": "CKD",
+      "products": [
+        "VAN",
+        "微卡"
+      ],
+      "status": "投产",
+      "partner": "长安与巴基斯坦 Master Motors 合资设立 Master Changan Motors。中方供应全散件，当地工厂负责组装和销售。",
+      "models": "Karvaan 厢式车、M9 Sherpa 小型货车。",
+      "milestone": "合资企业于 2018 年开始运营。VIS 的企业评级报告确认卡拉奇工厂采用 CKD 模式，产品还包括乘用车。此处仅列商用车型。",
+      "sources": [
+        {
+          "name": "长安巴基斯坦 · 合资工厂",
+          "url": "https://changan.com.pk/?lang=en"
+        },
+        {
+          "name": "VIS · CKD 与产品清单",
+          "url": "https://docs.vis.com.pk/RatingReports/OP_01083301003_00010833.pdf#page=2"
+        },
+        {
+          "name": "Master 集团 · 轻商产品",
+          "url": "https://master.com.pk/blogs/news/master-motors-introduce-changan-vehicles-in-pakistan"
+        }
+      ]
+    },
+    {
+      "id": "uz-tashkent-jac",
+      "brand": "江淮",
+      "country": "乌兹别克斯坦",
+      "city": "塔什干",
+      "lat": 41.27,
+      "lon": 69.27,
+      "site": "JAC Motors Tashkent 合资工厂",
+      "mode": "SKD",
+      "products": [
+        "VAN"
+      ],
+      "status": "投产",
+      "partner": "江淮汽车与塔什干投资公司（Tashkent Invest）合资，在 Yangi Avlod 特别工业区建设和运营工厂。",
+      "models": "首款组装车型为江淮 M3 厢式车。",
+      "milestone": "2026 年 5 月首条 M3 装配线启动，初期采用 SKD。市政府将星锐、T8 和 T9 等列为后续生产计划，未按开业现场展示车辆认定已投产车型。",
+      "sources": [
+        {
+          "name": "塔什干市政府 · 首产车型与规划",
+          "url": "https://tashkent.uz/en/news/7270"
+        },
+        {
+          "name": "江汽集团 · 合资与开业",
+          "url": "https://www.jac.com.cn/news/20260528/10225.html"
+        },
+        {
+          "name": "Автострада · SKD 工艺",
+          "url": "https://www.autostrada.uz/v-tashkente-nachali-sobirat-jac/"
+        }
+      ]
+    },
+    {
+      "id": "ke-jomvu-faw",
+      "brand": "一汽解放",
+      "country": "肯尼亚",
+      "city": "蒙巴萨乔姆武",
+      "lat": -4,
+      "lon": 39.6,
+      "site": "TransAfrica Motors 乔姆武工厂",
+      "mode": "本地组装",
+      "products": [
+        "综合商用车"
+      ],
+      "status": "投产",
+      "partner": "肯尼亚 TransAfrica Motors 负责一汽（FAW）卡车的当地装配与经销。",
+      "models": "FAW 商用卡车，未核实该厂逐款装配清单。",
+      "milestone": "据肯尼亚《星报》报道，TransAfrica 于 2014 年在蒙巴萨乔姆武（Jomvu）设立首家组装厂。2026 年另行公布的姆洛隆戈项目为维修服务设施，不计作新整车厂。",
+      "sources": [
+        {
+          "name": "TransAfrica Motors · 装配业务",
+          "url": "https://www.transafricamotors.com/"
+        },
+        {
+          "name": "肯尼亚《星报》· 工厂位置与用途",
+          "url": "https://the-star.co.ke/counties/coast/2026-07-27-vehicle-maker-transafrica-motors-to-establish-new-plant-in-mlolongo"
+        }
+      ]
+    },
+    {
+      "country": "澳大利亚",
+      "city": "布里斯班鹰场区（Eagle Farm）",
+      "lat": -27.425,
+      "lon": 153.092,
+      "mode": "本地组装",
+      "products": [
+        "客车"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-21",
+      "verification": "宇通澳洲确认组装，未细分 CKD 或 SKD",
+      "region": "澳新",
+      "id": "au-eagle-farm-yutong-vdi",
+      "brand": "宇通",
+      "site": "VDI 布里斯班客车组装中心",
+      "partner": "澳大利亚经销商 Vehicle Dealers International（VDI）与宇通合作，在鹰场区开展车辆组装、工程支持和技术培训。",
+      "models": "宇通 E12 纯电动城市公交",
+      "status": "投产",
+      "milestone": "宇通澳洲于2024年3月18日披露新设施启用，确认从 E12 开始本地组装。未披露散件深度、投资额或设计产能。与维州 Volgren 车身合作分列。2026年12月21日核对企业公告。",
+      "sources": [
+        {
+          "name": "宇通澳洲 · VDI 组装设施启用",
+          "url": "https://www.yutong.com.au/pressmedia/news/1807620632226172928.shtml"
+        }
+      ]
+    },
+    {
+      "country": "澳大利亚",
+      "city": "维多利亚州丹德农（厂区示意）",
+      "lat": -37.998,
+      "lon": 145.208,
+      "mode": "车身制造",
+      "products": [
+        "客车"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-21",
+      "verification": "合作方公告确认维州制造，点位按当地厂区示意",
+      "region": "澳新",
+      "id": "au-vic-volgren-byd",
+      "brand": "比亚迪",
+      "site": "Volgren 维州客车厂 · 比亚迪底盘项目",
+      "partner": "比亚迪提供纯电动底盘平台，Volgren 在维多利亚州完成公交车制造。新南威尔士州是采购地，Transit Systems Australia 为运营方。",
+      "models": "比亚迪纯电底盘配 Volgren 本地车身，服务新南威尔士州公交项目",
+      "status": "投产",
+      "milestone": "2026年3月合作方确认在维州制造，11月宣布用七个月完成95辆公交订单。95辆为订单交付量，不代表年产能。投资与产能未披露，未认定为比亚迪独资厂或散件组装。2026年12月21日核对合作方公告。",
+      "sources": [
+        {
+          "name": "Volgren · 维州制造及底盘合作",
+          "url": "https://volgren.com.au/driving-australias-next-generation-of-public-transport/"
+        },
+        {
+          "name": "Volgren · 完成95辆订单",
+          "url": "https://volgren.com.au/volgren-completes-95-battery-electric-bus-order-for-transport-for-nsw/"
+        },
+        {
+          "name": "Volgren · 丹德农生产基地",
+          "url": "https://volgren.com.au/volgren-celebrates-5000th-bus-out-of-dandenong/"
+        }
+      ]
+    },
+    {
+      "country": "澳大利亚",
+      "city": "维多利亚州丹德农（厂区示意）",
+      "lat": -37.998,
+      "lon": 145.208,
+      "mode": "车身制造",
+      "products": [
+        "客车"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-21",
+      "verification": "合作方公告确认维州制造，点位按当地厂区示意",
+      "region": "澳新",
+      "id": "au-vic-volgren-yutong",
+      "brand": "宇通",
+      "site": "Volgren 维州客车厂 · 宇通底盘项目",
+      "partner": "宇通提供 E12 电动底盘，Marcopolo 旗下 Volgren 在维多利亚州制造 Optimus 铝制车身并集成车辆。",
+      "models": "Volgren Optimus / Yutong E12 纯电公交，首车配备350千瓦时电池",
+      "status": "历史投产",
+      "milestone": "2024年10月双方发布维州制造的首车。现有公告可确认实车，未确认近期批量生产、投资额或产能。与比亚迪项目共用当地制造商，不另计独立工厂。2026年12月21日核对合作方公告。",
+      "sources": [
+        {
+          "name": "Volgren · 宇通 E12 车型与本地制造",
+          "url": "https://volgren.com.au/volgren-and-yutong-unveil-cutting-edge-electric-bus/"
+        },
+        {
+          "name": "Volgren · 丹德农生产基地",
+          "url": "https://volgren.com.au/volgren-celebrates-5000th-bus-out-of-dandenong/"
+        }
+      ]
     }
   ],
   "laws": [

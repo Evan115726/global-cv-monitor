@@ -1,6 +1,99 @@
 {
-  "updatedAt": "2026-12-21T01:51:59.660Z",
+  "updatedAt": "2026-12-21T12:21:00.175Z",
   "items": [
+    {
+      "id": "123d910c656271e8",
+      "key": "福田加纳特马玉柴机械泵重卡发布",
+      "source": {
+        "url": "https://foton-global.com/news/baic-foton-sprinting-for-q1.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "image": "https://foton-global.com/fotonmotor/b65f3d0a4c8941c7bdc2f5e55f52f8c3.jpg",
+      "title": "福田在加纳特马发布搭载玉柴发动机的机械泵重卡",
+      "summary": "福田汽车与加纳合作伙伴在特马展厅举行机械泵重卡发布活动，面向矿山、基建及物流客户展示搭载玉柴发动机的产品。现场展车包括牵引车、自卸车、中卡及吸污车。福田安排了试驾和售后答疑，并与潜在大客户洽谈2027年首季批量采购需求，尚未披露已签订单数量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "countries": [
+        "加纳"
+      ],
+      "companies": [
+        "福田",
+        "玉柴"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "专用车"
+      ],
+      "tags": [
+        "产品发布"
+      ]
+    },
+    {
+      "id": "1c5fd93b0881222a",
+      "key": "SWU乌尔姆奔驰eCitaro本批37辆交付完成",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/74-mercedes-benz-electric-buses-for-ulm-and-neu-ulm-daimler-buses-completes-deliveries-to-municipal-utilities-53706214",
+        "name": "戴姆勒卡车",
+        "official": true
+      },
+      "image": "https://www.daimlertruck.com/fileadmin/_processed_/0/d/csm_cms_2b699371ef.jpeg",
+      "title": "戴姆勒客车完成德国乌尔姆公交运营商37辆纯电客车订单交付",
+      "summary": "戴姆勒客车向德国乌尔姆与新乌尔姆市政公交运营商SWU交齐本批37辆奔驰纯电公交，包括23辆铰接式eCitaro G和14辆单体式eCitaro。加上此前采购的车辆，SWU同品牌电动公交增至51辆。另有分包商Bayer采购的23辆，合计74辆拟自2027年起服务新线网。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "戴姆勒客车",
+        "SWU"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "e0faff3c909a49fa",
+      "key": "Kinetic奥克兰Halsey Street场站架空充电",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/kinetic-installs-automated-electric-bus-charging-at-auckland-city-depot",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "image": "https://transporttalk.co.nz/wp-content/uploads/2026/12/kinetic-electric-buses-halsey-street-charging-gantry-688x459.jpg",
+      "title": "新西兰Kinetic在奥克兰安装架空充电系统，可同时为18辆公交补能",
+      "summary": "Kinetic在奥克兰市中心Halsey Street公交场站安装自动架空充电系统，可同时为18辆电动公交充电。配合既有地面充电设备，场站可同时服务36辆车。传感器识别车辆并确认停车位置后，电动卷盘下放充电线，充电完成后自动收回。系统按车辆需求和场站可用电力分配功率。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "Kinetic"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "新能源"
+      ]
+    },
     {
       "id": "6221bbd2569b94a0",
       "key": "江淮与乌兹别克斯坦外长洽谈扩大属地化及新能源制造",
@@ -71,6 +164,37 @@
       }
     },
     {
+      "id": "35cdbe8ca61512f1",
+      "key": "eu-iaa-coreper-rev4-2026-12-21-agenda",
+      "source": {
+        "url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf",
+        "name": "欧盟理事会",
+        "official": true
+      },
+      "image": "",
+      "title": "欧盟理事会新版议程恢复IAA和乘用车及VAN排放续议",
+      "summary": "欧盟理事会于十二月20日更新常驻代表委员会第一部分议程，将《工业加速法案》（IAA）与乘用车及VAN二氧化碳排放标准修订列入十二月21日布鲁塞尔时间10:00续议，原定十二月18日的会议取消。两项议题均是就与欧洲议会谈判的授权进行讨论，列入议程并不代表理事会已达成谈判立场或相关法案已获通过。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-20",
+      "eventDate": "2026-12-20",
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
+    {
       "id": "efabbb56a9f6336d",
       "key": "DHL全球100000辆合作卡车电动化进展与场站电网约束",
       "source": {
@@ -134,6 +258,36 @@
       "policy": {
         "phase": "审议中"
       }
+    },
+    {
+      "id": "f2cb793830f081ba",
+      "key": "德国多特蒙德DSW21新增41辆电动公交计划",
+      "source": {
+        "url": "https://www.electrive.net/2026/12/19/dsw21-beschafft-41-weitere-elektrobusse-fuer-dortmund/",
+        "name": "electrive 德国",
+        "official": false
+      },
+      "image": "https://www.electrive.net/media/2024/10/dortmund-dsw21-e-bus-2024.jpg",
+      "title": "德国多特蒙德DSW21拟增购41辆电动公交",
+      "summary": "多特蒙德公交运营商DSW21计划投入约两千七百万欧元增购41辆电动公交，包括23辆铰接车和18辆单体车，拟于2028年和2029年分批到场。公司还计划扩建场站充电设施。此前向比亚迪订购的七辆铰接车属于另一批次，本次新增车辆的供应商尚未在报道中明确。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "DSW21"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
     },
     {
       "id": "bbb28b99bfb7eaff",
@@ -612,6 +766,37 @@
       }
     },
     {
+      "id": "98a7d102b2037e90",
+      "key": "弗赖堡VAG签约奔驰25辆eCitaro采购",
+      "source": {
+        "url": "https://www.vag-freiburg.de/aktuelles/meldung/vag-bestellt-25-weitere-e-busse-fuer-freiburg",
+        "name": "弗赖堡交通公司 VAG",
+        "official": true
+      },
+      "image": "",
+      "title": "德国弗赖堡VAG签约采购25辆奔驰纯电公交及维修设备",
+      "summary": "弗赖堡交通公司VAG与戴姆勒客车签署采购合同，订购20辆奔驰eCitaro G铰接式纯电公交、五辆eCitaro单体式纯电公交和配套维修设备。车辆计划于2027年底前从曼海姆交付。VAG预计届时场站将拥有73辆电动公交，可满足常规线路全电动运营需求。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "戴姆勒客车",
+        "VAG"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
       "id": "0d36c7edcb566f86",
       "key": "新西兰陶朗加港集装箱码头货车超速累计记次预告",
       "source": {
@@ -972,6 +1157,36 @@
       "policy": {
         "phase": "审议中"
       }
+    },
+    {
+      "id": "8c103beb2aba73b9",
+      "key": "汉堡vhh自动驾驶接驳ahoi宣布项目终止",
+      "source": {
+        "url": "https://vhh-mobility.de/ahoi-projektende/",
+        "name": "vhh.mobility",
+        "official": true
+      },
+      "image": "",
+      "title": "德国汉堡运营商宣布年底终止ahoi自动驾驶接驳项目",
+      "summary": "德国汉堡公交运营商vhh.mobility宣布，将于2026年底结束ahoi按需接驳项目。原计划用自动驾驶车辆与人工驾驶车辆共同开展公共交通试验，但适用车型所需技术与零部件成熟时间晚于预期，合作伙伴无法在项目周期内提供符合四级自动驾驶要求的车辆。运营商将把既有经验用于后续项目。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "vhh.mobility"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "试运行",
+        "车队运营"
+      ]
     },
     {
       "id": "5cd9fceae508cae2",
@@ -1822,6 +2037,38 @@
       ]
     },
     {
+      "id": "4cb90b5b2e4fd54a",
+      "key": "中国重汽Saran Machinery萨兰新厂开业",
+      "source": {
+        "url": "https://www.gov.kz/org/mps/press/news/details/1350350?lang=ru",
+        "name": "哈萨克斯坦工业和建设部",
+        "official": true
+      },
+      "image": "",
+      "title": "中国重汽合作工厂在哈萨克斯坦萨兰开业，已生产80台设备",
+      "summary": "哈萨克斯坦工业和建设部披露，萨兰市Saran Machinery工厂与中国重汽国际合作，已具备焊接、涂装、驾驶室与底盘制造及整车检测能力。产品范围包括牵引车、自卸车和专用底盘。工厂设计年产能最高一万台，已生产80台，统计涵盖卡车和工程机械，未披露商用车单独产量。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "中国重汽",
+        "Saran Machinery"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ]
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -2530,6 +2777,35 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "cd92540ae56d3a92",
+      "key": "雷诺预告布鲁塞尔2027新一代Kangoo首发",
+      "source": {
+        "url": "https://media.renault.com/renault-at-the-2027-brussels-motor-show/?lang=eng",
+        "name": "雷诺",
+        "official": true
+      },
+      "image": "",
+      "title": "雷诺预告新一代Kangoo将于2027年布鲁塞尔车展首发",
+      "summary": "雷诺宣布将在比利时布鲁塞尔车展举行新一代Kangoo全球首发，发布会定于2027年一月八日举行。雷诺将为轻型商用车设置面积405平方米的独立展台，展示面向专业用户的产品。此次公布的是新车亮相安排，尚不能据此确认上市价格、开放订购日期或客户交付时间。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-11",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "雷诺"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品发布"
       ]
     },
     {

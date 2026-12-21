@@ -4,7 +4,7 @@
 </style></head><body>
 <div class="iaa">
 <a class="back" href="./">← 返回全球商用车情报监测</a>
-<section class="hero"><div class="eyebrow">EU POLICY TRACKER · 2026/0068(COD)</div><h1>Industrial Accelerator Act（IAA）立法追踪</h1><p>围绕欧盟制造能力、低碳要求及“Made in EU”政策，持续跟踪立法程序、条款变化与商用车产业影响。点击时间轴事件查看程序动作、文件和来源；可按机构、阶段筛选，并切换条款与企业影响视图。</p><div class="status"><span>程序类型：普通立法程序（COD）</span><span>最新官方程序状态：等待欧洲议会一读立场</span><span>最后核对：2026-12-21</span></div></section>
+<section class="hero"><div class="eyebrow">EU POLICY TRACKER · 2026/0068(COD)</div><h1>Industrial Accelerator Act（IAA）立法追踪</h1><p>围绕欧盟制造能力、低碳要求及“Made in EU”政策，持续跟踪立法程序、条款变化与商用车产业影响。点击时间轴事件查看程序动作、文件和来源；可按机构、阶段筛选，并切换条款与企业影响视图。</p><div class="status"><span>程序类型：普通立法程序（COD）</span><span>最新官方程序状态：等待欧洲议会一读立场，理事会谈判授权待核实</span><span>最后核对：2026-12-21</span></div></section>
 <div class="tabs" role="tablist"><button data-view="timeline" aria-pressed="true">立法时间轴</button><button data-view="clauses" aria-pressed="false">核心条款</button><button data-view="impact" aria-pressed="false">商用车影响</button><button data-view="sources" aria-pressed="false">官方文件与来源</button></div>
 <section id="timelineView">
 <div class="filters"><button data-phase="all" aria-pressed="true">全部阶段</button><button data-phase="proposal" aria-pressed="false">委员会提案</button><button data-phase="parliament" aria-pressed="false">欧洲议会</button><button data-phase="council" aria-pressed="false">理事会</button><button data-phase="trilogue" aria-pressed="false">三方谈判/通过</button><select id="institution" aria-label="按机构筛选"><option value="">全部机构</option><option>欧盟委员会</option><option>欧洲议会</option><option>欧盟理事会</option></select><div class="search"><input id="query" type="search" placeholder="搜索事件、文件编号或关键词" aria-label="搜索事件"></div></div>
@@ -23,17 +23,23 @@ const events=[
 {date:"2026-10-13",published:"2026-10-13",institution:"欧洲议会",phase:"parliament",title:"委员会层面修正案提交",ref:"PE796.449 / PE796.450",summary:"立法档案列出10月13日提交的委员会修正案文件，反映议会内部对委员会提案进行逐条审议和修改。",meaning:"修正案不等于已获采纳的法律文本，需结合委员会最终报告和全会表决结果阅读。",url:"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",label:"查看修正案文件索引"},
 {date:"2026-12-14",published:"2026-12-14",institution:"欧洲议会",phase:"parliament",title:"联合委员会表决并提交报告",ref:"A10-0349/2026",summary:"欧洲议会立法观察站记录12月14日一读委员会表决、报告提交全会，以及委员会决定开启机构间谈判。",meaning:"委员会通过谈判授权后，仍需全体会议确认；与理事会谈判授权是两个独立程序。",url:"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",label:"查看欧洲议会程序档案"},
 {date:"2026-12-15",published:"2026-12-15",institution:"欧洲议会",phase:"parliament",title:"委员会谈判授权在全会宣布",ref:"议事规则第72条",summary:"欧洲议会立法观察站记录委员会进入机构间谈判的决定于12月15日在全会宣布。",meaning:"属于议会内部程序推进，后续仍需全会表决确认。",url:"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",label:"查看欧洲议会程序档案"},
-{date:"2026-12-17",published:"2026-12-17",institution:"欧洲议会",phase:"parliament",title:"全会确认委员会开启机构间谈判的决定",ref:"议事规则第72条表决",summary:"欧洲议会立法观察站记录12月17日全会确认委员会开启机构间谈判的决定。该节点意味着议会一方形成谈判授权。",meaning:"此项确认仅代表欧洲议会一方准备进入机构间谈判，不等于三方谈判已经开始，也不代表理事会已授权或法规已通过。",url:"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",label:"查看欧洲议会程序档案"}
+{date:"2026-12-17",published:"2026-12-17",institution:"欧洲议会",phase:"parliament",title:"全会确认委员会开启机构间谈判的决定",ref:"议事规则第72条表决",summary:"欧洲议会立法观察站记录12月17日全会确认委员会开启机构间谈判的决定。该节点意味着议会一方形成谈判授权。",meaning:"此项确认仅代表欧洲议会一方准备进入机构间谈判，不等于三方谈判已经开始，也不代表理事会已授权或法规已通过。",url:"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",label:"查看欧洲议会程序档案"},
+{"date":"2026-12-20","published":"2026-12-20","institution":"欧盟理事会","phase":"council","title":"Coreper I 修订议程，列入 12 月 21 日谈判授权续议","ref":"ST 17193/4/26 REV 4 · 第3项","summary":"12月20日发布的修订议程确认取消12月18日会议，安排12月21日布鲁塞尔时间10时续议。工业加速法案对应 17079/26 及 COR 1。第2项乘用车与厢式车排放标准修订是另一议题。","meaning":"本节点记录议程变更。尚未核实理事会已获谈判授权，不能据此认定三方谈判启动、原产地门槛改变或法规生效。","url":"https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf","label":"查看常驻代表委员会议程第3页"}
 ];
 const clauses=[
+["12月20日修订议程","议程只列明待讨论文件，未公布表决结果。以下数值取自3月4日欧委会提案，不代表议会报告、理事会授权或最终法规。"],
+["车辆公共采购 · 提案附件 III 第一部分","适用范围内的新纯电、插混和燃料电池车，直接采购等程序拟自生效六个月起适用。一般要求包括在欧盟组装、按出厂价计算的欧盟原产非电池零部件占全部非电池零部件至少70%，以及含电芯在内至少三项关键电池部件符合原产要求。"],
+["分阶段要求 · 提案附件 III 第一部分","生效三年后拟要求至少五项关键电池部件符合原产要求，包括电芯、正极活性材料和电池管理系统。电驱部件及主要电子系统分别按出厂价计算，原产占比各至少50%。上述比例不以整车售价为分母。"],
+["公共服务与支持计划 · 提案附件 III","特定公共服务合同中，已在欧盟注册的车辆拟在2035年12月31日前视作符合要求。该过渡安排不能直接套用于政府新车采购。新设或更新的公共支持计划须另查第二部分及第12条。"],
 ["适用行业与产品范围","委员会提案将汽车列入战略领域，同时覆盖钢铁、水泥、铝和净零技术。商用车具体车型、零部件和供应链是否适用，应逐项核对法规附件及后续文本。"],
 ["Made in EU 与低碳要求","提案通过公共采购和公共支持计划引入欧洲制造和/或低碳要求。触发场景、产品门槛及计算方法应以最终条文为准。"],
 ["原产地与本地价值贡献","不能仅凭欧盟组装或设立法人判断产品满足要求。应跟踪实质性加工、价值贡献、关键部件来源及原产地认定规则。"],
-["第三国伙伴与互惠","重点跟踪哪些第三国可被视为合格伙伴、贸易协定覆盖范围及互惠条件。当前不能预设中国企业自动适用或自动排除。"],
+["第三国伙伴与互惠","提案第8条针对公共采购，需核对自贸区、关税同盟及政府采购协定下欧盟承担的具体义务。第9条对其他公共干预另列自贸区或关税同盟条件。两条均须跟踪授权法案的排除安排。"],
 ["公共采购与公共支持","关注城市公交、公共车队采购、产业补贴和其他公共支持是否设置欧洲制造或低碳条件，以及过渡期和豁免。"],
 ["外商直接投资与许可","IAA同时提出加快工业投资和简化许可，并涉及外国投资带来的欧洲产业价值。具体审查门槛和适用行业需以立法文本为准。"]
 ];
 const impacts=[
+["车型与采购边界","按 N1、N2、N3 和 M2、M3 分别核对动力类型、直接采购、公共服务合同与补贴。新版议程没有确认 N2 或 N3 政府直采豁免，也未确认统一的75%本地化率。"],
 ["重卡","关注公共部门车队采购、低碳材料、动力电池与电驱供应链；尤其区分普通商业客户采购与公共采购/公共支持项目。"],
 ["客车","城市公交及公共交通采购与公共支持场景值得重点跟踪；车辆原产地、关键部件和低碳要求可能影响投标资格及供应链组织。"],
 ["轻卡与VAN","跟踪汽车行业定义是否覆盖相关N类车辆、车型边界及相关零部件；不得将乘用车条款未经核实直接套用到全部轻型商用车。"],
@@ -41,14 +47,18 @@ const impacts=[
 ["本地制造/KD","建立整车进口、SKD、CKD、本地总装和实质性制造的差异化档案，后续对照原产地及价值贡献规则评估。"]
 ];
 const sources=[
+["欧盟理事会：Coreper I 修订议程","https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-4/en/pdf","2026-12-20 · ST 17193/4/26 REV 4，第3页，非会议结论"],
+["欧洲议会：委员会报告","https://www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.html","A10-0349/2026 · 2026-12-14，非最终法规"],
+["欧盟委员会：提案附件 I–IV","https://single-market-economy.ec.europa.eu/document/download/99174b0d-bcda-4039-9157-62725439d010_en?filename=Annexes+to+the+proposal.pdf","COM(2026)100 · 附件 III 车辆原产地要求，第4至6页"],
+
 ["欧盟委员会：IAA提案及配套文件","https://single-market-economy.ec.europa.eu/publications/industrial-accelerator-act_en","COM(2026)100及影响评估文件，2026-03-04"],
 ["EUR-Lex：COM(2026)100 final","https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2026:100:FIN","委员会原始法规提案文本"],
 ["欧洲议会立法观察站：2026/0068(COD)","https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29","程序状态、关键事件及文件索引"]
 ];
 let phase="all",selected=0;
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function renderTimeline(){const q=$("#query").value.trim().toLowerCase(),inst=$("#institution").value;const rows=events.filter(e=>(phase==="all"||e.phase===phase)&&(!inst||e.institution===inst)&&(!q||(e.title+e.summary+e.ref+e.institution).toLowerCase().includes(q)));$("#count").textContent="· "+rows.length+" / "+events.length+" 个已核实节点";$("#timeline").innerHTML=rows.length?rows.map(e=>{let i=events.indexOf(e);return '<div class="event"><button data-event="'+i+'" aria-expanded="'+(i===selected)+'"><span class="date">事件日期 '+e.date+' · '+e.institution+'</span><strong>'+esc(e.title)+'</strong><small>'+esc(e.ref)+'</small></button><div class="detail" '+(i===selected?'':'hidden')+'><div class="chips"><span class="chip">'+esc(e.institution)+'</span><span class="chip">'+esc(e.phase==="proposal"?"委员会提案":"议会审议")+'</span><span class="chip">发布日期 '+e.published+'</span></div>'+esc(e.summary)+'<p><b>程序意义：</b>'+esc(e.meaning)+'</p><a href="'+e.url+'" target="_blank" rel="noopener">'+esc(e.label)+' ↗</a></div></div>'}).join(""):'<div class="empty">没有符合条件的节点。</div>';renderDetail()}
-function renderDetail(){const e=events[selected];if(!e)return;$("#eventDetail").innerHTML='<h2>'+esc(e.title)+'</h2><div class="chips"><span class="chip">'+esc(e.institution)+'</span><span class="chip">'+esc(e.ref)+'</span></div><p class="muted">实际事件日期：'+e.date+'<br>官方档案日期：'+e.published+'</p><p style="line-height:1.7">'+esc(e.summary)+'</p><div class="note"><b>程序意义</b><br>'+esc(e.meaning)+'</div><a href="'+e.url+'" target="_blank" rel="noopener">'+esc(e.label)+' ↗</a>'}
+function renderTimeline(){const q=$("#query").value.trim().toLowerCase(),inst=$("#institution").value;const rows=events.filter(e=>(phase==="all"||e.phase===phase)&&(!inst||e.institution===inst)&&(!q||(e.title+e.summary+e.ref+e.institution).toLowerCase().includes(q)));if(!rows.includes(events[selected]))selected=rows.length?events.indexOf(rows[0]):-1;$("#count").textContent="· "+rows.length+" / "+events.length+" 个已核实节点";$("#timeline").innerHTML=rows.length?rows.map(e=>{let i=events.indexOf(e);return '<div class="event"><button data-event="'+i+'" aria-expanded="'+(i===selected)+'"><span class="date">事件日期 '+e.date+' · '+e.institution+'</span><strong>'+esc(e.title)+'</strong><small>'+esc(e.ref)+'</small></button><div class="detail" '+(i===selected?'':'hidden')+'><div class="chips"><span class="chip">'+esc(e.institution)+'</span><span class="chip">'+esc(e.phase==="council"?"理事会审议":e.phase==="proposal"?"委员会提案":"议会审议")+'</span><span class="chip">发布日期 '+e.published+'</span></div>'+esc(e.summary)+'<p><b>程序意义：</b>'+esc(e.meaning)+'</p><a href="'+e.url+'" target="_blank" rel="noopener">'+esc(e.label)+' ↗</a></div></div>'}).join(""):'<div class="empty">没有符合条件的节点。</div>';renderDetail()}
+function renderDetail(){const e=events[selected];if(!e){$("#eventDetail").textContent="没有符合条件的节点。";return}$("#eventDetail").innerHTML='<h2>'+esc(e.title)+'</h2><div class="chips"><span class="chip">'+esc(e.institution)+'</span><span class="chip">'+esc(e.ref)+'</span></div><p class="muted">实际事件日期：'+e.date+'<br>官方档案日期：'+e.published+'</p><p style="line-height:1.7">'+esc(e.summary)+'</p><div class="note"><b>程序意义</b><br>'+esc(e.meaning)+'</div><a href="'+e.url+'" target="_blank" rel="noopener">'+esc(e.label)+' ↗</a>'}
 function view(name){["timeline","clauses","impact","sources"].forEach(x=>{$("#"+x+"View").hidden=x!==name;document.querySelector('[data-view="'+x+'"]').setAttribute("aria-pressed",x===name)})}
 document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>view(b.dataset.view)));
 document.querySelectorAll("[data-phase]").forEach(b=>b.addEventListener("click",()=>{phase=b.dataset.phase;document.querySelectorAll("[data-phase]").forEach(x=>x.setAttribute("aria-pressed",x===b));renderTimeline()}));
