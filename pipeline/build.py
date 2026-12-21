@@ -1,11 +1,13 @@
 from offline import build,WEB
 from pathlib import Path
+from shutil import copy2
 from subprocess import run
 import json
 out=WEB.parent/'public'
 out.mkdir(exist_ok=True)
 file=out/'index.html'
 build(file)
+copy2(WEB/'iaa.html',out/'iaa.html')
 s=file.read_text('utf-8').replace('离线版 · ','更新于 ')
 run(['node','--check'],input=s.split('<script>')[-1].split('</script>')[0],text=True,check=True)
 file.write_text(s,'utf-8')
