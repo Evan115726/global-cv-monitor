@@ -1,6 +1,616 @@
 {
-  "updatedAt": "2026-12-17T05:34:26.103Z",
+  "updatedAt": "2026-12-21T01:51:59.660Z",
   "items": [
+    {
+      "id": "6221bbd2569b94a0",
+      "key": "江淮与乌兹别克斯坦外长洽谈扩大属地化及新能源制造",
+      "source": {
+        "url": "https://www.uzdaily.uz/en/saidov-discusses-jac-motors-production-localisation-in-uzbekistan/",
+        "name": "UzDaily",
+        "official": false
+      },
+      "image": "https://www.uzdaily.uz/media/filer_public/0d/31/0d315ec9-5d4a-4126-8cb5-35e205f397de/jacmotorssaidov2012_20261220091308.webp",
+      "title": "乌兹别克斯坦与江淮洽谈深化属地化生产和新能源制造",
+      "summary": "乌兹别克斯坦外长Bakhtiyor Saidov于19日会见江淮汽车首席执行官Li Ming，双方讨论扩大江淮在当地的制造业务、深化车辆生产本地化，并研究组织混合动力和纯电动车制造及专业人才培训。乌方邀请江淮进一步扩大运营；报道未披露新增投资额、产能或已签署协议，现阶段应界定为政府与企业洽谈。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-20",
+      "eventDate": "2026-12-19",
+      "related": [],
+      "documents": [
+        {
+          "name": "JAC MOTORS",
+          "url": "https://jacen.jac.com.cn/detail/?id=293",
+          "official": true,
+          "published": "2026-06-01"
+        }
+      ],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "江淮"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产"
+      ]
+    },
+    {
+      "id": "a8880b40499eb761",
+      "key": "乌兹别克斯坦旅游企业关税优惠进口153辆客车及45辆小型客车",
+      "source": {
+        "url": "https://www.uzdaily.uz/en/uzbek-tourism-firms-import-198-buses-and-minibuses/",
+        "name": "UzDaily",
+        "official": false
+      },
+      "image": "https://www.uzdaily.uz/media/filer_public/ca/70/ca708ac0-f5b8-4c85-8115-770b55c4a069/avtobus_20260613102050.webp",
+      "title": "乌兹别克斯坦旅游企业借关税优惠进口198辆客车和小型客车",
+      "summary": "乌兹别克斯坦旅游企业已利用现行关税优惠进口153辆客车和45辆小型客车，合计198辆。总统令UP-175规定，旅游企业进口客车、电动客车和小型客车可免缴关税及回收费，优惠持续至1 January 2028。旅游委员会称该机制用于降低进口成本并更新车队，后续仍将推动现代交通车辆引进和电动客车应用。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-20",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "市场销量",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效"
+      }
+    },
+    {
+      "id": "efabbb56a9f6336d",
+      "key": "DHL全球100000辆合作卡车电动化进展与场站电网约束",
+      "source": {
+        "url": "https://www.electrive.net/2026/12/19/dhl-elektro-lkw-vortrag/",
+        "name": "electrive 德国",
+        "official": false
+      },
+      "image": "https://www.electrive.net/media/2026/12/ws-live58-wiebkegrosse.png",
+      "title": "DHL披露全球电动商用车进展，重卡转型受制于电网与运营协同",
+      "summary": "文章援引DHL集团在electrive LIVE的介绍称，全球约100,000辆为DHL服务的卡车中，仅百分之十归集团自有，其余由运输伙伴和分包商提供；DHL已运营超过600辆电动卡车、超过2,000辆使用HVO等替代燃料的卡车，以及超过46,000辆电动VAN。公司称重型车电动化的主要约束来自场地、电网接入、充电设施、夜间作业节奏及合作承运商转型。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "DHL"
+      ],
+      "products": [
+        "重卡",
+        "VAN"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "90a626976569f67a",
+      "key": "欧盟IAA理事会未取得谈判授权法德意联合提案",
+      "source": {
+        "url": "https://agenceurope.eu/index.php/en/bulletin/article/128793/6",
+        "name": "Agence Europe",
+        "official": false
+      },
+      "image": "",
+      "title": "欧盟工业加速法案理事会谈判授权仍待确定",
+      "summary": "欧盟成员国未就《工业加速法案》的理事会谈判立场达成一致。法国、德国和意大利另行提交联合提案，调整对汽车产业本地化条件的处理。欧洲议会已有谈判立场，但这不等于理事会已获授权，更不代表最终法条、采购门槛或补贴条件已生效。后续应以欧盟理事会正式文件为准。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-19",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会",
+        "欧洲议会"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
+    {
+      "id": "bbb28b99bfb7eaff",
+      "key": "MAN德国MAN2030+投资10亿欧元保障生产至2035",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/man-reaches-milestone-in-next-phase-of-company-development/",
+        "name": "MAN",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN将在德国投资约€1 billion，保障本土生产至2035年底",
+      "summary": "MAN与工会及职工委员会就“MAN2030+”达成集体协议，计划在2030年底前向德国业务投资约€1 billion，其中约€800 million用于工厂扩建和改造，其余资金投向车辆项目及服务能力。协议同时保障德国员工岗位和生产至2035年底，并将按自然减员调整人员规模。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MAN"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "投资并购",
+        "属地化生产"
+      ]
+    },
+    {
+      "id": "efcd281cd414be8b",
+      "key": "英国SMMT2026年11月商用车产量3193辆",
+      "source": {
+        "url": "https://www.smmt.co.uk/vehicle-production-falls-in-november-as-perfect-storm-looms-for-industry/",
+        "name": "SMMT",
+        "official": true
+      },
+      "image": "",
+      "title": "英国11月商用车产量增长13.8%，前11个月仍下降41.3%",
+      "summary": "英国汽车制造商与贸易商协会公布，11月英国商用车产量为3,193辆，同比增长13.8%，为2026年内第二次月度增长。其中出口产量增长37.2%至1,879辆，本土市场产量下降8.5%至1,314辆；前11个月累计产量26,443辆，同比仍下降41.3%。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "SMMT"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "市场销量"
+      ]
+    },
+    {
+      "id": "b743b609310e108b",
+      "key": "MAN西班牙Indapak33辆TGX18.520牵引车交付",
+      "source": {
+        "url": "https://www.diariodetransporte.com/empresas/fabricantes-del-sector/33-camiones-man-tgx-d30-powerlion-se-incorporan-a-la-flota-de-la-empresa-indapak-logistic-video/",
+        "name": "Diario de Transporte",
+        "official": false
+      },
+      "image": "https://www.diariodetransporte.com/wp-content/uploads/2026/12/33-camiones-MAN-TGX-D30-PowerLion-se-incorporan-a-la-flota-de-la-empresa-Indapak-Logistic.-Video.jpg",
+      "title": "MAN向西班牙Indapak Logistic交付33辆TGX牵引车",
+      "summary": "MAN Truck & Bus Iberia已向西班牙国际果蔬运输企业Indapak Logistic交付33辆TGX 18.520 4×2牵引车，搭载520马力D30发动机及14挡自动变速箱。交付方案还包含MAN 360°维护、保修和车辆可用性服务；客户称其约80%的现有车队为MAN品牌。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "MAN",
+        "Indapak Logistic"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "8400cc73740d56e2",
+      "key": "巴西NovaItapemirim40辆Marcopolo客车首批25辆交付",
+      "source": {
+        "url": "https://frotacia.com.br/nova-itapemirim-investe-r-100-mi-e-renova-frota-com-40-onibus/",
+        "name": "Frota & Cia",
+        "official": false
+      },
+      "image": "https://frotacia.com.br/wp-content/uploads/2026/12/Marcopolo-Paradiso-G8-TEC-1800-DD-da-Nova-Itapemirim.jpg",
+      "title": "巴西Nova Itapemirim购入40辆客车，首批25辆已交付",
+      "summary": "巴西公路客运企业Nova Itapemirim启动约R$100 million车队更新，购入40辆Marcopolo Paradiso G8 TEC 1800 DD双层客车。首批25辆已经交付，将用于里约热内卢至圣保罗及库里蒂巴至圣保罗线路；后续车辆的具体交付时间原文未披露。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Nova Itapemirim",
+        "Marcopolo"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "车辆交付"
+      ]
+    },
+    {
+      "id": "107cbf1ddd64d5ad",
+      "key": "美国EPA完成2027重型发动机排放最终修订并取消DEF强制降功率",
+      "source": {
+        "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
+        "name": "美国环境保护署",
+        "official": true
+      },
+      "image": "",
+      "title": "美国EPA修订2027重型柴油车排放规则，取消DEF强制降功率",
+      "summary": "美国环保署完成2027车型年及以后重型公路发动机与车辆规则的定向修订：保留较短的排放相关质保期，将更长的监管使用寿命要求推迟至2031车型年，并从2027车型年起设置中型、重型柴油发动机不合规罚款；同时取消新生产柴油车因DEF问题强制降功率和限速，改为声光提示。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
+    },
+    {
+      "id": "c84d31a4aac56062",
+      "key": "DAF巴西联网卡车控制塔售后维保系统部署",
+      "source": {
+        "url": "https://frotacia.com.br/daf-usa-torre-de-controle-para-antecipar-manutencao-de-frotas/",
+        "name": "Frota & Cia",
+        "official": false
+      },
+      "image": "https://frotacia.com.br/wp-content/uploads/2026/12/DAF-XF.jpg",
+      "title": "DAF在巴西部署联网卡车“控制塔”，主动协调车队维保",
+      "summary": "DAF Caminhões Brasil在巴西部署“控制塔”售后协调系统，将联网卡车、客户、客服中心和经销商网络的数据打通，依据里程、位置、运行状态、工位与配件可用性主动安排保养，减少非计划停驶。该体系与DAF Multisuporte Ultra维护方案衔接；公司现有75个服务点，并计划增至100个，以配合在用车队和服务网络扩张。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "DAF"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "售后服务",
+        "商业模式"
+      ]
+    },
+    {
+      "id": "8d146e94eb1c7f39",
+      "key": "The Mobility House Depotcharge电动重卡场站共享充电合作",
+      "source": {
+        "url": "https://www.electrive.net/2026/12/18/lkw-depotladen-the-mobility-house-solutions-kooperiert-mit-depotcharge/",
+        "name": "electrive 德国",
+        "official": false
+      },
+      "image": "https://www.electrive.net/media/2026/04/netze-bw-e-lkw-depot-2026.png",
+      "title": "The Mobility House与Depotcharge合作开放电动重卡场站充电",
+      "summary": "安睿德旗下The Mobility House Solutions与Depotcharge建立合作：前者负责企业场站充电设施建设和运营，后者通过共享市场向第三方车队开放充电点并完成预约、计费与结算，提升场站利用率并形成额外收入。双方均强调厂商中立、开放接口和OCPP标准，现有充电设施也可接入，为电动重卡车队提供可扩展的场站共享充电模式。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "The Mobility House Solutions",
+        "Depotcharge"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "战略合作"
+      ]
+    },
+    {
+      "id": "95bfdf09daffc921",
+      "key": "芬兰Nobina宇通108辆电动公交采购",
+      "source": {
+        "url": "https://www.bussmagasinet.se/2026/12/kontakt-internationella-elbussnyheter-i-urval-217/",
+        "name": "Bussmagasinet",
+        "official": false
+      },
+      "image": "",
+      "title": "芬兰 Nobina 确认采购108辆宇通纯电公交",
+      "summary": "芬兰公交运营商 Nobina 确认采购108辆宇通纯电动公交车，用于赫尔辛基、图尔库和奥卢的公交业务。运营商已派团队到宇通中国工厂检查首批预生产车辆。首批车辆预计在次年四月抵达芬兰，并于夏季随公交线路陆续投入运营。此为采购及生产准备进展，不是当地交付或投运。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "芬兰"
+      ],
+      "companies": [
+        "宇通",
+        "Nobina"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "e3a4c5e0cc01e0b5",
+      "key": "里耶卡Autotrolej海格12辆纯电公交全部抵达",
+      "source": {
+        "url": "https://freedom.hr/rijeka-dobila-svih-12-elektricnih-autobusa-u-promet-bi-trebali-do-kraja-sijecnja",
+        "name": "Freedom.hr",
+        "official": false
+      },
+      "image": "https://freedom.hr/media/Autotrolej_732_-_706_in_Rijeka-1200x630.jpg",
+      "title": "海格12辆纯电公交已全部抵达克罗地亚里耶卡",
+      "summary": "克罗地亚里耶卡公交运营商 Autotrolej 的12辆海格纯电公交已经全部抵达当地。车辆到齐后仍需完成测试和上线准备，当地方面预计在翌年一月底前投入载客服务，并配套推进车场充电设施。此次确认的是该批车辆已到场，不代表全部已开始运营。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "克罗地亚"
+      ],
+      "companies": [
+        "海格",
+        "Autotrolej"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "1767482926ed183a",
+      "key": "福田CAVANC1匈牙利11月首次当年上牌",
+      "source": {
+        "url": "https://villanyautosok.hu/2026/12/18/dizeluralom-es-toyota-tarolas-igy-all-a-hazai-villanyfurgon-piac-az-ev-vege-elott/",
+        "name": "Villanyautósok / Datahouse",
+        "official": false
+      },
+      "image": "https://villanyautosok.hu/wp-content/uploads/2026/03/2026-02-24-kia-pv5-63-scaled.jpg",
+      "title": "匈牙利11月记录1辆福田 CAVAN C1 上牌",
+      "summary": "匈牙利媒体公布的 Datahouse 月度车型表显示，福田 CAVAN C1 在11月录得1辆新车注册，为该车型在当年累计表中的1辆。同月吉利远程 V7E 也录得1辆注册。该表为匈牙利本地新能源轻型商用车注册统计，不是海关出口或交车单，也没有披露登记主体，不能判断属于经销商样车还是终端交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "匈牙利"
+      ],
+      "companies": [
+        "福田",
+        "吉利远程",
+        "Datahouse"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "市场销量",
+        "新能源"
+      ]
+    },
+    {
+      "id": "23706e3cfa9e7cad",
+      "key": "波兰STS Logistic斯堪尼亚20辆G300E交付完成",
+      "source": {
+        "url": "https://samochody-specjalne.pl/2026/12/18/sts-logistic-odbiera-20-elektrycznych-ciagnikow-scania-g-300e/",
+        "name": "Samochody Specjalne",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰 STS Logistic 接收20辆斯堪尼亚纯电牵引车",
+      "summary": "波兰物流企业 STS Logistic 已接收20辆斯堪尼亚 G300E 纯电牵引车，早前已交付的车辆计入这批总数，不是额外的订单。牵引车将用于铁路货站与客户之间的公路短驳，承运集装箱和半挂车。项目配套七年维保服务，可作为电动重卡短驳运营与售后打包的案例。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "斯堪尼亚",
+        "STS Logistic"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "7d29922d28c1159c",
+      "key": "奇瑞DELIVAN英国总部德国子公司中心仓分工披露",
+      "source": {
+        "url": "https://nev.ofweek.com/2026-12/ART-71008-8420-30717432.html",
+        "name": "OFweek 维科网现场报道",
+        "official": false
+      },
+      "image": "",
+      "title": "奇瑞 DELIVAN 英德运营分工披露",
+      "summary": "奇瑞商用车全球合作伙伴大会的现场报道披露 DELIVAN 的欧洲运营安排：英国设欧洲总部，德国设子公司和中心仓，制造由中国承担，金融、保险、服务和改装合作安排在欧洲。这是对业务分工的披露，尚未确认德国中心仓已投入运营，也不代表欧洲已有客户订单或交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "countries": [
+        "英国",
+        "德国"
+      ],
+      "companies": [
+        "奇瑞"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "渠道拓展",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "6524176b6fcd1fa9",
+      "key": "意大利Consip2861中车宇通商用电动公交框架结果",
+      "source": {
+        "url": "https://www.autobusweb.com/consip-accordo-quadro-600-autobus-elettrici/",
+        "name": "Autobusweb",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2026/09/accordo-quadro-consip-600-autobus-elettrici.jpg",
+      "title": "中车与宇通车型进入意大利 Consip 电动公交采购框架",
+      "summary": "意大利 Consip 电动公交采购框架公布不同车型标段的结果。YES-EU 渠道供应的中车车型进入城市公交相关标段，Powerbus 供应的宇通车型在城郊公交标段排名靠前。框架的600辆是多个标段合计的采购上限，不等于上述厂商已取得同等规模的订单，实际提车数量仍取决于各运营方后续采购。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "中车",
+        "宇通",
+        "YES-EU",
+        "Powerbus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源"
+      ]
+    },
+    {
+      "id": "8f67b81df5680a05",
+      "key": "土耳其贸易部Made in EU整车和部件原产规则立场",
+      "source": {
+        "url": "https://ticaret.gov.tr/haberler/avrupa-birliginin-made-in-eu-duzenlemesi-henuz-yasalasmadi",
+        "name": "土耳其贸易部",
+        "official": true
+      },
+      "image": "",
+      "title": "土耳其要求欧盟本地化规则认可在土生产车辆及零部件",
+      "summary": "土耳其贸易部表示，正就欧盟拟议的本地化要求与欧方沟通，主张在土耳其生产的整车和零部件不应受到不利对待，并要求维护欧盟与土耳其关税同盟下的安排。该说法是土方立场，不代表欧盟已同意原产地等同，也不能据此认定土耳其组装的车辆自动取得欧盟公共采购或补贴资格。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其",
+        "欧盟"
+      ],
+      "companies": [
+        "土耳其贸易部",
+        "欧盟委员会"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "供应链"
+      ]
+    },
+    {
+      "id": "d2b487fde95c56f1",
+      "key": "欧盟成员国代表确认车辆定期检验临时政治协议",
+      "source": {
+        "url": "https://agenceurope.eu/en/bulletin/article/14006/19/eu-council-approves-political-agreement-on-road-safety-package",
+        "name": "Agence Europe",
+        "official": false
+      },
+      "image": "",
+      "title": "欧盟车检临时协议获成员国代表确认，涉及部分N2轻型商用车",
+      "summary": "欧盟成员国代表确认车检和路检规则的临时协议。按妥协文本，最大允许总质量不超过4250公斤、仅因动力系统增重而归入N2的商用车，拟适用与N1相同的最低检验频次：首次注册四年后进行首次检验，此后每两年一次。该变化只涉及检验频次，不改变车辆类别，暂未正式通过或生效。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟理事会妥协文本第38页",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16950-2026-INIT/en/pdf",
+          "official": true,
+          "published": "2026-12-10"
+        }
+      ],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟理事会",
+        "欧洲议会"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
     {
       "id": "0d36c7edcb566f86",
       "key": "新西兰陶朗加港集装箱码头货车超速累计记次预告",
@@ -69,6 +679,299 @@
         "战略合作",
         "车队运营"
       ]
+    },
+    {
+      "id": "689a98fa48ecb666",
+      "key": "MAN肯尼亚80辆HB4CKD客车底盘订单2026至2027交付",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/record-order-from-kenya-80-coaches-on-man-chassis-for-long-distance-travel-in-east-africa/",
+        "name": "MAN",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN获肯尼亚80辆客车底盘订单，首批30辆计划2026年交付",
+      "summary": "MAN收到肯尼亚80辆HB4 CKD客车底盘订单，为其在当地最大客车订单。首批30辆计划于2026年交付，余下50辆计划2027年交付，车辆将由当地及国际车身厂配套，服务内罗毕、蒙巴萨等长途线路，客户包括ENA Coach和Tahmeed Express等运营商。此次披露为订单及后续交付计划，并非80辆已全部交付。",
+      "region": "非洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "肯尼亚"
+      ],
+      "companies": [
+        "MAN",
+        "JAP Africa",
+        "Mobikey"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "属地化生产"
+      ]
+    },
+    {
+      "id": "22982c19b5857f45",
+      "key": "美国H.R.8730联网汽车安全法案两院通过",
+      "source": {
+        "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21325",
+        "name": "美国众议院能源与商业委员会",
+        "official": true
+      },
+      "image": "https://energycommerce.house.gov/images/facebook-meta2.png",
+      "title": "美国众议院同意参议院修正案，涉华联网汽车法案完成两院审议",
+      "summary": "美国众议院同意参议院对H.R. 8730《联网汽车安全法案》的修正案，使该法案完成国会两院审议。法案拟限制与中国、俄罗斯、伊朗或朝鲜相关的机动车及联网软件、硬件在美国进口、制造和销售，并要求商务部评估外国对手与车企商业合作的安全风险。委员会公告明确下一步仍待总统签署，因此当前尚未成为法律。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "美国众议院",
+        "美国商务部"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "两院通过"
+      }
+    },
+    {
+      "id": "f16c65ceb6d2f408",
+      "key": "英国十年交通计划英格兰16至17岁免费公交方案",
+      "source": {
+        "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
+        "name": "英国首相府 · 英国交通部",
+        "official": true
+      },
+      "image": "",
+      "title": "英国公布十年交通计划，英格兰16至17岁人群拟从2028年四月起免费乘公交",
+      "summary": "英国政府公布十年交通计划，提出自2028年四月起为英格兰16岁和17岁人群提供免费公交出行，并推动各地通过特许经营、强化合作或自营方式加强公交公共控制。政府还计划在主要城市推进公交、有轨电车和通勤铁路一体化按次付费。当前属于方案公布，具体免费政策仅明确到月份，尚未给出可核实的日级实施日期。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "英国政府",
+        "英国交通部"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "商业模式"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "9d754f61aac43634",
+      "key": "欧洲环境署2025电动中重卡注册与2026公共重卡充电网络评估",
+      "source": {
+        "url": "https://www.eea.europa.eu/en/newsroom/news/electric-trucks-gain-ground-as-europe-faces-the-wider-challenge-of-making-transport-sustainable",
+        "name": "欧洲环境署",
+        "official": true
+      },
+      "image": "",
+      "title": "欧盟电动中重卡2025年新车占比升至4.2%，重卡充电网络覆盖约3%",
+      "summary": "欧洲环境署最新评估显示，欧盟电动中重卡注册量在2025年增长66%，占新注册中重卡的4.2%，其中电动中卡占比已超过20%，电动重卡仍低于2%。公共重卡充电点在2026年上半年增加近60%，但目前仅约3%的跨欧洲交通网络符合欧盟重型车充电要求。报告认为总拥有成本、充电可达性和电网接入已成为规模化运营的关键条件。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧洲环境署"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "市场销量",
+        "充换电"
+      ]
+    },
+    {
+      "id": "a72d49dfd298112e",
+      "key": "比亚迪KIMLONG越南顺化1.3亿美元3GWh电池厂投运",
+      "source": {
+        "url": "https://kimlongmotor.vn/index.php/truyen-thong/thong-cao-bao-chi%3A-kim-long-motor-khanh-thanh-nha-may-pin-130-trieu-usd-voi-cong-nghe-pin-byd-355",
+        "name": "KIM LONG MOTOR",
+        "official": true
+      },
+      "image": "https://kimlongmotor.vn/images/tin_tuc/2026/12_2026/17122026/TV.png",
+      "title": "越南KIM LONG投运130 million USD电池厂，采用比亚迪技术",
+      "summary": "KIM LONG MOTOR于17日在越南顺化投运采用比亚迪电池技术的动力电池工厂，总投资130 million USD。项目一期占地4.4公顷，设计年产能3GWh，面向电动卡车、客车、小型客车和VAN生产电池包；二期拟扩至10公顷，总产能提升至6GWh。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "比亚迪",
+        "KIM LONG MOTOR"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "海外建厂",
+        "供应链"
+      ]
+    },
+    {
+      "id": "7e736b86d867e919",
+      "key": "沃尔沃Vanguard美国自动驾驶VNL维保发车网络合作",
+      "source": {
+        "url": "https://www.volvoautonomoussolutions.com/en-en/news-and-insights/press-releases/2026/dec/vas-expands-uptime-footprint-with-dealer-partner-vanguard.html",
+        "name": "沃尔沃自动驾驶解决方案",
+        "official": true
+      },
+      "image": "https://www.volvoautonomoussolutions.com/content/dam/volvo-autonomous-solutions/master/news/press-release/2026/dec/vanguard/header.jpg",
+      "title": "沃尔沃与Vanguard合作建设美国自动驾驶重卡维保和发车网络",
+      "summary": "沃尔沃自动驾驶解决方案与经销商Vanguard Truck Centers合作，以休斯敦Rankin网点作为首个自动驾驶重卡发车和维保基地，为Volvo VNL Autonomous提供预防性维护、道路救援及正常运行保障。相关服务纳入Autona / freight运输即服务方案，目前覆盖得州和俄克拉何马州，并计划扩展至美国阳光地带。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Vanguard Truck Centers"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "战略合作",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "dea23eec282914cd",
+      "key": "比利时20家企业成立零排放运输联盟并呼吁统一实施计划",
+      "source": {
+        "url": "https://press.colruytgroup.com/20-belgian-ceos-join-forces-for-a-more-coherent-framework-for-zero-emission-transport",
+        "name": "Colruyt Group",
+        "official": true
+      },
+      "image": "",
+      "title": "比利时20家企业成立零排放运输联盟，呼吁统一实施框架",
+      "summary": "Colruyt Group、Volvo Trucks、MAN、Scania、Daimler Truck、DHL等20家比利时物流、工业和运输企业成立“零排放运输联盟”，要求联邦政府及三个地区制定统一的零排放货运实施计划，明确措施、责任和时间表。联盟提出投资激励、充换电走廊与场站建设、电网接入透明、三区规则协调及公共采购纳入零排放标准等五项优先事项。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "沃尔沃",
+        "MAN",
+        "斯堪尼亚",
+        "奔驰卡车",
+        "DHL",
+        "Colruyt Group"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "战略合作",
+        "新能源"
+      ]
+    },
+    {
+      "id": "3b122193911b3f97",
+      "key": "三一e263S奥地利DHL韦尔斯路线试跑",
+      "source": {
+        "url": "https://alltrucks.com/en/magazine/contribution/sany-e263s-electric-truck-alltrucks-service/",
+        "name": "Alltrucks",
+        "official": true
+      },
+      "image": "https://alltrucks.com/wp-content/uploads/2026/12/og-sany-e263s-putzmeister-v2.jpg",
+      "title": "三一 e263S 在奥地利进行 DHL 班线测试",
+      "summary": "三一 e263S 电动牵引车在奥地利韦尔斯参与 DHL 真实线路试用。服务伙伴 Alltrucks 披露，车辆在两周内累计跑了约1600公里，平均能耗为每百公里97.5千瓦时。该数字来自特定线路与样车测试，公开资料未列明全程载重及电耗计量边界，不能直接外推至其他线路，也不代表 DHL 已采购该车型。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "奥地利"
+      ],
+      "companies": [
+        "三一",
+        "DHL",
+        "Alltrucks"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
+    },
+    {
+      "id": "3785e9ef9ca35a37",
+      "key": "欧洲议会工业加速法案全会授权通过",
+      "source": {
+        "url": "https://www.pubaffairsbruxelles.eu/eu-institution-news/made-in-europe-meps-ready-to-start-negotiations/",
+        "name": "欧洲议会新闻稿（转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "欧洲议会全会确认工业加速法案谈判授权",
+      "summary": "欧洲议会全会表决确认《工业加速法案》的谈判授权，投票为318票赞成、185票反对、20票弃权。议会拟对特定战略行业的公共采购和公共支持设立欧洲制造及低碳产品优先条件，涉及汽车行业。此次表决是议会确定谈判立场，不等于理事会已形成共同立场，也不意味着拟议规则已经生效。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧洲议会"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
     },
     {
       "id": "5cd9fceae508cae2",
@@ -301,6 +1204,69 @@
       "tags": [
         "车辆交付",
         "项目用车"
+      ]
+    },
+    {
+      "id": "1e020bdf04836bb5",
+      "key": "GEODIS sennder Castrol比利时德国4辆电动重卡走廊启用",
+      "source": {
+        "url": "https://geodis.com/newsroom/geodis-and-sennder-launch-electric-truck-corridor-europe",
+        "name": "GEODIS",
+        "official": true
+      },
+      "image": "",
+      "title": "GEODIS与sennder为Castrol启用比利时—德国电动重卡走廊",
+      "summary": "GEODIS与sennder为Castrol启用连接比利时根特、埃弗海姆和德国埃尔斯多夫的纯电重卡走廊。项目从2辆42吨级电动重卡扩至4辆，工作日合计运行约2,400公里，并将充电安排与驾驶员法定休息同步。GEODIS统筹运输，sennder负责车辆利用率、时刻及充电可用性，以验证高强度跨境物流电动化。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时",
+        "德国"
+      ],
+      "companies": [
+        "GEODIS",
+        "sennder",
+        "Castrol"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "4b5a5bf49a378252",
+      "key": "IVECO BUS向荷兰EBS交付29辆CROSSWAY客车用于泽兰特许经营",
+      "source": {
+        "url": "https://www.ivecogroup.com/-/media/brand_press_releases/2026/SOUTH-AMERICA-%28SPANISH%29/Iveco-Bus/iveco_bus_entreg_29_buses_crossway_a_ebs_en_pases_bajos_acompaando_el_inicio_de_sus_operaciones_comerciales_en_el_marco_de_la_nueva_concesin_de_transporte_pblico_de_zelanda_20261216T173719T245_0wevpfhlmfzq4knih10iuf0u/16122026_iveco_bus_entreg_29_buses_crossway_a_ebs_en_pases_bajos_acompaando_el_inicio_de_las_operaciones_comerciales_bajo_la_nueva_concesin_de_transporte_pblico_de_zelandadocx_20261216T173720T401_0wevpfhlmfzq4knih10iuf0u.pdf/?rev=6cf03e18f3784850865822df8e72d5be",
+        "name": "IVECO BUS",
+        "official": true
+      },
+      "image": "",
+      "title": "IVECO BUS向荷兰EBS交付29辆CROSSWAY客车",
+      "summary": "IVECO BUS向荷兰公交运营商EBS交付29辆CROSSWAY客车，用于支持泽兰省新公共交通特许经营项目启动商业运营。该特许经营期为12年，官方将本次进展明确表述为29辆车辆交付，而非新增订单或未来交付计划；车辆将纳入EBS在泽兰省的公交运营体系，服务当地新一轮公共交通合同。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "依维柯",
+        "EBS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
       ]
     },
     {
@@ -753,6 +1719,109 @@
       ]
     },
     {
+      "id": "c95b76a457b33d1a",
+      "key": "JanusElectric澳大利亚墨尔本纽卡斯尔重卡换电走廊有条件资助",
+      "source": {
+        "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vdtssg9vzy7.pdf",
+        "name": "Janus Electric · ASX 公告",
+        "official": true
+      },
+      "image": "",
+      "title": "澳大利亚有条件批准A$26.1 million重卡换电走廊资助",
+      "summary": "澳大利亚可再生能源署有条件批准向Janus Electric提供最高A$26.1 million资助，前提是双方完成资助协议。A$60.4 million项目计划在墨尔本至纽卡斯尔约1,030公里走廊部署50辆改装纯电重卡、10座充换电站和90块可换电池，资金将按经核验的里程碑分期拨付。该决定属于有条件项目资助，并非资金已全部到位。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "Janus Electric",
+        "ARENA"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
+    },
+    {
+      "id": "3b724b3cf6da1d8d",
+      "key": "Alsa零排放车辆超过450辆及西班牙HVO运营",
+      "source": {
+        "url": "https://www.iru.org/news-resources/newsroom/beyond-electric-buses-alsas-journey-net-zero",
+        "name": "IRU",
+        "official": true
+      },
+      "image": "https://www.iru.org/sites/default/files/styles/desktop_2x_736x460/public/2026-12/Beyond%20electric%20buses%20Alsa%27s%20journey%20to%20net-zero.jpg?h=1532e87b&itok=don-jl6l",
+      "title": "Alsa零排放车队超过450辆，西班牙长途线路扩大HVO应用",
+      "summary": "国际道路运输联盟披露，西班牙运营商Alsa目前运营超过450辆零排放车辆，高于2025年底的247辆电动及氢能客车。2025年，公司在西班牙使用超过五百万升HVO，在马德里至阿利坎特、格拉纳达和阿斯图里亚斯线路的燃料占比分别达到70%、60%和30%。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "Alsa"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "3f8b60243fd5c26f",
+      "key": "西班牙圣地亚哥Monbus新公交服务宇通28辆启用",
+      "source": {
+        "url": "https://xornaldecompostela.gal/santiago/39723-santiago-estrea-o-seu-novo-servizo-de-autobuses-con-28-vehiculos-electricos-ainda-que-con-algunhas-incidencias-na-aplicacion-mobil/",
+        "name": "Xornal de Compostela",
+        "official": false
+      },
+      "image": "https://xornaldecompostela.gal/wp-content/uploads/2026/12/22a3c751-7643-44b4-bd2d-78cb05d45269.jpg",
+      "title": "西班牙圣地亚哥新公交服务纳入28辆纯电公交",
+      "summary": "西班牙圣地亚哥-德孔波斯特拉启用新的城市公交服务，项目车队包括28辆纯电公交。运营商 Monbus 此前披露，这一批纯电车辆由宇通制造。新公交服务已经启动，但报道没有逐辆核实当日上线情况，因此不能将28辆全部计作首日载客运营，也不能作为新的采购量重复计算。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/galicia/noticia-monbus-presenta-sede-lugo-28-nuevos-autobuses-100-electricos-fabricados-proveedor-chino-20261212194148.html",
+          "official": false,
+          "published": "2026-12-12"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "宇通",
+        "Monbus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -944,7 +2013,14 @@
         "official": false
       },
       "image": "https://transporttalk.co.nz/wp-content/uploads/2026/12/image-47.png",
-      "related": [],
+      "related": [
+        {
+          "url": "https://www.nztrucking.co.nz/fuso-new-zealand-extends-authorised-parts-and-service-network-in-auckland/",
+          "name": "New Zealand Trucking",
+          "official": false,
+          "published": "2026-12-17"
+        }
+      ],
       "key": "三菱扶桑新增奥克兰服务商，新西兰售后网点增至26家",
       "local": true
     },
@@ -1516,6 +2592,40 @@
         "零部件",
         "供应链"
       ]
+    },
+    {
+      "id": "6453ea55bb1682aa",
+      "key": "FMCSA美国货运经纪交易记录五工作日披露补充拟议规则",
+      "source": {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25048.htm",
+        "name": "美国联邦公报 · FMCSA",
+        "official": true
+      },
+      "image": "",
+      "title": "美国拟将货运经纪交易记录披露期限调整为五个工作日",
+      "summary": "美国联邦机动车运输安全管理局发布补充拟议规则，拟将货运经纪交易记录披露设为经纪人的法定义务。承运人或托运人提出请求后，经纪人拟在五个工作日内提供记录，替代2024年提案中的48小时期限。提案还拟加强每票经纪货物的责任链信息透明度，意见征集截至2027年二月8日，当前仍属拟议规则，尚未生效。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "FMCSA",
+        "美国交通部"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "公开征询"
+      }
     },
     {
       "id": "f39980e0c2b93f9b",
