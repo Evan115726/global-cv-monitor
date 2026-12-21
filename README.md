@@ -13,6 +13,8 @@
 
 ## 专题入口
 
+- [IAA立法追踪](https://evan115726.github.io/global-cv-monitor/iaa.html) 独立交互专题，包含可筛选立法时间轴、事件详情、核心条款、商用车影响及官方文件入口。时间轴区分事件日期与发布日期，委员会提案、议会立场、理事会授权、三方谈判及正式生效不可混写。
+
 - [出海地图](https://evan115726.github.io/global-cv-monitor/#map) 按企业、国家、产品、生产方式和进度筛选海外制造项目。点按数字放大并选择项目，可查看当地合作方、组装工艺、产品、投产记录及来源。坐标按所在城市或工业园区示意。
 - [国别指南](https://evan115726.github.io/global-cv-monitor/#policy) 可选择两个市场对比商用车准入、运营和收费要求。核对日期见页面，具体合规请查看主管部门原文。
 - [政策动态](https://evan115726.github.io/global-cv-monitor/#policy/news) 单独展示最新立法和监管进展。点开详情可复制地址分享该则新闻。
