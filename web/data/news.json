@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:45:47+00:00",
+  "updatedAt": "2026-12-22T19:45:41+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -640,6 +640,42 @@
       "policy": {
         "phase": "已通过",
         "effective": "2027-01-05"
+      }
+    },
+    {
+      "id": "4a5eb5ea5d45a7a5",
+      "key": "uk-desnz-smart-charging-v2g-consultation-dec2026",
+      "source": {
+        "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document",
+        "name": "英国能源安全与净零部",
+        "official": true
+      },
+      "image": "",
+      "title": "英国征询电池数据共享及智能充电标准新规",
+      "summary": "英国能源安全与净零部发布征询，拟通过车辆型式认证要求N类货车及M类客车等向驾驶员授权的第三方免费实时共享电池荷电状态、容量及健康状态。新建公私充电桩拟支持ISO 15118-20，新建公共桩同时兼容ISO 15118-2；新车通信标准拟与欧盟要求同步。征询截至2027年三月一日，尚未生效。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "公开征询"
       }
     },
     {
