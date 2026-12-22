@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:46:03+00:00",
+  "updatedAt": "2026-12-22T17:45:04+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -565,6 +565,39 @@
         "商业模式",
         "车队运营",
         "新能源"
+      ]
+    },
+    {
+      "id": "f5d03ae571f173e5",
+      "key": "netherlands-heineken-tank-beer-11-electric-trucks-service-vans-2027-plan",
+      "source": {
+        "url": "https://nieuws.heinekennederland.nl/press/heineken-breidt-elektrisch-wagenpark-voor-tankbier-verder-uit",
+        "name": "HEINEKEN Nederland",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰喜力计划2027年新增11辆纯电啤酒运输车",
+      "summary": "喜力荷兰现有48辆散装啤酒运输车，其中17辆纯电；2027年计划新增11辆纯电车，年初先投入2辆斯堪尼亚，其余品牌未公布。74辆技术服务VAN中已有33辆纯电，明年计划更换13辆为纯电车，其中9辆替换柴油车。登博斯酒厂充电设施已有14个大型充电接口，拟再增6个，并研究向供应链合作伙伴开放。上述新增车辆为计划，尚非交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "喜力",
+        "斯堪尼亚"
+      ],
+      "products": [
+        "重卡",
+        "VAN"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源",
+        "充换电"
       ]
     },
     {
