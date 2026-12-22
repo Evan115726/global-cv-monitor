@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:46:17+00:00",
+  "updatedAt": "2026-12-22T21:45:15+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -114,6 +114,45 @@
         "战略合作",
         "新能源",
         "充换电"
+      ]
+    },
+    {
+      "id": "033e71872e5175da",
+      "key": "ford-trucks-france-importer-judicial-liquidation-takeover-dec2026",
+      "source": {
+        "url": "https://actify.fr/entreprises-liquidation-judiciaire/f-trucks-france/",
+        "name": "法国司法管理人及清算人全国委员会 Actify",
+        "official": true
+      },
+      "image": "",
+      "title": "Ford Trucks法国独家进口商司法清算寻求接管",
+      "summary": "法国司法管理人于12月22日公布F-Trucks France业务接管征集，处于继续营业的司法清算阶段；该企业是Ford Trucks法国独家重卡进口商，并负责经销渠道销售、维修及售后服务，公告列有18名员工。报价截止2027年1月14日，2026年营收预测低于上年。目前尚未确认接管方，不代表Ford Trucks品牌退出欧洲。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "documents": [
+        {
+          "name": "Mayday司法重整信息",
+          "url": "https://maydaymag.fr/reprise-liquidation-judiciaire-poursuite-activite-importateur-poids-lourds-elancourt/",
+          "official": false,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Ford Trucks"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "竞争格局",
+        "投资并购",
+        "售后服务"
       ]
     },
     {
