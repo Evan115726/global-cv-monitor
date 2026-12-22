@@ -1,26 +1,30 @@
-"""Publish a verified, self-contained copy of the public vehicle news archive."""
-import base64, json, os, re, time
-from concurrent.futures import ThreadPoolExecutor
-from urllib.error import HTTPError
+"""Build the main site from the checked-out commit. Pages is only a history guard."""
+import json, os, re
+from collections import Counter
 from pathlib import Path
 from datetime import datetime, timedelta, timezone, date
 from urllib.request import urlopen, Request
 from urllib.parse import urlsplit
 from subprocess import run
+from shutil import copyfile
 from sys import executable
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'public'
 NEWS=ROOT/'web/data/news.json'
 GUIDES=NEWS.with_name('guides.json')
-ORIGIN='https://cv-global-radar.vocal-vale-1436.chatgpt.site/data/news.json'
-PUBLIC='https://evan115726.github.io/global-cv-monitor/data/news.json'
+IAA=ROOT/'web/iaa.html'
+PUBLIC='https://evan115726.github.io/global-cv-monitor/'
 
-def fetch(url):
-    with urlopen(Request(url,headers={'Accept':'application/json','Cache-Control':'no-cache'}),timeout=30) as resp:
-        if resp.geturl()!=url or resp.headers.get_content_type()!='application/json':
-            raise ValueError('Unexpected response')
-        return json.load(resp)
+
+def published(path):
+    url=PUBLIC+path
+    req=Request(url,headers={'Cache-Control':'no-cache'})
+    with urlopen(req,timeout=30) as resp:
+        if resp.geturl()!=url:
+            raise ValueError('Unexpected redirect from Pages')
+        return resp.read().decode('utf-8')
+
 
 def validate(feed,old):
     ids=set()
@@ -54,6 +58,9 @@ def validate_guides(book, previous):
     review=date.fromisoformat(book['reviewed'])
     if review < date.fromisoformat(previous['reviewed']) or review > datetime.now(timezone(timedelta(hours=8))).date():
         raise ValueError('Invalid guide revision date')
+    plant_review=date.fromisoformat(book.get('plantsReviewed',book['reviewed']))
+    if not date.fromisoformat(previous.get('plantsReviewed',previous['reviewed']))<=plant_review<=datetime.now(timezone(timedelta(hours=8))).date():
+        raise ValueError('Invalid plant revision date')
     def fields(obj,*names):
         if not all(isinstance(obj[k],str) and obj[k].strip() for k in names):
             raise ValueError('Missing guide field')
@@ -83,89 +90,57 @@ def validate_guides(book, previous):
         refs(market['topics'])
         for topic in market['topics']:fields(topic,'title','text')
 
-def sync_guides(trigger):
-    baseline=json.loads(GUIDES.read_text('utf-8'))
-    validate_guides(baseline,baseline)
-    prior=None
+
+def iaa_history(page):
+    # The existing timeline contains both object literals and JSON. Never
+    # execute scripts supplied by a live page. Count same-day actions too.
+    section=page.split('const events=',1)[1].split('];',1)[0]
+    keys=Counter(re.findall(
+        r'\{\s*"?date"?\s*:\s*"([\d-]+)"\s*,\s*"?published"?\s*:\s*"[\d-]+"'
+        r'\s*,\s*"?institution"?\s*:\s*"([^"]+)"\s*,\s*"?phase"?\s*:\s*"([^"]+)"',
+        section))
+    if not keys or sum(keys.values())!=len(re.findall(r'\{\s*"?date"?\s*:',section)):
+        raise ValueError('Unrecognized timeline format')
+    return keys
+
+
+def check_release(feed,book,iaa,online):
+    old,previous,prior_iaa=online
+    validate(feed,old)
+    validate_guides(book,previous)
+    if iaa_history(prior_iaa)-iaa_history(iaa):
+        raise ValueError('Missing IAA events')
+    # A same-day revision (including an IAA-only update) can matter.
+    return (feed,book,iaa)!=online
+
+
+def main():
+    feed=json.loads(NEWS.read_text('utf-8'))
+    book=json.loads(GUIDES.read_text('utf-8'))
+    iaa=IAA.read_text('utf-8')
+    trigger=os.getenv('GITHUB_EVENT_NAME')
+    if trigger and os.getenv('GITHUB_REF')!='refs/heads/main':
+        raise ValueError('Publish from main only')
+    online=(feed,book,iaa)
     if trigger:
-        try:
-            prior=fetch(PUBLIC.replace('/news.json','/guides.json'))
-        except HTTPError as exc:
-            if exc.code!=404:raise
-        else:
-            validate_guides(prior,prior)
-            # Multiple releases can share a review day. Only accept a snapshot
-            # that preserves every published project and country guide.
-            newer=prior['reviewed']>baseline['reviewed']
-            same_day=prior['reviewed']==baseline['reviewed']
-            if newer or (same_day and guide_keys(baseline)<=guide_keys(prior)):
-                validate_guides(prior,baseline)
-                baseline=prior
-            else:
-                validate_guides(baseline,prior)
-    try:
-        current=fetch(ORIGIN.replace('/news.json','/guides.json'))
-        validate_guides(current,baseline)
-    except (OSError, ValueError, TypeError, KeyError) as exc:
-        print('Retaining verified market guides:',type(exc).__name__)
-        current=baseline
-    GUIDES.write_text(json.dumps(current,ensure_ascii=False,indent=2)+'\n','utf-8')
-    return current!=prior
+        online=(json.loads(published('data/news.json')),
+                json.loads(published('data/guides.json')),published('iaa.html'))
+    changed=check_release(feed,book,iaa,online)
+    if trigger=='schedule' and not changed:
+        print('Pages matches the checked-in archives and IAA tracker. No deployment.')
+        return
+    run(['node','--check'],input=iaa.split('<script>')[-1].split('</script>')[0],
+        text=True,check=True)
+    run([executable,str(ROOT/'pipeline/build.py')],check=True)
+    (OUT/'data').mkdir(exist_ok=True,parents=True)
+    for path in (NEWS,GUIDES):
+        copyfile(path,OUT/'data'/path.name)
+    print('Verified',len(feed['items']),'news,',len(book['plants']),'projects,',
+          sum(iaa_history(iaa).values()),'IAA events')
+    if os.getenv('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+            print('publish=true',file=f)
+
 
 if __name__=='__main__':
-    old=json.loads(NEWS.read_text('utf-8'))
-    validate(old,old)
-    trigger=os.getenv('GITHUB_EVENT_NAME')
-    if trigger:
-        try:
-            prior=fetch(PUBLIC)
-        except HTTPError as exc:
-            if exc.code!=404 or trigger!='push': raise
-        else:
-            # A release may contain a verified archive newer than the running mirror.
-            if datetime.fromisoformat(prior['updatedAt']) < datetime.fromisoformat(old['updatedAt']):
-                validate(old,prior)
-            else:
-                validate(prior,old)
-                old=prior
-    for attempt in range(3):
-        try:
-            feed=fetch(ORIGIN)
-            validate(feed,old)
-            break
-        except Exception:
-            if attempt==2:
-                if trigger!='push': raise
-                print('Source unreachable. Using verified bundled news.')
-                feed=old
-                break
-            time.sleep(5)
-    guides_changed=sync_guides(trigger)
-    if trigger=='schedule' and feed['items']==prior['items'] and not guides_changed:
-        print('No changes to the news, manufacturing atlas or market guides')
-        raise SystemExit(0)
-    NEWS.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n','utf-8')
-    photos=ROOT/'web/photos.json'
-    images=json.loads(photos.read_text('utf-8'))
-    def thumbnail(key):
-        url=ORIGIN.split('/data/')[0]+'/thumbs/'+key+'.webp'
-        try:
-            with urlopen(url,timeout=8) as response:
-                body=response.read(150001)
-                if response.geturl()==url and len(body)<=150000 and body[:4]==b'RIFF' and body[8:12]==b'WEBP':
-                    return key,'data:image/webp;base64,'+base64.b64encode(body).decode()
-        except OSError:
-            pass
-        return key,None
-    pending=[r['id'] for r in feed['items'] if r.get('local') and r['id'] not in images]
-    with ThreadPoolExecutor(4) as pool:
-        for key,image in pool.map(thumbnail,pending[:60]):
-            if image: images[key]=image
-    if pending: photos.write_text(json.dumps(images,separators=(',',':')),'utf-8')
-    run([executable,str(ROOT/'pipeline/build.py')],check=True)
-    (OUT/'data').mkdir(exist_ok=True)
-    (OUT/'data/news.json').write_bytes(NEWS.read_bytes())
-    (OUT/'data/guides.json').write_bytes(GUIDES.read_bytes())
-    print('Verified',len(feed['items']),feed['updatedAt'])
-    if os.getenv('GITHUB_OUTPUT'):
-        with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('publish=true',file=f)
+    main()

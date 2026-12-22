@@ -1,0 +1,257 @@
+[
+  {
+    "name": "福田汽车",
+    "lang": "en",
+    "url": "https://foton-global.com/news.html",
+    "pattern": "/news/[^/]+\\.html$",
+    "official": true
+  },
+  {
+    "name": "戴姆勒卡车",
+    "lang": "en",
+    "url": "https://www.daimlertruck.com/en/newsroom",
+    "pattern": "/pressrelease/[^/]+-\\d+$",
+    "official": true
+  },
+  {
+    "name": "宇通客车",
+    "lang": "en",
+    "url": "https://en.yutong.com/pressmedia/news/",
+    "pattern": "/pressmedia/news/\\d+\\.shtml",
+    "official": true
+  },
+  {
+    "name": "沃尔沃卡车",
+    "lang": "en",
+    "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases.html",
+    "pattern": "/press-releases/20\\d\\d/",
+    "official": true
+  },
+  {
+    "name": "斯堪尼亚",
+    "lang": "en",
+    "url": "https://www.scania.com/group/en/home/newsroom/news.html",
+    "pattern": "/news/20\\d\\d/",
+    "official": true
+  },
+  {
+    "name": "MAN",
+    "lang": "en",
+    "url": "https://press.mantruckandbus.com/corporate/feed/en",
+    "official": true
+  },
+  {
+    "name": "比亚迪欧洲",
+    "lang": "en",
+    "url": "https://bydeurope.com/news-cases-list",
+    "pattern": "/article/\\d+",
+    "official": true
+  },
+  {
+    "name": "欧洲议会",
+    "lang": "en",
+    "url": "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml",
+    "official": true
+  },
+  {
+    "name": "欧盟委员会交通总司",
+    "lang": "en",
+    "url": "https://transport.ec.europa.eu/news-events/news_en",
+    "pattern": "/news-events/news/.+-20\\d\\d-\\d\\d-\\d\\d_en",
+    "official": true
+  },
+  {
+    "name": "英国交通部",
+    "lang": "en",
+    "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
+    "official": true
+  },
+  {
+    "name": "SMMT",
+    "lang": "en",
+    "url": "https://www.smmt.co.uk/feed/",
+    "official": true
+  },
+  {
+    "name": "卡车网",
+    "lang": "zh",
+    "url": "https://www.chinatruck.org/news/",
+    "pattern": "/news/20\\d{4}/\\d+_\\d+\\.html",
+    "official": false
+  },
+  {
+    "name": "客车网",
+    "lang": "zh",
+    "url": "https://www.chinabuses.com/overseas/",
+    "pattern": "/overseas/20\\d\\d/.+html",
+    "official": false
+  },
+  {
+    "name": "Sustainable Truck & Van",
+    "lang": "en",
+    "url": "https://www.sustainabletruckvan.com/feed/",
+    "official": false
+  },
+  {
+    "name": "Sustainable Bus",
+    "lang": "en",
+    "url": "https://www.sustainable-bus.com/feed/",
+    "official": false
+  },
+  {
+    "name": "Van Fleet World",
+    "lang": "en",
+    "url": "https://vanfleetworld.co.uk/feed/",
+    "official": false
+  },
+  {
+    "name": "electrive",
+    "lang": "en",
+    "url": "https://www.electrive.com/feed/",
+    "official": false
+  },
+  {
+    "name": "electrive Truck",
+    "lang": "en",
+    "url": "https://www.electrive.com/tag/electric-trucks/feed/",
+    "official": false
+  },
+  {
+    "name": "electrive 德国",
+    "lang": "de",
+    "url": "https://www.electrive.net/feed/",
+    "official": false
+  },
+  {
+    "name": "TRM24",
+    "lang": "fr",
+    "url": "https://www.trm24.fr/feed/",
+    "official": false
+  },
+  {
+    "name": "France Routes",
+    "lang": "fr",
+    "url": "https://www.franceroutes.fr/feed/",
+    "official": false
+  },
+  {
+    "name": "Diario de Transporte",
+    "lang": "es",
+    "url": "https://www.diariodetransporte.com/rss",
+    "official": false
+  },
+  {
+    "name": "electrive 西班牙语",
+    "lang": "es",
+    "url": "https://www.electrive.com/es/feed/",
+    "official": false
+  },
+  {
+    "name": "Frota & Cia",
+    "lang": "pt",
+    "url": "https://www.frotacia.com.br/feed/",
+    "official": false
+  },
+  {
+    "name": "Motorindia",
+    "lang": "en",
+    "url": "https://www.motorindiaonline.in/feed/",
+    "official": false
+  },
+  {
+    "name": "Heavy Duty Trucking",
+    "lang": "en",
+    "url": "https://www.truckinginfo.com/rss",
+    "official": false
+  },
+  {
+    "name": "Focus on Transport",
+    "lang": "en",
+    "url": "https://focusontransport.co.za/feed/",
+    "official": false
+  },
+  {
+    "name": "Truck & Fleet Middle East",
+    "lang": "en",
+    "url": "https://truckandfleetme.com/feed/",
+    "official": false
+  },
+  {
+    "name": "TransportTalk",
+    "lang": "en",
+    "url": "https://transporttalk.co.nz/feed/",
+    "official": false
+  },
+  {
+    "name": "New Zealand Trucking",
+    "lang": "en",
+    "url": "https://www.nztrucking.co.nz/feed/",
+    "official": false
+  },
+  {
+    "name": "UzDaily",
+    "lang": "en",
+    "url": "https://www.uzdaily.uz/en/rss/",
+    "official": false
+  },
+  {
+    "name": "Kolesa",
+    "lang": "ru",
+    "url": "https://kolesa.kz/content/feed/",
+    "official": false
+  },
+  {
+    "name": "Bus & Coach Buyer",
+    "lang": "en",
+    "url": "https://www.busandcoachbuyer.com/feed/",
+    "official": false
+  },
+  {
+    "name": "新加坡陆路交通管理局",
+    "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom.html",
+    "lang": "en",
+    "official": true,
+    "pattern": "/newsroom/20"
+  },
+  {
+    "name": "欧盟基础设施执行局",
+    "url": "https://cinea.ec.europa.eu/news-events/news_en",
+    "lang": "en",
+    "official": true,
+    "pattern": "/news-events/news/"
+  },
+  {
+    "name": "英国驾驶员与车辆标准局",
+    "url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom",
+    "lang": "en",
+    "official": true
+  },
+  {
+    "name": "美国参议院新闻处",
+    "lang": "en",
+    "url": "https://www.dailypress.senate.gov/feed/",
+    "official": true,
+    "scanContent": true
+  },
+  {
+    "name": "美国众议院能源与商业委员会",
+    "lang": "en",
+    "url": "https://energycommerce.house.gov/posts",
+    "official": true,
+    "pattern": "/news/documentsingle\\.aspx\\?DocumentID=\\d+"
+  },
+  {
+    "name": "美国交通部",
+    "lang": "en",
+    "url": "https://www.transportation.gov/newsroom/press-releases",
+    "official": true,
+    "pattern": "/briefing-room/[^/]+$"
+  },
+  {
+    "name": "美国参议院商务委员会",
+    "lang": "en",
+    "url": "https://www.commerce.senate.gov/press/",
+    "official": true,
+    "pattern": "/press/(?:dem|rep)/release/[^/]+/?$"
+  }
+]

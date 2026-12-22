@@ -6,9 +6,10 @@
 
 ## 数据与发布
 
-- 主站负责采集、核验和去重，GitHub Pages 提供独立阅读副本。北京时间每天 09:47、21:47 计划检查[新闻库](https://cv-global-radar.vocal-vale-1436.chatgpt.site/data/news.json)与[基地及法规档案](https://cv-global-radar.vocal-vale-1436.chatgpt.site/data/guides.json)。运行可能延迟。
-- 定时同步会核对上一版完整存档，内容无变化则不发布。原站外部链接仅在点击时打开。可在 Actions 内手动运行 Publish CV Monitor。长期无仓库活动时请检查 GitHub 的定时工作流是否仍启用。
-- 本地使用 Python 3.12 和 Node.js 22 以上，运行 `python3 pipeline/sync.py` 拉取并校验数据，或用 `python3 pipeline/build.py` 从已有数据构建。网页输出到 public 目录。运行 `python3 -m http.server 8080 --directory public` 后访问本机 8080 端口。
+- GitHub Pages 是正式主站。以本仓库 main 分支为准，新闻、制造项目、国别法规和 IAA 专题随同一提交发布。备用站只接收核验后的新闻增量，无法影响主站构建。
+- 定时采编任务于北京时间每天 08:17、20:17 运行，按 [UPDATE.md](UPDATE.md) 扫描、审核、去重。无新内容就不改动源文件。main 分支更新后，Publish CV Monitor 自动校验并发布。
+- GitHub Actions 另于北京时间每天 09:47、21:47 计划检查线上档案。发布前比对新闻、项目、国别指南和 IAA 历史，拒绝历史缺失和日期回退。定时检查无差异时跳过发布。也可在 Actions 中对 main 手动运行，权限和原排期保持不变。
+- 本地使用 Python 3.12 和 Node.js 22 以上，运行 `python3 pipeline/sync.py` 从本仓库校验并构建，输出到 public 目录。运行 `python3 -m http.server 8080 --directory public` 后访问本机 8080 端口。采集依赖另见 UPDATE.md。
 - 数据见 web/data，缩略图存于 web/photos.json。网页样式、脚本和数据均可在本地使用。原文及配图权利归各来源，地图使用 Natural Earth 数据。
 
 ## 专题入口
@@ -18,4 +19,4 @@
 - [出海地图](https://evan115726.github.io/global-cv-monitor/#map) 按企业、国家、产品、生产方式和进度筛选海外制造项目。点按数字放大并选择项目，可查看当地合作方、组装工艺、产品、投产记录及来源。坐标按所在城市或工业园区示意。
 - [国别指南](https://evan115726.github.io/global-cv-monitor/#policy) 可选择两个市场对比商用车准入、运营和收费要求。核对日期见页面，具体合规请查看主管部门原文。
 - [政策动态](https://evan115726.github.io/global-cv-monitor/#policy/news) 单独展示最新立法和监管进展。点开详情可复制地址分享该则新闻。
-- 新闻按原始发布日期排序，首次报道与事件发生日分别记录。网站功能随源码版本发布，日常新闻与档案更新由上述定时任务同步。
+- 新闻按原始发布日期排序，首次报道与事件发生日分别记录。页面功能和已核验的内容均以主站发布版本为准。
