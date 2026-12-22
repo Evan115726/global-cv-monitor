@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:44:45+00:00",
+  "updatedAt": "2026-12-22T07:45:19+00:00",
   "items": [
     {
       "id": "123d910c656271e8",
@@ -1107,6 +1107,40 @@
         "车队运营",
         "充换电"
       ]
+    },
+    {
+      "id": "e84670458ffb3867",
+      "key": "france-budget-2027-adopted-electric-truck-electricity-excise",
+      "source": {
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+        "name": "Assemblée nationale · T.A. n°413",
+        "official": true
+      },
+      "image": "",
+      "title": "法国议会通过2027年财政法案，拟降低纯电货车用电消费税",
+      "summary": "法国国民议会于十二月十八日通过2027年财政法案。文本为符合条件的纯电货运车辆设置0.5欧元/MWh的用电消费税税率，并推动将重型电动车私人充电场站纳入可再生电力减碳凭证体系。财政法案仍待正式公布，用电减税需要欧盟理事会授权及法国实施令，尚不能作为现行电价优惠。天然气及部分生物燃料车辆额外税前扣除基数拟调整为购置成本差额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "0d36c7edcb566f86",
