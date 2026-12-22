@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:45:04+00:00",
+  "updatedAt": "2026-12-22T18:45:47+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -599,6 +599,48 @@
         "新能源",
         "充换电"
       ]
+    },
+    {
+      "id": "b8a2d423fe56f490",
+      "key": "denmark-l40-road-toll-extension-3-5-12t-zero-emission-4-25t-2026-12-18",
+      "source": {
+        "url": "https://motorst.dk/nyt-til-virksomheder/nye-regler-paa-motoromraadet-fra-2027",
+        "name": "丹麦车辆管理局",
+        "official": true
+      },
+      "image": "",
+      "title": "丹麦将货车里程收费扩大至3.5吨以上，4.25吨零排放车辆获豁免",
+      "summary": "丹麦议会于12月18日通过L40法案，车辆管理局21日公告，2027年1月5日起按里程收费的货运车辆范围由12吨及以上降至超过3.5吨，新增3.501至11.999吨车辆分档。技术允许总质量超过3.5吨且不超过4.25吨的零排放货运车辆豁免该项道路通行费。轻型纯电货车的运营成本优势有望得到强化，法案已获议会通过，正式公报预计年底前发布。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "documents": [
+        {
+          "name": "丹麦议会 L40",
+          "url": "https://www.ft.dk/samling/20261/lovforslag/l40/index.htm",
+          "official": true,
+          "published": "2026-12-18"
+        }
+      ],
+      "countries": [
+        "丹麦"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已通过",
+        "effective": "2027-01-05"
+      }
     },
     {
       "id": "6221bbd2569b94a0",
