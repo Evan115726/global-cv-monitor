@@ -2258,6 +2258,313 @@
           "url": "https://www.chinatruck.org/news/202612/13_145138.html"
         }
       ]
+    },
+    {
+      "id": "id-purwakarta-farizon",
+      "brand": "吉利远程",
+      "country": "印度尼西亚",
+      "region": "东南亚",
+      "city": "西爪哇省普哇加达（地区示意）",
+      "lat": -6.56,
+      "lon": 107.44,
+      "site": "Handal 普哇加达代工厂",
+      "mode": "KD",
+      "status": "投产",
+      "products": [
+        "VAN"
+      ],
+      "partner": "远程与当地经销商 Arista Group、制造伙伴 PT Handal Indonesia Motor（HIM）合作，HIM 负责当地组装。",
+      "models": "V8E 纯电动厢式车。车企称 KD，当地行业报道细分为 CKD。",
+      "milestone": "2026年8月13日，远程首个海外 KD 项目完成首辆 V8E 组装下线。车企确认当地生产，未公布该车型专属投资或产能。HIM 多厂总产能不能计入该项目。",
+      "verification": "企业确认首车及日期，厂区和代工分工按行业报道核对，散件深度按企业口径。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "吉利远程 · 印尼首车下线",
+          "url": "https://www.geelycv.com/news/brandnews/202609/0915/"
+        },
+        {
+          "name": "远程印尼 · 组装项目启用",
+          "url": "https://farizonautoindonesia.co.id/pabrik-kd-pertama-farizon-di-luar-negeri-resmi-beroperasi-di-indonesia-v8e-rakitan-lokal-pertama-meluncur-dari-lini-produksi/"
+        },
+        {
+          "name": "Paul Tan · 厂区与代工方",
+          "url": "https://paultan.org/2026/08/14/farizon-begins-ckd-in-indonesia-geely-commercial-ev-brands-first-plant-outside-china-v8e-van-from-rm98k/"
+        }
+      ]
+    },
+    {
+      "id": "my-segambut-foton",
+      "brand": "福田",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "吉隆坡泗岩沫（片区示意）",
+      "lat": 3.19,
+      "lon": 101.66,
+      "site": "陈唱泗岩沫一厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "Tan Chong Motor Assemblies（TCMA）承担组装，Angka-Tan Motor 负责当地卡车业务。协会列示厂址为 249 Jalan Segambut。",
+      "models": "福田商用车。经销范围包括轻卡及牵引车，未核实该厂逐车型排产及散件级别。",
+      "milestone": "当地合作方披露自2011年起经销福田卡车。组装业务经陈唱和汽车协会交叉核实，首产时间未披露。该厂与新山 Berjaya 厂分列，不以代理日期代替投产日期。",
+      "verification": "协会列明工厂与品牌，厂方确认组装。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "陈唱集团 · 组装业务与品牌",
+          "url": "https://www.tanchonggroup.com/assembly-manufacturing/"
+        },
+        {
+          "name": "马来西亚汽车协会 · 厂区及品牌名录",
+          "url": "https://maa.org.my/manufacturing.html"
+        },
+        {
+          "name": "Warisan TC · 福田业务分工",
+          "url": "https://www.warisantc.com/business-segments/automotive/"
+        }
+      ]
+    },
+    {
+      "id": "my-tampoi-foton",
+      "brand": "福田",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "柔佛州新山淡杯路（市区示意）",
+      "lat": 1.5,
+      "lon": 103.72,
+      "site": "Berjaya Assembly 新山组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "VAN"
+      ],
+      "partner": "Berjaya Assembly（BASB）负责多品牌合同组装。福田和 Weststar Maxus 共用新山厂区。",
+      "models": "福田柴油及汽油动力商用厢式车，年报未列具体型号或散件级别。",
+      "milestone": "Berjaya Assets 2025财年报告将该系列列为在产产品。马来西亚汽车协会列出新山 Jalan Tampoi 厂区及福田、Weststar 品牌。未核实该系列最新排产、独立产能及投资。",
+      "verification": "年报与协会名录互证，按历史生产记录展示。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "Berjaya Assets · 2025年报汽车业务",
+          "url": "https://www.berjaya.com/pdf/bassets/annual-reports/bjassets25.pdf#page=22"
+        },
+        {
+          "name": "马来西亚汽车协会 · 厂区及品牌名录",
+          "url": "https://maa.org.my/manufacturing.html"
+        }
+      ],
+      "facilityId": "my-tampoi-basb"
+    },
+    {
+      "id": "my-tampoi-maxus",
+      "brand": "上汽大通",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "柔佛州新山淡杯路（市区示意）",
+      "lat": 1.5,
+      "lon": 103.72,
+      "site": "Berjaya Assembly 新山组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "VAN",
+        "微卡"
+      ],
+      "partner": "Berjaya Assembly（BASB）负责多品牌合同组装。福田和 Weststar Maxus 共用新山厂区。",
+      "models": "Weststar Maxus 厢式车及小型货车，年报未列具体型号或散件级别。",
+      "milestone": "Berjaya Assets 2025财年报告将该系列列为在产产品。马来西亚汽车协会列出新山 Jalan Tampoi 厂区及福田、Weststar 品牌。未核实该系列最新排产、独立产能及投资。",
+      "verification": "年报与协会名录互证，按历史生产记录展示。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "Berjaya Assets · 2025年报汽车业务",
+          "url": "https://www.berjaya.com/pdf/bassets/annual-reports/bjassets25.pdf#page=22"
+        },
+        {
+          "name": "马来西亚汽车协会 · 厂区及品牌名录",
+          "url": "https://maa.org.my/manufacturing.html"
+        }
+      ],
+      "facilityId": "my-tampoi-basb"
+    },
+    {
+      "id": "my-serendah-jmc",
+      "brand": "江铃",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "雪兰莪州双文丹（城镇示意）",
+      "lat": 3.36,
+      "lon": 101.6,
+      "site": "陈唱双文丹二厂",
+      "mode": "CKD",
+      "status": "历史投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "江铃与陈唱集团合作，Tan Chong Motor Assemblies 负责当地组装，Angka-Tan Motor 负责车型引入。",
+      "models": "Vigus Pro 四驱皮卡，配备2.0升涡轮增压柴油机。",
+      "milestone": "2021年10月13日当地上市报道确认 Vigus Pro 在双文丹进行 CKD 组装。集团公开资料确认与江铃的组装关系，未核实该车型近期排产、投资或专属产能。",
+      "verification": "陈唱确认合作，行业媒体明确车型、地点与 CKD。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "陈唱集团 · 组装业务与品牌",
+          "url": "https://www.tanchonggroup.com/assembly-manufacturing/"
+        },
+        {
+          "name": "Paul Tan · Vigus Pro 上市及 CKD 组装",
+          "url": "https://paultan.org/2021/10/13/jmc-vigus-pro-4x4-launched-in-malaysia-pick-up-truck-with-ford-2-0-tdci-zf8-auto-ckd-rm98888/"
+        },
+        {
+          "name": "马来西亚汽车协会 · 厂区及品牌名录",
+          "url": "https://maa.org.my/manufacturing.html"
+        }
+      ]
+    },
+    {
+      "id": "nz-tauranga-crrc",
+      "brand": "中车",
+      "country": "新西兰",
+      "region": "澳新",
+      "city": "陶朗加（城市示意）",
+      "lat": -37.69,
+      "lon": 176.16,
+      "site": "Kiwi Bus Builders 陶朗加客车厂",
+      "mode": "车身制造",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "中车电动提供纯电动底盘，Kiwi Bus Builders 在当地制造车身，配套 Tranzurban 在大惠灵顿的公交业务。",
+      "models": "惠灵顿纯电动双层城市公交车，按底盘与车身合作归类。",
+      "milestone": "中车于2017年12月完成首期底盘交付。当地厂商2018年启动首批10辆双层车制造，2021年8月2日披露后续31辆中的首辆交付。批量不代表年产能，未核实整车 KD 或中车自建工厂。",
+      "verification": "底盘企业、车身厂及当地交通主管部门交叉核实。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "Kiwi Bus Builders · 两代双层公交制造",
+          "url": "https://www.kiwibus.co.nz/buses/electric-buses/"
+        },
+        {
+          "name": "大惠灵顿地区议会 · 陶朗加生产安排",
+          "url": "https://www.gw.govt.nz/your-region/news/metlink-to-boost-electric-buses-from-2-to-22-per-cent-of-its-fleet-to-meet-climate-change-goals-and-passenger-growth-2/"
+        },
+        {
+          "name": "中国中车 · 底盘交付与车辆上线",
+          "url": "https://www.crrcgc.cc/crrcgc/2018-07/11/article_7D076C151D504A168F34485DB96A52F3.html"
+        }
+      ]
+    },
+    {
+      "id": "gb-scarborough-byd",
+      "brand": "比亚迪",
+      "country": "英国",
+      "region": "欧洲",
+      "city": "英格兰北约克郡斯卡伯勒（城市示意）",
+      "lat": 54.28,
+      "lon": -0.41,
+      "site": "Alexander Dennis 斯卡伯勒工厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "比亚迪英国与 Alexander Dennis（ADL）联合供车，ADL 负责当地制造，用户为西约克郡联合管理局及 First Bus。",
+      "models": "10.8米 BYD ADL Enviro400EV 纯电双层公交车，搭载比亚迪磷酸铁锂电池。",
+      "milestone": "2021年9月23日，双方公布为利兹 Stourton 停车换乘线路供应的5辆车在斯卡伯勒制造。该厂与苏格兰福尔柯克厂分列，未核实当前排产、KD 深度及专属产能。",
+      "verification": "当地制造商明确标注车型、厂区、客户及批量。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": null,
+      "sources": [
+        {
+          "name": "ADL · 利兹项目生产厂与批次",
+          "url": "https://www.alexander-dennis.com/new-leeds-park-ride-launched-with-five-byd-alexander-dennis-enviro400ev-electric-double-deckers/"
+        }
+      ]
+    },
+    {
+      "id": "sa-jeddah-kinwin",
+      "brand": "恒天领锐",
+      "country": "沙特阿拉伯",
+      "region": "中东",
+      "city": "吉达（规划城市示意）",
+      "lat": 21.54,
+      "lon": 39.17,
+      "site": "吉达客车合资制造项目",
+      "mode": "合资制造",
+      "status": "签约",
+      "products": [
+        "客车"
+      ],
+      "partner": "CHTC KINWIN（南京）与沙特工业投资公司 Dussur、教育运输服务公司 Tatweer Educational Transportation Services 签署合资协议。",
+      "models": "一期拟制造和组装内燃机、纯电动及氢燃料电池客车，面向校车等需求。",
+      "milestone": "2022年3月29日，Dussur 公布合资协议，规划年产3000辆客车。3月30日另签客车产业本地化及技术转移协议。未核实开工或投产，规划规模不计入在产产能。",
+      "verification": "沙特合资方公告和沙特百科确认协议及规划，未确认投产。",
+      "verifiedAt": "2026-12-22",
+      "investment": null,
+      "capacity": "规划年产3000辆客车，未确认建成。",
+      "sources": [
+        {
+          "name": "Dussur · 合资签约、地点及产能",
+          "url": "https://dussur.com/under-the-patronage-of-hrh-minister-of-energy-dussur-company-signs-5-industrial-investment-agreements-in-5-growing-sectors/"
+        },
+        {
+          "name": "Saudipedia · 校车本地化协议",
+          "url": "https://saudipedia.com/en/localization-of-the-bus-industry-in-the-kingdom"
+        }
+      ]
+    },
+    {
+      "id": "ar-larioja-changan",
+      "brand": "长安",
+      "country": "阿根廷",
+      "region": "拉美",
+      "city": "拉里奥哈（城市示意）",
+      "lat": -29.41,
+      "lon": -66.86,
+      "site": "拉里奥哈轻型商用车组装计划",
+      "mode": "本地组装",
+      "status": "规划",
+      "products": [
+        "微卡"
+      ],
+      "partner": "Changan Argentina 推进，品牌在阿根廷的合作方为 Grupo Car One。",
+      "models": "MD201 微型货车，拟在当地组装，未确认散件级别。",
+      "milestone": "2021年11月9日阿根廷政府披露工厂揭幕及拟投资2000万美元。2022年2月报道预计下半年开始生产，预计每年约2500辆。2025年当地代理商又提及恢复进口，尚无实车下线证据，仅保留历史规划。",
+      "verification": "政府确认揭幕及投资计划，车型及预估规模来自当地媒体，未认定投产。",
+      "verifiedAt": "2026-12-22",
+      "investment": "计划投资2000万美元，实际投入未核实。",
+      "capacity": "当时预计年产约2500辆，未核实建成产能。",
+      "sources": [
+        {
+          "name": "阿根廷政府 · 厂房揭幕与计划投资",
+          "url": "https://www.argentina.gob.ar/node/287155"
+        },
+        {
+          "name": "Auto X · 目标车型与预期规模",
+          "url": "https://autoxarg.com.ar/2022/02/09/changan-una-de-las-marcas-chinas-que-mas-crecio-en-2021/"
+        },
+        {
+          "name": "Auto X · 代理商谈恢复进口",
+          "url": "https://autoxarg.com.ar/2025/12/26/changan-informo-que-quiere-volver-a-comercializar-sus-vehiculos-comerciales-en-argentina/"
+        }
+      ]
     }
   ],
   "laws": [

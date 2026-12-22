@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:45:47+00:00",
+  "updatedAt": "2026-12-22T12:24:09+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -44,6 +44,77 @@
         "phase": "已通过",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "e5f81320e70872a3",
+      "key": "us hr8730 connected vehicle security act enrolled text 20261222",
+      "source": {
+        "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730enr",
+        "name": "美国政府出版局 GovInfo",
+        "official": true
+      },
+      "image": "",
+      "title": "美国公布H.R. 8730国会誊清文本，重型车辆进口不适用延期条款",
+      "summary": "美国政府出版局公布《联网汽车安全法案》国会誊清文本。按拟议条款，额定总质量超过4,536公斤的车辆，受管软件、联网硬件及整车非进口交易的相关禁令原则上推迟至2032年12月31日，商务部长另有提前制定规则的权限。整车进口不在这项延期内。此次公布的是两院通过文本，尚未核实总统签署。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "documents": [
+        {
+          "name": "美国政府出版局 · H.R. 8730 誊清文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+          "official": true,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "美国"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "两院通过"
+      }
+    },
+    {
+      "id": "5b52cdecc6758aad",
+      "key": "germany man bayern lion coach e selected shuttles 2026",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/christmas-present-in-red-fc-bayern-hits-the-road-in-an-electric-man-coach/",
+        "name": "MAN",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN为拜仁慕尼黑提供纯电动大巴，拟用于部分接驳行程",
+      "summary": "MAN宣布向拜仁慕尼黑俱乐部提供一辆采用球队涂装的Lion’s Coach E纯电动旅游客车，用于部分接驳行程。该系列按配置可提供320至480千瓦时的可用电量，厂商给出的理想条件续航最高为650公里，球队用车的具体配置未披露。双方还在安联球场推进面向卡车和客车的公共兆瓦级充电站建设。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MAN",
+        "拜仁慕尼黑"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "战略合作",
+        "新能源",
+        "充换电"
+      ]
     },
     {
       "id": "123d910c656271e8",
@@ -386,6 +457,72 @@
         "phase": "已生效",
         "effective": "2026-12-21"
       }
+    },
+    {
+      "id": "a3b46120c9d47213",
+      "key": "hamburg 2030 hochbahn vhh infrastructure fund additional ebuses 202612",
+      "source": {
+        "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/hamburg-unterstuetzt-seine-busflotte-mit-255-millionen-euro-1262210",
+        "name": "德国汉堡市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "汉堡计划到2030年新增约280辆电动公交，明确两家运营商资金分配",
+      "summary": "汉堡市政府宣布，拟从德国联邦基础设施与气候中和专项基金中安排约两亿五千五百万欧元，用于两家市属公交企业购车。其中HOCHBAHN拟获约一亿五千三百万欧元，VHH拟获约一亿零二百万欧元。按计划，到2030年将在现有逾700辆电动公交基础上再增约280辆。公告尚未明确中标车企或实际交付数量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "HOCHBAHN",
+        "VHH"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "政策法规",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "1cf48db443f3d80d",
+      "key": "france transports vibaran man tgx 18.520 renewal three 2026",
+      "source": {
+        "url": "https://press.mantruckandbus.com/france/fideles-a-man-les-transports-vibaran-optent-pour-trois-nouveaux-man-tgx-personnalises/",
+        "name": "MAN 法国",
+        "official": true
+      },
+      "image": "",
+      "title": "法国Vibaran更新三辆MAN TGX牵引车，面向长途运输",
+      "summary": "法国运输企业Transports Vibaran近期以三辆MAN TGX 18.520更新部分车队。企业称，车辆年均行驶超过十万公里，近70%的运输任务需在外过夜。新车采用带卧铺和隔音设计的GM驾驶室，配备D26发动机、变道辅助和预见性巡航系统。图卢兹经销商负责车身涂装、标识及远光灯定制。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "MAN",
+        "Transports Vibaran"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
     },
     {
       "id": "6221bbd2569b94a0",
@@ -1181,6 +1318,43 @@
         "政策法规",
         "充换电",
         "新能源"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
+    },
+    {
+      "id": "d9074b25c4395a28",
+      "key": "eaeu china truck tyres anti dumping extension eec decision 168 20261215",
+      "source": {
+        "url": "https://docs.eaeunion.org/documents/463/11125/",
+        "name": "欧亚经济联盟法律门户 · 欧亚经济委员会",
+        "official": true
+      },
+      "image": "",
+      "title": "欧亚经济联盟将中国卡车轮胎反倾销措施延至2031年",
+      "summary": "欧亚经济委员会通过第168号决定，将针对原产于中国的进口卡车轮胎的反倾销措施延长至二〇三一年十二月十四日（含）。哈萨克斯坦经主管部门确认的本地卡车生产商，为生产和保修所需进口的轮胎可有条件免征。亚美尼亚和吉尔吉斯斯坦另有数量或规格等限制，免税轮胎不得转往其他成员国。决定自正式公布满30个自然日后生效。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "俄罗斯",
+        "白俄罗斯",
+        "哈萨克斯坦",
+        "亚美尼亚",
+        "吉尔吉斯斯坦"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "关税",
+        "零部件"
       ],
       "policy": {
         "phase": "已通过"
@@ -2456,6 +2630,37 @@
       "tags": [
         "海外建厂",
         "属地化生产"
+      ]
+    },
+    {
+      "id": "200c8409457b1afb",
+      "key": "usa los angeles metro ebusco 3.0 60 foot articulated trial dec 2026",
+      "source": {
+        "url": "https://thesource.metro.net/metro-tests-long-range-electric-bus-as-part-of-work-toward-zero-emission-fleet/",
+        "name": "洛杉矶县大都会交通局",
+        "official": true
+      },
+      "image": "",
+      "title": "洛杉矶公交运营方测试60英尺Ebusco纯电动铰接客车",
+      "summary": "洛杉矶县大都会交通局在G线等多条线路测试60英尺长的Ebusco 3.0纯电动铰接客车，考察高速、爬坡及不同模拟载客量下的表现。此前单次充电估算续航300至320英里的数据来自40英尺车型。运营方表示，若要使用联邦资金批量采购，厂商仍需落实美国本土生产并符合相关采购要求。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "Ebusco",
+        "LA Metro"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
       ]
     },
     {
