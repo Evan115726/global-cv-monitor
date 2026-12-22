@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-22T07:45:19+00:00",
+  "updatedAt": "2026-12-22T09:45:47+00:00",
   "items": [
+    {
+      "id": "f225b81c8eff8ab8",
+      "key": "spain rdl 49 2026 january 2027 diesel transport aid extension",
+      "source": {
+        "url": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26787.pdf",
+        "name": "西班牙国家官方公报 BOE",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙公布2027年1月柴油减税及营运补助延长法令",
+      "summary": "西班牙官方公报公布第49/2026号皇家法令，将柴油税减免20欧分/升及符合条件的营运车辆专项补助5欧分/升延至2027年1月31日；当月常规营运柴油退税为零。不符合退税条件且满足运输许可等要求的部分货车可获按车补助，其中7.5吨以下卡车55欧元、轻型货车25欧元，纯电及氢动力车辆不适用。法令公布次日生效，燃油扶持并非全年政策。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "documents": [
+        {
+          "name": "西班牙政府内阁会议公告",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261221-referencia-rueda-de-prensa-ministros.aspx",
+          "official": true,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过",
+        "effective": "2027-01-01"
+      }
+    },
     {
       "id": "123d910c656271e8",
       "key": "福田加纳特马玉柴机械泵重卡发布",
