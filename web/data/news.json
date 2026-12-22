@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:29:08.734Z",
+  "updatedAt": "2026-12-22T04:44:39+00:00",
   "items": [
     {
       "id": "123d910c656271e8",
@@ -252,6 +252,48 @@
       ],
       "policy": {
         "phase": "已通过"
+      }
+    },
+    {
+      "id": "13c1c6da4d1c7ff3",
+      "key": "italy-law-235-2026-road-haulage-finance-leasing-moratorium",
+      "source": {
+        "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00253&atto.dataPubblicazioneGazzetta=2026-12-21&elenco30giorni=true",
+        "name": "Gazzetta Ufficiale",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利货运车辆融资租赁缓缴政策正式转为法律",
+      "summary": "意大利十二月二十一日发布第235号法律，次日生效，确认此前货运行业金融支持措施。登记在册的第三方道路货运企业可申请缓缴2026年十一月1日至2027年三月31日到期的车辆融资租赁全部租金或仅本金，合同期限相应顺延，利息仍按合同约定支付。此措施缓解现金流压力，并非购车补贴或经营租赁免租。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "documents": [
+        {
+          "name": "Gazzetta Ufficiale · Art. 3",
+          "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261221&edizione=0&estensione=pdf&numeroGazzetta=296&numeroSupplemento=0&progressivo=0&tipoSerie=SG&tipoSupplemento=GU",
+          "official": true,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "金融租赁"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-22"
       }
     },
     {
