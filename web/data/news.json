@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:45:41+00:00",
+  "updatedAt": "2026-12-22T20:46:17+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -677,6 +677,44 @@
       "policy": {
         "phase": "公开征询"
       }
+    },
+    {
+      "id": "4dba8efccb2beb30",
+      "key": "austria-byd-first-n1-registrations-2026-december-20-provisional",
+      "source": {
+        "url": "https://www.statistik.at/fileadmin/pages/77/NeuzulassungenKfz2026Dezember1Bis20VorlaeufigeDaten.ods",
+        "name": "奥地利统计局",
+        "official": true
+      },
+      "image": "",
+      "title": "奥地利比亚迪首次出现2026年N1车辆注册",
+      "summary": "奥地利统计局十二月二十一日发布初步品牌注册数据，十二月前20日比亚迪N1类车辆新注册5辆，对比今年一至十一月汇总表，此前未出现该品牌N1注册。同期大通40辆，市场份额2.3%，全部N1新注册1769辆。数据尚非完整月份，未披露比亚迪车型及动力类型，亦可能包含短期注册。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "奥地利统计局",
+          "url": "https://www.statistik.at/fileadmin/pages/77/EN4_NewRegistrationsVehicletypeMakeJanuaryToNovember2026.ods",
+          "official": true,
+          "published": "2026-12-10"
+        }
+      ],
+      "countries": [
+        "奥地利"
+      ],
+      "companies": [
+        "比亚迪",
+        "上汽大通"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "市场销量"
+      ]
     },
     {
       "id": "6221bbd2569b94a0",
