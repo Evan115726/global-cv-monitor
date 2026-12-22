@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:45:36+00:00",
+  "updatedAt": "2026-12-22T15:46:03+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -1793,6 +1793,44 @@
       "tags": [
         "试运行",
         "车队运营"
+      ]
+    },
+    {
+      "id": "26b9408aa191b3a0",
+      "key": "italy-vco-trasporti-byd-electric-bus-framework-award-20261215",
+      "source": {
+        "url": "https://vcotrasporti-appalti.maggiolicloud.it/PortaleAppalti/it/ppgare_detail.wp?actionPath=%2FExtStr2%2Fdo%2FFrontEnd%2FEsiti%2FviewLotti.action&codice=G00757&currentFrame=7",
+        "name": "VCO Trasporti 采购结果",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪中标意大利VCO Trasporti纯电动客车采购框架",
+      "summary": "意大利公共交通运营商VCO Trasporti公布纯电动客车采购框架招标结果，比亚迪欧洲公司于十二月十五日中标，采购方公布的招标金额为四百五十万欧元，项目采购结果于十二月十七日公开。该项目是框架采购，并非已确认全部金额的实际订单；具体采购车辆数量、车型、交付时间和后续执行订单尚未披露。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "documents": [
+        {
+          "name": "VCO Trasporti 采购方公告",
+          "url": "https://vcotrasporti-appalti.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G00757",
+          "official": true,
+          "published": "2026-12-17"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源"
       ]
     },
     {
