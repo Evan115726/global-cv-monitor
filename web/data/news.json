@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:44:39+00:00",
+  "updatedAt": "2026-12-22T05:44:45+00:00",
   "items": [
     {
       "id": "123d910c656271e8",
@@ -294,6 +294,53 @@
       "policy": {
         "phase": "已生效",
         "effective": "2026-12-22"
+      }
+    },
+    {
+      "id": "5873fb25e83a25c9",
+      "key": "uk-eu-turkiye-origin-flexibility-2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/trade-and-cooperation-agreement-partnership-council-decision-number-2-for-2026-rules-of-origin-for-electric-vehicles-and-batteries/trade-and-cooperation-agreement-partnership-council-decision-number-2-for-2026-rules-of-origin-for-electric-vehicles-and-batteries-html",
+        "name": "GOV.UK · EU–UK Partnership Council",
+        "official": true
+      },
+      "image": "",
+      "title": "英国与欧盟、土耳其通过新能源车辆原产地过渡安排",
+      "summary": "英国十二月二十一日分别与欧盟、土耳其通过并实施原产地过渡安排。现行规则仍于2027年起切换，符合过渡清单及条件的2026年供应商声明可支持相关车辆原产地证明至2028年底；电池及正极活性材料可采用账务分离核算至2029年底，涉及卡车、客车等。并非所有车辆免税，也不赋予中国整车中转优惠原产地资格。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "documents": [
+        {
+          "name": "GOV.UK · UK–Türkiye Joint Committee",
+          "url": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions/decision-12026-of-the-uk-turkey-joint-committee",
+          "official": true,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "英国",
+        "欧盟",
+        "土耳其"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "皮卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "关税",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-21"
       }
     },
     {
