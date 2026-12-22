@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:21:00.175Z",
+  "updatedAt": "2026-12-22T00:29:08.734Z",
   "items": [
     {
       "id": "123d910c656271e8",
@@ -68,18 +68,25 @@
       "id": "e0faff3c909a49fa",
       "key": "Kinetic奥克兰Halsey Street场站架空充电",
       "source": {
-        "url": "https://transporttalk.co.nz/news/kinetic-installs-automated-electric-bus-charging-at-auckland-city-depot",
-        "name": "TransportTalk",
-        "official": false
+        "url": "https://www.wearekinetic.com/newsroom/kinetic-introduces-automated-electric-bus-charging-at-auckland-city-depot",
+        "name": "Kinetic",
+        "official": true
       },
-      "image": "https://transporttalk.co.nz/wp-content/uploads/2026/12/kinetic-electric-buses-halsey-street-charging-gantry-688x459.jpg",
-      "title": "新西兰Kinetic在奥克兰安装架空充电系统，可同时为18辆公交补能",
-      "summary": "Kinetic在奥克兰市中心Halsey Street公交场站安装自动架空充电系统，可同时为18辆电动公交充电。配合既有地面充电设备，场站可同时服务36辆车。传感器识别车辆并确认停车位置后，电动卷盘下放充电线，充电完成后自动收回。系统按车辆需求和场站可用电力分配功率。",
+      "image": "",
+      "title": "新西兰Kinetic完成奥克兰公交场站改造，可同时为36辆车充电",
+      "summary": "Kinetic已在奥克兰市中心Halsey Street场站安装自动架空充电系统，可同时为18辆电动公交充电，配合原有地面设备可同时服务36辆车。传感器识别车辆并确认停车位置后，电动卷盘下放充电线，充电结束后自动收回，减少人工搬运并腾出场内通行空间。",
       "region": "澳新",
       "outbound": false,
       "published": "2026-12-21",
       "eventDate": null,
-      "related": [],
+      "related": [
+        {
+          "url": "https://transporttalk.co.nz/news/kinetic-installs-automated-electric-bus-charging-at-auckland-city-depot",
+          "name": "TransportTalk",
+          "official": false,
+          "published": "2026-12-21"
+        }
+      ],
       "countries": [
         "新西兰"
       ],
@@ -93,6 +100,159 @@
         "充换电",
         "新能源"
       ]
+    },
+    {
+      "id": "bbcdb07cd19a5b67",
+      "key": "eu-iaa-council-no-mandate-2026-12-21-handoff",
+      "source": {
+        "url": "https://www.aa.com.tr/en/europe/eu-auto-industry-deals-stall-as-irish-presidency-ends/4165968",
+        "name": "阿纳多卢通讯社",
+        "official": false
+      },
+      "image": "",
+      "title": "IAA与乘用车及VAN排放修订未获理事会授权，将延至新年续议",
+      "summary": "据阿纳多卢通讯社十二月21日报道，欧盟理事会爱尔兰轮值主席国发言人表示，成员国未就《工业加速法案》及乘用车与VAN二氧化碳排放标准修订达成妥协，两项工作将在新年继续，由接任轮值主席国的立陶宛推进。两份文件均未形成理事会共同谈判立场，汽车原产地条件和VAN排放修订仍非生效要求。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
+    {
+      "id": "eb3e2d7147c0a56b",
+      "key": "gdynia-solaris-20-bus-order-2026-12-21",
+      "source": {
+        "url": "https://www.gdynia.pl/mieszkaniec/co-nowego,2774/podpisano-umowe-na-dostawe-pierwszych-20-elektrobusow,600567",
+        "name": "格丁尼亚市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰格丁尼亚正式签约采购20辆Solaris纯电公交",
+      "summary": "波兰格丁尼亚市政府公告显示，当地公交运营商于十二月二十一日与Solaris签署首批20辆纯电公交采购合同，计划2027年秋季投入线路。另20辆拟于次年一月签约，尚未签署。两批采购及配套场站充电设施总计获欧盟逾一亿两千三百万兹罗提资助，不是首批车辆合同金额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "a86847464899463f",
+      "key": "man-etgl-jordan-first-customer-handover-2026-12",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/man-delivers-first-etgl-to-a-customer/",
+        "name": "MAN Truck & Bus",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN向德国客户交付首辆12吨纯电eTGL",
+      "summary": "MAN于十二月二十一日披露，已向德国建材供应商W. & L. Jordan交付首辆12吨eTGL，用于柏林及周边配送。这是客户车队的首辆电动卡车。厂商标称可用电量160 kWh、最大载重6.6吨及最长续航310公里，非车队实测。eTGL已在波兰克拉科夫量产，16吨eTGM计划2027年一月在同厂量产。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国",
+        "波兰"
+      ],
+      "companies": [
+        "MAN"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "ce51ca4675f6a49c",
+      "key": "Transerco河内6线57辆小型电动公交20261219投运",
+      "source": {
+        "url": "https://transerco.com.vn/vi/tin-buyt/transerco-thong-bao-thay-the-phuong-tien-dien-tuyen-buyt-so-13-23-97-104-105-106-va-dieu-chinh-bieu-do-van-hanh-tuyen-106-tu-19122026.html",
+        "name": "河内运输总公司 Transerco",
+        "official": true
+      },
+      "image": "",
+      "title": "越南河内6条公交线路投入57辆小型电动客车",
+      "summary": "河内运输总公司（Transerco）在旗下6条公交线路投入57辆小型纯电动客车，替换这些线路原有的全部柴油车。每辆新车可载30人，采用低地板设计并配备无障碍设施。运营商同时调整了106路的运行计划。据公司公告，今年以来已在32条线路累计投运441辆各型电动公交。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-19",
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "Transerco"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "144716a9e2746d1e",
+      "key": "西班牙国家公路客运特许经营34走廊剩余31项目获批202612",
+      "source": {
+        "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261221-referencia-rueda-de-prensa-ministros.aspx",
+        "name": "西班牙政府",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙批准剩余31个国家公路客运项目，特许经营将提高车辆排放要求",
+      "summary": "西班牙内阁批准国家公路客运特许经营网络剩余31个项目。新网络共设34条走廊、609条线路，保留现有线路和站点，后续将分批招标。新特许经营合同将提高车辆安全要求，推动更新车队、增加零排放和低排放客车，并引入智能交通系统及电子验票和售票工具。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "6221bbd2569b94a0",
@@ -193,6 +353,37 @@
       "policy": {
         "phase": "审议中"
       }
+    },
+    {
+      "id": "4e42c677d05947bb",
+      "key": "de-hagen-hausemann-mager-byd-2026-bus-framework-lot2",
+      "source": {
+        "url": "https://vergabekarte.de/vergabe/elektrifizierung-der-linienbusflotte-rahmenvereinbarung-fuer-e567bf23-4f93-4c7c-b55a-d57b7b21ec9b",
+        "name": "Vergabekarte（德国公共采购公告数据）",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪获德国哈根最多六辆纯电公交的采购框架",
+      "summary": "德国哈根公交运营商Hausemann & Mager将低地板纯电公交采购第二标段授予比亚迪欧洲，范围为最多六辆12米非铰接公交，并包含操作人员培训，框架金额上限为3,282,000欧元。最多一辆低地板纯电铰接公交的第一标段由Solaris获得。框架上限并非实际下单或交付数量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-20",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "比亚迪",
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源"
+      ]
     },
     {
       "id": "efabbb56a9f6336d",
@@ -794,6 +985,38 @@
       "tags": [
         "客户订单",
         "新能源"
+      ]
+    },
+    {
+      "id": "74b40f10358eea92",
+      "key": "4 Gen Logistics长滩港增配20辆沃尔沃VNR Electric车队达109辆",
+      "source": {
+        "url": "https://www.volvogroup.com/en/news-and-media/news/2026/dec/4-gen-logistics-adds-20-volvo-electric-trucks.html",
+        "name": "沃尔沃集团",
+        "official": true
+      },
+      "image": "",
+      "title": "美国长滩港短驳车队新增20辆沃尔沃纯电重卡",
+      "summary": "美国物流商4 Gen Logistics在加州长滩港的短驳车队新增20辆沃尔沃VNR Electric纯电重卡，零排放卡车总数增至109辆。新车已用于现有港口短驳业务，由港内场站的30个充电站提供补能。在建的二期工程计划增设10台兆瓦级充电设备，单台功率最高可达1,200千瓦。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "沃尔沃",
+        "4 Gen Logistics"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营",
+        "充换电"
       ]
     },
     {
@@ -2902,6 +3125,36 @@
       "policy": {
         "phase": "公开征询"
       }
+    },
+    {
+      "id": "86a37c34ee8877cd",
+      "key": "First Bus Portsmouth Hilsea电动公交场站规划获批",
+      "source": {
+        "url": "https://news.firstbus.co.uk/news/first-bus-secures-planning-consent-for-portsmouths-new-electric-bus-depot",
+        "name": "First Bus",
+        "official": true
+      },
+      "image": "",
+      "title": "英国朴茨茅斯电动公交场站获规划许可，首期可为50辆车充电",
+      "summary": "英国公交运营商First Bus取得朴茨茅斯希尔西地区新场站的规划许可。项目将在原新闻中心地块建设司机休息、洗车、日常维护和充电设施，初期可为最多50辆公交车充电，后续可扩至99辆。工程时间表尚未确定，公司希望首批零排放公交在未来24个月内从该站发车。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "First Bus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "新能源"
+      ]
     },
     {
       "id": "f39980e0c2b93f9b",

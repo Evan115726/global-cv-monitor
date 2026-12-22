@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-21",
+  "plantsReviewed": "2026-12-22",
   "plants": [
     {
       "brand": "福田",
@@ -2000,6 +2000,262 @@
         {
           "name": "Volgren · 丹德农生产基地",
           "url": "https://volgren.com.au/volgren-celebrates-5000th-bus-out-of-dandenong/"
+        }
+      ]
+    },
+    {
+      "products": [
+        "客车"
+      ],
+      "investment": "超过2900万阿塞拜疆马纳特",
+      "capacity": "2026年9月园区披露计划年组装250至300辆，2025年3月早期规划年产500辆。",
+      "verifiedAt": "2026-12-22",
+      "id": "az-sumgayit-byd",
+      "region": "中亚及独联体",
+      "country": "阿塞拜疆",
+      "city": "苏姆盖特工业园（城市示意）",
+      "lat": 40.59,
+      "lon": 49.67,
+      "brand": "比亚迪",
+      "site": "AEAF 电动公交组装厂",
+      "mode": "SKD",
+      "status": "投产",
+      "partner": "阿塞拜疆企业发展基金、SARDA Group 与比亚迪共同发起 AEAF，由当地工厂组装。BakuBus 是首车接收方。",
+      "models": "12 米 BYD K9UD 纯电动公交，载客 82 人。电动卡车仍属后续设想。",
+      "verification": "经济部和园区公告确认首批SKD和后续交付，产能按披露时间区分。",
+      "milestone": "2025年9月经济部确认首批采用 SKD 组装，首车交付 BakuBus。2026年8月纳希切万投运的60辆也由该厂组装。9月园区披露投资超2900万马纳特，计划每年组装250至300辆。早期年产500辆为2025年3月规划，实际年产量未披露。",
+      "sources": [
+        {
+          "name": "经济区发展署 · 2026年9月组装进度与投资",
+          "url": "https://economiczones.gov.az/post/elektrik-avtobuslarinin-yigimi-davam-etdirilir"
+        },
+        {
+          "name": "阿塞拜疆经济部 · SKD与首车交付",
+          "url": "https://economy.gov.az/en/post/2939/assembly-of-electric-buses-in-azerbaijan-successfully-continues"
+        },
+        {
+          "name": "阿塞拜疆经济部 · 早期产能规划",
+          "url": "https://www.economy.gov.az/en/post/2594/sumqayit-kimya-senaye-parkinda-yeni-rezident"
+        }
+      ]
+    },
+    {
+      "products": [
+        "客车"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-22",
+      "region": "中亚及独联体",
+      "country": "哈萨克斯坦",
+      "city": "阿拉木图（城市示意）",
+      "lat": 43.24,
+      "lon": 76.89,
+      "facilityId": "kz-hyundai-trans-almaty",
+      "status": "历史投产",
+      "id": "kz-almaty-golden-dragon",
+      "brand": "金旅",
+      "site": "Hyundai Trans Almaty 客车生产线",
+      "mode": "CKD",
+      "partner": "Astana Motors 旗下 Hyundai Trans Almaty 本地生产金旅（Golden Dragon）客车，与福田专用车项目共用厂区。",
+      "models": "城市客车、校车。当地企业另于2019年披露组装18米铰接公交。",
+      "milestone": "2019年当地厂商披露60辆本地组装的金旅铰接公交投入运营。哈方主管部门确认，2023年金旅全散件生产线启用，含焊装与涂装工序。当年生产城市公交425辆、校车200辆，均为产量。未核实近期排产或专线产能。",
+      "verification": "哈方政府核实CKD工艺与历史产量，合作方确认早期车型。",
+      "sources": [
+        {
+          "name": "哈萨克斯坦工业和建设部 · 产线与产品",
+          "url": "https://www.gov.kz/memleket/entities/mps/press/news/details/794100?lang=ru"
+        },
+        {
+          "name": "Astana Motors · 18米铰接公交",
+          "url": "https://astana-motors.kz/en/news/672/"
+        },
+        {
+          "name": "金旅 · 阿拉木图KD客车发运",
+          "url": "https://www.goldendragonbus.com/news/272941.html"
+        }
+      ]
+    },
+    {
+      "products": [
+        "专用车"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-22",
+      "region": "中亚及独联体",
+      "country": "哈萨克斯坦",
+      "city": "阿拉木图（城市示意）",
+      "lat": 43.24,
+      "lon": 76.89,
+      "facilityId": "kz-hyundai-trans-almaty",
+      "status": "历史投产",
+      "id": "kz-almaty-foton",
+      "brand": "福田",
+      "site": "Hyundai Trans Almaty 消防车项目",
+      "mode": "专用车改装",
+      "partner": "Astana Motors 旗下 Hyundai Trans Almaty 使用福田底盘制造消防车辆，与金旅客车共用厂区。",
+      "models": "基于福田平台的快速响应消防车，具体底盘型号未公开。",
+      "milestone": "2022年当地企业确认该厂生产福田专用车辆，2024年哈方政府调研记录明确列出福田快速响应消防车。现有材料未确认底盘在当地散件组装，未按福田 CKD 计算。近期产量与投资额待核实。",
+      "verification": "政府与厂方确认专用车制造，底盘来源方式待核实。",
+      "sources": [
+        {
+          "name": "哈萨克斯坦工业和建设部 · 产线与产品",
+          "url": "https://www.gov.kz/memleket/entities/mps/press/news/details/794100?lang=ru"
+        },
+        {
+          "name": "Astana Motors · 商用车厂生产品牌",
+          "url": "https://astana-motors.kz/en/news/382/"
+        }
+      ]
+    },
+    {
+      "products": [
+        "客车"
+      ],
+      "investment": "约30亿埃塞俄比亚比尔（全厂）",
+      "capacity": "全厂年产能超过1000辆电动车，包含货车等其他产品。",
+      "verifiedAt": "2026-12-22",
+      "region": "非洲",
+      "country": "埃塞俄比亚",
+      "brand": "金旅",
+      "id": "et-debre-birhan-golden-dragon",
+      "city": "阿姆哈拉州德布雷伯尔汉（城市示意）",
+      "lat": 9.68,
+      "lon": 39.53,
+      "site": "BKG 德布雷伯尔汉电动车厂",
+      "status": "投产",
+      "mode": "KD",
+      "lines": [
+        {
+          "mode": "CKD",
+          "products": [
+            "客车"
+          ]
+        },
+        {
+          "mode": "SKD",
+          "products": [
+            "客车"
+          ]
+        }
+      ],
+      "partner": "厦门金旅与 Belayneh Kindie Group（BKG）合作，金旅供散件，BKG 在当地装配，另有格兰基地。",
+      "models": "纯电动公交及小型客车。工厂采用全散件和半散件组装，各车型对应方式待核。",
+      "milestone": "金旅确认合作工厂于2023年建成，2024年开始批量组装电动客车，2025年4月在亚的斯亚贝巴交付100辆本地组装的12米公交。当地披露投资约30亿比尔、年产能超1000辆，均为全厂口径，含其他车型。",
+      "verification": "金旅与当地合作方公告、研究机构实地报告交叉核对。",
+      "sources": [
+        {
+          "name": "金旅 · 合作工厂与交付节点",
+          "url": "https://goldendragonbus.com/news/273152.html"
+        },
+        {
+          "name": "BKG · 德布雷伯尔汉工厂",
+          "url": "https://www.belayneh.et/bkg-launches-ethiopias-first-large-scale-electric-vehicle-ev-manufacturing-facility-in-debre-birhan/"
+        },
+        {
+          "name": "全球绿色增长研究所 · 两处工厂分工，第52页",
+          "url": "https://gggi.org/wp-content/uploads/2026/07/Angolan-Delegates-Visit-Summary-Report.pdf#page=52"
+        },
+        {
+          "name": "埃塞俄比亚通讯社 · 厂区投资",
+          "url": "https://www.ena.et/web/eng/w/eng_4537937"
+        }
+      ]
+    },
+    {
+      "products": [
+        "客车"
+      ],
+      "investment": "25亿埃塞俄比亚比尔（综合厂区）",
+      "capacity": "全厂每年700辆汽车，含其他品牌，非金旅专属。",
+      "verifiedAt": "2026-12-22",
+      "region": "非洲",
+      "country": "埃塞俄比亚",
+      "brand": "金旅",
+      "id": "et-gelan-golden-dragon",
+      "city": "奥罗米亚州格兰（城镇示意）",
+      "lat": 8.84,
+      "lon": 38.82,
+      "site": "BK Metal Engineering 格兰组装基地",
+      "status": "历史投产",
+      "mode": "本地组装",
+      "partner": "Belayneh Kindie Group 旗下 BK Metal Engineering Complex 在格兰组装金旅电动小客车，并从事车身及挂车制造。",
+      "models": "Golden Dragon 电动小客车，散件级别未披露。",
+      "milestone": "厂方披露格兰工厂于2017年设立，2023年6月启动逾200辆电动小客车的装配工作。该批规模不等于交付量。投资25亿比尔和年产700辆汽车均属综合厂区，未披露金旅单独产能。",
+      "verification": "合作方资料确认品牌和当地装配，独立于德布雷伯尔汉厂。",
+      "sources": [
+        {
+          "name": "BKG · 格兰基地介绍，第32页",
+          "url": "https://www.belayneh.et/wp-content/uploads/2025/01/BKG-Company-Profile-Friday-compressed-copy.pdf#page=32"
+        },
+        {
+          "name": "全球绿色增长研究所 · 两处工厂分工，第52页",
+          "url": "https://gggi.org/wp-content/uploads/2026/07/Angolan-Delegates-Visit-Summary-Report.pdf#page=52"
+        }
+      ]
+    },
+    {
+      "products": [
+        "客车"
+      ],
+      "investment": null,
+      "capacity": "满产预计每月600辆以上",
+      "verifiedAt": "2026-12-22",
+      "id": "eg-october-golden-dragon",
+      "region": "非洲",
+      "country": "埃及",
+      "city": "吉萨省十月六日城（签约厂区所在城市）",
+      "lat": 29.94,
+      "lon": 30.92,
+      "brand": "金旅",
+      "site": "El Kasrawy 小客车 CKD 项目",
+      "mode": "CKD",
+      "status": "历史投产",
+      "partner": "厦门金旅向 El Kasrawy 提供全散件。当地工业发展部门受访时披露，El Kasrawy 与 Aboul Fotouh 签约使用后者工厂组装。",
+      "models": "Golden Dragon 小型客车，与苏伊士的金龙（King Long）大客车项目分列。",
+      "milestone": "2022年首车下线，企业披露满产后月产能可达600辆以上。2025年金旅披露其埃及工厂累计生产逾6000辆轻客，未细分各产线。点位按签约厂区所在城市标注，当期排产待核。",
+      "verification": "金旅确认埃及累计产量，中方采访核实CKD与合作方，厂址依据当地签约报道。",
+      "sources": [
+        {
+          "name": "厦门金旅 · 埃及累计生产情况",
+          "url": "https://www.goldendragonbus.com/news/273134.html"
+        },
+        {
+          "name": "东南网 · CKD项目与设计产能",
+          "url": "https://fjnews.fjsen.com/wap/2023-10/30/content_31443690.htm"
+        },
+        {
+          "name": "Al Mal · 装配合同与厂址",
+          "url": "https://almalnews.com/1132046/%C2%AB%D8%A7%D9%84%D9%82%D8%B5%D8%B1%D8%A7%D9%88%D9%89%C2%BB-%D8%AA%D9%88%D9%82%D8%B9-%D8%B9%D9%82%D8%AF-%D8%AA%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D9%8A%D9%83%D8%B1%D9%88%D8%A8%D8%A7%D8%B5-%D8%AC%D9%88%D9%84%D8%AF%D9%86-%D8%AF%D8%B1%D8%A7%D8%AC%D9%88%D9%86/"
+        }
+      ]
+    },
+    {
+      "products": [
+        "重卡"
+      ],
+      "investment": null,
+      "capacity": null,
+      "verifiedAt": "2026-12-22",
+      "id": "mm-satori-baic",
+      "region": "东南亚",
+      "country": "缅甸",
+      "city": "仰光（仅为签约地，厂址未公布）",
+      "lat": 16.8,
+      "lon": 96.16,
+      "brand": "北汽重卡",
+      "site": "Satori Grande 重卡 SKD 合作协议",
+      "mode": "SKD",
+      "status": "签约",
+      "partner": "北汽重型汽车有限公司与缅甸 Satori Grande 签署战略合作协议，拟共同推进组装厂和备件供应。",
+      "models": "拟导入干线物流、工程建设和矿产运输重卡，具体型号待核。",
+      "milestone": "2026年12月13日双方在仰光签约，拟采用半散件组装。12月14日卡车网转引北汽重卡消息。地图仅标签约城市，未确认厂址、开工、投产、投资金额或产能。",
+      "verification": "行业媒体转引企业消息，确认签约，未核实建设进度。",
+      "sources": [
+        {
+          "name": "卡车网 · 转引北汽重卡签约信息",
+          "url": "https://www.chinatruck.org/news/202612/13_145138.html"
         }
       ]
     }
