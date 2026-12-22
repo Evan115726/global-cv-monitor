@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:24:09+00:00",
+  "updatedAt": "2026-12-22T13:45:36+00:00",
   "items": [
     {
       "id": "f225b81c8eff8ab8",
@@ -522,6 +522,49 @@
       "tags": [
         "车辆交付",
         "车队运营"
+      ]
+    },
+    {
+      "id": "268e07d2e0fb3ae9",
+      "key": "france jacky perrenot supervan urban logistics acquisition december 2026",
+      "source": {
+        "url": "https://www.lofficieldestransporteurs.fr/actualites/jacky-perrenot-rachete-supervan-pour-renforcer-son-offre-de-livraison-express-976168.php",
+        "name": "L’Officiel des transporteurs",
+        "official": false
+      },
+      "image": "",
+      "title": "法国Jacky Perrenot收购城市配送平台Supervan，拓展电动VAN配送",
+      "summary": "法国物流集团Jacky Perrenot于十二月二十一日宣布收购城市配送平台Supervan，将其并入JP Home。平台连接约300家合作承运商、650多家企业客户，覆盖6至20立方米轻型货车及带尾板的重型货车等车型，2025年处理约20万笔配送订单，自2026年夏季起纯电轻商配送比例超过50%。本次为物流平台并购，交易金额及后续车辆采购计划未披露。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "documents": [
+        {
+          "name": "Supervan企业公告",
+          "url": "https://fr.linkedin.com/posts/supervan_nous-rejoignons-le-groupe-jacky-perrenot-activity-7540725298812825600-L1Df",
+          "official": true,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Jacky Perrenot",
+        "Supervan"
+      ],
+      "products": [
+        "VAN",
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "投资并购",
+        "商业模式",
+        "车队运营",
+        "新能源"
       ]
     },
     {
