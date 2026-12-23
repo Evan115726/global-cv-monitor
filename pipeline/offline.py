@@ -1,5 +1,6 @@
 """Create a self-contained HTML snapshot for restricted networks."""
 import base64
+import insights
 import json
 import re
 import sys
@@ -15,6 +16,7 @@ def build(output):
     app=(WEB/'app.js').read_text('utf8')
     catalog=json.loads((WEB/'data/catalog.json').read_text('utf8'))
     news=json.loads((WEB/'data/news.json').read_text('utf8'))
+    reviews=insights.validate(insights.read(),news)
     guides=json.loads((WEB/'data/guides.json').read_text('utf8'))
     available=json.loads((WEB/'photos.json').read_text('utf8'))
     pics={r['id']:available[r['id']] for r in news['items'] if r.get('local') and r['id'] in available}
@@ -26,7 +28,7 @@ def build(output):
     app=app.replace("r.image?'withphoto'", "snapshotImages[r.id]?'withphoto'")
     start=app.index(' const get=async n=>')
     end=app.index('  catalog=c;',start)
-    app=app[:start]+' try{\n  const c='+js(catalog)+',news='+js(news)+',atlas='+js(guides)+';\n'+app[end:]
+    app=app[:start]+' try{\n  const c='+js(catalog)+',news='+js(news)+',atlas='+js(guides)+',reviews='+js(reviews)+';\n'+app[end:]
     app=app.split('setInterval(()=>')[0]
     app="const snapshotImages="+js(pics)+";\n"+app.replace("'更新于 '","'离线版 · '")
     if 'fetch(' in app or '</script' in app:raise RuntimeError('offline build safety check failed')

@@ -80,26 +80,80 @@ function card(r){
  ${policyNote(r)}<div class="content ${r.image?'withphoto':''}" data-id="${r.id}">${photo(r)}<div><h2><button>${esc(r.title)}</button></h2>${summary(r)}</div></div>
  <div class="foot">${chips(r)}${link(r.source)}</div></article>`
 }
-function detail(r){
- const d=$('#details');
- d.innerHTML=`<div class="line">${chips(r)}<button class="exit" id="exit" aria-label="关闭">${icon('x')}</button></div>
- <h2>${esc(r.title)}</h2><div class="record"><span>${r.source.published?'首次报道':'新闻发布'}　${r.published}</span><span>事件日期　${r.eventDate||'未确认'}</span></div>
- ${policyNote(r)}<div class="record"><span>${esc([r.region,...r.countries].join(' · '))}</span><span>${esc(r.companies.join('、'))}</span></div>
- ${photo(r)}${summary(r)}<div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.documents||[]).map(z=>link(z,(z.official?'核对文件 · ':'参考报道 · ')+z.name)).join('')}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div>`;
- if(!d.open){
-  d.showModal();
-  if(tab==='policy'&&lawMode==='news')setHash('policy/news/'+r.id);
- }
-
+const levels={A:'重大产业事件',B:'重要经营动态',C:'一般行业资讯'};
+let insights={},returnHash='';
+function metrics(note){
+ if(!note?.metrics?.length)return '';
+ return '<dl class="facts" aria-label="核心数据">'+note.metrics.map(m=>
+  `<div><dt>${esc(m.label)}</dt><dd>${esc(m.value)}</dd></div>`).join('')+'</dl>';
 }
-function showLinkedPolicy(){
- const id=location.hash.match(/^#policy\/news\/([a-z0-9-]+)$/i)?.[1];
- if(!id||!catalog||$('#details').open)return;
- const row=data.find(item=>item.id===id&&isPolicy(item));
+function assessment(note){
+ if(!note?.points?.length||note.level==='C')return '';
+ return `<section class="judgement" aria-labelledby="insight-title">
+  <h3 id="insight-title">产业影响与竞争研判<small>AI 研判</small></h3>
+  <p class="thesis">${esc(note.reason)}</p>
+  ${note.points.map(p=>`<p><b>${esc(p.kind)}</b>${esc(p.text)}</p>`).join('')}
+  <details><summary>查看判断依据</summary>${note.points.map(p=>
+   `<p><b>${esc(p.kind)}</b>${esc(p.basis)}</p>`).join('')}</details>
+ </section>`;
+}
+function tracking(row,note){
+ if(!note)return '';
+ const open=[],updates=[];
+ function jump(r,label,confirmed){
+  updates.push(`<li><button data-story="${esc(r.id)}"><span>${esc(label)} · ${esc(r.published)}</span>${esc(r.title)}</button>
+    ${confirmed?`<p>${esc(confirmed)}</p>`:''}</li>`);
+ }
+ const history=[];
+ for(const later of data){
+  for(const l of insights[later.id]?.links||[]){
+   if(l.newsId===row.id)history.push({later,...l});
+  }
+ }
+ for(const c of note.checks||[]){
+  const events=history.filter(l=>l.checkId===c.id);
+  for(const l of events)jump(l.later,c.subject+' · '+l.status,l.basis);
+  if(!events.some(l=>['已核实','已终止'].includes(l.status))){
+   open.push(`<li><p><b>${esc(c.subject)}</b>${esc(c.question)}</p><p class="how">核查方式　${esc(c.verify)}</p></li>`);
+  }
+ }
+ for(const l of note.links||[]){
+  const earlier=data.find(x=>x.id===l.newsId);
+  const c=insights[l.newsId]?.checks?.find(x=>x.id===l.checkId);
+  if(earlier&&c)jump(earlier,'前序报道 · '+c.subject);
+ }
+ const section=(title,style,items)=>items.length?
+  `<section class="${style}"><h3>${title}</h3><ol>${items.join('')}</ol></section>`:'';
+ return section('后续核查事项','checks',open)+section('关联进展','progress',updates);
+}
+function detail(r){
+ if(!r)return;
+ const d=$('#details'), note=insights[r.id];
+ const grade=note&&levels[note.level]?`<span class="importance">${esc(note.level)} 类 · ${esc(levels[note.level])}</span>`:'';
+ const first=!d.open;
+ if(first)returnHash=location.hash.replace(/^#(?:policy\/)?news\/[a-z0-9-]+$/i,tab==='policy'?'#policy/news':'');
+ d.innerHTML=`<div class="line">${chips(r)}<button class="exit" id="exit" aria-label="关闭">${icon('x')}</button></div>
+ <h2>${esc(r.title)}</h2><div class="record">${grade}<span>${r.source.published?'首次报道':'新闻发布'}　${r.published}</span><span>事件日期　${r.eventDate||'未确认'}</span></div>
+ ${policyNote(r)}<div class="record"><span>${esc([r.region,...r.countries].join(' · '))}</span><span>${esc(r.companies.join('、'))}</span></div>
+ ${photo(r)}${metrics(note)}
+ <section class="report"><h3>新闻摘要</h3>${summary(r)}</section>
+ ${assessment(note)}${tracking(r,note)}
+ <div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.documents||[]).map(z=>link(z,(z.official?'核对文件 · ':'参考报道 · ')+z.name)).join('')}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div>`;
+ if(first)d.showModal();
+ setHash((tab==='policy'&&lawMode==='news'&&isPolicy(r)?'policy/news/':'news/')+r.id);
+ d.scrollTop=0;
+ $('#exit').focus({preventScroll:true});
+}
+function showLinkedStory(){
+ const match=location.hash.match(/^#(policy\/)?news\/([a-z0-9-]+)$/i);
+ if(!match||!catalog||$('#details').open)return;
+ const row=data.find(item=>item.id===match[2]&&(!match[1]||isPolicy(item)));
  if(row)detail(row);
 }
 $('#details').addEventListener('close',()=>{
- if(!$('#details').open&&location.hash.startsWith('#policy/news/'))setHash('policy/news');
+ if(!$('#details').open&&/^#(?:policy\/)?news\//.test(location.hash)){
+  try{history.replaceState(null,'',location.pathname+location.search+returnHash)}catch{}
+ }
 });
 function render(reset=true){
  if(!catalog)return;
@@ -159,10 +213,14 @@ document.addEventListener('click',event=>{
  if(d.company){switchView('firm');change(filter,'company',d.company);return}
  if(d.choose){if($('#details').open)$('#details').close();const f=state();change(f,d.choose,f[d.choose]===d.value?'':d.value);return}
  if(d.remove){change(filter,d.remove,'');return}
+ if(d.story){detail(data.find(r=>r.id===d.story));return}
  if(d.mark){
    if(marks.has(d.mark))marks.delete(d.mark);else marks.add(d.mark);
    try{localStorage.setItem('cvr.saved',JSON.stringify([...marks]))}catch{toast('本次收藏仅在当前页面有效')}
-   if($('#details').open)detail(data.find(r=>r.id===d.mark));else toast(marks.has(d.mark)?'已添加到我的收藏':'已取消收藏');
+   if($('#details').open){
+    n.outerHTML=mark(data.find(r=>r.id===d.mark),true);
+    $('#details .mark').focus({preventScroll:true});
+   }else toast(marks.has(d.mark)?'已添加到我的收藏':'已取消收藏');
    render(false);return
  }
  const row=n.closest('[data-id]');
@@ -205,7 +263,7 @@ function route(){
  filter=defaults();sort=-1;allFirms=false;$('#search').value='';mapKey='';
  if($('#details').open)$('#details').close();
  if($('#sheet').open)closeSheet();
- render();showLinkedPolicy();
+ render();showLinkedStory();
 }
 addEventListener('hashchange',route);
 const isPolicy=r=>r.tags.some(t=>['政策法规','补贴','关税','排放标准','运输准入'].includes(t));
@@ -458,14 +516,14 @@ route();
 async function load(){
  const get=async n=>{let r=await fetch('./data/'+n+'.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);return r.json()};
  try{
-  const [c,news,atlas]=await Promise.all([get('catalog'),get('news'),book||get('guides').catch(()=>null)]);
-  catalog=c;book=atlas;
+  const [c,news,atlas,reviews]=await Promise.all([get('catalog'),get('news'),book||get('guides').catch(()=>null),get('insights').catch(()=>({}))]);
+  catalog=c;book=atlas;insights=reviews;
   periods.splice(5,periods.length-6,...uniq(news.items.map(r=>r.published.slice(0,4))).sort().reverse().map(y=>['y'+y,y+'年']));
   const aliases={...c.china,...c.foreign};
   data=news.items.filter(r=>/^[a-z0-9-]+$/i.test(r.id)&&r.published<=today()&&safe(r.source.url)).map(r=>({...r,cn:r.companies.some(x=>Object.hasOwn(c.china,x))||r.outbound===true,search:[r.title,r.summary,r.key,r.region,r.published,r.eventDate,...r.countries,...r.products,...r.companies,...r.companies.map(x=>aliases[x]),...r.tags,policyPhase(r),r.policy?.effective,r.source.name,...(r.documents||[]).map(z=>z.name),r.countries.includes('印度尼西亚')?'印尼':'',r.products.includes('VAN')?'厢式车 大VAN':''].join(' ').toLowerCase()}));
   const date=new Date(news.updatedAt),stamp=new Date(+date+28800000).toISOString().slice(0,16).replace('T',' ');
   $('#updated').textContent='更新于 '+stamp+' 北京时间';$('#updated').className='updated ready'+(Date.now()-date>864e5?' stale':'');
-  render(false);showLinkedPolicy()
+  render(false);showLinkedStory()
  }catch(err){
   if(!data.length){$('#updated').textContent='数据读取失败';$('#list').innerHTML='<div class="state">无法读取资讯，请检查连接。<p>本地预览需启动 HTTP 服务。</p><button id="retry">重新加载</button></div>';$('#retry').onclick=load}
  }
