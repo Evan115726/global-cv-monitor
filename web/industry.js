@@ -39,7 +39,7 @@ function storyArchives(row) {
   links.push(channelLink(c));
  return links.length ? `<section class="storyArchives"><h3>关联档案</h3>${links.join('')}</section>` : '';
 }
-function readingList(row) {
+function readingContext(row) {
  let list = results(filter);
  let label = '当前列表';
  if (tab === 'company' || tab === 'channels' || tab === 'project') {
@@ -50,9 +50,17 @@ function readingList(row) {
  if (!list.some(n => n.id === row.id)) list.unshift(row);
  const pos = list.findIndex(n => n.id === row.id);
 
+ return {label,list,pos};
+}
+function pager({list,pos}) {
+ if(list.length<2)return '';
+ const turn=(index,label)=>`<button ${list[index]?'data-reader="'+list[index].id+'"':'disabled'}>${label}</button>`;
+ return `<div class="turns" role="group" aria-label="连续阅读">${turn(pos-1,'上一篇')}<span>${pos+1} / ${list.length}</span>${turn(pos+1,'下一篇')}</div>`;
+}
+function readingList({label,list,pos}) {
  return `<div class="readingList"><h3>${label}<small>${pos+1} / ${list.length}</small></h3>
   <div>${list.map(n =>
-   `<button data-reader="${n.id}" ${n.id===row.id?'aria-current="true"':''}><span>${esc(n.countries[0] || n.region)}　·　${n.published}</span>${esc(n.title)}</button>`).join('')}</div></div>`;
+   `<button data-reader="${n.id}" ${n===list[pos]?'aria-current="true"':''}><span>${esc(n.countries[0] || n.region)}　·　${n.published}</span>${esc(n.title)}</button>`).join('')}</div></div>`;
 }
 function directoryTitle(title, detail, action = '') {
  return `<div class="directoryTitle"><div><h2>${esc(title)}</h2><p>${esc(detail)}</p></div>${action}</div>`;
@@ -240,4 +248,159 @@ function drawResearch() {
   el.innerHTML=drawChannels(id);
  }
  $('#search').setAttribute('aria-label',$('#search').placeholder);
+}
+
+// News desk. Keep personal display settings independent from saved article IDs.
+let density='compact', coverageOpen=false, searchScope='all';
+try { if (localStorage.getItem('cvr.density')==='summary') density='summary'; } catch {}
+function compactStory(row) {
+ const place=row.countries.join('、')||row.region;
+ const level=insights[row.id]?.level;
+ const badge=levels[level]? `<span class="grade grade-${level}" title="${levels[level]}" aria-label="${levels[level]}">${level}</span>`:'';
+ const topic=row.tags[0];
+ return `<article class="brief card">
+  <div class="content" data-id="${row.id}">
+   <span class="market" title="${esc(place)}">${badge}${esc(place)}</span>
+   <h2><button>${esc(row.title)}</button></h2>
+   <button class="briefTopic" data-choose="tag" data-value="${esc(topic)}" title="按${esc(topic)}筛选">${esc(topic)}</button>
+   <time datetime="${row.published}" title="新闻发布日期">${row.published}</time>
+  </div>
+  ${mark(row)}
+  </article>`;
+}
+function drawStories(rows,visible) {
+ const compact=density==='compact', list=$('#list');
+ $('#newsView').classList.toggle('compact',compact);
+ for(const b of document.querySelectorAll('[data-density]')) b.setAttribute('aria-pressed',b.dataset.density===density);
+ const label=`${saved?'已收藏':'新闻'} <strong>${rows.length}</strong> 条`;
+ $('#result').hidden=list.hidden=!visible;
+ $('#result').innerHTML=compact&&rows.length?
+  `<span class="columnLabel">市场</span><span>${label}</span><span class="columnLabel">事件</span><span class="columnLabel">发布日期</span>`:
+  `<span>${label}</span>`;
+ list.innerHTML=!visible?'':rows.length?rows.slice(0,limit).map(compact?compactStory:card).join(''):
+  `<div class="state"><strong>${saved&&!marks.size?'还没有收藏':'暂无匹配资讯'}</strong><p>${saved&&!marks.size?'点按新闻旁的书签，保存在此浏览器。':'试试减少筛选条件或更换关键词。'}</p><button id="clearall">查看全部动态</button></div>`;
+ $('#more').hidden=!visible||limit>=rows.length;
+ $('#end').hidden=!visible||!rows.length||limit<rows.length;
+}
+
+// Publication months are counted after applying all non-date news filters.
+// Always derive dates from the archive so changing a filter never rebases a story.
+function drawCoverage() {
+ const panel=$('#coverage');
+ $('#distribution').setAttribute('aria-expanded',coverageOpen);
+ panel.hidden=!coverageOpen;
+ if(!coverageOpen)return;
+ const records=results({...filter,period:'',start:'',end:''});
+ const counts=new Map();
+ for(const r of records) {
+  const key=r.published.slice(0,7);
+  counts.set(key,(counts.get(key)||0)+1);
+ }
+ const years=uniq(data.map(r=>r.published.slice(0,4))).sort().reverse();
+ const selected=filter.period==='custom'?filter.start.slice(0,7):filter.period;
+ const rows=years.map(year=>{
+  let sum=0;
+  const cells=Array.from({length:12},(_,i)=>{
+   const key=year+'-'+String(i+1).padStart(2,'0'),n=counts.get(key)||0;
+   sum+=n;
+   return `<button data-period="${key}" aria-label="${year}年${i+1}月，${n}篇" aria-pressed="${selected===key&&filter.start===key+'-01'&&filter.end===monthEnd(key)}" ${n?'':'disabled'}><span>${i+1}月</span><b>${n||'—'}</b></button>`;
+  }).join('');
+  return `<div class="yearRow"><button data-period="y${year}" aria-pressed="${selected==='y'+year}" ${sum?'':'disabled'}>${year} 年 <b>${sum} 篇</b></button><div>${cells}</div></div>`;
+ }).join('');
+ panel.innerHTML=`<div class="line"><h3>新闻收录分布</h3><button data-period="">全部时间</button></div>
+ <p>按原文发布日期统计，保留其他新闻筛选条件。横线表示暂无收录。</p>${rows}`;
+}
+function monthEnd(key) {
+ const [year,month]=key.split('-').map(Number);
+ const last=new Date(Date.UTC(year,month,0)).toISOString().slice(0,10);
+ return last>today()?today():last;
+}
+function pickPeriod(key) {
+ if(/^\d{4}-\d{2}$/.test(key))
+  Object.assign(filter,{period:'custom',start:key+'-01',end:monthEnd(key)});
+ else Object.assign(filter,{period:key,start:'',end:''});
+ coverageOpen=false;
+ searchScope=$('#search').value.trim()?'news':'all';
+ syncSearch();
+ render(); topFeed();
+ $('#distribution').focus({preventScroll:true});
+}
+
+const globalSearch=()=>tab==='all'&&!saved;
+function syncSearch() {
+ if(!globalSearch()||$('#details').open)return;
+ const q=$('#search').value.trim();
+ const params=new URLSearchParams({q});
+ if(searchScope!=='all')params.set('scope',searchScope);
+ try { history.replaceState(null,'',location.pathname+location.search+(q?'#find?'+params:'')); } catch {}
+}
+function runGlobalSearch() {
+ const q=$('#search').value.trim();
+ if(!q)return;
+ if(!globalSearch())switchView('all');
+ $('#search').value=q;
+ searchChanged();
+ $('#search').focus({preventScroll:true});
+}
+
+// Records are linked only by explicit dossier / project IDs. A related project
+// must remain distinguishable from a direct match in the project itself.
+function findArchives() {
+ const groups=[
+  {id:'company',label:'企业档案',items:[]},
+  {id:'project',label:'制造与 KD',items:[]},
+  {id:'channels',label:'渠道与售后',items:[]},
+  {id:'policy',label:'政策法规',items:[]}
+ ];
+ const [companies,projects,channels,policies]=groups;
+ const names=name=>[name,catalog.china[name],catalog.foreign[name]];
+ const related=new Set();
+ for(const c of industry?.companies||[]) {
+  const studies=industry.studies.filter(s=>s.company===c.name);
+  const hits=studies.filter(s=>matchesQuery([names(c.name),c.display,s.countries,s.title,
+   s.facts.map(f=>[f.label,f.text]),s.events.map(e=>[e.title,e.text])]));
+  for(const s of hits)if(s.projectId)related.add(s.projectId);
+  const nameMatch=matchesQuery([names(c.name),c.display]);
+  if(!hits.length&&!nameMatch)continue;
+  const market=!nameMatch&&hits.length===1&&hits[0].countries.length===1?'/'+encodeURIComponent(hits[0].countries[0]):'';
+  companies.items.push(['#company/'+c.id+market,c.name+' · '+c.display,hits.map(s=>s.title).join('、')||'查看企业档案']);
+ }
+ for(const p of book?.plants||[]) {
+  const direct=matchesQuery([names(p.brand),p.country,p.city,p.site,p.partner,p.models,p.products,
+    methodLabel(p),p.milestone,p.status,p.country==='印度尼西亚'?'印尼':'']);
+  if(!direct&&!related.has(p.id))continue;
+  const note=(direct?'':'关联项目 · ')+[p.country,methodLabel(p),markStatus(p)].join(' · ');
+  projects.items.push(['#project/'+p.id,p.site.startsWith(p.brand)?p.site:p.brand+' · '+p.site,note]);
+ }
+ for(const c of industry?.channels||[]) {
+  if(matchesQuery([names(c.company),c.brand,c.operator,c.countries,c.city,c.roles,c.text,c.scope,c.status]))
+   channels.items.push(['#channels/'+c.id,c.company+' · '+c.operator,[c.countries.join('、'),c.roles.join(' / '),c.status].join(' · ')]);
+ }
+ for(const law of book?.laws||[]) {
+  if(matchesQuery([law.country,law.focus,law.action,law.topics.map(t=>[t.title,t.text])]))
+   policies.items.push(['#policy/'+encodeURIComponent(law.country),law.country+' · 国别指南',law.topics.map(t=>t.title).join(' / ')]);
+ }
+ if(matchesQuery(['欧盟 IAA 立法追踪 工业加速器法案 工业加速法案 Industrial Accelerator Act Made in EU 欧洲优先']))
+  policies.items.push(['./iaa.html','欧盟 · IAA 立法追踪','立法时间轴、核心条款与商用车影响']);
+ return groups.filter(g=>g.items.length);
+}
+function drawCross(newsCount) {
+ const panel=$('#cross');
+ panel.hidden=!globalSearch()||!$('#search').value.trim();
+ if(panel.hidden){panel.replaceChildren();return true}
+ const groups=findArchives();
+ const total=newsCount+groups.reduce((n,g)=>n+g.items.length,0);
+ const scopes=[['all','全部',total],['news','新闻',newsCount],...groups.map(g=>[g.id,g.label,g.items.length])];
+ if(!scopes.some(([id])=>id===searchScope))searchScope='all';
+ const button=([id,name,n])=>`<button data-search-group="${id}" aria-pressed="${id===searchScope}">${name} <span>${n}</span></button>`;
+ const filtersOn=Object.values(filter).some(Boolean);
+ panel.innerHTML=`<div class="scopeBar" role="group" aria-label="跨栏目检索结果">${scopes.map(button).join('')}</div>
+  ${filtersOn?'<p class="searchNote">筛选条件仅作用于新闻。</p>':''}`+
+  groups.filter(g=>searchScope==='all'||g.id===searchScope).map(g=>{
+   const n=searchScope==='all'?(newsCount?2:3):g.items.length;
+   return `<section class="searchGroup card"><div class="line"><h3>${g.label}</h3>
+   ${g.items.length>n?`<button data-search-group="${g.id}">查看全部 ${g.items.length} 条 →</button>`:''}</div>
+   ${g.items.slice(0,n).map(([href,name,meta])=>`<a href="${esc(href)}"><strong>${esc(name)}</strong><small>${esc(meta)}</small>${arrow}</a>`).join('')}</section>`;
+  }).join('');
+ return searchScope==='news'||(searchScope==='all'&&(newsCount>0||!total));
 }

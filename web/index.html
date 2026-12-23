@@ -16,7 +16,7 @@
 <header><div class="wrap mast">
   <div class="brand"><img src="./logo.svg" width="48" height="48" alt=""><div><h1>全球商用车情报监测</h1><div class="updated" id="updated" role="status">正在读取资讯…</div></div></div>
   <button id="saved" title="我的收藏" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i><span>我的收藏</span></button>
-  <div class="search"><i data-icon="search"></i><input id="search" aria-label="搜索企业、国家或关键词" type="search" placeholder="搜索企业、国家或关键词" autocomplete="off" maxlength="100" enterkeyhint="search"><button id="clear" hidden aria-label="清空搜索"><i data-icon="x"></i></button></div>
+  <div class="search" role="search"><i data-icon="search"></i><input id="search" aria-label="搜索新闻、企业、项目、渠道或法规" type="search" placeholder="搜索新闻、企业、项目、渠道或法规" autocomplete="off" maxlength="100" enterkeyhint="search"><button id="clear" hidden aria-label="清空搜索"><i data-icon="x"></i></button><button id="siteSearch" hidden>搜全站</button></div>
 </div></header>
 <nav aria-label="主要栏目"><div class="wrap navline">
 <button data-tab="all">新闻情报</button>
@@ -51,19 +51,25 @@
    <section id="directory"></section>
   </section>
   <div id="newsView">
-  <div id="newsTabs" aria-label="资讯分类">
+  <div class="newsHead">
+   <div id="newsTabs" aria-label="资讯分类">
     <button data-tab="all">最新动态</button><button data-tab="cn">中国出海</button>
     <button data-tab="world">海外市场</button><button data-tab="firm">企业追踪</button>
-  </div>
-  <section id="tracker" class="card" hidden></section>
-  <div class="feedbar">
-    <div id="result" aria-live="polite"></div>
+   </div>
+   <div class="feedbar">
     <div class="actions">
+      <button id="distribution" aria-expanded="false" aria-controls="coverage"><i data-icon="calendar"></i>收录分布</button>
       <button id="sort" aria-label="切换发布日期排序"><i data-icon="sort"></i><span>最新发布</span></button>
+      <div class="density" role="group" aria-label="新闻列表显示方式"><button data-density="compact">紧凑</button><button data-density="summary">带摘要</button></div>
       <button id="filters" aria-haspopup="dialog"><i data-icon="filter"></i>筛选<b></b></button>
     </div>
+   </div>
   </div>
+  <section id="tracker" class="card" hidden></section>
+  <section id="cross" aria-label="跨栏目检索" hidden></section>
+  <section id="coverage" class="card" aria-label="新闻收录分布" hidden></section>
   <div id="active"></div>
+  <div id="result" aria-live="polite"></div>
   <div id="list"><div class="state">正在读取资讯…</div></div>
   <button id="more" hidden>加载更多</button>
   <p id="end" hidden>已显示全部资讯</p>

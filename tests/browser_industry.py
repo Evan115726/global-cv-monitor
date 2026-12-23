@@ -8,6 +8,91 @@ root = Path(__file__).resolve().parents[1] / 'public'
 url = (root / 'index.html').as_uri()
 db = json.loads((root / 'data/industry.json').read_text())
 sites = json.loads((root / 'data/guides.json').read_text())['plants']
+news = json.loads((root / 'data/news.json').read_text())['items']
+
+
+def news_desk(p):
+    p.goto(url)
+    rows = p.locator('#list .brief')
+    rows.first.wait_for()
+    assert rows.count() == 20
+    first = rows.first.locator('h2').inner_text()
+    second = rows.nth(1).locator('h2').inner_text()
+    p.click('[data-density="summary"]')
+    p.reload()
+    p.locator('#list .leadText').first.wait_for()
+    assert p.locator('#list h2').first.inner_text() == first
+    p.click('[data-density="compact"]')
+    rows.first.locator('.mark').click()
+    p.click('#saved')
+    assert rows.first.locator('h2').inner_text() == first
+    p.click('#saved')
+    p.click('#more')
+    assert rows.count() == 40
+    rows.first.locator('h2 button').click()
+    assert p.locator('.turns button').first.is_disabled()
+    p.locator('.turns button').last.click()
+    assert p.inner_text('.reader h2') == second
+    p.keyboard.press('ArrowLeft')
+    assert p.inner_text('.reader h2') == first
+    p.keyboard.press('ArrowRight')
+    assert p.inner_text('.reader h2') == second
+    p.click('#exit')
+    p.wait_for_url(url)
+    assert rows.count() == 40
+    lower = rows.nth(31).locator('h2 button')
+    lower.evaluate("e => e.scrollIntoView({block:'center'})")
+    y = p.evaluate('scrollY')
+    lower.click()
+    p.locator('.turns button').last.click()
+    p.click('#exit')
+    p.wait_for_url(url)
+    assert abs(p.evaluate('scrollY') - y) < 10
+
+    p.click('#distribution')
+    p.click('[data-period="2025-12"]')
+    assert all(t.startswith('2025-12') for t in rows.locator('time').all_text_contents())
+    assert int(p.inner_text('#result strong')) == sum(r['published'].startswith('2025-12') for r in news)
+    p.click('#distribution')
+    p.click('[data-period="y2024"]')
+    assert int(p.inner_text('#result strong')) == sum(r['published'].startswith('2024') for r in news)
+    p.click('[data-remove="period"]')
+    rows.first.locator('.briefTopic').click()
+    assert not p.is_visible('#details')
+    p.click('#distribution')
+    year_total = sum(int(t.split()[0]) for t in p.locator('.yearRow>button b').all_text_contents())
+    assert year_total == int(p.inner_text('#result strong'))
+    p.click('#distribution')
+    p.click('[data-remove="tag"]')
+
+    p.fill('#search', 'novus')
+    assert p.is_visible('#cross a[href^="#company/sinotruk"]')
+    assert p.is_visible('#cross a[href="#project/at-steyr-sinotruk"]')
+    if not int(p.inner_text('[data-search-group="news"] span')):
+        assert p.is_hidden('#list')
+    p.click('[data-search-group="channels"]')
+    p.click('#cross a[href="#channels/novus-sitrak"]')
+    p.locator('.channelMore').wait_for()
+    p.go_back()
+    p.locator('#cross a').first.wait_for()
+    assert p.input_value('#search') == 'novus'
+    assert p.is_visible('[data-search-group="channels"][aria-pressed="true"]')
+    p.fill('#search', '比亚迪 阿塞拜疆')
+    assert p.is_visible('#cross a[href^="#company/byd"]')
+    p.fill('#search', 'BYD')
+    assert p.is_visible('#cross a[href="#company/byd"]')
+    p.fill('#search', 'IAA')
+    assert p.is_visible('#cross a[href="./iaa.html"]')
+    p.click('#clear')
+    assert not p.is_visible('#cross')
+    p.click('nav [data-tab="company"]')
+    p.fill('#search', 'NOVUS')
+    p.click('#siteSearch')
+    p.locator('#cross a[href^="#project/"]').first.wait_for()
+    p.fill('#search', '<img src=x onerror=alert(1)>')
+    assert p.is_visible('#clearall') and not p.locator('#cross img').count()
+    p.click('#clearall')
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
 
 
 def exercise(browser, width):
@@ -23,6 +108,7 @@ def exercise(browser, width):
         p.locator(selector).first.wait_for()
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'), (width, suffix)
 
+    news_desk(p)
     goto('#company', '.firmRow')
     assert p.locator('.firmRow').count() == len(db['companies'])
     p.fill('#search', 'DELIVAN')
@@ -96,9 +182,13 @@ def exercise(browser, width):
       return errors;
     }""", [[x['id'] for x in group] for group in (db['companies'],sites,db['channels'])])
     assert not result, result
+    p.goto((root / 'lite.html').as_uri())
+    p.locator('#list article').first.wait_for()
+    p.fill('#search', 'NOVUS')
+    assert p.is_visible('#cross a[href="#channels/novus-sitrak"]')
     assert not errors, errors
     p.close()
-    print(width, 'directory, timeline, channels, news, map, policies and IAA passed', flush=True)
+    print(width, 'news desk, cross-search, dates, directories, map, policies, IAA and lite passed', flush=True)
 
 
 if __name__ == '__main__':
