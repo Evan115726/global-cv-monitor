@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:19:30+00:00",
+  "updatedAt": "2026-12-23T12:26:37+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -33,6 +33,70 @@
       ],
       "policy": {
         "phase": "审议中"
+      }
+    },
+    {
+      "id": "b02f37d55b75dfc0",
+      "key": "eg-foton-eview-grand-evs-infinity-launch-202612",
+      "source": {
+        "url": "https://foton-global.com/news/baic-foton-debuts-at-evs-infinity-exhibition-in-egypt.html",
+        "name": "福田汽车",
+        "official": true
+      },
+      "image": "https://foton-global.com/fotonmotor/3112771a408b4b34be9b2cfa80cbecaa.jpg",
+      "title": "福田在埃及推出纯电动厢式车 eVIEW GRAND",
+      "summary": "福田汽车披露，12月17日与当地合作伙伴在埃及 EVS Infinity 展会期间发布纯电动厢式车 eVIEW GRAND。该车面向商务接驳、团体出行、城市配送和商超补货等场景，长续航版的 WLTP 续航为360公里。福田称展会接触到超过50名意向客户，未披露签约订单或交付量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "埃及"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品上市",
+        "市场进入",
+        "新能源"
+      ]
+    },
+    {
+      "id": "81da7cf4b3dcf606",
+      "key": "uk-dft-short-straits-hgv-evidence-202612",
+      "source": {
+        "url": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+        "name": "英国交通部",
+        "official": true
+      },
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "title": "英国交通部就跨海通道受阻时的重型货车调度公开征询意见",
+      "summary": "英国交通部就英格兰干线公路的重型货车管理征集意见，重点是短海峡通道受阻时如何减少肯特郡的货运积压及其对司机和当地社区的影响。征询涵盖司机与运营商需要哪些信息、多佛港、英法海底隧道运营方、货车停车场和政府部门如何分工。意见征集至二〇二七年二月二十四日，尚未提出具体方案。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "英国交通部"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "公开征询"
       }
     },
     {
@@ -218,6 +282,38 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "e1742153f47aaf0a",
+      "key": "fr-dachser-chabas-cold-chain-acquisition-agreement",
+      "source": {
+        "url": "https://www.dachser.fr/fr/actualites-medias/newsroom/dachser-accelere-son-developpement-dans-le-transport-alimentaire-en-france-avec-le-projet-dacquisition-du-groupe-chabas",
+        "name": "DACHSER 法国",
+        "official": true
+      },
+      "image": "",
+      "title": "DACHSER签约拟收购法国冷链承运商CHABAS，尚待竞争审查",
+      "summary": "DACHSER宣布签署收购CHABAS集团全部股权的协议，交易仍需法国竞争管理局批准。CHABAS从事托盘装食品的温控公路运输，服务温区为0至4摄氏度，在法国有14个运营站点，在西班牙和意大利各有一个。若交易完成，DACHSER拟借此扩充法国西部和南部的食品物流网络，并与欧洲配送线路衔接。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "DACHSER",
+        "CHABAS"
+      ],
+      "products": [
+        "综合商用车",
+        "专用车"
+      ],
+      "tags": [
+        "投资并购",
+        "车队运营"
       ]
     },
     {
@@ -865,6 +961,40 @@
       "tags": [
         "车队运营",
         "市场进入",
+        "新能源"
+      ]
+    },
+    {
+      "id": "9a250c9e47f6bedb",
+      "key": "eu-m12430-toyota-cellcentric-clearance",
+      "source": {
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2884/IP_26_2884_EN.pdf",
+        "name": "欧盟委员会",
+        "official": true
+      },
+      "image": "",
+      "title": "欧委会无条件批准丰田与戴姆勒卡车、沃尔沃共同控制cellcentric的交易",
+      "summary": "欧盟委员会宣布，无条件批准丰田取得燃料电池企业cellcentric的共同控制权，原股东戴姆勒卡车和沃尔沃集团将参与共同控制。欧委会审查了双方在重卡等重型应用领域的研发重叠，认为市场仍有多项独立研发项目。公告称，相关系统在欧洲经济区的销售仍限于原型产品，未确认交易已交割。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "丰田",
+        "戴姆勒卡车",
+        "沃尔沃",
+        "cellcentric"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "投资并购",
+        "零部件",
         "新能源"
       ]
     },
@@ -1734,6 +1864,78 @@
       "tags": [
         "新能源",
         "商业模式"
+      ]
+    },
+    {
+      "id": "0084d102c4fa7cb6",
+      "key": "se-daimler-truck-sintercast-directed-issue-allotment",
+      "source": {
+        "url": "https://view.news.eu.nasdaq.com/view?id=ba4c6be3f9560c6a6119b93685c123aa6&lang=en&src=listed",
+        "name": "SinterCast · 纳斯达克公告",
+        "official": true
+      },
+      "image": "",
+      "title": "戴姆勒卡车获配SinterCast股份，南非缸体供应商将引入蠕墨铸铁工艺",
+      "summary": "瑞典SinterCast披露，戴姆勒卡车已缴清股款并获配785,300股普通股及认股权证。本次定向发行对应10%持股，未来若行权，持股比例可升至15%。配套商业协议涉及戴姆勒卡车在南非的重型商用车缸体供应商Atlantis Foundries，首套蠕墨铸铁工艺控制设备计划于2027年初安装，之后再开展工艺和铸件试验。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "documents": [
+        {
+          "name": "SinterCast · 股东会及产线合作公告",
+          "url": "https://view.news.eu.nasdaq.com/view?id=bee88a0aaf6ed390c88f54c9bb1ffd07b&lang=en&src=listed",
+          "official": true,
+          "published": "2026-12-18"
+        }
+      ],
+      "countries": [
+        "瑞典",
+        "南非"
+      ],
+      "companies": [
+        "戴姆勒卡车",
+        "SinterCast",
+        "Atlantis Foundries"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "投资并购",
+        "零部件",
+        "供应链"
+      ]
+    },
+    {
+      "id": "076bb8b70ca8279b",
+      "key": "fr-oreve-moissy-cramayel-charging-station",
+      "source": {
+        "url": "https://oreve.com/reseau-oreve/station-moissy-cramayel/",
+        "name": "Oreve 充电网络",
+        "official": true
+      },
+      "image": "",
+      "title": "法国Oreve公布A5高速附近充电站配置，设4个重卡车位",
+      "summary": "法国充电运营商Oreve公布塞纳和马恩省Moissy-Cramayel站的服务信息。站点位于A5高速公路附近的物流园区，全天开放，设有4个重型货车充电车位，另有4个车位供乘用车和轻型商用车使用。站内充电设备标称最高充电功率为400千瓦，支持银行卡支付，并设有司机休息区。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Oreve"
+      ],
+      "products": [
+        "重卡",
+        "VAN"
+      ],
+      "tags": [
+        "充换电"
       ]
     },
     {

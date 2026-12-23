@@ -128,6 +128,27 @@
       "url": "https://novustruck.com/en/impressum",
       "published": null,
       "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "giltrap-nz30",
+      "name": "Giltrap Group · NordEast 新西兰分销业务",
+      "url": "https://www.giltrap.com/latest-news/2025/aug/giltrap-group-launches-nordeast",
+      "published": "2025-08-21",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "giltrap-nz33",
+      "name": "Giltrap Farizon · North Shore 门店及售后",
+      "url": "https://www.giltrap.com/dealer/farizon-north-shore",
+      "published": null,
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "giltrap-nz35",
+      "name": "Giltrap Farizon · Grey Lynn 门店及售后",
+      "url": "https://www.giltrap.com/dealer/farizon-grey-lynn",
+      "published": null,
+      "verifiedAt": "2026-12-23"
     }
   ],
   "studies": [
@@ -664,6 +685,64 @@
       "status": "协议披露",
       "text": "公告披露新能源车经销合作，首批计划包括 SV 与 H9E。后续交付情况另核。",
       "source": "8dec61e878fa4079",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-farizon-nordeast",
+      "company": "吉利远程",
+      "brand": "Farizon",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "",
+      "operator": "NordEast Vehicle Distributors",
+      "roles": [
+        "经销商"
+      ],
+      "scope": "区域授权",
+      "status": "分销关系已披露",
+      "text": "Giltrap Group 于2025年8月21日公布旗下 NordEast 的新西兰分销业务，涉及远程等多个品牌。集团公布的网点总数不计作远程门店，未确认独家资格。",
+      "source": "giltrap-nz30",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-farizon-north-shore",
+      "company": "吉利远程",
+      "brand": "Farizon",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "奥克兰",
+      "operator": "Giltrap Farizon North Shore",
+      "roles": [
+        "销售网点",
+        "维修站",
+        "配件服务"
+      ],
+      "scope": "实体网点",
+      "status": "已投运",
+      "text": "地址为 150 Wairau Road, Wairau Valley, Auckland 0627。品牌门店页分别列出电动厢式车展厅及维修与配件营业时间，按一处网点记录。",
+      "source": "giltrap-nz33",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-farizon-grey-lynn",
+      "company": "吉利远程",
+      "brand": "Farizon",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "奥克兰",
+      "operator": "Giltrap Farizon Grey Lynn",
+      "roles": [
+        "销售网点",
+        "维修站",
+        "配件服务"
+      ],
+      "scope": "实体网点",
+      "status": "已投运",
+      "text": "地址为 45 Great North Road, Grey Lynn, Auckland 1021。门店提供电动厢式车展示、试驾预约、售后服务和配件咨询。",
+      "source": "giltrap-nz35",
       "verifiedAt": "2026-12-23"
     }
   ]

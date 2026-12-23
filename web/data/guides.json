@@ -2468,7 +2468,8 @@
           "name": "中国中车 · 底盘交付与车辆上线",
           "url": "https://www.crrcgc.cc/crrcgc/2018-07/11/article_7D076C151D504A168F34485DB96A52F3.html"
         }
-      ]
+      ],
+      "facilityId": "nz-tauranga-kiwi-bus"
     },
     {
       "id": "gb-scarborough-byd",
@@ -2601,6 +2602,285 @@
           "url": "https://olectra.com/wp-content/uploads/16.-Transcript-of-Conference-Call-12-11-2025.pdf#page=5"
         }
       ]
+    },
+    {
+      "id": "dz-annaba-kiv-foton",
+      "country": "阿尔及利亚",
+      "region": "非洲",
+      "city": "安纳巴省哈贾尔（El Hadjar，市镇示意）",
+      "lat": 36.8,
+      "lon": 7.74,
+      "brand": "福田",
+      "site": "KIV 安纳巴卡车合资项目",
+      "mode": "合资制造",
+      "status": "曾在建，现状待核",
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "partner": "福田汽车与阿尔及利亚 KIV 集团签署战略合作协议，拟在安纳巴合资组装福田卡车。",
+      "models": "初期规划组装轻卡和重卡，未核实散件级别。后续客车和专用车设想未计为产线。",
+      "milestone": "2017年4月20日双方在阿尔及尔签约并举行项目启动仪式，厂址在安纳巴。当地媒体报道同年11月25日福田代表团到现场查看施工。原定2018年一季度投产，未查到首车下线或当前在建的可靠证明。",
+      "capacity": "2017年披露的初期目标为年产5000辆，远期目标为年产5万辆，未核实建成产能。",
+      "investment": "项目方当时披露投资额5000万美元，实际到位金额未核实。",
+      "verification": "政府公告确认签约，项目负责人及当地报道确认当年施工。仅列历史建设记录，未计入已投产项目。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "北京市经信部门 · 签约与项目启动",
+          "url": "https://jxj.beijing.gov.cn/jxdt/tpxw/201912/t20191216_1238821.html"
+        },
+        {
+          "name": "人民日报 · 厂方项目负责人介绍",
+          "url": "https://www.xinhuanet.com/politics/2017-04/22/c_129561908.htm"
+        },
+        {
+          "name": "AutoNews Algérie · 工地考察及分期目标",
+          "url": "https://www.autonews-dz.com/industrie-automobile-visite-dune-delegation-de-foton-projet-de-kiv-a-annaba/"
+        }
+      ]
+    },
+    {
+      "id": "kz-semey-shacman",
+      "country": "哈萨克斯坦",
+      "region": "中亚及独联体",
+      "city": "阿拜州塞梅伊（Семей，城市示意）",
+      "lat": 50.41,
+      "lon": 80.23,
+      "brand": "陕汽",
+      "site": "СемАЗ 塞梅伊汽车装配厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "哈萨克斯坦 Вираж 集团旗下 СемАЗ 与陕汽合作，在塞梅伊组装 SHACMAN 卡车。",
+      "models": "载重最高25吨的自卸车，厂史列出两款陕汽卡车，未明确各自型号。",
+      "milestone": "2013年启动陕汽自卸车组装项目。2024年12月哈方工业部门现场调研确认该厂生产陕汽卡车，厂方在产清单亦列有 SHACMAN。未核实该品牌的具体散件级别或当年产量。",
+      "capacity": "全厂双班制设计能力为卡车1万辆/年、客车1200辆/年。多个品牌共用，各项目不可相加。",
+      "investment": null,
+      "verification": "当地制造商和工业部门均确认生产，产能仅有全厂口径。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "СемАЗ · 厂史、装配工序与产能",
+          "url": "https://semaz.kz/o-kompanii-53/"
+        },
+        {
+          "name": "哈萨克斯坦工业和建设部 · 2024年12月13日厂区调研",
+          "url": "https://www.gov.kz/org/mps/press/news/details/903027?lang=ru"
+        }
+      ],
+      "facilityId": "kz-semey-semaz"
+    },
+    {
+      "id": "kz-semey-dongfeng",
+      "country": "哈萨克斯坦",
+      "region": "中亚及独联体",
+      "city": "阿拜州塞梅伊（Семей，城市示意）",
+      "lat": 50.41,
+      "lon": 80.23,
+      "brand": "东风",
+      "site": "СемАЗ 塞梅伊汽车装配厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "客车",
+        "中轻卡",
+        "专用车"
+      ],
+      "partner": "СемАЗ 经中方合作伙伴许可在当地组装东风客车，并拓展东风卡车生产。",
+      "models": "东风城市客车、载重7至10吨级卡车及运粮车。厂史记录七款客车和两款卡车，并非当前在售车型统计。",
+      "milestone": "2018年开展东风客车许可组装，2021年扩充东风产品，2022年掌握运粮车生产。2024年12月哈方工业部门在现场调研中同时列出东风卡车与客车。厂内设有焊装工序，但未确认各车型散件级别。",
+      "capacity": "全厂双班制设计能力为卡车1万辆/年、客车1200辆/年。多个品牌共用，各项目不可相加。",
+      "investment": null,
+      "verification": "工厂历史和政府生产名录互证。未将同厂中通客车的 SKD 方式套用于东风。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "СемАЗ · 厂史、装配工序与产能",
+          "url": "https://semaz.kz/o-kompanii-53/"
+        },
+        {
+          "name": "哈萨克斯坦工业和建设部 · 2024年12月13日厂区调研",
+          "url": "https://www.gov.kz/org/mps/press/news/details/903027?lang=ru"
+        }
+      ],
+      "facilityId": "kz-semey-semaz"
+    },
+    {
+      "id": "kz-semey-zhongtong",
+      "country": "哈萨克斯坦",
+      "region": "中亚及独联体",
+      "city": "阿拜州塞梅伊（Семей，城市示意）",
+      "lat": 50.41,
+      "lon": 80.23,
+      "brand": "中通",
+      "site": "СемАЗ 塞梅伊汽车装配厂",
+      "mode": "SKD",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "СемАЗ 负责中通城市客车半散件组装。与东风客车及陕汽卡车共用塞梅伊厂区。",
+      "models": "ZHONGTONG 城市客车，厂方未逐款列出本地组装型号。",
+      "milestone": "厂方披露已实现中通客车 SKD 组装，车辆于2022年开始在哈萨克斯坦线路运营。2024年12月政府调研仍列中通客车。厂方现行产品列表未单列中通，近期排产情况待核实。",
+      "capacity": "全厂双班制设计能力为卡车1万辆/年、客车1200辆/年。多个品牌共用，各项目不可相加。",
+      "investment": null,
+      "verification": "制造商明确 SKD 工序，政府到厂记录确认当地生产，未以经销授权推定在产。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "СемАЗ · 厂史、装配工序与产能",
+          "url": "https://semaz.kz/o-kompanii-53/"
+        },
+        {
+          "name": "哈萨克斯坦工业和建设部 · 2024年12月13日厂区调研",
+          "url": "https://www.gov.kz/org/mps/press/news/details/903027?lang=ru"
+        }
+      ],
+      "facilityId": "kz-semey-semaz"
+    },
+    {
+      "id": "om-duqm-higer",
+      "country": "阿曼",
+      "region": "中东",
+      "city": "杜库姆经济特区（地区示意）",
+      "lat": 19.67,
+      "lon": 57.7,
+      "brand": "苏州金龙",
+      "site": "Karwa Motors 杜库姆客车厂",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "阿曼投资局与卡塔尔 Mowasalat 合资组建 Karwa Motors，苏州金龙海格参与项目技术合作。未核实海格持股或自营产线。",
+      "models": "Karwa 品牌客车，产品包括校车。技术伙伴的参与范围未细分到各款车型。",
+      "milestone": "2021年11月该厂首辆 Karwa 品牌客车下线。2025年4月园区刊物记录企业扩产及校车供应目标。项目按海格技术合作记录，不能将厂区全部产量归为海格品牌销量。",
+      "capacity": "一期年产目标500辆。2025年厂方提到每年为教育部门制造1000辆校车的承诺，未确认实际达产。",
+      "investment": "捷克驻外机构披露双方已投入9000万美元，属合资厂整体口径。",
+      "verification": "园区核实下线，捷克驻外机构和当地媒体交叉确认海格技术角色，未确认 KD 等级。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "杜库姆经济特区 · 首车下线与一期规划，第40页",
+          "url": "https://duqm.gov.om/upload/publications/sezad-quarterly-magazine-issue-26.pdf#page=40"
+        },
+        {
+          "name": "捷克驻利雅得大使馆 · 股东及技术伙伴",
+          "url": "https://mzv.gov.cz/riyadh/cz/obchod_a_ekonomika/omn/doprava/rozvoj_pristavniho_mesta_duqm.mobi"
+        },
+        {
+          "name": "Oman Observer · 海格技术合作",
+          "url": "https://www.omanobserver.om/ampArticle/67427"
+        },
+        {
+          "name": "杜库姆经济特区 · 2025年4月厂方访谈，第20页",
+          "url": "https://duqm.gov.om/upload/publications/duqm-quarterly-magazine-issue-39.pdf#page=20"
+        }
+      ]
+    },
+    {
+      "id": "vn-dongnai-jmc",
+      "country": "越南",
+      "region": "东南亚",
+      "city": "同奈省隆城县隆福（Long Phước，地区示意）",
+      "lat": 10.72,
+      "lon": 107.01,
+      "brand": "江铃",
+      "site": "Đô Thành 同奈商用车装配厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "Đô Thành Auto 在同奈工厂装配和销售自有品牌轻卡，驾驶室、发动机和底盘等主要部件由江铃体系配套。",
+      "models": "DOTHANH IZ 系列轻卡，包括 IZ49、IZ65。成车以越方品牌销售。",
+      "milestone": "厂方产品资料将 IZ49 首发追溯至2016年，公司历程列2017年推出 IZ 系列。两者均可支持当地装配合作，未据此推定首辆量产日期或 CKD、SKD 等级。近期分车型排产待核。",
+      "capacity": "2018年全厂各车型合计设计年产能22500辆，江铃配套车型份额未披露。",
+      "investment": null,
+      "verification": "越方企业披露生产地点、部件来源和组装分工。按配套合作列入，未列为江铃自建厂。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "Đô Thành Auto · IZ 车型、装配厂和江铃部件来源",
+          "url": "https://www.dothanhauto.com/nguon-goc-xe-tai-do-thanh-iz-jmc"
+        },
+        {
+          "name": "Đô Thành Auto · 建厂历程与设计产能",
+          "url": "https://dothanhauto.com/gioi-thieu-dothanh-auto"
+        }
+      ]
+    },
+    {
+      "id": "ec-ambato-gwm",
+      "country": "厄瓜多尔",
+      "region": "拉美",
+      "city": "通古拉瓦省安巴托 Unamuncho（城市示意）",
+      "lat": -1.25,
+      "lon": -78.62,
+      "brand": "长城汽车",
+      "site": "CIAUTO 安巴托皮卡组装厂",
+      "mode": "CKD",
+      "status": "历史投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "长城汽车授权 CIAUTO 进行本地 CKD 组装，Ambacar 为当地合作伙伴。",
+      "models": "风骏5（Wingle 5）、长城炮（POER）皮卡。该厂其他乘用车型不计入本项目。",
+      "milestone": "2019年2月，长城披露厄瓜多尔工厂首批出口产品包括风骏5。当地合作伙伴确认安巴托工厂组装的风骏皮卡出口哥伦比亚。2023年10月26日，长城炮 CKD 项目首车在同厂下线。未将混合出口批次数量计作皮卡产量。",
+      "capacity": null,
+      "investment": null,
+      "verification": "长城两次官方披露及当地合作方材料互证，近期按车型的产能和排产未确认。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "长城汽车 · POER 本地 CKD 首车",
+          "url": "https://www.gwm-global.com/news/3403070.html"
+        },
+        {
+          "name": "长城汽车 · 风骏5及海外组装厂出口",
+          "url": "https://www.gwm-global.com/news_detail-3199.html"
+        },
+        {
+          "name": "Ambacar · 厂址与本地组装车型",
+          "url": "https://ambacar.com/ciauto-segundo-cargamento-autos-great-wall-colombia/"
+        }
+      ]
+    },
+    {
+      "id": "nz-tauranga-byd",
+      "country": "新西兰",
+      "region": "澳新",
+      "city": "陶朗加（城市示意）",
+      "lat": -37.69,
+      "lon": 176.16,
+      "brand": "比亚迪",
+      "site": "Kiwi Bus Builders 陶朗加客车厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "比亚迪与 Alexander Dennis（ADL）合作，Kiwi Bus Builders 在陶朗加完成当地组装。与中车底盘的双层公交项目分列。",
+      "models": "BYD ADL Enviro200EV XLB 三轴纯电动城市客车。",
+      "milestone": "2021年8月18日 ADL 披露向奥克兰交通局交付首辆三轴车型。12月15日再确认与 Kiwi Bus Builders 为 Howick & Eastern by Transdev 完成两辆该型客车的当地组装。后者对应本项目组装证据，两批不合计推算产能。",
+      "capacity": null,
+      "investment": null,
+      "verification": "ADL 两份公告确认车型、客户和本地装配伙伴。未明确散件级别或比亚迪自建产线。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "Alexander Dennis · 陶朗加合作组装及客户",
+          "url": "https://www.alexander-dennis.com/alexander-dennis-and-kiwi-bus-builders-complete-first-extra-large-electric-bus-for-howick-eastern-by-transdev/"
+        },
+        {
+          "name": "Alexander Dennis · 奥克兰首辆三轴车型交付",
+          "url": "https://www.alexander-dennis.com/alexander-dennis-delivers-its-first-extra-large-electric-bus-in-new-zealand-to-auckland-transport/"
+        }
+      ],
+      "facilityId": "nz-tauranga-kiwi-bus"
     }
   ],
   "laws": [
