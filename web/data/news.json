@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:19:23+00:00",
+  "updatedAt": "2026-12-23T03:19:30+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -818,6 +818,54 @@
       ],
       "tags": [
         "市场销量"
+      ]
+    },
+    {
+      "id": "a18382e150144093",
+      "key": "poland-skyworth-mercus-klosok-mzk-wodzislaw-bus-service",
+      "source": {
+        "url": "https://mzkjastrzebie.com/komunikat/971",
+        "name": "MZK Jastrzębie-Zdrój",
+        "official": true
+      },
+      "image": "",
+      "title": "创维纯电客车在波兰陆续上线运营，计划投入8辆",
+      "summary": "波兰公交管理机构MZK于12月21日确认，创维Skyworth纯电客车近日已陆续投入沃济斯瓦夫地区线路运营，计划共投入8辆超过12米的低地板纯电客车，实际已上线数量未公布。当地经销商Mercus引入该品牌，运营商Kłosok与Jutrans联合体的8年公交运营合同自2027年1月1日起生效。这是公交载客运营进展，而非新增订单。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "MZK Jastrzębie-Zdrój",
+          "url": "https://mzkjastrzebie.com/komunikat/919",
+          "official": true,
+          "published": "2026-08-27"
+        },
+        {
+          "name": "TransInfo",
+          "url": "https://transinfo.pl/infobus/mercus-wchodzi-z-autobusami-elektrycznymi-skyworth-do-polski-pierwsze-dla-klosoka/",
+          "official": false,
+          "published": "2026-12-15"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "创维",
+        "Mercus",
+        "Kłosok",
+        "Jutrans"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "市场进入",
+        "新能源"
       ]
     },
     {
