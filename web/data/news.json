@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-22T21:45:15+00:00",
+  "updatedAt": "2026-12-23T00:19:23+00:00",
   "items": [
+    {
+      "id": "fefd46c1c6c8b305",
+      "key": "nz nzta ancap heavy vehicle rating funding clarification dec 2026",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/nzta-yet-to-decide-on-heavy-truck-rating-scheme",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "image": "https://transporttalk.co.nz/wp-content/uploads/2026/12/heavy-truck-safety-rating-test-track-688x455.jpg",
+      "title": "新西兰交通局尚未决定是否资助重型车辆安全评级计划",
+      "summary": "新西兰交通局澄清，澳新重型车辆安全评级方案由澳新新车安全评鉴机构与欧洲同行共同拟订，交通局未参与发起或开发，尚未收到正式拨款申请。当地货运协会担心，统一星级难以反映卡车配置和用途差异，目前征询结果尚未公布。交通局表示，将在方案定稿后评估其效益，并与其他安全措施比较。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "NZTA",
+        "ANCAP",
+        "Euro NCAP"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
     {
       "id": "f225b81c8eff8ab8",
       "key": "spain rdl 49 2026 january 2027 diesel transport aid extension",
@@ -153,6 +187,37 @@
         "竞争格局",
         "投资并购",
         "售后服务"
+      ]
+    },
+    {
+      "id": "51f3f0b9e6a6286a",
+      "key": "de transgourmet e tech d wide 10 eichenau berlin fleet expansion 2026",
+      "source": {
+        "url": "https://www.renault-trucks.de/press-release/transgourmet-baut-e-flotte-weiter-aus-zehn-neue-elektro-lkw-von-renault-trucks",
+        "name": "雷诺卡车德国",
+        "official": true
+      },
+      "image": "https://www.renault-trucks.de/sites/default/files/2026-12/1_DSC06616.jpg",
+      "title": "德国Transgourmet增配十辆雷诺纯电冷藏卡车，首批四辆已交付",
+      "summary": "雷诺卡车德国披露，食品批发商Transgourmet增配十辆配备电动制冷机组的E-Tech D Wide，用于区域食品配送。首批四辆已于十一月底在艾歇瑙交付，另六辆计划于2027年初部署到柏林。全部到位后，该企业在德国的电动卡车将增至26辆。车辆允许总质量为18吨，厂商标称续航最高300公里。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "雷诺卡车",
+        "Transgourmet"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
       ]
     },
     {
@@ -1590,6 +1655,38 @@
       "policy": {
         "phase": "已通过"
       }
+    },
+    {
+      "id": "cbfbe8f8d4c00fcd",
+      "key": "br sao jose dos campos caio green energy urbam bus factory inspection dec 2026",
+      "source": {
+        "url": "https://www.sjc.sp.gov.br/noticias/2026/dezembro/18/prefeitura-acompanha-fabricacao-dos-novos-onibus-eletricos",
+        "name": "圣若泽杜斯坎普斯市政府",
+        "official": true
+      },
+      "image": "https://www.sjc.sp.gov.br/media/o1ubgmvi/visita-técnica.jpeg?height=627&v=1dd8f0f271d5ca0&width=940",
+      "title": "巴西圣若泽杜斯坎普斯市到厂核查租赁电动公交生产进度",
+      "summary": "巴西圣若泽杜斯坎普斯市政府会同市属企业Urbam及车辆供应方Green Energy，赴博图卡图的Caio工厂检查常规及铰接式电动公交生产进度，涉及结构焊接、涂装、内饰安装和电气调试等环节。按照租赁合同，Green Energy向Urbam提供车辆，再由线路运营企业使用。本次检查未确认车辆交付。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-18",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Caio",
+        "Green Energy",
+        "Urbam"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "商业模式"
+      ]
     },
     {
       "id": "0d36c7edcb566f86",

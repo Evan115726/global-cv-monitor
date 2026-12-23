@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-22",
+  "plantsReviewed": "2026-12-23",
   "plants": [
     {
       "brand": "福田",
@@ -2563,6 +2563,42 @@
         {
           "name": "Auto X · 代理商谈恢复进口",
           "url": "https://autoxarg.com.ar/2025/12/26/changan-informo-que-quiere-volver-a-comercializar-sus-vehiculos-comerciales-en-argentina/"
+        }
+      ]
+    },
+    {
+      "id": "in-jadcherla-byd",
+      "country": "印度",
+      "region": "南亚",
+      "city": "特伦甘纳邦贾德切尔拉（Jadcherla，城镇示意）",
+      "lat": 16.76,
+      "lon": 78.14,
+      "brand": "比亚迪",
+      "site": "Olectra 贾德切尔拉电动客车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "Olectra Greentech 在印度组装客车，比亚迪提供技术合作，并供应底盘、零部件和分总成。未确认比亚迪控股或具体散件级别。",
+      "models": "合作车型包括 eBuzz K6、K7、K9，车长分别为7米、9米、12米。",
+      "milestone": "双方于2016年启动技术合作。2018年12月，Olectra 执行董事确认该厂已生产电动客车，披露年产能2100辆。2019年1月 ICRA 评级报告另列日产2辆，两种口径未获统一解释。当前产能及排产待核，未合并后续新厂扩建数据。",
+      "capacity": "历史口径有差异，2018年企业访谈称年产2100辆，2019年评级报告称日产2辆。",
+      "investment": null,
+      "verification": "厂方访谈及评级资料确认当地装配与技术分工，未确认现阶段产量。",
+      "verifiedAt": "2026-12-23",
+      "sources": [
+        {
+          "name": "T&D India · Olectra 执行董事访谈",
+          "url": "https://www.tndindia.com/electric-vehicles-going-future-olectra-greentech/"
+        },
+        {
+          "name": "ICRA · 合作分工与厂区，第2页",
+          "url": "https://www.icra.in/Rating/ShowRationalReportFilePdf/76622#page=2"
+        },
+        {
+          "name": "Olectra · 2025年业绩说明会，第5页",
+          "url": "https://olectra.com/wp-content/uploads/16.-Transcript-of-Conference-Call-12-11-2025.pdf#page=5"
         }
       ]
     }
