@@ -76,12 +76,12 @@ function summary(r){return `<p class="summary">${esc(r.summary).replace(/(?:约|
 function card(r){
  const name=r.companies[0],location=r.countries.join('、')||r.region;
  return `<article class="card">
- <div class="line"><div class="meta"><span class="country">${icon('pin')}${esc(location)}</span>${name?`<span class="dot"></span><button data-company="${esc(name)}" class="firm">${esc(name)}</button>`:''}<span class="dot"></span><time datetime="${r.published}" title="新闻发布日期">${r.published}</time></div>${mark(r)}</div>
- ${policyNote(r)}<div class="content ${r.image?'withphoto':''}" data-id="${r.id}">${photo(r)}<div><h2><button>${esc(r.title)}</button></h2>${summary(r)}</div></div>
+ <div class="line"><div class="meta">${insights[r.id]?.level?`<span class="grade grade-${insights[r.id].level}" title="${levels[insights[r.id].level]}">${insights[r.id].level}</span>`:''}<span class="country">${icon('pin')}${esc(location)}</span>${name?`<span class="dot"></span><button data-company="${esc(name)}" class="firm">${esc(name)}</button>`:''}<span class="dot"></span><time datetime="${r.published}" title="新闻发布日期">${r.published}</time></div>${mark(r)}</div>
+ ${policyNote(r)}<div class="content ${r.image?'withphoto':''}" data-id="${r.id}">${photo(r)}<div><h2><button>${esc(r.title)}</button></h2><p class="leadText">${esc(r.summary.match(/^[^。！？]+[。！？]?/)?.[0]||r.summary)}</p></div></div>
  <div class="foot">${chips(r)}${link(r.source)}</div></article>`
 }
 const levels={A:'重大产业事件',B:'重要经营动态',C:'一般行业资讯'};
-let insights={},returnHash='';
+let industry,insights={},returnHash='',readerEntry=false;
 function metrics(note){
  if(!note?.metrics?.length)return '';
  return '<dl class="facts" aria-label="核心数据">'+note.metrics.map(m=>
@@ -131,17 +131,24 @@ function detail(r){
  const d=$('#details'), note=insights[r.id];
  const grade=note&&levels[note.level]?`<span class="importance">${esc(note.level)} 类 · ${esc(levels[note.level])}</span>`:'';
  const first=!d.open;
+ if(first)readerEntry=false;
+ if(first && !/^#(?:policy\/)?news\//.test(location.hash)){
+  try{history.pushState({reader:true},'',location.href);readerEntry=true}catch{}
+ }
  if(first)returnHash=location.hash.replace(/^#(?:policy\/)?news\/[a-z0-9-]+$/i,tab==='policy'?'#policy/news':'');
- d.innerHTML=`<div class="line">${chips(r)}<button class="exit" id="exit" aria-label="关闭">${icon('x')}</button></div>
+ d.innerHTML=`<div class="reader"><div class="line">${chips(r)}<button class="exit" id="exit" aria-label="关闭">返回${icon('x')}</button></div>
  <h2>${esc(r.title)}</h2><div class="record">${grade}<span>${r.source.published?'首次报道':'新闻发布'}　${r.published}</span><span>事件日期　${r.eventDate||'未确认'}</span></div>
  ${policyNote(r)}<div class="record"><span>${esc([r.region,...r.countries].join(' · '))}</span><span>${esc(r.companies.join('、'))}</span></div>
  ${photo(r)}${metrics(note)}
  <section class="report"><h3>新闻摘要</h3>${summary(r)}</section>
- ${assessment(note)}${tracking(r,note)}
- <div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.documents||[]).map(z=>link(z,(z.official?'核对文件 · ':'参考报道 · ')+z.name)).join('')}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div>`;
+ ${assessment(note)}${tracking(r,note)}${storyArchives(r)}
+ <div class="sources"><div>${link(r.source,(r.source.official?'一手来源 · ':'原文 · ')+r.source.name+(r.source.published?' · '+r.source.published:''))}${(r.documents||[]).map(z=>link(z,(z.official?'核对文件 · ':'参考报道 · ')+z.name)).join('')}${(r.related||[]).map(z=>link(z,'相关来源 · '+z.name)).join('')}${r.image?link({url:r.image,name:'配图出处'}):''}</div>${mark(r,true)}</div></div>${readingList(r)}`;
  if(first)d.showModal();
- setHash((tab==='policy'&&lawMode==='news'&&isPolicy(r)?'policy/news/':'news/')+r.id);
+ const deep=(tab==='policy'&&lawMode==='news'&&isPolicy(r)?'policy/news/':'news/')+r.id;
+ try{history.replaceState(history.state,'',location.pathname+location.search+'#'+deep)}catch{}
  d.scrollTop=0;
+ const current=d.querySelector('.readingList [aria-current]');
+ if(current)current.parentElement.scrollTop=Math.max(0,current.offsetTop-current.parentElement.clientHeight/3);
  $('#exit').focus({preventScroll:true});
 }
 function showLinkedStory(){
@@ -152,6 +159,7 @@ function showLinkedStory(){
 }
 $('#details').addEventListener('close',()=>{
  if(!$('#details').open&&/^#(?:policy\/)?news\//.test(location.hash)){
+  if(readerEntry && history.state?.reader){readerEntry=false;history.back();return}
   try{history.replaceState(null,'',location.pathname+location.search+returnHash)}catch{}
  }
 });
@@ -159,20 +167,27 @@ function render(reset=true){
  if(!catalog)return;
  if(reset)limit=10;
  document.querySelectorAll('[data-tab]').forEach(n=>n.setAttribute('aria-pressed',n.dataset.tab===tab&&!saved));
+ const group=['cn','world','firm'].includes(tab)?'all':tab==='project'?'map':tab;
+ document.querySelectorAll('nav [data-tab]').forEach(n=>n.setAttribute('aria-pressed',n.dataset.tab===group&&!saved));
+ $('#newsTabs').hidden=tab==='policy'||saved;
  $('#saved').setAttribute('aria-pressed',saved);$('#clear').hidden=!$('#search').value;
  $('#sort span').textContent=sort===-1?'最新发布':'最早发布';
  $('#sort svg').style.transform=sort===-1?'':'scaleY(-1)';
  let fields=Object.entries(filter).filter(([k,v])=>v&&k!=='start'&&k!=='end');
  $('#filters b').textContent=fields.length||'';
  $('#active').innerHTML=fields.map(([k,t])=>`<button class="pill" data-remove="${k}">${esc(k!=='period'?t:t==='custom'?(filter.start||'不限')+' 至 '+(filter.end||'不限'):periods.find(([id])=>t===id)[1])}${icon('x')}</button>`).join('');
- const special=tab==='map'||(tab==='policy'&&lawMode==='guide');
+ const archive=['company','project','channels'].includes(tab);
+ $('#research').hidden=!archive;
+ const special=archive||tab==='map'||(tab==='policy'&&lawMode==='guide');
  $('.layout').classList.toggle('wide',special);
  $('#right').hidden=$('#newsView').hidden=special;
  $('#geography').hidden=tab!=='map';
  $('#policies').hidden=tab!=='policy';
  const label=tab==='map'?'搜索车企、城市、合作方或车型':special?'搜索国家、法规或车型':'搜索企业、国家或关键词';
  $('#search').placeholder=label;$('#search').setAttribute('aria-label',label);
+ if(archive){drawResearch();return}
  if(tab==='map'){drawAtlas();return}
+ showHighlights();
  if(tab==='policy')drawPolicies();
  if(special)return;
  tracker();panel();
@@ -199,6 +214,7 @@ function closeSheet(){if($('#sheet').open)$('#sheet').close();$('#right').append
 document.addEventListener('click',event=>{
  const n=event.target.closest('button,[data-id],dialog');if(!n||!catalog)return;
  const d=n.dataset;
+ if(d.directoryReset){$('#search').value='';setHash('channels');render();return}
  if(d.tab){switchView(d.tab);return}
  if(d.law){switchView('policy',false,{news:d.law==='news'});return}
  if(n.id==='allPlants'||n.id==='clearMap'||n.id==='resetPolicy'){switchView(tab,false,{news:lawMode==='news'});return}
@@ -211,9 +227,9 @@ document.addEventListener('click',event=>{
  if(d.scope){fac.mode=fac.mode===d.scope?'':d.scope;redrawPlants();return}
  if(n.id==='resetGuides'){switchView('policy');return}
  if(d.company){switchView('firm');change(filter,'company',d.company);return}
- if(d.choose){if($('#details').open)$('#details').close();const f=state();change(f,d.choose,f[d.choose]===d.value?'':d.value);return}
+ if(d.choose){if($('#details').open){$('#details').close();if(['company','channels','project'].includes(tab))switchView('all')}const f=state();change(f,d.choose,f[d.choose]===d.value?'':d.value);return}
  if(d.remove){change(filter,d.remove,'');return}
- if(d.story){detail(data.find(r=>r.id===d.story));return}
+ if(d.story||d.reader){detail(data.find(r=>r.id===(d.story||d.reader)));return}
  if(d.mark){
    if(marks.has(d.mark))marks.delete(d.mark);else marks.add(d.mark);
    try{localStorage.setItem('cvr.saved',JSON.stringify([...marks]))}catch{toast('本次收藏仅在当前页面有效')}
@@ -221,7 +237,7 @@ document.addEventListener('click',event=>{
     n.outerHTML=mark(data.find(r=>r.id===d.mark),true);
     $('#details .mark').focus({preventScroll:true});
    }else toast(marks.has(d.mark)?'已添加到我的收藏':'已取消收藏');
-   render(false);return
+   if(!['company','channels','project'].includes(tab))render(false);return
  }
  const row=n.closest('[data-id]');
  if(row){detail(data.find(r=>r.id===row.dataset.id));return}
@@ -246,7 +262,10 @@ $('#sheet').addEventListener('cancel',e=>{e.preventDefault();closeSheet()});
 mobile.addEventListener('change',()=>{if(!mobile.matches&&$('#sheet').open)closeSheet()});
 $('#fields').addEventListener('change',e=>{if(e.target.dataset.field)change(state(),e.target.dataset.field,e.target.value)});
 function searchChanged(){
- if(tab==='map')redrawPlants();
+ if(tab==='project'){
+  const query=$('#search').value;
+  switchView('map');$('#search').value=query;redrawPlants();
+ }else if(tab==='map')redrawPlants();
  else {if(tab==='policy'&&lawMode==='guide'){compare='';setHash('policy')}render()}
 }
 $('#search').addEventListener('input',searchChanged);
@@ -254,18 +273,42 @@ document.addEventListener('error',e=>{if(e.target.matches?.('img.photo')){e.targ
 addEventListener('scroll',()=>$('#up').hidden=scrollY<700,{passive:true});
 // Links to the independent views work in both hosted and downloaded editions.
 function route(){
- const [key,detail,other]=location.hash.slice(1).split('/');
+ const [key,detail,other]=location.hash.slice(1).split('?')[0].split('/');
  lawMode=detail==='news'?'news':'guide';
  legal=decode(detail)||'';compare=decode(other)||'';
  fac={brand:'',country:'',mode:'',product:'',status:''};chosen=key==='map'?detail||'':'';
  saved=key==='saved';
- tab=['cn','world','firm','policy','map'].includes(key)?key:'all';
+ tab=['cn','world','firm','policy','map','company','project','channels'].includes(key)?key:'all';
  filter=defaults();sort=-1;allFirms=false;$('#search').value='';mapKey='';
  if($('#details').open)$('#details').close();
  if($('#sheet').open)closeSheet();
  render();showLinkedStory();
 }
-addEventListener('hashchange',route);
+function positionArchive(){
+ const row=$('#research [aria-expanded="true"]');
+ if(tab==='channels'&&row&&row.getBoundingClientRect().bottom>innerHeight-135)row.scrollIntoView({block:'center'});
+ else window.scrollTo(0,0);
+}
+addEventListener('hashchange',event=>{
+ const from=new URL(event.oldURL).hash;
+ if(/^#(?:policy\/)?news\//.test(from) && location.hash===returnHash && !/^#(?:policy\/)?news\//.test(location.hash)){
+  if($('#details').open)$('#details').close();
+  return
+ }
+ route();positionArchive()
+});
+$('#research').addEventListener('click',e=>{
+ const anchor=e.target.closest('a.channelRow');
+ if(!anchor||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ const id=anchor.parentElement.id;
+ setHash(anchor.hash.slice(1));drawResearch();
+ const row=document.getElementById(id);
+ row.firstElementChild.focus({preventScroll:true});
+ if(row.getBoundingClientRect().bottom>innerHeight||row.getBoundingClientRect().top<60)
+  row.scrollIntoView({block:'center'});
+});
+$('#research').addEventListener('change',researchChange);
 const isPolicy=r=>r.tags.some(t=>['政策法规','补贴','关税','排放标准','运输准入'].includes(t));
 function policyPhase(r){
  return r.policy?.phase||({'7d99c0cda8eb62bc':'委员会通过谈判立场','d6b0db06048f42b5':'议会通过谈判立场'})[r.id]||'';
@@ -404,7 +447,7 @@ function detailsFor(p,nearby=[]){
   <dt>合作与分工</dt><dd>${esc(p.partner)}</dd><dt>本地产品</dt><dd>${esc(p.models)}</dd></dl>
   <p class="milestone">${esc(p.milestone)}</p>
   <div class="proof">${sources}</div>
-  <div class="connections">${law?'<button data-guide="'+esc(p.country)+'">'+icon('law')+esc(p.country)+'法规</button>':''}
+  <div class="connections"><a class="openFile" href="#project/${p.id}">查看项目档案 →</a>${law?'<button data-guide="'+esc(p.country)+'">'+icon('law')+esc(p.country)+'法规</button>':''}
   ${related.length?'<button data-brand="'+esc(p.brand)+'" data-market="'+esc(p.country)+'">企业在当地的动态 · '+related.length+'</button>':''}</div>`;
 }
 function pickPlant(id,locate){
@@ -516,15 +559,16 @@ route();
 async function load(){
  const get=async n=>{let r=await fetch('./data/'+n+'.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);return r.json()};
  try{
-  const [c,news,atlas,reviews]=await Promise.all([get('catalog'),get('news'),book||get('guides').catch(()=>null),get('insights').catch(()=>({}))]);
-  catalog=c;book=atlas;insights=reviews;
+  const [c,news,atlas,reviews,dossiers]=await Promise.all([get('catalog'),get('news'),book||get('guides').catch(()=>null),get('insights').catch(()=>({})),get('industry').catch(()=>null)]);
+  catalog=c;book=atlas;insights=reviews;industry=dossiers;
   periods.splice(5,periods.length-6,...uniq(news.items.map(r=>r.published.slice(0,4))).sort().reverse().map(y=>['y'+y,y+'年']));
   const aliases={...c.china,...c.foreign};
   data=news.items.filter(r=>/^[a-z0-9-]+$/i.test(r.id)&&r.published<=today()&&safe(r.source.url)).map(r=>({...r,cn:r.companies.some(x=>Object.hasOwn(c.china,x))||r.outbound===true,search:[r.title,r.summary,r.key,r.region,r.published,r.eventDate,...r.countries,...r.products,...r.companies,...r.companies.map(x=>aliases[x]),...r.tags,policyPhase(r),r.policy?.effective,r.source.name,...(r.documents||[]).map(z=>z.name),r.countries.includes('印度尼西亚')?'印尼':'',r.products.includes('VAN')?'厢式车 大VAN':''].join(' ').toLowerCase()}));
   const date=new Date(news.updatedAt),stamp=new Date(+date+28800000).toISOString().slice(0,16).replace('T',' ');
   $('#updated').textContent='更新于 '+stamp+' 北京时间';$('#updated').className='updated ready'+(Date.now()-date>864e5?' stale':'');
-  render(false);showLinkedStory()
+  render(false);showLinkedStory();if(tab==='channels'&&location.hash.startsWith('#channels/'))positionArchive();
  }catch(err){
+  console.error(err);
   if(!data.length){$('#updated').textContent='数据读取失败';$('#list').innerHTML='<div class="state">无法读取资讯，请检查连接。<p>本地预览需启动 HTTP 服务。</p><button id="retry">重新加载</button></div>';$('#retry').onclick=load}
  }
 }

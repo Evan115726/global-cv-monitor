@@ -25,11 +25,13 @@ class PrimaryTest(unittest.TestCase):
     def test_no_change_schedule(self):
         with patch.dict('os.environ', GITHUB_EVENT_NAME='schedule', GITHUB_REF='refs/heads/main'), \
              patch.object(sync, 'published', side_effect=[
-                 json.dumps(self.news), json.dumps(self.guides), self.iaa
+                 json.dumps(self.news), json.dumps(self.guides), self.iaa,
+                 sync.insights.FILE.read_text(), sync.industry.FILE.read_text()
              ]) as read, patch.object(sync, 'run') as build:
             sync.main()
             self.assertEqual([x.args[0] for x in read.call_args_list],
-                             ['data/news.json', 'data/guides.json', 'iaa.html'])
+                             ['data/news.json', 'data/guides.json', 'iaa.html',
+                              'data/insights.json', 'data/industry.json'])
             build.assert_not_called()
 
     def test_prevent_loss(self):

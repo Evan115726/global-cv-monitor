@@ -1,5 +1,7 @@
 """Build the main site from the checked-out commit. Pages is only a history guard."""
 import json, os, re
+import industry, insights
+from urllib.error import HTTPError
 from collections import Counter
 from pathlib import Path
 from datetime import datetime, timedelta, timezone, date
@@ -126,6 +128,25 @@ def main():
         online=(json.loads(published('data/news.json')),
                 json.loads(published('data/guides.json')),published('iaa.html'))
     changed=check_release(feed,book,iaa,online)
+    notes=insights.validate(insights.read(),feed)
+    db=industry.validate(industry.read(),feed,book)
+    if trigger:
+        prior=json.loads(published('data/insights.json'))
+        insights.preserve(notes,prior)
+        changed |= notes != prior
+        try:
+            old_db=json.loads(published('data/industry.json'))
+        except HTTPError as exc:
+            # One-time upgrade from the pre-directory site. Fail closed on outages.
+            if exc.code!=404:
+                raise
+            index=published('index.html')
+            if 'id="research"' in index or 'id="geography"' not in index:
+                raise
+            changed=True
+        else:
+            industry.preserve(db,old_db)
+            changed |= old_db != db
     if trigger=='schedule' and not changed:
         print('Pages matches the checked-in archives and IAA tracker. No deployment.')
         return

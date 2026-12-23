@@ -20,3 +20,9 @@
 - [国别指南](https://evan115726.github.io/global-cv-monitor/#policy) 可选择两个市场对比商用车准入、运营和收费要求。核对日期见页面，具体合规请查看主管部门原文。
 - [政策动态](https://evan115726.github.io/global-cv-monitor/#policy/news) 单独展示最新立法和监管进展。点开详情可复制地址分享该则新闻。
 - 新闻按原始发布日期排序，首次报道与事件发生日分别记录。页面功能和已核验的内容均以主站发布版本为准。
+
+## 档案与浏览器回归
+
+- 企业目录 `#company`，市场视图示例 `#company/byd/阿塞拜疆`、`#company/sinotruk/奥地利`、`#company/chery`。收录记录不代表企业业务全貌。制造项目 `#project/项目ID` 与原有 `#map/项目ID` 双向访问。渠道筛选入口为 `#channels`。
+- 企业、专题、时间轴与渠道依据见 `web/data/industry.json`，由 `pipeline/industry.py` 校验。新闻研判仍写入 `web/data/insights.json`。保留现有新闻 ID 和收藏键。
+- 安装采编依赖后执行 `python3 -m unittest discover -s tests`、`python3 pipeline/sync.py`。可在单独的测试环境安装 Python Playwright 与 Chromium，执行 `python3 tests/browser_industry.py`。可选环境变量 CHROMIUM_PATH 指向本机浏览器。此脚本只在本地打开构建结果，不触发发布。

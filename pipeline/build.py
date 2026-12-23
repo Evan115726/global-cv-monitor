@@ -8,7 +8,8 @@ out.mkdir(exist_ok=True)
 file=out/'index.html'
 build(file)
 (out/'data').mkdir(exist_ok=True)
-copy2(WEB/'data/insights.json',out/'data/insights.json')
+for name in ('insights.json', 'industry.json'):
+    copy2(WEB/'data'/name,out/'data'/name)
 copy2(WEB/'iaa.html',out/'iaa.html')
 s=file.read_text('utf-8').replace('离线版 · ','更新于 ')
 run(['node','--check'],input=s.split('<script>')[-1].split('</script>')[0],text=True,check=True)

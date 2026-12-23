@@ -8,6 +8,8 @@
 <title>全球商用车情报监测</title>
 <link rel="icon" href="./logo.svg">
 <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./industry.css">
+<script defer src="./industry.js"></script>
 <script defer src="./app.js"></script>
 </head>
 <body>
@@ -16,18 +18,17 @@
   <button id="saved" title="我的收藏" aria-label="我的收藏" aria-pressed="false"><i data-icon="bookmark"></i><span>我的收藏</span></button>
   <div class="search"><i data-icon="search"></i><input id="search" aria-label="搜索企业、国家或关键词" type="search" placeholder="搜索企业、国家或关键词" autocomplete="off" maxlength="100" enterkeyhint="search"><button id="clear" hidden aria-label="清空搜索"><i data-icon="x"></i></button></div>
 </div></header>
-<nav><div class="wrap navline">
-<button data-tab="all" aria-pressed="true"><i data-icon="stack"></i>最新动态</button>
-<button data-tab="cn"><i data-icon="ship"></i>中国出海</button>
-<button data-tab="world"><i data-icon="globe"></i>海外市场</button>
-<button data-tab="firm"><i data-icon="building"></i>企业追踪</button>
-
-<button data-tab="policy" aria-pressed="false"><i data-icon="law"></i>政策法规</button>
-<button data-tab="map" aria-pressed="false"><i data-icon="atlas"></i>出海地图</button>
-<a class="navlink" href="./iaa.html" aria-current="page">IAA专题追踪</a>
+<nav aria-label="主要栏目"><div class="wrap navline">
+<button data-tab="all">新闻情报</button>
+<button data-tab="company">企业档案</button>
+<button data-tab="map">制造与 KD</button>
+<button data-tab="channels">渠道与售后</button>
+<button data-tab="policy">政策法规</button>
+<a class="navlink" href="./iaa.html">IAA 立法追踪<i data-icon="out"></i></a>
 </div></nav>
 <main class="wrap layout">
  <section class="feed" aria-label="资讯列表">
+  <section id="research" hidden aria-label="企业与产业档案"></section>
   <section id="policies" hidden>
    <div class="atlasTitle"><h2>商用车政策法规</h2><div class="subnav"><button data-law="guide">国别指南</button><button data-law="news">政策动态</button></div></div>
    <div id="legalBook"></div>
@@ -50,6 +51,10 @@
    <section id="directory"></section>
   </section>
   <div id="newsView">
+  <div id="newsTabs" aria-label="资讯分类">
+    <button data-tab="all">最新动态</button><button data-tab="cn">中国出海</button>
+    <button data-tab="world">海外市场</button><button data-tab="firm">企业追踪</button>
+  </div>
   <section id="tracker" class="card" hidden></section>
   <div class="feedbar">
     <div id="result" aria-live="polite"></div>
@@ -65,6 +70,7 @@
   </div>
  </section>
  <aside id="right">
+  <section id="highlights" class="card" hidden></section>
   <section id="panel" class="card">
    <div class="panelHead"><h2><i data-icon="filter"></i>情报筛选</h2><button id="reset"><i data-icon="reset"></i>重置</button><button id="close" aria-label="关闭筛选"><i data-icon="x"></i></button></div>
    <div id="fields"></div>

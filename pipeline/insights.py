@@ -144,3 +144,13 @@ if __name__ == '__main__':
         for c in notes.get(key, {}).get('checks', []):
             if (key, c['id']) not in done:
                 print(key, c['id'], c['subject'], c['question'], c['verify'])
+
+
+def preserve(notes, prior):
+    """Stop a release from losing reviewed news, questions or their resolutions."""
+    require(prior.keys() <= notes.keys(), 'lost reviewed article')
+    for key, old in prior.items():
+        new = notes[key]
+        require({c['id'] for c in old.get('checks', [])} <=
+                {c['id'] for c in new.get('checks', [])}, 'lost check history')
+        require(all(link in new.get('links', []) for link in old.get('links', [])), 'lost links')

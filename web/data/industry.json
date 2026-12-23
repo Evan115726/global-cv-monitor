@@ -1,0 +1,670 @@
+{
+  "companies": [
+    {
+      "id": "byd",
+      "name": "比亚迪",
+      "display": "BYD"
+    },
+    {
+      "id": "sinotruk",
+      "name": "中国重汽",
+      "display": "SINOTRUK · SITRAK"
+    },
+    {
+      "id": "chery",
+      "name": "奇瑞",
+      "display": "Chery · DELIVAN"
+    },
+    {
+      "id": "maxus",
+      "name": "上汽大通",
+      "display": "MAXUS"
+    },
+    {
+      "id": "farizon",
+      "name": "吉利远程",
+      "display": "Farizon"
+    },
+    {
+      "id": "jac",
+      "name": "江淮",
+      "display": "JAC"
+    },
+    {
+      "id": "sany",
+      "name": "三一",
+      "display": "SANY"
+    },
+    {
+      "id": "dongfeng",
+      "name": "东风",
+      "display": "Dongfeng"
+    },
+    {
+      "id": "jiefang",
+      "name": "一汽解放",
+      "display": "FAW Jiefang"
+    },
+    {
+      "id": "mercedes",
+      "name": "奔驰卡车",
+      "display": "Mercedes-Benz Trucks"
+    },
+    {
+      "id": "volvo",
+      "name": "沃尔沃",
+      "display": "Volvo Trucks"
+    },
+    {
+      "id": "scania",
+      "name": "斯堪尼亚",
+      "display": "Scania"
+    },
+    {
+      "id": "daf",
+      "name": "DAF",
+      "display": "DAF Trucks"
+    },
+    {
+      "id": "man",
+      "name": "MAN",
+      "display": "MAN Truck & Bus"
+    },
+    {
+      "id": "iveco",
+      "name": "依维柯",
+      "display": "IVECO"
+    },
+    {
+      "id": "renault",
+      "name": "雷诺卡车",
+      "display": "Renault Trucks"
+    },
+    {
+      "id": "ford",
+      "name": "福特",
+      "display": "Ford Pro"
+    }
+  ],
+  "sources": [
+    {
+      "id": "steyr",
+      "name": "Steyr Automotive · 重汽委托制造",
+      "url": "https://steyr-automotive.com/news-presse/single/sinotruk-produktion-startet-bei-steyr-automotive",
+      "published": "2026-03-03",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "novus",
+      "name": "NOVUS · 进口范围",
+      "url": "https://novustruck.com/en/unternehmen",
+      "published": null,
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "novus-service",
+      "name": "NOVUS · 服务网络",
+      "url": "https://novustruck.com/en/service-partner",
+      "published": null,
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "az-park",
+      "name": "阿塞拜疆经济区发展署 · 组装进展",
+      "url": "https://economiczones.gov.az/post/elektrik-avtobuslarinin-yigimi-davam-etdirilir",
+      "published": "2026-09-28",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "delivan",
+      "name": "DELIVAN · 欧洲改装合作",
+      "url": "https://www.delivan.global/news/detail-551.shtml",
+      "published": "2026-09-15",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "novus-legal",
+      "name": "NOVUS · 法律声明",
+      "url": "https://novustruck.com/en/impressum",
+      "published": null,
+      "verifiedAt": "2026-12-23"
+    }
+  ],
+  "studies": [
+    {
+      "id": "byd-sumgayit",
+      "company": "比亚迪",
+      "countries": [
+        "阿塞拜疆"
+      ],
+      "title": "苏姆盖特电动公交的本地组装",
+      "projectId": "az-sumgayit-byd",
+      "verifiedAt": "2026-12-23",
+      "facts": [
+        {
+          "label": "合作分工",
+          "text": "Azerbaijan Energy Automotive Factory LLC（AEAF）承担当地组装，比亚迪参与生产合作。BakuBus 是首车接收方。",
+          "source": "28341e13b325496c"
+        },
+        {
+          "label": "工艺与产品",
+          "text": "首批采用 SKD。首辆为 12 米纯电动公交，载客量 82 人。",
+          "source": "28341e13b325496c"
+        },
+        {
+          "label": "产能口径",
+          "text": "2026 年 9 月园区披露计划年组装 250 至 300 辆，未披露实际年产量。",
+          "source": "az-park"
+        }
+      ],
+      "events": [
+        {
+          "id": "capacity-disclosure",
+          "title": "园区披露项目投资及产能规划",
+          "text": "项目投资额超过 2,900 万马纳特。计划年组装 250 至 300 辆，与入园时公布的数字分开列示。",
+          "source": "az-park",
+          "eventDate": null
+        },
+        {
+          "id": "use",
+          "title": "当地组装的车辆投入运营",
+          "text": "纳希切万启用的 60 辆比亚迪电动公交由苏姆盖特工厂组装。",
+          "source": "az-park",
+          "eventDate": "2026-08"
+        },
+        {
+          "id": "first",
+          "title": "首车交付 BakuBus",
+          "text": "经济部确认首批采用 SKD 组装，交付公告未给出首车具体交付日。",
+          "source": "28341e13b325496c",
+          "eventDate": null
+        },
+        {
+          "id": "resident",
+          "title": "AEAF 获得园区入驻资格",
+          "text": "当时披露的项目规划为年产 500 辆，产品从 K9UD 起步。",
+          "source": "d8380c044f1a1caa",
+          "eventDate": null
+        },
+        {
+          "id": "agreement",
+          "title": "签署框架协议",
+          "text": "协议涉及公交采购、充电设施和本地生产。采购计划与实际交付分开记录。",
+          "source": "8b7d8ca64cd81056",
+          "eventDate": null
+        }
+      ]
+    },
+    {
+      "id": "sitrak-steyr",
+      "company": "中国重汽",
+      "countries": [
+        "奥地利"
+      ],
+      "title": "斯太尔工厂的组装与中欧分销",
+      "projectId": "at-steyr-sinotruk",
+      "verifiedAt": "2026-12-23",
+      "facts": [
+        {
+          "label": "生产分工",
+          "text": "重汽委托 Steyr Automotive 组装柴油和纯电动卡车，面向欧洲、中东及非洲。",
+          "source": "steyr"
+        },
+        {
+          "label": "工艺边界",
+          "text": "已确认 SKD。转向 CKD、在厂内制造及涂装驾驶室均取决于后续产量，暂未确认实施。",
+          "source": "steyr"
+        },
+        {
+          "label": "进口主体",
+          "text": "NOVUS automotive group FlexCo（奥地利注册号 FN 678496 p）披露其为 SITRAK 在奥地利、捷克、斯洛伐克及匈牙利的总进口商。",
+          "source": "novus-legal"
+        },
+        {
+          "label": "服务能力",
+          "text": "NOVUS 称授权经销及维修网络仍在建设，目前由奥地利总部直接协调维修和配件支持。",
+          "source": "novus-service"
+        }
+      ],
+      "events": [
+        {
+          "id": "first",
+          "title": "首辆重汽卡车完成组装",
+          "text": "斯太尔汽车确认首车完工，初期按半散件方式生产。",
+          "source": "steyr",
+          "eventDate": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "id": "delivan-eu",
+      "company": "奇瑞",
+      "countries": [
+        "英国",
+        "德国"
+      ],
+      "title": "DELIVAN 在英国与德国的业务分工",
+      "projectId": null,
+      "verifiedAt": "2026-12-23",
+      "facts": [
+        {
+          "label": "产品阶段",
+          "text": "L1H1、L2H3 电动 VAN 已展出，品牌计划于 2027 年在欧洲及英国商业上市。",
+          "source": "302eb87873ce5a50"
+        },
+        {
+          "label": "当地运营",
+          "text": "据合作伙伴大会现场报道，英国设欧洲总部，德国设子公司和中心仓。法人登记和仓库启用情况仍需另核。",
+          "source": "7d29922d28c1159c"
+        },
+        {
+          "label": "改装伙伴",
+          "text": "品牌列出的合作方包括 GRUAU、SORTIMO、JUNGE 和 BOTT。改装合作不能据此认定为整车经销授权。",
+          "source": "delivan"
+        },
+        {
+          "label": "服务体系",
+          "text": "DELIVAN I、PRO、X 分别对应车队管理、运营维护和定制改装服务，均不作为车型统计。",
+          "source": "delivan"
+        }
+      ],
+      "events": [
+        {
+          "id": "structure",
+          "title": "英德运营安排披露",
+          "text": "现场报道指制造由中国承担，金融、保险、服务和改装合作安排在欧洲。",
+          "source": "7d29922d28c1159c",
+          "eventDate": "2026-12-16"
+        },
+        {
+          "id": "iaa",
+          "title": "汉诺威展出产品及改装方案",
+          "text": "展出两款基础车型和四种改装方案，未计作上市或客户交付。",
+          "source": "302eb87873ce5a50",
+          "eventDate": null
+        },
+        {
+          "id": "cvshow",
+          "title": "伯明翰首次展示品牌",
+          "text": "展示面向城配和末端配送的概念产品。",
+          "source": "490b14974acde949",
+          "eventDate": null
+        }
+      ]
+    },
+    {
+      "id": "sinotruk-saran",
+      "company": "中国重汽",
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "title": "萨兰工厂的整车制造能力",
+      "projectId": "bcb0d8d8785b",
+      "verifiedAt": "2026-12-23",
+      "facts": [
+        {
+          "label": "统计口径",
+          "text": "全厂产能和已生产设备包含工程机械，卡车单独产量未披露。",
+          "source": "4cb90b5b2e4fd54a"
+        }
+      ],
+      "events": [
+        {
+          "id": "open",
+          "title": "政府公布开业及首批生产情况",
+          "text": "Saran Machinery 具备焊接、涂装、驾驶室与底盘制造及整车检测能力。",
+          "source": "4cb90b5b2e4fd54a",
+          "eventDate": null
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "novus-sitrak",
+      "company": "中国重汽",
+      "brand": "SITRAK",
+      "countries": [
+        "奥地利",
+        "捷克",
+        "斯洛伐克",
+        "匈牙利"
+      ],
+      "city": "总部在奥地利 Wienerherberg",
+      "operator": "NOVUS automotive group FlexCo",
+      "roles": [
+        "总进口商",
+        "售后协调"
+      ],
+      "scope": "区域授权",
+      "status": "已披露",
+      "text": "负责四国进口。授权网络建设中，总部协调服务，不能据此认定四国均有实体维修站。",
+      "source": "novus",
+      "verifiedAt": "2026-12-23",
+      "extra": "novus-service",
+      "studyId": "sitrak-steyr"
+    },
+    {
+      "id": "delivan-de",
+      "company": "奇瑞",
+      "brand": "DELIVAN",
+      "countries": [
+        "德国"
+      ],
+      "city": "",
+      "operator": "DELIVAN 德国中心仓",
+      "roles": [
+        "配件中心"
+      ],
+      "scope": "筹备线索",
+      "status": "投运待核",
+      "text": "现场报道披露中心仓安排，未确认仓址、运营方、供件日期及服务范围。",
+      "source": "7d29922d28c1159c",
+      "verifiedAt": "2026-12-23",
+      "studyId": "delivan-eu"
+    },
+    {
+      "id": "fr-ftrucks",
+      "company": "Ford Trucks",
+      "brand": "Ford Trucks",
+      "countries": [
+        "法国"
+      ],
+      "city": "",
+      "operator": "F-Trucks France",
+      "roles": [
+        "进口商"
+      ],
+      "scope": "区域授权",
+      "status": "清算中",
+      "text": "独家重卡进口商在继续营业的司法清算阶段征集接管方案，尚无接管方确认。与 Ford Pro 分列。",
+      "source": "033e71872e5175da",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-fuso",
+      "company": "三菱扶桑",
+      "brand": "FUSO",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "奥克兰 · East Tāmaki",
+      "operator": "Truck City",
+      "roles": [
+        "维修站",
+        "配件服务"
+      ],
+      "scope": "实体网点",
+      "status": "已授权",
+      "text": "获授权提供维修及原厂配件服务。",
+      "source": "d21aee29fe4371bf",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nl-dhl",
+      "company": "速豹",
+      "brand": "SuperPanther",
+      "countries": [
+        "荷兰"
+      ],
+      "city": "霍尔图姆",
+      "operator": "DHL 欧洲备件中心",
+      "roles": [
+        "配件中心"
+      ],
+      "scope": "实体网点",
+      "status": "已投运",
+      "text": "位于 DHL 汽车物流园，已开始配送。其他拟覆盖市场未列为当地仓。",
+      "source": "fd2a798deb2e7ca9",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "tz-shacman",
+      "company": "陕汽",
+      "brand": "SHACMAN",
+      "countries": [
+        "坦桑尼亚"
+      ],
+      "city": "达累斯萨拉姆",
+      "operator": "陕汽综合运营网点",
+      "roles": [
+        "销售网点",
+        "维修站",
+        "配件中心",
+        "培训"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "与当地合作伙伴运营，集整车销售、原厂件供应、维修和培训于一处。未披露合作方名称。",
+      "source": "d3403884afd57759",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "gb-mtv",
+      "company": "奔驰卡车",
+      "brand": "Mercedes-Benz",
+      "countries": [
+        "英国"
+      ],
+      "city": "",
+      "operator": "Midlands Truck & Van",
+      "roles": [
+        "经销商",
+        "维修站"
+      ],
+      "scope": "网络汇总",
+      "status": "已收购",
+      "text": "戴姆勒卡车收购涉及 10 个网点，业务含销售、售后与二手车。按一笔网络交易归档。",
+      "source": "22bdc359876b77e4",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "gb-swindon",
+      "company": "MAN",
+      "brand": "MAN",
+      "countries": [
+        "英国"
+      ],
+      "city": "斯温登",
+      "operator": "MAN Truck & Bus UK",
+      "roles": [
+        "经销商",
+        "维修站"
+      ],
+      "scope": "实体网点",
+      "status": "已接手",
+      "text": "斯温登原址业务由 MAN 英国直营，提供维修和二手车服务。",
+      "source": "84407965413e9928",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "gb-nursling",
+      "company": "MAN",
+      "brand": "MAN",
+      "countries": [
+        "英国"
+      ],
+      "city": "南安普敦 · Nursling",
+      "operator": "MAN 英国拟迁新址",
+      "roles": [
+        "经销商",
+        "维修站"
+      ],
+      "scope": "筹备线索",
+      "status": "拟迁址",
+      "text": "南安普敦业务计划迁往 Nursling 工业区。未将新址计为已营业网点。",
+      "source": "84407965413e9928",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "tz-lialar",
+      "company": "苏州金龙",
+      "brand": "HIGER",
+      "countries": [
+        "坦桑尼亚"
+      ],
+      "city": "",
+      "operator": "Lialar 服务站",
+      "roles": [
+        "维修站"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "服务站获授权，配件中心库同期启用。两项职能是否同址尚未确认。",
+      "source": "61574b453337905d",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "cl-yutong",
+      "company": "宇通",
+      "brand": "Yutong",
+      "countries": [
+        "智利"
+      ],
+      "city": "圣地亚哥",
+      "operator": "宇通智利直营服务中心",
+      "roles": [
+        "维修站",
+        "配件中心",
+        "培训"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "集维修、配件供应、培训及交车于一处，为宇通在拉美的首家直营服务中心。",
+      "source": "5cf21f02ff138531",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "eg-gasi",
+      "company": "MAN",
+      "brand": "MAN",
+      "countries": [
+        "埃及"
+      ],
+      "city": "阿布拉瓦什",
+      "operator": "GASI 综合服务中心",
+      "roles": [
+        "进口商",
+        "销售网点",
+        "维修站",
+        "配件中心"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "MAN 与进口商 GASI 共同启用，提供车辆销售、维修和配件供应。",
+      "source": "5378c22f66202c35",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "ci-sinotruk",
+      "company": "中国重汽",
+      "brand": "SINOTRUK",
+      "countries": [
+        "科特迪瓦"
+      ],
+      "city": "阿比让",
+      "operator": "重汽西非培训中心及配件专营店",
+      "roles": [
+        "培训",
+        "配件服务"
+      ],
+      "scope": "网络汇总",
+      "status": "已揭幕",
+      "text": "两项设施举行开业仪式，未将参会伙伴认定为网点经营方。",
+      "source": "8bb4bd4d8424a1fe",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "ae-kyc",
+      "company": "长安跨越",
+      "brand": "KYC",
+      "countries": [
+        "阿联酋"
+      ],
+      "city": "",
+      "operator": "Jameel Motors UAE",
+      "roles": [
+        "独家经销商"
+      ],
+      "scope": "区域授权",
+      "status": "已授权",
+      "text": "获独家经销权，首批产品供应时间尚属计划。",
+      "source": "abe7bc3a1cbc615c",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "kz-baic",
+      "company": "北汽重卡",
+      "brand": "北汽重卡",
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "city": "",
+      "operator": "ALMATY BRANDS MACHINERY",
+      "roles": [
+        "经销商"
+      ],
+      "scope": "渠道合作",
+      "status": "已签约",
+      "text": "双方签署战略合作协议，拟利用现有渠道推进销售和服务，未确认新增网点。",
+      "source": "8b263fb3ec6c5a93",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "no-yutong",
+      "company": "宇通",
+      "brand": "Yutong",
+      "countries": [
+        "挪威"
+      ],
+      "city": "斯托克",
+      "operator": "宇通欧洲综合服务中心",
+      "roles": [
+        "维修站",
+        "配件中心",
+        "培训"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "综合中心集交付、售后维修、备件供应和培训于一处。",
+      "source": "635ed3b3d93f00bf",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-etr",
+      "company": "深向",
+      "brand": "Deepway",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "",
+      "operator": "Etrucks",
+      "roles": [
+        "经销商"
+      ],
+      "scope": "区域授权",
+      "status": "已披露",
+      "text": "获电动卡车经销权，计划引入 Deepway Star。",
+      "source": "abfed3694fec0660",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "au-farizon",
+      "company": "吉利远程",
+      "brand": "Farizon",
+      "countries": [
+        "澳大利亚"
+      ],
+      "city": "",
+      "operator": "Jameel Motors",
+      "roles": [
+        "经销商"
+      ],
+      "scope": "区域授权",
+      "status": "协议披露",
+      "text": "公告披露新能源车经销合作，首批计划包括 SV 与 H9E。后续交付情况另核。",
+      "source": "8dec61e878fa4079",
+      "verifiedAt": "2026-12-23"
+    }
+  ]
+}
