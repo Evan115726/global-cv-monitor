@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:46:56+00:00",
+  "updatedAt": "2026-12-24T11:45:21+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -2845,6 +2845,45 @@
         "框架中标",
         "新能源"
       ]
+    },
+    {
+      "id": "1f0e713c53713f70",
+      "key": "pl-feniks-2026-dec-grant-selection-zero-emission-buses",
+      "source": {
+        "url": "https://feniks.gov.pl/aktualnosci/19-projektow-wylonionych-do-dotacji-na-autobusy-zeroemisyjne/",
+        "name": "波兰基金与区域政策部（FEnIKS）",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰FEnIKS选定19个零排放公交项目，拟采购269辆",
+      "summary": "波兰基金与区域政策部十二月十七日确认，FEnIKS城市交通资金计划已选定19个项目，补贴总额约九亿一千四百四十万兹罗提，预计采购269辆零排放公交并配置充电设施。此前交通项目中心公布38份申请中13份列为候补、6份未达筛选条件，合格支出最高支持85%。项目资助覆盖纯电、氢动力公交及具备电池独立行驶能力的无轨电车，获选项目不等于已签车辆订单。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "波兰欧盟交通项目中心CUPT",
+          "url": "https://www.cupt.gov.pl/aktualnosc/feniks/nabor-na-tabor-autobusowy-i-trolejbusowy-wyniki-2026/",
+          "official": true,
+          "published": "2026-12-16"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "补贴",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
     },
     {
       "id": "5cd9fceae508cae2",
