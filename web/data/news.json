@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:07:33+00:00",
+  "updatedAt": "2026-12-24T04:45:10+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -293,6 +293,37 @@
       "tags": [
         "车队运营",
         "新能源"
+      ]
+    },
+    {
+      "id": "dd7c505a7dba6c50",
+      "key": "scania-norway-bakehuset-12-24p-delivery",
+      "source": {
+        "url": "https://kommunikasjon.ntb.no/pressemelding/19186424/14-elektriske-scania-til-bakehuset-i-ar?lang=no&publisherId=17848957",
+        "name": "Norsk Scania",
+        "official": true
+      },
+      "image": "",
+      "title": "挪威Bakehuset接收12辆斯堪尼亚纯电配送卡车",
+      "summary": "斯堪尼亚挪威公司披露，食品配送商Bakehuset接收12辆24 P纯电配送卡车，加上秋季交付的车辆，今年累计接收14辆。该企业拥有66辆14吨以上卡车，其中纯电车增至24辆，另10辆计划明年春季交付。新车用于哈马尔、奥斯陆和拉尔维克，具备480千瓦时可用电池，并通过SKAB厢体及三菱电动制冷机组实现局部冷藏分区。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "斯堪尼亚"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "车队运营"
       ]
     },
     {
