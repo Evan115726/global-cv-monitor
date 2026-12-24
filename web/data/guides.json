@@ -3043,6 +3043,132 @@
           "url": "https://foton.com.ar/foton-dice-presente-en-fenatran-respaldo-global-crecimiento-sostenido-en-argentina-y-la-antesala-del-nuevo-galaxus/"
         }
       ]
+    },
+    {
+      "id": "ug-nakirebe-sinotruk",
+      "country": "乌干达",
+      "region": "非洲",
+      "city": "姆皮吉区纳基雷贝（村级示意）",
+      "lat": 0.256,
+      "lon": 32.412,
+      "brand": "中国重汽",
+      "site": "Double Q 纳基雷贝重卡装配厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "Double Q Automotive 从进口卡车转向本地组装中国重汽车辆，厂内已有车身制作工序。乌干达政府科技与创新秘书处与企业研究增加本地采购。",
+      "models": "中国重汽重型商用卡车。两份政府公告未细分车型或散件级别，未把乘用车计划计入。",
+      "milestone": "2026年11月19日，乌干达和坦桑尼亚两国总统为该厂揭幕。政府确认工厂已组装重卡，年装配能力4000辆。企业自2020年以来的累计组装量不等于该厂揭幕后产量。",
+      "capacity": "年装配能力4000辆，实际年度产量未披露。",
+      "investment": "乌干达政府新闻中心公布的项目金额为3000万美元，未披露各方出资比例。",
+      "verification": "两份乌干达政府公告确认地点、装配业务和产能。未核实中方持股或具体CKD、SKD模式。坐标为村落位置。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "乌干达科技与创新秘书处 · 2026年11月19日，工厂及产能",
+          "url": "https://sti.go.ug/president-museveni-joined-by-president-samia-commissions-double-qs-sinotruk-assembly-plant-in-mpigi/"
+        },
+        {
+          "name": "乌干达政府新闻中心 · 2026年11月19日，项目金额及车身工序",
+          "url": "https://www.mediacentre.go.ug/press-room/president-museveni-tanzanias-suluhu-launch-30m-vehicle-assembly-plant-in-mpigi"
+        },
+        {
+          "name": "Mapcarta · Nakirebe 村级定位",
+          "url": "https://mapcarta.com/35450940"
+        }
+      ]
+    },
+    {
+      "id": "br-campinas-sany",
+      "country": "巴西",
+      "region": "拉美",
+      "city": "圣保罗州坎皮纳斯（城市示意）",
+      "lat": -22.91,
+      "lon": -47.06,
+      "brand": "三一",
+      "site": "坎皮纳斯电动重卡装配线",
+      "mode": "SKD",
+      "status": "试装",
+      "products": [
+        "重卡"
+      ],
+      "partner": "三一巴西团队在当地开展装配测试和人员培训，计划以进口半散件组装。未见独立代工方或合资股比披露。",
+      "models": "首款拟在当地组装的车型为 SE588 Composite 纯电动牵引车。后续电动自卸车底盘仍属计划。",
+      "milestone": "2026年10月8日，三一巴西负责人介绍产线已测试，首批本地车交付拟推迟至2027年2月底或3月初。10月9日另一场采访确认已试装少量车辆，未用于商业交付。SKD供货进度和批量交付尚待核实。",
+      "capacity": "据巴西销售负责人2026年10月受访时披露，单班规划上限为每年1500辆卡车。",
+      "investment": "卡车线单独投资额未核实。",
+      "verification": "当地两家行业媒体分别采访企业负责人。项目按试装记录，SKD为披露的供货方案。巴西上牌量含进口车，不能据此确认工厂产量。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "Transporte Moderno · 2026年10月8日，首款车型及预计交付时间",
+          "url": "https://transportemoderno.com.br/2026/10/08/sany-lancara-caminhao-eletrico-de-49-toneladas-na-fenatran/"
+        },
+        {
+          "name": "AutoData · 2026年10月9日，试装、SKD方案及单班产能",
+          "url": "https://www.autodata.com.br/noticias/2026/10/09/chinesa-sany-ja-tem-32-caminhoes-eletricos-emplacados-no-brasil/137278/"
+        },
+        {
+          "name": "巴西ABC地区金属工人工会 · 同期采访转载",
+          "url": "https://smabc.org.br/chinesa-sany-ja-tem-32-caminhoes-eletricos-emplacados-no-brasil/"
+        }
+      ]
+    },
+    {
+      "id": "br-pouso-alegre-xcmg",
+      "country": "巴西",
+      "region": "拉美",
+      "city": "米纳斯吉拉斯州波苏阿莱格里（城市示意）",
+      "lat": -22.23,
+      "lon": -45.936,
+      "brand": "徐工",
+      "site": "波苏阿莱格里电动卡车装配线",
+      "mode": "CKD",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "徐工巴西在原工程机械厂区增设电动卡车组装线。州政府签署扩建投资意向书，未据此认定政府持股。当地组装涉及车架、车桥、驾驶室和线束。",
+      "models": "电动卡车。整包电池及电驱系统仍需进口，未核实各车型对应的散件方式。Navarini 的进口牵引车订单不计入本地产量。",
+      "milestone": "2023年11月9日签署园区扩建投资意向书。2026年9月受访时企业称CKD线正在准备。11月12日行业媒体报道已启动CKD和SKD组装，未披露首车具体日期、产量或实际本地含量。",
+      "capacity": "未披露卡车专线年产能。",
+      "investment": "州政府公布的2.7亿雷亚尔为园区扩建投资意向，涵盖电动设备、充电设施等，非卡车线单项投资或实付金额。",
+      "verification": "州政府确认扩建范围，企业负责人采访支持装配进展。投产仅指已开始组装，未确认批量交付或产能达标。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "米纳斯吉拉斯州政府 · 2023年11月9日，扩建投资意向",
+          "url": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-anuncia-investimento-de-r-270-milhoes-para-expansao-de-empresa-chinesa-que-vai-montar-caminhoes-eletricos-no-sul-do-estado-119795"
+        },
+        {
+          "name": "Frota&Cia · 2026年9月25日，CKD筹备及进口车辆",
+          "url": "https://frotacia.com.br/exclusivo-xcmg-revela-bastidores-da-producao-de-eletricos-no-brasil/"
+        },
+        {
+          "name": "Transporte Moderno · 2026年11月12日，装配启动及工序",
+          "url": "https://transportemoderno.com.br/2026/11/12/xcmg-projeta-salto-de-400-nas-vendas-de-eletricos-e-prepara-dois-novos-lancamentos-em-2027/"
+        },
+        {
+          "name": "联合国地名专家组 · 城市坐标",
+          "url": "https://ungegn.un.org/dashboard/cities/details?id=978"
+        }
+      ],
+      "lines": [
+        {
+          "mode": "CKD",
+          "products": [
+            "重卡"
+          ]
+        },
+        {
+          "mode": "SKD",
+          "products": [
+            "重卡"
+          ]
+        }
+      ]
     }
   ],
   "laws": [

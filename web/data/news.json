@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-24T11:45:21+00:00",
+  "updatedAt": "2026-12-24T12:31:30+00:00",
   "items": [
+    {
+      "id": "e86cddddfd6c3080",
+      "key": "br-novo-pac-matias-vereda-funding-selection-dec2026",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/24/ancora-matias-e-vereda-transporte-tem-r-5244-milhoes-selecionados-pelo-novo-pac-para-compra-de-onibus-no-rio-de-janeiro-e-no-espirito-santo/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西两家公交运营商车队更新融资方案入选 Novo PAC",
+      "summary": "据巴西《交通日报》报道，城市部将里约热内卢的 Âncora Matias 和大维多利亚地区的 Vereda Transporte 纳入公交车更新融资遴选名单。两项方案合计5244万雷亚尔，金融经办机构为梅赛德斯-奔驰巴西银行。入选后仍需办理融资签约，报道未披露拟购车辆的品牌、数量或动力类型。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Âncora Matias",
+        "Vereda Transporte",
+        "Banco Mercedes-Benz do Brasil"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
     {
       "id": "fefd46c1c6c8b305",
       "key": "nz nzta ancap heavy vehicle rating funding clarification dec 2026",
@@ -732,6 +767,35 @@
       "tags": [
         "框架中标",
         "金融租赁"
+      ]
+    },
+    {
+      "id": "ecf816837d663bc9",
+      "key": "us-ata-for-hire-truck-tonnage-nov-2026",
+      "source": {
+        "url": "https://www.trucking.org/news-insights/ata-truck-tonnage-index-rose-11-november",
+        "name": "美国卡车运输协会 ATA",
+        "official": true
+      },
+      "image": "https://www.trucking.org/sites/default/files/styles/featured_image/public/2026-12/Tonnage_Website_November26.jpg?h=80a51f15&itok=2LIn8NKk",
+      "title": "美国十一月营业性卡车货运吨位指数环比回升1.1%",
+      "summary": "美国卡车运输协会公布的初值显示，十一月经季节调整的营业性卡车货运吨位指数为115.4，环比增长1.1%，同比增长2.3%。此前十月环比下降1.7%，协会表示本月回升尚未抵消上月跌幅。该指数基于会员企业调查，运输量以合同货运为主，初值后续可能修订。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "美国卡车运输协会"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
@@ -2414,6 +2478,46 @@
       ],
       "tags": [
         "充换电"
+      ]
+    },
+    {
+      "id": "a0eae18f1522bcd1",
+      "key": "ar-foton-eauman-r-esteban-rios-unilever-service",
+      "source": {
+        "url": "https://foton.com.ar/foton-pone-en-marcha-el-primer-camion-pesado-100-electrico-de-la-argentina/",
+        "name": "福田阿根廷",
+        "official": true,
+        "published": "2026-12-22"
+      },
+      "image": "",
+      "title": "福田纯电重卡在阿根廷投入联合利华工厂至配送中心的运输",
+      "summary": "阿根廷承运商 Transporte Esteban Ríos 购入福田 eAuman R 2554 纯电重卡，已用于联合利华皮拉尔工厂至托尔图吉塔斯配送中心的往返运输。该线路单程约30公里，去程装载26至28吨货物，返程空载。披露的运营安排为每日往返8至10次，未公布车辆实际充电频次和单趟电耗。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-12-18",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://motormagazine.com.ar/foton-eauman-r-el-primer-pesado-100-electrico-en-operar-en-argentina/",
+          "name": "MotorMagazine Argentina",
+          "official": false,
+          "published": "2026-12-18"
+        }
+      ],
+      "countries": [
+        "阿根廷"
+      ],
+      "companies": [
+        "福田",
+        "Transporte Esteban Ríos",
+        "联合利华"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
       ]
     },
     {
@@ -5092,6 +5196,37 @@
       ]
     },
     {
+      "id": "4e79ca625c8aa917",
+      "key": "us-giltner-volvo-vnl860-100-order-2026",
+      "source": {
+        "url": "https://www.volvogroup.com/en/news-and-media/news/2026/nov/big-order--idaho-based-giltner-transportation-orders-100-new-vol.html",
+        "name": "沃尔沃集团",
+        "official": true
+      },
+      "image": "https://www.volvogroup.com/content/dam/volvo-group/markets/master/news/2026/nov/Volvo-VNL-Giltner-Fleet.jpg",
+      "title": "美国 Giltner 订购100辆沃尔沃 VNL 860，交付已启动",
+      "summary": "沃尔沃集团披露，美国爱达荷州承运商 Giltner Transportation 订购100辆配备卧铺驾驶室的沃尔沃 VNL 860，用于更新长途车队的老旧车辆，执行全美范围内的冷藏和干货运输。车辆已开始分批交付，按公告预计年底前完成。公告没有列明已接收的车辆数，也没有确认整批交付完毕。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-08",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Giltner Transportation"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "车队运营"
+      ]
+    },
+    {
       "id": "157f74ba85925941",
       "published": "2026-12-07",
       "eventDate": null,
@@ -5211,6 +5346,37 @@
         "客户订单",
         "新能源"
       ]
+    },
+    {
+      "id": "d316a9be62072bb0",
+      "key": "nl-ads-road-testing-29807-consultation",
+      "source": {
+        "url": "https://www.internetconsultatie.nl/ads_testen/b1",
+        "name": "荷兰政府立法征询平台",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰就扩大自动驾驶车辆道路测试范围公开征询意见",
+      "summary": "荷兰基础设施与水管理部拟修改道路交通法，允许制造商等机构为车辆审批和研究学习申请道路测试，驾驶员可位于车内或车外。按草案，荷兰车辆管理局负责审查申请，作出豁免决定或就发放许可向部长提出建议。该方案公开征询意见至2027年01月24日，尚未生效。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "公开征询"
+      }
     },
     {
       "id": "11d271016e48c73c",
@@ -5964,6 +6130,45 @@
       "id": "f82d3bff22a31566"
     },
     {
+      "id": "6821994c09501027",
+      "key": "ug-mpigi-nakirebe-double-q-sinotruk-launch",
+      "source": {
+        "url": "https://www.mediacentre.go.ug/press-room/president-museveni-tanzanias-suluhu-launch-30m-vehicle-assembly-plant-in-mpigi",
+        "name": "乌干达政府新闻中心",
+        "official": true
+      },
+      "image": "https://www.mediacentre.go.ug/storage/screenshot-2026-11-21-110603.png",
+      "title": "乌干达 Double Q 中国重汽装配厂揭幕，年装配能力4000辆",
+      "summary": "乌干达与坦桑尼亚两国总统在乌干达姆皮吉区纳基雷贝为 Double Q 汽车装配厂揭幕。乌干达政府称，该项目金额为三千万美元，工厂已组装中国重汽重型卡车并开展车身制作，年装配能力为4000辆。当地政府希望进一步引入本国钢材和零部件，公告没有说明采用哪种散件模式，也未披露当年实际产量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-11-19",
+      "eventDate": "2026-11-19",
+      "related": [],
+      "documents": [
+        {
+          "name": "乌干达科技与创新秘书处",
+          "url": "https://sti.go.ug/president-museveni-joined-by-president-samia-commissions-double-qs-sinotruk-assembly-plant-in-mpigi/",
+          "official": true,
+          "published": "2026-11-19"
+        }
+      ],
+      "countries": [
+        "乌干达"
+      ],
+      "companies": [
+        "中国重汽",
+        "Double Q Automotive"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "海外建厂"
+      ]
+    },
+    {
       "key": "byd-br-fenatran-2026",
       "source": {
         "url": "https://www.byd.com/br/da-ultima-milha-as-60-toneladas-BYD-estreia-na-Fenatran-com-bateria-Blade-nos-caminhoes-e-aposta-no-transporte-pesado",
@@ -6024,6 +6229,45 @@
       "related": [],
       "image": "",
       "id": "8bb4bd4d8424a1fe"
+    },
+    {
+      "id": "2239add9f1b38598",
+      "key": "br-pouso-alegre-xcmg-ckd-skd-started",
+      "source": {
+        "url": "https://transportemoderno.com.br/2026/11/12/xcmg-projeta-salto-de-400-nas-vendas-de-eletricos-e-prepara-dois-novos-lancamentos-em-2027/",
+        "name": "Transporte Moderno",
+        "official": false
+      },
+      "image": "",
+      "title": "徐工在巴西波苏阿莱格里启动电动卡车 CKD 和 SKD 组装",
+      "summary": "据巴西行业媒体 Transporte Moderno 报道，徐工已在米纳斯吉拉斯州波苏阿莱格里工厂启动电动卡车组装，采用 CKD 和 SKD 两种方式。当地工序涉及车架、车桥、驾驶室和线束，完整电池包及电驱系统仍需进口。企业正评估扩大本地制动、悬架及车桥采购，未披露卡车新线投资额和具体本地含量目标。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-11-12",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Frota&Cia",
+          "url": "https://frotacia.com.br/exclusivo-xcmg-revela-bastidores-da-producao-de-eletricos-no-brasil/",
+          "official": false,
+          "published": "2026-09-25"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "徐工"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源",
+        "供应链"
+      ]
     },
     {
       "key": "ng-lagos-ocel-11-yutong-e12",
@@ -6149,6 +6393,45 @@
       "related": [],
       "key": "北汽重卡签约哈萨克斯坦经销商",
       "local": true
+    },
+    {
+      "id": "2378cf9ead42b478",
+      "key": "br-sany-campinas-trial-assembly-2026",
+      "source": {
+        "url": "https://smabc.org.br/chinesa-sany-ja-tem-32-caminhoes-eletricos-emplacados-no-brasil/",
+        "name": "SMABC（转载 AutoData 采访）",
+        "official": false
+      },
+      "image": "",
+      "title": "三一巴西坎皮纳斯卡车线试装，首批车辆未作商业交付",
+      "summary": "据巴西金属工人工会转载的 AutoData 采访，三一巴西销售负责人称，坎皮纳斯卡车组装线完成约90%，已组装少量车辆用于生产准备，尚未用于商业交付。公司计划以 SKD 方式引入散件，当时仍在培训人员和调试产线。另据当地行业媒体采访，首款拟在当地组装的车型为 SE588 Composite。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-10-09",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Transporte Moderno",
+          "url": "https://transportemoderno.com.br/2026/10/08/sany-lancara-caminhao-eletrico-de-49-toneladas-na-fenatran/",
+          "official": false,
+          "published": "2026-10-08"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "三一"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "海外建厂",
+        "新能源"
+      ]
     },
     {
       "key": "farizon-germany-warehouse-and-partnerships-2026",
@@ -9182,6 +9465,38 @@
       ]
     },
     {
+      "id": "46baecc3eb5e9145",
+      "key": "it-king-long-pev6-rome-drive-2023",
+      "source": {
+        "url": "https://www.sustainable-bus.com/electric-bus/king-long-pev6-electric-minibus-europe-new/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "image": "https://www.sustainable-bus.com/wp-content/uploads/2023/11/autobus-2023-11-07T161329.191.png",
+      "title": "金龙 PEV6 纯电小巴在罗马开展道路体验",
+      "summary": "欧洲行业媒体 Sustainable Bus 在布鲁塞尔客车展接触金龙 PEV6 后，经意大利经销商 Dierre Dimensione Ricambi 安排，在罗马街道体验了该款纯电城市小巴。报道列出的样车车长为5990毫米，车宽2065毫米，配置89千瓦时磷酸铁锂电池。该次活动属于道路体验，未披露当地运营商采购或交车信息。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2023-11-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利",
+        "比利时"
+      ],
+      "companies": [
+        "金龙",
+        "Dierre Dimensione Ricambi"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "产品发布"
+      ]
+    },
+    {
       "id": "2bbbc9f6b3c7002c",
       "key": "dk yutong 126 e buses delivery 2023",
       "source": {
@@ -9551,6 +9866,68 @@
       "tags": [
         "客户订单",
         "新能源"
+      ]
+    },
+    {
+      "id": "0abae33b7b2c599d",
+      "key": "hu-paks-solaris-10-electric-chargers-2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/electric-solaris-buses-will-go-to-paks-in-hungary-1215",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "匈牙利保克什订购10辆 Solaris 电动公交，合同包含充电设备和售后",
+      "summary": "匈牙利保克什市向 Solaris 订购10辆纯电公交，包括六辆 Urbino 12 和四辆 Urbino 8.9 LE。合同还包括五台固定式充电设备及售后服务，合同总价为四百七十万欧元。按当时约定，车辆应在签约后11个月内交付。公告披露的是采购合同，未确认车辆实际交付时间。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-11-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "匈牙利"
+      ],
+      "companies": [
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "充换电",
+        "售后服务",
+        "新能源"
+      ]
+    },
+    {
+      "id": "b4aca3a247acc2cc",
+      "key": "ro-satu-mare-solaris-hybrid-contract-framework-2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/satu-mare-in-romania-gets-innovative-solaris-made-low-emission-hybrid-buses-1212",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "罗马尼亚萨图马雷签订11辆混动公交合同，另设扩购框架",
+      "summary": "罗马尼亚萨图马雷市与 Solaris 签署11辆 Urbino 12 混合动力公交车供货合同，原定于2020年下半年交付。双方同时签署框架协议，允许后续再采购四辆同型车和两辆 Urbino 18 铰接式混动公交车。框架协议提供的是追加采购选择，未确认这些车辆已形成正式订单。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-11-18",
+      "eventDate": "2019-11-18",
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "框架中标"
       ]
     },
     {
