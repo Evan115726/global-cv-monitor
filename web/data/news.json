@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:35:27+00:00",
+  "updatedAt": "2026-12-24T10:46:56+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -5022,6 +5022,37 @@
       }
     },
     {
+      "id": "b10e7b85c9da5ac9",
+      "key": "pl-pulawy-king-long-dec2026-second-handover",
+      "source": {
+        "url": "https://transinfo.pl/infobus/trzecia-umowa-i-kolejne-nowe-king-longi-w-pulawach-flota-mzk-wrosnie-do-16-elektrobusow/",
+        "name": "TransInfo",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰普瓦维正式接收第二批五辆金龙纯电公交",
+      "summary": "波兰行业媒体报道，普瓦维公交运营商MZK于十二月七日正式接收三月三十一日签约的第二批金龙纯电公交，包括3辆12米PEV12及2辆约9米PEV9，车辆十一月已到场，计划2027年一月开始常规载客运营。第二批中标金额为11,340,000波兰兹罗提（未税）。运营商负责人此前称首批六辆车单车累计已超过三万五千公里，总里程超过二十一万公里。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-08",
+      "eventDate": "2026-12-07",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "金龙",
+        "MZK Puławy"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
       "id": "157f74ba85925941",
       "published": "2026-12-07",
       "eventDate": null,
@@ -5108,6 +5139,38 @@
       "tags": [
         "投资并购",
         "售后服务"
+      ]
+    },
+    {
+      "id": "b7cebeb62f8a63f9",
+      "key": "pl-pulawy-king-long-dec2026-third-order",
+      "source": {
+        "url": "https://www.lublin112.pl/kolejne-nowe-autobusy-dla-pulaw-i-trzeci-kontrakt-z-lubelska-firma-stare-pojazdy-ida-pod-mlotek/",
+        "name": "Lublin112",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰普瓦维与金龙经销商签订第三批纯电公交订单",
+      "summary": "当地媒体报道，波兰普瓦维公交运营商MZK于十二月七日与金龙当地独家经销商EV Motors签订第三批五辆纯电公交合同，覆盖MAXI及MIDI两类车身尺寸。此前两批也由该经销商供应，第二批五辆车辆已于十一月到场。全部三个合同履行后，金龙纯电公交车队预计达到16辆。本次新签车辆尚未交付，不应与前批到场数量混计。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-07",
+      "eventDate": "2026-12-07",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "金龙",
+        "EV Motors",
+        "MZK Puławy"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -5739,6 +5802,37 @@
         "客户订单"
       ],
       "id": "bfb2d3dabf4b8562"
+    },
+    {
+      "id": "1360d5b13f016c12",
+      "key": "de-new-moenchengladbach-byd-nov2026-two-lots-order",
+      "source": {
+        "url": "https://vergabekarte.de/vergabe/lieferung-von-25-stueck-elektro-solo-und-14-stueck-elektro-9a6aa33d-fc13-45d1-925c-46ce8b495bf5",
+        "name": "Vergabekarte（德国联邦采购公告公开数据）",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪获德国门兴格拉德巴赫三十辆纯电公交订单",
+      "summary": "德国联邦采购公告公开数据显示，NEW mobil und aktiv Mönchengladbach于十一月十三日与比亚迪欧洲签订两个低地板纯电公交标段合同，包括19辆单体公交及11辆铰接公交。十一月二十五日公布结果，整体联合采购还涉及菲尔森及诺伊斯，但本次中标仅为门兴格拉德巴赫两个标段，合同金额及实际交付未披露。车辆需支持受电弓及CCS充电，采购不含充电设施。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-11-25",
+      "eventDate": "2026-11-13",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "比亚迪",
+        "NEW mobil und aktiv Mönchengladbach"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
     },
     {
       "id": "80551c00f5c5e0f1",
