@@ -17,8 +17,13 @@
     "name": "宇通客车",
     "lang": "en",
     "url": "https://en.yutong.com/pressmedia/news/",
-    "pattern": "/pressmedia/news/\\d+\\.shtml",
-    "official": true
+    "pattern": "/pressmedia/news/(?:yutong-news/20\\d\\d/)?[a-zA-Z0-9]+\\.shtml$",
+    "official": true,
+    "archivePages": {
+      "pattern": "index_{page}.shtml",
+      "first": 2,
+      "last": 29
+    }
   },
   {
     "name": "沃尔沃卡车",
@@ -90,13 +95,15 @@
     "name": "Sustainable Truck & Van",
     "lang": "en",
     "url": "https://www.sustainabletruckvan.com/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2021
   },
   {
     "name": "Sustainable Bus",
     "lang": "en",
     "url": "https://www.sustainable-bus.com/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2018
   },
   {
     "name": "Van Fleet World",
@@ -108,7 +115,8 @@
     "name": "electrive",
     "lang": "en",
     "url": "https://www.electrive.com/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2015
   },
   {
     "name": "electrive Truck",
@@ -156,7 +164,8 @@
     "name": "Motorindia",
     "lang": "en",
     "url": "https://www.motorindiaonline.in/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2015
   },
   {
     "name": "Heavy Duty Trucking",
@@ -168,7 +177,8 @@
     "name": "Focus on Transport",
     "lang": "en",
     "url": "https://focusontransport.co.za/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2019
   },
   {
     "name": "Truck & Fleet Middle East",
@@ -180,13 +190,15 @@
     "name": "TransportTalk",
     "lang": "en",
     "url": "https://transporttalk.co.nz/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2015
   },
   {
     "name": "New Zealand Trucking",
     "lang": "en",
     "url": "https://www.nztrucking.co.nz/feed/",
-    "official": false
+    "official": false,
+    "archiveFrom": 2018
   },
   {
     "name": "UzDaily",
@@ -253,5 +265,189 @@
     "url": "https://www.commerce.senate.gov/press/",
     "official": true,
     "pattern": "/press/(?:dem|rep)/release/[^/]+/?$"
+  },
+  {
+    "name": "Solaris",
+    "lang": "en",
+    "url": "https://www.solarisbus.com/en/press",
+    "official": true,
+    "pattern": "/en/press/[^/?]+-\\d+$",
+    "specialist": true,
+    "archivePages": {
+      "pattern": "?page={page}",
+      "first": 2,
+      "last": 78
+    }
+  },
+  {
+    "name": "斯堪尼亚比利时",
+    "lang": "nl",
+    "url": "https://www.scania.com/be/nl/home/about-scania/newsroom/news.html",
+    "official": true,
+    "pattern": "/news/20\\d\\d/[^/?]+\\.html$",
+    "specialist": true
+  },
+  {
+    "name": "DAF",
+    "lang": "en",
+    "url": "https://www.daf.com/en/news-and-media/news-articles",
+    "official": true,
+    "pattern": "/news-articles/global/20\\d\\d/[^/?]+$",
+    "specialist": true
+  },
+  {
+    "name": "New Flyer",
+    "lang": "en",
+    "url": "https://www.newflyer.com/feed/",
+    "official": true,
+    "specialist": true,
+    "archiveFrom": 2016
+  },
+  {
+    "name": "福田阿根廷",
+    "lang": "es",
+    "url": "https://foton.com.ar/feed/",
+    "official": true,
+    "specialist": true,
+    "archiveFrom": 2023
+  },
+  {
+    "name": "国际道路运输联盟 IRU",
+    "lang": "en",
+    "url": "https://www.iru.org/rss.xml",
+    "official": true
+  },
+  {
+    "name": "国际清洁交通委员会 ICCT",
+    "lang": "en",
+    "url": "https://theicct.org/feed/",
+    "official": true
+  },
+  {
+    "name": "西班牙 FENADISMER",
+    "lang": "es",
+    "url": "https://www.fenadismer.es/feed/",
+    "official": true,
+    "specialist": true,
+    "archiveFrom": 2016
+  },
+  {
+    "name": "美国卡车运输协会 ATA",
+    "lang": "en",
+    "url": "https://www.trucking.org/rss.xml",
+    "official": true,
+    "specialist": true
+  },
+  {
+    "name": "美国联邦机动车运输安全管理局 FMCSA",
+    "lang": "en",
+    "url": "https://www.fmcsa.dot.gov/newsroom/press-releases",
+    "official": true,
+    "pattern": "/newsroom/[^/?]{22,}$",
+    "specialist": true
+  },
+  {
+    "name": "英国 Cenex",
+    "lang": "en",
+    "url": "https://www.cenex.co.uk/feed/",
+    "official": true
+  },
+  {
+    "name": "Vado e Torno",
+    "lang": "it",
+    "url": "https://www.vadoetornoweb.com/feed/",
+    "official": false,
+    "specialist": true
+  },
+  {
+    "name": "AUTOBUS",
+    "lang": "it",
+    "url": "https://www.autobusweb.com/feed/",
+    "official": false,
+    "specialist": true,
+    "archiveFrom": 2016
+  },
+  {
+    "name": "TrasportoEuropa",
+    "lang": "it",
+    "url": "https://www.trasportoeuropa.it/feed/",
+    "official": false
+  },
+  {
+    "name": "Diário do Transporte",
+    "lang": "pt",
+    "url": "https://diariodotransporte.com.br/feed/",
+    "official": false,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "FreightWaves",
+    "lang": "en",
+    "url": "https://www.freightwaves.com/feed",
+    "official": false
+  },
+  {
+    "name": "Trucking Dive",
+    "lang": "en",
+    "url": "https://www.truckingdive.com/feeds/news/",
+    "official": false
+  },
+  {
+    "name": "Truck & Bus News 马来西亚",
+    "lang": "en",
+    "url": "https://www.truckandbusnews.net/feed/",
+    "official": false,
+    "specialist": true,
+    "archiveFrom": 2019
+  },
+  {
+    "name": "Truck & Bus News 澳大利亚",
+    "lang": "en",
+    "url": "https://www.truckandbus.net.au/feed/",
+    "official": false,
+    "specialist": true
+  },
+  {
+    "name": "The Driven",
+    "lang": "en",
+    "url": "https://thedriven.io/feed/",
+    "official": false
+  },
+  {
+    "name": "MobilKomersial",
+    "lang": "id",
+    "url": "https://mobilkomersial.com/feed/",
+    "official": false,
+    "specialist": true
+  },
+  {
+    "name": "Middle East Construction News",
+    "lang": "en",
+    "url": "https://meconstructionnews.com/feed",
+    "official": false
+  },
+  {
+    "name": "Algérie Eco",
+    "lang": "fr",
+    "url": "https://www.algerie-eco.com/feed/",
+    "official": false
+  },
+  {
+    "name": "Egypt Automotive",
+    "lang": "ar",
+    "url": "https://www.egyptautomotive.com/feed/",
+    "official": false
+  },
+  {
+    "name": "Cape Business News",
+    "lang": "en",
+    "url": "https://www.cbn.co.za/feed/",
+    "official": false
+  },
+  {
+    "name": "The Astana Times",
+    "lang": "en",
+    "url": "https://astanatimes.com/feed/",
+    "official": false
   }
 ]

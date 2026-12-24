@@ -29,7 +29,14 @@ def main():
     history = read(NEWS)
     photos = NEWS.parent.parent/'photos.json'
     edits = read(CACHE/'edits.json')
-    result = prepare(history, read(CACHE/'candidates.json'), edits,
+    leads = read(CACHE/'candidates.json')
+    if any(edit.get('archive') is True for edit in edits):
+        # Do not silently downgrade an archive lead to a current feed item.
+        archive = read(CACHE/'archive.json')
+        if any(r.get('archive') is not True for r in archive):
+            raise ValueError('invalid archive cache')
+        leads.extend(archive)
+    result = prepare(history, leads, edits,
                      read(photos) if photos.exists() else {})
     if result is None:
         print('No news changes. Keep the existing file and timestamp.')
