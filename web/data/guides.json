@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-23",
+  "plantsReviewed": "2026-12-24",
   "plants": [
     {
       "brand": "福田",
@@ -2881,6 +2881,168 @@
         }
       ],
       "facilityId": "nz-tauranga-kiwi-bus"
+    },
+    {
+      "id": "eg-suez-higer-gb-polo",
+      "country": "埃及",
+      "region": "非洲",
+      "city": "苏伊士（地区示意）",
+      "lat": 29.97,
+      "lon": 32.55,
+      "brand": "苏州金龙",
+      "site": "GB Polo 苏伊士海格客车组装合作",
+      "mode": "本地组装",
+      "status": "签约",
+      "products": [
+        "客车"
+      ],
+      "partner": "苏州金龙（Higer）与埃及 GB Auto 达成代理与本地组装合作，拟由 GB Polo 承接装配。",
+      "models": "计划覆盖纯电动、柴油及压缩天然气客车，未核实投产车型。",
+      "milestone": "2020年9月1日，埃及媒体报道双方签署合作协议。GB Auto 在2020年年报中确认独家代理及本地组装安排。尚未核实海格客车在该厂的下线日期。",
+      "capacity": "2022年报披露 GB Polo 全厂客车车身年产能上限为5000台，海格项目所占份额未披露。",
+      "investment": null,
+      "verification": "合作方年报确认组装安排及厂区所在地区。GB Polo 已有客车车身产线，海格项目仅核实至签约阶段，散件供应方式未披露。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "GB Auto · 2020年报，海格合作范围",
+          "url": "https://ir.gb-corporation.com/media/annual_reports/files/GB_Annual_Report_2020.pdf#page=9"
+        },
+        {
+          "name": "Daily News Egypt · 组装协议与车型方向",
+          "url": "https://dailynewsegypt.com/2020/09/01/egypts-gb-auto-chinas-higer-sign-deal-for-local-bus-assembly-franchise/"
+        },
+        {
+          "name": "GB Auto · 2010年报，苏伊士厂址",
+          "url": "https://ir.gb-corporation.com/media/annual_reports/files/GB_Annual_Report_2010.pdf#page=11"
+        },
+        {
+          "name": "GB Corp · 2022年报，全厂车身产能",
+          "url": "https://ir.gb-corporation.com/media/annual_reports/files/GB_Annual_Report_2022_KMVGrr6.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "pk-lahore-jw-forland",
+      "country": "巴基斯坦",
+      "region": "南亚",
+      "city": "拉合尔（城市示意）",
+      "lat": 31.52,
+      "lon": 74.36,
+      "brand": "福田",
+      "site": "JW Forland 拉合尔商用车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "巴方 Foton JW Auto Park (Pvt.) Ltd. 与中方长沙福田汽车合作装配 Forland 车辆。与 Master Motor 卡西姆港工厂分列。",
+      "models": "产品规划覆盖轻、中型载货车、自卸车及小型厢式车，各车型投产进度未分别披露。",
+      "milestone": "2018年6月5日，JW Forland 在拉合尔举行装配厂启用仪式。11月30日，巴基斯坦投资委员会通报项目开始生产。该国电动车政策文件也将 Foton JW Auto Park 列入已开工生产的企业。",
+      "capacity": "2018年披露全厂产能为3万辆，原通报未明确统计周期或各车型分配。",
+      "investment": "2018年项目估算投资13.97亿巴基斯坦卢比，未核实实际到位金额。",
+      "verification": "政府资料可核实历史投产，地点及投资依据投资委员会通报的转载。未核实具体散件级别、当前生产状态及在产车型。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "巴基斯坦投资委员会 · 电动车政策文件中的生产企业名单",
+          "url": "https://www.invest.gov.pk/sites/default/files/2020-07/EV%2023HCV%20130620%20PDF.pdf.pdf#page=11"
+        },
+        {
+          "name": "UrduPoint · 巴基斯坦投资委员会投产通报",
+          "url": "https://www.urdupoint.com/en/business/sino-pak-automobile-companies-initiates-jv-f-493994.html"
+        },
+        {
+          "name": "PakWheels · 拉合尔装配厂启用",
+          "url": "https://www.pakwheels.com/blog/jw-forland-inaugurates-assembly-plant/"
+        }
+      ]
+    },
+    {
+      "id": "ar-caseros-foton-corven",
+      "country": "阿根廷",
+      "region": "拉美",
+      "city": "卡塞罗斯（城市示意）",
+      "lat": -34.6,
+      "lon": -58.56,
+      "brand": "福田",
+      "site": "Grupo Corven 卡塞罗斯卡车厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "微卡",
+        "中轻卡"
+      ],
+      "partner": "阿根廷 Grupo Corven 负责当地福田品牌业务及生产。坎帕纳新厂承接迁产计划，两个厂区不重复计算产能。",
+      "models": "微卡和中型卡车。品牌公告将部分 Aumark、Auman 轻卡及重卡列为自中国进口，未计入该厂。",
+      "milestone": "2026年7月22日及11月6日，福田阿根廷两次披露卡塞罗斯工厂生产微卡和中卡。坎帕纳市政府另披露迁产计划，尚未确认原厂停产。",
+      "capacity": null,
+      "investment": null,
+      "verification": "两份有日期的品牌公告明确厂址和产品类别。未标日期的品牌简介另提坎帕纳生产，产线转移范围及散件级别仍待核实。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "福田阿根廷 · 2026年11月生产与进口车型说明",
+          "url": "https://foton.com.ar/foton-dice-presente-en-fenatran-respaldo-global-crecimiento-sostenido-en-argentina-y-la-antesala-del-nuevo-galaxus/"
+        },
+        {
+          "name": "福田阿根廷 · 2026年7月当地生产情况",
+          "url": "https://foton.com.ar/liderazgo-y-consolidacion-industrial-foton-marca-representada-por-grupo-corven-se-posiciona-entre-los-tres-lideres-de-vehiculos-comerciales-argentinos/"
+        },
+        {
+          "name": "坎帕纳市政府 · 迁产范围",
+          "url": "https://www.campana.gob.ar/abella-la-obra-del-acceso-al-parque-industrial-desde-ruta-9-fue-determinante-para-que-foton-elija-campana/"
+        },
+        {
+          "name": "福田阿根廷 · 品牌简介的厂址表述",
+          "url": "https://foton.com.ar/nosotros/"
+        }
+      ]
+    },
+    {
+      "id": "ar-campana-foton-corven",
+      "country": "阿根廷",
+      "region": "拉美",
+      "city": "坎帕纳（城市示意）",
+      "lat": -34.16,
+      "lon": -58.96,
+      "brand": "福田",
+      "site": "Grupo Corven 坎帕纳工业园迁建项目",
+      "mode": "本地组装",
+      "status": "在建",
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "partner": "Grupo Corven 拟将卡塞罗斯工厂的生产迁入坎帕纳工业园，扩充福田卡车和皮卡产品线。",
+      "models": "规划生产卡车、皮卡等六至七款车型，未核实各车型下线批次。",
+      "milestone": "2026年4月，坎帕纳市政府披露工程进度约80%，预计仍需六至八个月。8月当地行业媒体仍称在建。福田阿根廷11月公告继续列出卡塞罗斯生产。未查到有明确日期的整厂迁入或竣工公告。",
+      "capacity": null,
+      "investment": "市政府称新厂约5000万美元。集团负责人受访称约5000万美元为整体投资，其中约2500万美元用于坎帕纳。口径有差异，未确认实际投入。",
+      "verification": "市政府确认施工和迁产计划。品牌简介称已在坎帕纳生产，未说明日期、车型或产线。按有日期的建设证据标记，暂未确认新厂投产，不据预计工期推算完工。",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        {
+          "name": "坎帕纳市政府 · 工业园建设及迁产计划",
+          "url": "https://www.campana.gob.ar/abella-la-obra-del-acceso-al-parque-industrial-desde-ruta-9-fue-determinante-para-que-foton-elija-campana/"
+        },
+        {
+          "name": "AUTO X Arg · 集团负责人谈投资范围",
+          "url": "https://autoxarg.com.ar/2026/04/16/corven-anuncio-que-invertira-us-50-millones-para-aumentar-su-produccion-de-camiones-foton-y-construir-una-nueva-planta-en-campana-para-fabricar-pick-ups-tambien-producira-modelos-de-chery/"
+        },
+        {
+          "name": "AUTO X Arg · 2026年8月建设进度",
+          "url": "https://autoxarg.com.ar/2026/08/18/el-grupo-corven-esta-negociando-con-chery-china-si-en-la-nueva-planta-que-estan-construyendo-en-campana-tambien-produciran-los-modelos-de-omoda-jaecoo/"
+        },
+        {
+          "name": "福田阿根廷 · 坎帕纳生产表述",
+          "url": "https://foton.com.ar/nosotros/"
+        },
+        {
+          "name": "福田阿根廷 · 2026年11月原厂信息",
+          "url": "https://foton.com.ar/foton-dice-presente-en-fenatran-respaldo-global-crecimiento-sostenido-en-argentina-y-la-antesala-del-nuevo-galaxus/"
+        }
+      ]
     }
   ],
   "laws": [

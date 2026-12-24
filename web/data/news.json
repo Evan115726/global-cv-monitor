@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:26:37+00:00",
+  "updatedAt": "2026-12-24T00:28:44+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -97,6 +97,77 @@
       ],
       "policy": {
         "phase": "公开征询"
+      }
+    },
+    {
+      "id": "52b2b3aacade3372",
+      "key": "uz tashkent byd 500 electric buses network talks dec 2026",
+      "source": {
+        "url": "https://www.uza.uz/en/posts/tashkent-to-receive-500-electric-buses_963421",
+        "name": "乌兹别克斯坦国家通讯社",
+        "official": true
+      },
+      "image": "",
+      "title": "塔什干与比亚迪商谈引入500辆纯电动公交车",
+      "summary": "乌兹别克斯坦首都塔什干市政府与比亚迪讨论公交线网扩容，拟引入500辆纯电动公交车。双方讨论了如何衔接中心城区与外围地区的线路、缩短候车间隔，并在都市圈开设快线。双方同意继续磋商，公开信息尚未确认采购合同、车型配置或交付批次。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "UzDaily",
+          "url": "https://www.uzdaily.uz/en/tashkent-discusses-supply-of-500-electric-buses-with-byd/",
+          "official": false,
+          "published": "2026-12-23"
+        }
+      ],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "1c58c337bd6fd722",
+      "key": "kz nur zholy uz tm etir first trucks transit",
+      "source": {
+        "url": "https://www.gov.kz/org/transport/press/news/details/1354867?lang=ru",
+        "name": "哈萨克斯坦交通部",
+        "official": true
+      },
+      "image": "",
+      "title": "哈萨克斯坦启用电子公路过境系统，首批货车完成过境",
+      "summary": "哈萨克斯坦交通部通报，首批利用国际公路运输电子系统（eTIR）的货车已过境该国，线路从中哈边境的努尔饶尔口岸通往塔什干和土库曼斯坦。沿途国家可提前以电子方式交换货物信息，减少车辆跨境时反复填报纸质文件的环节。通报未披露各口岸实际节省的时间。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦",
+        "乌兹别克斯坦",
+        "土库曼斯坦"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "执行通报"
       }
     },
     {
@@ -314,6 +385,37 @@
       "tags": [
         "投资并购",
         "车队运营"
+      ]
+    },
+    {
+      "id": "cb227e9a20d0fcca",
+      "key": "be transport kris de leeneer scania hamme r460 super 62 framework order 2026",
+      "source": {
+        "url": "https://www.scania.com/be/nl/home/about-scania/newsroom/news/2026/grote-bestelling-bij-scania-zet-groeiambities-kris-de-leeneer-in-de-verf.html",
+        "name": "斯堪尼亚比利时",
+        "official": true
+      },
+      "image": "",
+      "title": "比利时车队订购62辆斯堪尼亚牵引车，合同允许部分改选电动版",
+      "summary": "比利时食品物流企业 Transport Kris De Leeneer 与斯堪尼亚签订62辆牵引车供货框架协议，首批计划于2027年初交付，供货持续至2028年底。客户首选柴油版 R460 Super，认为现阶段大规模电动化的经济性仍不足。合同允许在条件合适时将部分订单改为电动车型，未确定改选数量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "斯堪尼亚",
+        "Transport Kris De Leeneer"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "商业模式"
       ]
     },
     {
@@ -999,6 +1101,36 @@
       ]
     },
     {
+      "id": "4b23715598a5dd83",
+      "key": "us warsaw indiana slate pickup production 2026",
+      "source": {
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "name": "TechCrunch",
+        "official": false
+      },
+      "image": "",
+      "title": "美国 Slate 纯电皮卡在印第安纳州投产，采用单一出厂配置",
+      "summary": "美国初创企业 Slate Auto 宣布纯电皮卡开始生产。工厂由印第安纳州华沙市的一座印刷厂改造而成。车辆采用统一的双座基础配置，生产线不设涂装车间，客户可另购车身贴膜等选装件。企业预计到2027年底生产节奏可达到年化150,000辆，报道时尚未披露实际产量和首批用户交付情况。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "Slate Auto"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ]
+    },
+    {
       "id": "6221bbd2569b94a0",
       "key": "江淮与乌兹别克斯坦外长洽谈扩大属地化及新能源制造",
       "source": {
@@ -1222,6 +1354,36 @@
       "tags": [
         "新能源",
         "车队运营"
+      ]
+    },
+    {
+      "id": "f0bd5bc58ffeb74c",
+      "key": "es renfe viajeros tacrc second road replacement service procurement suspension dec 2026",
+      "source": {
+        "url": "https://www.fenadismer.es/renfe-el-tribunal-de-recursos-paraliza-de-nuevo-su-proyecto-de-filial-de-buses/",
+        "name": "西班牙运输协会联合会 FENADISMER",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙暂停 Renfe 替代客运巴士服务的第二轮招标程序",
+      "summary": "西班牙中央行政合同申诉裁判机构于十二月十八日决定，暂时中止铁路运营商 Renfe Viajeros 的公路替代客运服务框架采购，等待对招标条款申诉的实质裁决。提出申诉的运输协会认为，现有条件限制了中小客运企业及个体经营者参与。此次措施属于临时中止，尚未撤销招标。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-19",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "Renfe Viajeros"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "竞争格局"
       ]
     },
     {
@@ -2662,6 +2824,75 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "c781a909b9aac38c",
+      "key": "eu commission 2026 673 cross border passenger vat proposal",
+      "source": {
+        "url": "https://transport.ec.europa.eu/news-events/news/commission-presents-fairer-and-simpler-vat-rules-travel-agents-and-passenger-transport-2026-12-16_en",
+        "name": "欧盟委员会交通总司",
+        "official": true
+      },
+      "image": "",
+      "title": "欧委会提议跨境客运按乘客抵达地征收增值税，返程单独计算",
+      "summary": "欧委会提出修改增值税指令，拟以乘客实际结束行程的成员国作为跨境客运的单一征税地，往返票的返程单独计算。方案涉及跨境公路客运，拟自2029年下半年起适用。欧盟理事会仍须征询欧洲议会和欧洲经济社会委员会的意见并一致通过，现阶段不改变运营商纳税义务。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "documents": [
+        {
+          "name": "EUR-Lex · COM(2026) 673 final",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A673%3AFIN",
+          "official": true,
+          "published": "2026-12-16"
+        }
+      ],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟委员会"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "提案"
+      }
+    },
+    {
+      "id": "f37629139fe77479",
+      "key": "north america act research class 8 nov 2026 net orders final",
+      "source": {
+        "url": "https://www.actresearch.net/resources/blog/north-america-class-8-blog",
+        "name": "ACT Research",
+        "official": true
+      },
+      "image": "",
+      "title": "北美十一月重卡净订单达58,972辆，ACT 指出车队集中更新因素",
+      "summary": "据 ACT Research 发布的北美商用车订单数据，十一月 Class 8 重卡净订单达到58,972辆，同比增长204%。该机构认为，车队老化积累的替换需求以及此前两个月订车偏弱带来的需求回补，共同推高当月订单。同期 Class 5 至 Class 7 车型订单为20,876辆，同比增长28%，部分来自经销商提前补库存。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [],
+      "companies": [
+        "ACT Research"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "客户订单"
       ]
     },
     {
