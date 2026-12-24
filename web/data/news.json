@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:45:10+00:00",
+  "updatedAt": "2026-12-24T05:45:59+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -325,6 +325,50 @@
         "新能源",
         "车队运营"
       ]
+    },
+    {
+      "id": "fcca04feabe99e07",
+      "key": "eu-2026-2725-smart-tachograph-software-requirements",
+      "source": {
+        "url": "https://publications.europa.eu/resource/oj/L_202602725.ENG",
+        "name": "欧盟官方公报（Cellar）",
+        "official": true
+      },
+      "image": "",
+      "title": "欧盟公布智能行驶记录仪软件更新及型式认证新规",
+      "summary": "欧盟公布实施条例2026/2725，自2027年1月12日起生效。智能行驶记录仪首次校准及定期检查时，若符合规定的安全补丁更新条件，须更新软件。主要技术要求自2027年10月12日适用，包括第二代记录仪2+版本和新增非定线客运服务记录功能；不增加新功能的软件更新可由主管机关修订或延展既有型式批准。新规不等于在用车辆必须立即更换硬件。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-14",
+      "related": [],
+      "documents": [
+        {
+          "name": "InfoBOE（公报全文转载）",
+          "url": "https://infoboe.es/doue/articulos/L_202602725/",
+          "official": false,
+          "published": "2026-12-23"
+        }
+      ],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入",
+        "售后服务"
+      ],
+      "policy": {
+        "phase": "已通过",
+        "effective": "2027-01-12"
+      }
     },
     {
       "id": "f225b81c8eff8ab8",
