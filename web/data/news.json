@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:28:44+00:00",
+  "updatedAt": "2026-12-24T00:46:47+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -169,6 +169,131 @@
       "policy": {
         "phase": "执行通报"
       }
+    },
+    {
+      "id": "d9d62518618d80f6",
+      "key": "Zaragoza Avanza new ten year bus concession award December 2026",
+      "source": {
+        "url": "https://www.zaragoza.es/sede/servicio/noticia/367887",
+        "name": "萨拉戈萨市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙萨拉戈萨公交运营合同追加20辆纯电公交",
+      "summary": "萨拉戈萨市政府十二月二十三日确认Avanza获得未来十年城市公交运营合同，约十一亿六千万欧元，最多可延长五年。相比既有方案增加20辆电动公交，2036年要求全部车队零排放。新电动客车续航超过400公里，电池质保12至15年。这是公交运营服务合同中标，并非已向整车企业采购20辆；具体供应商与采购合同尚未披露。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "Avanza"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "0fe2349cf406c3ce",
+      "key": "Kia PV5 Europe C segment share PV7 2027 H2 European launch Dec 2026",
+      "source": {
+        "url": "https://hyundaimotorgroup.co.kr/ko/news/kia-pv5-global-cumulative-sales-70000-units",
+        "name": "现代汽车集团",
+        "official": true
+      },
+      "image": "",
+      "title": "起亚PV5欧洲C级纯电VAN份额32.2%，PV7拟2027年下半年上市",
+      "summary": "起亚披露，据Dataforce统计，今年一至十月PV5在欧洲C级纯电VAN细分市场份额达到32.2%，排名第一。公司计划2027年下半年先在韩国与欧洲推出更大的PV7长轴客运版与货运版，并在全球陆续推出23款衍生及改装车型。PV5数据仅针对C级纯电VAN细分市场，不代表全部轻型商用车份额；PV7尚未上市。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "起亚"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "市场销量",
+        "产品发布",
+        "新能源"
+      ]
+    },
+    {
+      "id": "a73252bdaf6c82bc",
+      "key": "Italy VCO Trasporti BYD first three electric bus formal order December 2026",
+      "source": {
+        "url": "https://www.vconews.it/2026/12/23/amp/argomenti/viabilita-e-trasporti-9/articolo/vco-trasporti-ordina-i-primi-tre-autobus-elettrici-investimento-da-oltre-un-milione-di-euro.html",
+        "name": "VCO News（援引运营商董事长）",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪意大利VCO Trasporti框架转为首批三辆纯电公交订单",
+      "summary": "意大利当地媒体报道，VCO Trasporti已正式向比亚迪欧洲公司下达首批三辆纯电城市公交订单，承接此前十二月十五日董事会决议，金额一百一十七万欧元（不含增值税）。三年采购框架总额三百九十万欧元、最多十辆，首批已落实订单数量不等于框架上限。运营商已获得近九十三万欧元国家资金支持，尚未披露具体车型与交付日期。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪",
+        "VCO Trasporti"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "补贴",
+        "新能源"
+      ]
+    },
+    {
+      "id": "f4504abe7a0f6ae4",
+      "key": "Barcelona TMB BYD Castrosua 24 articulated buses first revenue service line 150",
+      "source": {
+        "url": "https://ajuntament.barcelona.cat/premsa/2026/12/23/entra-en-servei-el-primer-dels-autobusos-electrics-de-gran-capacitat-de-tmb/",
+        "name": "巴塞罗那市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙巴塞罗那首辆BYD/Castrosua新纯电铰接公交载客运营",
+      "summary": "巴塞罗那市政府十二月二十三日确认，TMB此前采购的24辆BYD/Castrosua纯电铰接公交中，首辆已在150路载客运营。该车车长18米、可容纳125名乘客，公告称可连续运行超过18小时而无需补电。该批采购金额接近一千八百万欧元，运营商已接收五辆，另四辆仍在完善车载设备，并非全部24辆已投入运营。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "比亚迪",
+        "Castrosua"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
     },
     {
       "id": "f225b81c8eff8ab8",
@@ -416,6 +541,122 @@
       "tags": [
         "客户订单",
         "商业模式"
+      ]
+    },
+    {
+      "id": "03a820e1726c2393",
+      "key": "Italy 2027 heavy goods circulation restrictions DM282 issued",
+      "source": {
+        "url": "https://confartigianatomarcatrevigiana.it/pubblicato-il-calendario-divieti-per-i-mezzi-pesanti-per-il-2027/",
+        "name": "意大利Confartigianato运输协会",
+        "official": false
+      },
+      "image": "",
+      "title": "意大利公布2027年7.5吨以上货车年度限行日历",
+      "summary": "意大利运输协会公布交通部十二月十一日签署的第282号法令全文，2027年普通货运车辆最大允许总质量超过7.5吨的，须在指定日期和时段遵守城外道路限行。全年涉及81天、973小时，2026年为79天、975小时。普通7.5吨及以下货车不受此日历约束，纯电货车未获普遍动力形式豁免。法令按第十三条自政府公报刊登之日起生效，目前仍待刊登。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-11",
+      "related": [],
+      "documents": [
+        {
+          "name": "意大利交通部第282号法令（协会公布原文）",
+          "url": "https://confartigianatotrasporti.it/wp-content/uploads/2026/12/MIT_DM282_11dic2026_calendario_divieti.pdf",
+          "official": true,
+          "published": "2026-12-22"
+        },
+        {
+          "name": "TrasportoEuropa",
+          "url": "https://www.trasportoeuropa.it/notizie/infrastrutture/pronto-il-calendario-2027-dei-divieti-per-i-camion/",
+          "official": false,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "361ba376fa2ad58e",
+      "key": "Poczta Polska ORLEN Paczka conditional acquisition agreement December 2026",
+      "source": {
+        "url": "https://www.orlen.pl/en/investor-relations/reports-and-publications/regulatory-announcements/2026/03/Regulatory-announcement-no-43-2026",
+        "name": "ORLEN监管公告",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰邮政签约拟收购ORLEN Paczka全部股权",
+      "summary": "波兰邮政与ORLEN于十二月二十二日签署附条件协议，拟收购ORLEN Paczka全部股权，基础交易价十二亿兹罗提，包含股权对价和集团内部债务偿还。交易预计最迟二〇二七年第二季度完成，仍需监管审批。波兰邮政称交易有助于扩大包裹业务并加强物流服务市场地位，目前尚未披露新增车辆采购。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "documents": [
+        {
+          "name": "波兰邮政",
+          "url": "https://www.poczta-polska.pl/en/news/poczta-polska-podpisala-umowe-przedwstepna-zakupu-orlen-paczki-wazny-krok-w-budowie-narodowego-operatora-logistycznego/",
+          "official": true,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Poczta Polska",
+        "ORLEN"
+      ],
+      "products": [
+        "重卡",
+        "VAN"
+      ],
+      "tags": [
+        "投资并购",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "70dfc3fd915121f0",
+      "key": "UK CPC Drive FleetEV lot 2 pending award 121366-2026",
+      "source": {
+        "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/121366-2026",
+        "name": "英国Find a Tender政府采购开放数据",
+        "official": true
+      },
+      "image": "",
+      "title": "英国FleetEV拟获轻型车辆租赁框架标段",
+      "summary": "英国公共采购CPC Drive公布拟中标结果，FleetEV获车辆租赁标段，金额四亿八千万英镑（不含增值税），覆盖3.5吨及以下车辆，纯电车辆可至4.25吨。公告当前状态为待签约，拟于二〇二七年一月七日签署，二月一日起执行四年。金额为框架标段金额，非已承诺的实际车辆订单；车辆品牌与采购数量尚未披露。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "FleetEV"
+      ],
+      "products": [
+        "VAN",
+        "中轻卡"
+      ],
+      "tags": [
+        "框架中标",
+        "金融租赁"
       ]
     },
     {
