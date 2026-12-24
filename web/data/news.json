@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:46:47+00:00",
+  "updatedAt": "2026-12-24T04:07:33+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -5586,6 +5586,54 @@
       "related": [],
       "key": "瑞典物流企业增订20辆斯堪尼亚电动重卡",
       "local": true
+    },
+    {
+      "id": "3f867e488598abbb",
+      "key": "farizon-yes-eu-denmark-switzerland-first-orders",
+      "source": {
+        "url": "https://transportmedia.be/fr/2026/11/yes-eu-linvite-surprise-des-camions-electriques/",
+        "name": "Transportmedia",
+        "official": false
+      },
+      "image": "",
+      "title": "远程重卡借YES-EU自有品牌进入欧洲，丹麦和瑞士已有首批销售",
+      "summary": "YES-EU以自有品牌推广基于吉利远程Homtruck的纯电牵引车，配备宁德时代600千瓦时磷酸铁锂电池。其重卡业务负责人表示，丹麦和瑞士已有首批车辆成交，预计2027年一季度交付，数量及客户未披露。企业还计划拓展其他北欧市场，并通过一家未具名的荷兰合作方提供融资租赁和经营租赁；实际租赁条款及交付尚待确认。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-11-26",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "YrkesBil",
+          "url": "https://www.yrkesbil.no/batteri-batteribytte-batteriverksted/her-er-den-i-norge-vi-utvikler-en-lastebil-spesielt-for-nordiske-forhold/4182372",
+          "official": false,
+          "published": "2026-09-25"
+        },
+        {
+          "name": "Ajolinja",
+          "url": "https://www.boy.fi/ajo/component/content/article/10-ajankohtaiset/469-ensimmainen-kiinalaiskuormuri-suomeen.html",
+          "official": false,
+          "published": "2026-11-25"
+        }
+      ],
+      "countries": [
+        "丹麦",
+        "瑞士"
+      ],
+      "companies": [
+        "吉利远程"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "市场进入",
+        "客户订单",
+        "渠道拓展",
+        "新能源",
+        "金融租赁"
+      ]
     },
     {
       "key": "volvo-culina-uk-order-1051-fh-aero",
