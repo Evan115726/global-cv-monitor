@@ -3,7 +3,7 @@ import datetime as dt
 import difflib
 import hashlib
 import re
-from collect import CAT,canon,clean,day,fresh,urls,approved
+from collect import CAT,RECENT_DAYS,canon,clean,day,fresh,historical,urls,approved
 
 def require(cond,error):
     if not cond:raise ValueError(error)
@@ -18,7 +18,11 @@ def numerals(text):
 def checked(raw,lead,references=()):
     require(isinstance(raw,dict),'invalid data')
     pub=day(lead['published'])
-    require(fresh(pub,30),'not a fresh publication')
+    if raw.get('archive') is True:
+        require(lead.get('archive') is True and historical(pub), 'unconfirmed archive date')
+        require(raw.get('published') == pub.isoformat(), 'archive publication mismatch')
+    else:
+        require(not lead.get('archive') and fresh(pub,RECENT_DAYS),'not a fresh publication')
     require(raw.get('status')=='verified','not a confirmed new event')
     title,summary=clean(raw.get('title')),clean(raw.get('summary'))
     require(6<=len(title)<=85 and 100<=len(summary)<=200,'title or summary length')
@@ -117,13 +121,25 @@ def delta(history,leads,edits):
     rows=list(history['items'])
     originals={r['id']:r for r in rows}
     by_url={r['url']:r for r in leads}
+    original_keys={norm(r['key']) for r in rows}
     for record in edits:
         url=record['url']
         require(url in by_url,'article not in source scan')
         refs=record.get('documents',[])
         require(isinstance(refs,list) and len(refs)<=5 and len(set(refs))==len(refs)
                 and all(u in by_url for u in refs),'unverified supporting document')
-        merge(rows,checked(record,by_url[url],[by_url[u] for u in refs]))
+        row=checked(record,by_url[url],[by_url[u] for u in refs])
+        if record.get('archive') is True:
+            # Backfills can only add missing events. A source change for an existing
+            # story requires a separate review of its ID, references and analysis.
+            key=norm(row['key'])
+            if key in original_keys or any(duplicate(r,row) for r in originals.values()):
+                continue
+            if any(norm(r['key'])==key and not duplicate(r,row) for r in rows):
+                continue
+            if any(row['source']['url']==canon(d['url']) for r in rows for d in r.get('documents',[])):
+                continue
+        merge(rows,row)
     return {'base':history['updatedAt'],'upserts':[r for r in rows if originals.get(r['id'])!=r]}
 
 def snapshot(old,change):

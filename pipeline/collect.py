@@ -20,6 +20,8 @@ NEWS = DATA / 'news.json'
 CACHE = ROOT / '.cache'
 SOURCES = json.loads((ROOT/'pipeline/sources.json').read_text())
 CAT = json.loads((DATA/'catalog.json').read_text())
+ARCHIVE_START = dt.date(2015, 1, 1)
+RECENT_DAYS = 30
 CN = dt.timezone(dt.timedelta(hours=8))
 AGENT = 'CV-Monitor/1.0 (+public-news-reader)'
 # Keywords identify leads only. Editorial checks determine eligibility.
@@ -32,6 +34,9 @@ CORE = re.compile(
     r'camion|lkw|lastwagen|transporter|nutzfahrzeug|autobus|autocar|utilitaire|poids lourd|'
     r'camión|furg[oó]|autob[uú]s|vehículos industriales|caminh|ônibus|pesados|picape|'
     r'busse|грузов|автобус|пикап|фургон|тягач|автопром|'
+    r'autocarri|furgoni|trasporto merci|autotrasport|fermo mezzi|autocarro|pesanti|'
+    r'trekker|vrachtwagen|bestelwagen|bedrijfswagen|bussen|truk\b|kendaraan niaga|angkutan barang|'
+    r'الشاحنات|شاحنة|شاحنات|الحافلات|حافلة|أتوبيس|المركبات التجارية|'
     r'fleet emissions|zero.emission heavy|heavy vehicle|vehicle emissions|truck toll|road charging|tachograph|goods vehicle|AFIF|Euro 7|road freight|Foton|BYD|Sinotruk|FAW |Dongfeng|Shacman|Yutong|Zhongtong|King Long|Chery|Delivan|Maxus|'
     r'Farizon|Sany |XCMG|Daimler|Mercedes-Benz|Volvo|Scania|Iveco|Isuzu|Hino|Milence|'
     r'出海|海外|出口|国际市场|在外|印尼|东南亚|南美|非洲|欧洲|中东|巴西|越南|俄罗斯|澳大利亚|泰国|'
@@ -109,9 +114,12 @@ def day(raw):
 def fresh(d,days):
     return d is not None and 0 <= (today()-d).days < days
 
+def historical(d):
+    return d is not None and ARCHIVE_START <= d <= today()-dt.timedelta(days=RECENT_DAYS)
+
 def rss(raw,scan_content=False):
     if b'<!ENTITY' in raw.upper():raise ValueError('XML entities rejected')
-    root=ET.fromstring(raw)
+    root=ET.fromstring(raw.lstrip())
     for n in root.iter():
         n.tag=n.tag.split('}')[-1]
     for tag in ('item','entry'):
@@ -144,6 +152,11 @@ def index(raw,src):
             if m:pub=day(m.group())
         yield u,title,pub
 
+def relevant(src,url,title):
+    # Exclude domain names like "truck..." from keyword matching.
+    path=U.unquote(U.urlsplit(url).path).replace('-',' ')
+    return src.get('specialist') or src.get('scanContent') or bool(CORE.search(title+' '+path))
+
 def discover(src,days):
     content=download(src['url'])
     found={}
@@ -155,12 +168,34 @@ def discover(src,days):
         if pub and not fresh(pub,days+1):continue
         if AVOID.search(title):continue
         special=src['name'] in {'福田汽车','宇通客车','沃尔沃卡车','斯堪尼亚','MAN','客车网','Sustainable Bus','Sustainable Truck & Van','Van Fleet World','TRM24','戴姆勒卡车','France Routes'}
-        if not special and not src.get('scanContent') and not CORE.search(title+' '+U.unquote(url).replace('-',' ')):continue
+        if not special and not relevant(src,url,title):continue
         if url not in found:found[url]=(src,url,title[:300],pub)
     if not total:raise ValueError('no parseable publisher entries')
     return list(found.values())[:10],total
 
-def article_date(doc):
+def article_date(doc, publisher=''):
+    # Local date labels take precedence over timestamps stored in UTC.
+    selectors={'daf.com':'li.list-inline-item','fmcsa.dot.gov':'div.mb-4',
+               'solarisbus.com':'time.b-box--hero-article__date',
+               'en.yutong.com':'.detail-box .tit-box p',
+               'global.toyota':'p.date','tatamotors.com':'.title-summary span.smallTitle',
+               'jameelmotors.com':'.main-title-wrapper .location-date-clock-wrapper .location-label',
+               '2015-2019.kormany.hu':'.article-head h4'}
+    for n in doc.select(selectors[publisher]) if publisher in selectors else ():
+        text=clean(n.get_text())
+        if publisher=='tatamotors.com':
+            text=text.removeprefix('Press release - ')
+        if publisher=='jameelmotors.com':
+            text=text.replace(' ,',',')
+        if publisher=='2015-2019.kormany.hu':
+            text=re.sub(r' \d+:\d+ [AP]M$','',text)
+        if re.fullmatch(r'20\d{2}\.\d{2}\.\d{2}',text):
+            return day(text.replace('.','-'))
+        text=re.sub(r'^\w+[,] ', '', text).replace('. ', ' ')
+        date=day(text)
+        if date:return date
+        try:return dt.datetime.strptime(text,'%b %d, %Y').date()
+        except ValueError:pass
     # Publisher-specific visible labels before structured metadata.
     for n in doc.select('.card-subtitle__date,.article-info .time,.art_mes,.newdet_tp_le_date,.main section.part .date,.text-bold .cmp-text p'):
         date=day(n.get_text(' ',strip=True))
@@ -175,21 +210,28 @@ def article_date(doc):
         date=day(n.get('datetime') or n.get_text(strip=True))
         if date:return date
 
-def read_article(row,days):
+def read_article(row,days,*,archive=False):
     src,url,headline,feed_date=row
+    if not approved(url,src):raise ValueError('unexpected article origin')
     doc=BeautifulSoup(download(url).decode('utf-8','replace'),'html.parser')
-    pub=article_date(doc)
+    pub=article_date(doc,host(url))
+    if archive and (not pub or (feed_date and pub!=feed_date) or not historical(pub)):
+        return None
     if pub and feed_date and abs((pub-feed_date).days)>1:return None
     pub=pub or feed_date
-    if not fresh(pub,days):return None
+    if not archive and not fresh(pub,days):return None
     title=doc.select_one('meta[property="og:title"]')
     title=clean(title.get('content') if title else (doc.title.get_text() if doc.title else headline))
+    if host(url)=='solarisbus.com' and doc.select_one('h1'):
+        title=clean(doc.select_one('h1').get_text(' ',strip=True))
     image=doc.select_one('meta[property="og:image"]')
     image=canon(U.urljoin(url,image.get('content',''))) if image else ''
     if not approved(image,src) or not re.search(r'\.(?:webp|jpe?g|png)(?:\?|$)',image,re.I):image=''
     for n in doc.select('script,style,nav,footer,aside,form,noscript,.related-posts,.sidebar,.comments-area,.newsletter'):
         n.decompose()
     body=doc.select_one('.entry-content,.article-delcont .details,.pages_art,.article-content,.news-detail,.newdet_con,.td-post-content,.main section.part,.article__body,.article-body,.wp-block-post-content,article,main,.main-grid') or doc
+    if host(url)=='volvotrucks.com':
+        body=doc.select_one('.main-grid') or body
     text=clean(body.get_text(' ',strip=True))
     if src.get('scanContent'):
         hits=list(CORE.finditer(text))
@@ -202,15 +244,16 @@ def read_article(row,days):
             else:spans.append([start,end])
         text=' … '.join(text[start:end] for start,end in spans)
     text=text[:7200]
-    if len(text)<180 or not title or re.search('captcha|access denied|just a moment|404 not found|attention required',title,re.I):return None
+    if len(text)<180 or not title or re.search('captcha|access denied|just a moment|one moment, please|404 not found|attention required',title,re.I):return None
     if src['name']=='卡车网' and not CORE.search(headline):return None
     return dict(url=url,name=src['name'],official=src['official'],lang=src['lang'],published=str(pub),headline=title[:250],body=text,image=image)
 
 def urls(row):
     return {canon(x['url']) for x in [row['source'],*row.get('related',[])]}
 
-def collect(history,days=30,limit=120):
+def collect(history,days=RECENT_DAYS,limit=180):
     known=set().union(*(urls(i) for i in history))
+    known.update(canon(doc['url']) for row in history for doc in row.get('documents',[]))
     counts={};failed={};leads={};errors=[]
     def parallel(fn,items,workers):
         with futures.ThreadPoolExecutor(workers) as pool:
@@ -249,9 +292,16 @@ def collect(history,days=30,limit=120):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('--days',type=int,default=30,choices=range(1,31))
-    p.add_argument('--limit',type=int,default=120)
+    p.add_argument('--days',type=int,default=RECENT_DAYS,choices=range(1,RECENT_DAYS+1))
+    p.add_argument('--limit',type=int,default=180)
     p.add_argument('--history',type=Path,default=NEWS)
+    p.add_argument('--recent-only',action='store_true',help='skip the independent archive scan')
     a=p.parse_args()
-    collect(json.loads(a.history.read_text())['items'],a.days,a.limit)
+    history=json.loads(a.history.read_text())['items']
+    for path in (CACHE/'archive.json',CACHE/'archive-health.json'):
+        path.unlink(missing_ok=True)
+    collect(history,a.days,a.limit)
+    if not a.recent_only:
+        from archive import scan, current_slot
+        scan(history,current_slot())
 

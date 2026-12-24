@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:45:59+00:00",
+  "updatedAt": "2026-12-24T07:35:27+00:00",
   "items": [
     {
       "id": "fefd46c1c6c8b305",
@@ -7383,6 +7383,45 @@
       "id": "795507f006a389ff"
     },
     {
+      "id": "809c429f34e47fb1",
+      "key": "gb london farizon park royal flagship opening 2025",
+      "source": {
+        "url": "https://jameelmotors.com/en/quick-reads/farizons-london-park-royal-flagship-now-officially-open/",
+        "name": "Jameel Motors",
+        "official": true,
+        "published": "2025-12-04"
+      },
+      "image": "",
+      "title": "远程伦敦 Park Royal 旗舰店正式启用，整合销售、维修和备件服务",
+      "summary": "Jameel Motors UK 在伦敦正式启用远程 Park Royal 旗舰店及品牌英国总部。分销商投入约一百三十万英镑改造该场地，配备维修诊断设备和备件部门。客户可试驾远程 SV 的九种车身和电池组合，并可选择48小时实际道路体验。分销商称，这是远程在英国的第六个零售网点。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-12-01",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://www.sustainabletruckvan.com/farizon-park-royal-flagship-london/",
+          "name": "Sustainable Truck & Van",
+          "official": false,
+          "published": "2025-12-01"
+        }
+      ],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "吉利远程",
+        "Jameel Motors UK"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "渠道拓展",
+        "售后服务"
+      ]
+    },
+    {
       "key": "byd-ebs-zeeland-73-ebuses",
       "source": {
         "url": "https://www.ebs-ov.nl/ebs-bestelt-73-elektrische-bussen-voor-zeeland/",
@@ -7792,6 +7831,36 @@
         "产品上市"
       ],
       "id": "424b2907912b2992"
+    },
+    {
+      "id": "ced6fc9a46cc7201",
+      "key": "gb farizon park royal temporary retail start july 2025",
+      "source": {
+        "url": "https://jameelmotors.com/en/quick-reads/jameel-motors-uks-flagship-london-farizon-dealership-opens-doors-to-first-customers/",
+        "name": "Jameel Motors",
+        "official": true
+      },
+      "image": "",
+      "title": "远程伦敦旗舰店改造期间先行接待客户，英国三处网点提供试驾",
+      "summary": "Jameel Motors 披露，伦敦 Park Royal 旗舰店在改造期间以临时销售办公室接待客户，首批意向客户于当年七月中旬到访。当时另有 Heathrow Van Centre 和 SMV Commercials Yeovil 两家特许经销商。三个地点均提供免费48小时远程 SV 试驾。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-07-21",
+      "eventDate": "2025-07-15",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "吉利远程",
+        "Jameel Motors UK"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "渠道拓展"
+      ]
     },
     {
       "key": "sa-aramco-yutong-110-c13pro",
@@ -8945,6 +9014,782 @@
       "id": "34a546977e379d42",
       "policy": {
         "phase": "车型获批"
+      }
+    },
+    {
+      "id": "bb28372185c1799a",
+      "key": "it napoli anm byd iveco electric bus lot award 2023",
+      "source": {
+        "url": "https://www.sustainable-bus.com/news/anm-naples-tender-electric-buses-iveco-byd/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "image": "https://www.sustainable-bus.com/wp-content/uploads/2023/11/Schermata-2023-11-27-alle-08.21.41.png",
+      "title": "意大利那不勒斯公交招标，比亚迪中标142辆电动客车",
+      "summary": "那不勒斯公交运营商 ANM 的纯电动公交招标公布部分标段结果。比亚迪取得11米、12米和18米车型的三个标段，共142辆。依维柯客车取得46辆较短车型的标段。另两项短车标段无人投标，因此最初招标规模不能直接视作授标数量。报道未确认车辆已交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2023-11-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪",
+        "依维柯",
+        "ANM"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "竞争格局"
+      ]
+    },
+    {
+      "id": "2bbbc9f6b3c7002c",
+      "key": "dk yutong 126 e buses delivery 2023",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1715186224689451008.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通再向丹麦交付126辆纯电动公交车，覆盖多个城市",
+      "summary": "宇通披露新一批126辆纯电动公交车已交付丹麦，并陆续投入哥本哈根、海宁、罗斯基勒和欧登塞等城市的干线运营。企业介绍，其工程团队在当地采集了线路和冬季气候信息，并协助客户对接充电系统。到此次披露时，宇通表示其纯电动公交车在丹麦已有500辆。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2023-10-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "丹麦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "3c7118a17ebf82e2",
+      "key": "ma rabat arma volvo fe electric refuse delivery 2023",
+      "source": {
+        "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2023/mar/volvo-delivers-the-first-heavy-electric-truck-to-africa.html",
+        "name": "沃尔沃卡车",
+        "official": true
+      },
+      "image": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/press-releases/2023/mar/volvo-delivers-the-first-heavy-electric-truck-to-africa/volvo-electric-mosque-hassan.jpg",
+      "title": "沃尔沃向摩洛哥环卫企业 Arma 交付 FE 纯电动垃圾收集车",
+      "summary": "沃尔沃卡车披露向摩洛哥拉巴特的环卫运营商 Arma 交付 FE 纯电动卡车，用于城市垃圾收集。按企业对一条典型线路的测算，以纯电动车替代现有柴油版 FE，每年可减少约30吨二氧化碳排放。该数字来自替换情景估算，公告未给出全年实际运行结果。",
+      "region": "非洲",
+      "outbound": false,
+      "published": "2023-03-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "摩洛哥"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Arma"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "dd672cf90e3179ec",
+      "key": "in delhi dtc tml cv mobility 1500 electric buses definitive agreement 2022",
+      "source": {
+        "url": "https://www.tatamotors.com/press-releases/delhi-transport-corporation-signs-a-definitive-agreement-with-tata-motors-subsidiary-for-operating-1500-electric-buses/",
+        "name": "塔塔汽车",
+        "official": true
+      },
+      "image": "https://www.tatamotors.com/wp-content/uploads/2023/10/press-thumb17.jpg",
+      "title": "德里公交与塔塔汽车子公司签署1500辆电动客车供车及运营协议",
+      "summary": "印度德里运输公司 DTC 与塔塔汽车全资子公司 TML CV Mobility Solutions 签署正式协议，后者将为新德里供应1500辆12米低地板空调纯电动客车，并承担为期12年的运营和维护。这批车属于 CESL 集中招标项目，签约公告未将合同数量列为已交付车辆。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2022-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "塔塔汽车",
+        "DTC",
+        "TML CV Mobility Solutions"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "商业模式"
+      ]
+    },
+    {
+      "id": "b39367e958bd1189",
+      "key": "au sydney team global express 36 volvo fl order 2022",
+      "source": {
+        "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2022/dec/volvo-receives-record-order-for-electric-trucks-in-australia.html",
+        "name": "沃尔沃卡车",
+        "official": true
+      },
+      "image": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/press-releases/2022/dec/volvo-receives-record-order-for-electric-trucks-in-australia/ev3.jpg",
+      "title": "澳大利亚 Team Global Express 订购36辆沃尔沃 FL 电动卡车",
+      "summary": "澳大利亚快运企业 Team Global Express 向沃尔沃订购36辆 FL 纯电动卡车，计划用于悉尼都市区的取件和配送业务。沃尔沃披露，该应用下车辆载货能力为5.5吨，车辆总重可达16吨，计划配置四组容量分别为66千瓦时的电池。此次公告确认的是订单。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2022-12-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "沃尔沃",
+        "Team Global Express"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "6acf91c145dde792",
+      "key": "se tuve volvo fh fm fmx electric sop 2022",
+      "source": {
+        "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2022/sep/volvo-trucks-starts-series-production-of-heavy-electric-trucks.html",
+        "name": "沃尔沃卡车",
+        "official": true
+      },
+      "image": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/press-releases/2022/sep/VALD-tuve-serial-production-emob-still-1.jpg",
+      "title": "沃尔沃在瑞典启动 FH、FM 和 FMX 纯电动重卡量产",
+      "summary": "沃尔沃卡车宣布启动 FH、FM 和 FMX 纯电动重卡系列生产，首个生产地点为瑞典哥德堡图韦工厂，车辆可按44吨总重运行。电动车与传统动力卡车共线生产，电池由比利时根特的电池组装厂供应。按当时公布的安排，根特整车工厂计划次年加入生产。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2022-09-14",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞典",
+        "比利时"
+      ],
+      "companies": [
+        "沃尔沃"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ]
+    },
+    {
+      "id": "6a168a01be50bfc5",
+      "key": "de mercedes benz eactros woerth series production 2021",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/e-truck-now-in-series-production-start-of-production-of-battery-electric-eactros-at-mercedes-benz-plant-woerth-51558613",
+        "name": "戴姆勒卡车",
+        "official": true
+      },
+      "image": "https://www.daimlertruck.com/fileadmin/_processed_/d/c/csm_screenview_73de160f9d.jpeg",
+      "title": "奔驰首辆量产 eActros 在德国沃尔特工厂下线",
+      "summary": "奔驰卡车宣布在德国沃尔特工厂启动纯电动 eActros 批量生产，首辆量产车在未来卡车中心下线。工厂先将电动车与传统动力卡车安排在同一生产体系内装配，再转入专门车间安装高压电池等电动部件。此前客户已从2018年秋季开始试用该车。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2021-10-07",
+      "eventDate": "2021-10-07",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "奔驰卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ]
+    },
+    {
+      "id": "01eaabe330a77fa8",
+      "key": "qa yutong karwa 741 first fleet arrival 2021",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2021GEQpsggYbx.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通向卡塔尔交付首批纯电动公交车，属于741辆订单",
+      "summary": "宇通宣布向卡塔尔交付首批纯电动公交车，卡塔尔交通通信部及国家运输公司 Mowasalat 代表参加活动。首批车辆来自宇通于2020年十一月取得的741辆纯电动公交订单，公告未单列此次交付数量。针对当地高温环境，车辆配备液冷系统和350千瓦时磷酸铁锂电池。",
+      "region": "中东",
+      "outbound": true,
+      "published": "2021-07-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "卡塔尔"
+      ],
+      "companies": [
+        "宇通",
+        "Mowasalat"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "f4d8a0777a8ca79e",
+      "key": "co bogota byd enel x 470 first 120 handover 2020",
+      "source": {
+        "url": "https://www.sustainable-bus.com/news/byd-electric-buses-bogota/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "image": "https://www.sustainable-bus.com/wp-content/uploads/2020/12/1608275196053.jpeg",
+      "title": "波哥大举行比亚迪纯电动公交车首批120辆交付仪式",
+      "summary": "哥伦比亚波哥大市政府与公交管理机构 TransMilenio 为首批120辆比亚迪纯电动公交车举行交付仪式，充电设施由 Enel X 提供。该项目于2019年十一月签约，订单共470辆。第一批车辆计划服务9条线路，其余350辆另行安排，报道未确认全部车辆已经上线。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2020-12-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "比亚迪",
+        "TransMilenio",
+        "Enel X"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "充换电"
+      ]
+    },
+    {
+      "id": "b3e7ab24e4f85828",
+      "key": "nz waiheke fullers360 byd adl enviro service 2020",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/aucklands-first-e-bus-fleet-rolled-out-on-waiheke",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "image": "https://transporttalk.co.nz/wp-content/uploads/2020/11/Screen-Shot-2020-11-10-at-4.16.38-PM-688x417.png",
+      "title": "奥克兰怀赫科岛首批六辆比亚迪与 ADL 合作纯电动公交车投入运营",
+      "summary": "新西兰 Fullers360 采购的八辆纯电动公交车中，首批六辆已在奥克兰怀赫科岛运营，由旗下 Waiheke Bus Company 承担线路服务。车辆为比亚迪与亚历山大丹尼斯合作的 Enviro200EV，车长11.6米，设37个座位，安排在岛上公交场站充电和停放。",
+      "region": "澳新",
+      "outbound": true,
+      "published": "2020-11-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "比亚迪",
+        "Alexander Dennis",
+        "Fullers360"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "aa7c6149d37ac78e",
+      "key": "kz nur sultan yutong e12 100 arrival first 20 service 2020",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2020DQQAYo0NAw.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "哈萨克斯坦接收100辆宇通 E12，首批20辆在首都投运",
+      "summary": "宇通披露，100辆 E12 纯电动公交车抵达哈萨克斯坦，其中首批20辆已在当时的首都努尔苏丹核心公交线路投入运营，其余车辆将分批上线。当地客户此前曾于2019年初在该市试用宇通纯电动公交车。此次公告分别公布了车辆到货和线路实际投运规模。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2020-04-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "f4384863c8a98837",
+      "key": "pl lublin ztm solaris 20 electric 15 trolley order 2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/lublin-opts-for-electric-solaris-buses-1227",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "波兰卢布林签约采购20辆纯电动公交车和15辆无轨电车",
+      "summary": "波兰卢布林公共交通管理机构 ZTM 与 Solaris 签订三份合同，合计金额超过一亿零六百万波兰兹罗提。采购包括20辆 Urbino 12 纯电动公交车和15辆 Trollino 18 铰接式无轨电车。合同安排自2020年起分批供货，交付计划延续至2021年。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-12-05",
+      "eventDate": "2019-12-05",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris",
+        "ZTM"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "df7c663b5a8ba45f",
+      "key": "no bergen keolis trollino 18 contract 2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/debut-of-solaris-trolleybuses-in-norway-1224",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "挪威卑尔根订购10辆 Solaris 铰接式无轨电车",
+      "summary": "Solaris 与 Keolis Norge 达成供货协议，将为挪威卑尔根提供10辆 Trollino 18 铰接式无轨电车，合同价值八百万欧元。车辆配备55千瓦时动力电池，可在接触网下行驶充电，并能脱网行驶超过11公里。按公告计划，供货将于2020年九月启动。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-12-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "Solaris",
+        "Keolis Norge"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "2b5f3ae17eaa95df",
+      "key": "dk roskilde umove yutong 20 e12 delivery 2019",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2019DSPUL2NAfZ.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "丹麦运营商 UMOVE 接收20辆宇通 E12 纯电动公交车",
+      "summary": "宇通披露，2019年四月向丹麦交付20辆 E12 纯电动公交车，由当地私营公交运营商 UMOVE 负责采购和运营。该车型在本次纯电动公交采购评审中综合得分居首，用于罗斯基勒的公交服务。当地市政府还组织了市民乘车体验活动，报道未列出具体交车日。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2019-04-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "丹麦"
+      ],
+      "companies": [
+        "宇通",
+        "UMOVE"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
+      "id": "661e84779874fec4",
+      "key": "cl santiago yutong e12 buses vule stp agreement 2018",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news/1788014177894404096.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通达成向智利圣地亚哥供应100辆纯电动公交车的协议",
+      "summary": "宇通宣布已达成供应100辆纯电动公交车的协议，车辆将由 Buses Vule 和 STP Santiago 用于智利首都圣地亚哥公交系统。供货车型为 E12，配备324千瓦时电池，支持150千瓦直流充电。公告披露了车辆用途和技术方案，未确认全部车辆已交付。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2018-11-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "宇通",
+        "Buses Vule",
+        "STP Santiago"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "35530c7fb6cf46d9",
+      "key": "at steyr man cnl tgm test handover 2018",
+      "source": {
+        "url": "https://press.mantruckandbus.com/united-kingdom/man-electric-trucks-soon-set-to-hit-the-road-in-austria/",
+        "name": "MAN",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN 向奥地利 CNL 成员企业移交九辆纯电动测试卡车",
+      "summary": "MAN 在奥地利斯太尔工厂将九辆测试卡车交给可持续物流委员会 CNL 的成员企业。参与方将用26吨级纯电动 TGM 在日常物流业务中开展为期数月的实际运营测试。车辆此次以合作测试方式移交，公告未将其列为常规批量销售。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2018-09-26",
+      "eventDate": "2018-09-13",
+      "related": [],
+      "countries": [
+        "奥地利"
+      ],
+      "companies": [
+        "MAN",
+        "CNL"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
+    },
+    {
+      "id": "d027adb1556bb93d",
+      "key": "us mn metro transit new flyer xcelsior electric order 2017",
+      "source": {
+        "url": "https://www.newflyer.com/2017/09/zero-emission-buses-that-use-no-fuel-are-coming-to-minnesota/",
+        "name": "New Flyer",
+        "official": true
+      },
+      "image": "",
+      "title": "美国明尼苏达州 Metro Transit 为快速公交线订购六辆纯电动客车",
+      "summary": "明尼苏达州公共交通运营商 Metro Transit 订购六辆 New Flyer Xcelsior 纯电动公交车，拟用于双城地区一条新快速公交线路。按当时披露的安排，车辆将在圣克劳德生产。运营商此前使用柴油混合动力公交车，这批纯电动车在报道时尚未制造完成。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2017-09-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "Metro Transit"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "0c367d9b5038fcf1",
+      "key": "it torino novara byd 23 electric bus presentation 2017",
+      "source": {
+        "url": "https://www.autobusweb.com/autobus-elettrici-cinesi-torino-byd-gara-regionale-piemonte/",
+        "name": "AUTOBUS",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2017/09/DirettoreGenerale_BYD_Europe_Isbrand_Ho_SindacaTorino_Chiara_Appendino.jpg",
+      "title": "比亚迪纯电动公交车在都灵亮相，地区采购追加至23辆",
+      "summary": "意大利都灵举行比亚迪12米纯电动公交车展示活动，车辆拟在都灵和诺瓦拉投入服务。地区招标最初采购19辆，其中都灵16辆、诺瓦拉3辆。都灵市政府随后追加四辆，合计23辆。意大利行业媒体披露，总投资约八百五十万欧元，展示时车辆正准备上线。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2017-09-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "f0e7efb2d6e54155",
+      "key": "nz foton aumark bj1079 relaunch 2017",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/foton-relaunches-aumark-trucks-zealand",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "image": "https://transporttalk.co.nz/wp-content/uploads/2017/09/2017_foton_aumark_truck_notray_sep_2017_v22-688x552.jpg",
+      "title": "福田欧马可重返新西兰，BJ1079 提供两种总质量登记选择",
+      "summary": "福田新西兰推出三款欧五欧马可轻卡，产品包括 BJ1051、BJ1079 和 BJ1099。当地经销商介绍，BJ1079 可按总质量5995公斤登记，适用当时的一类驾照，也可按6500公斤登记，供持二类驾照的驾驶员使用，以提高载货能力。三款车均搭载康明斯发动机。",
+      "region": "澳新",
+      "outbound": true,
+      "published": "2017-09-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "福田"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "产品上市"
+      ]
+    },
+    {
+      "id": "2716ec02ca907005",
+      "key": "hu komarom byd electric bus factory inauguration 2017",
+      "source": {
+        "url": "https://2015-2019.kormany.hu/en/ministry-of-foreign-affairs-and-trade/news/byd-opens-electric-bus-factory-in-komarom",
+        "name": "匈牙利外交与对外经济部",
+        "official": true
+      },
+      "image": "https://2015-2019.kormany.hu/download/c/64/01000/tn196x108.jpg",
+      "title": "比亚迪在匈牙利科马罗姆开设欧洲首座生产工厂",
+      "summary": "匈牙利外交与对外经济部披露，比亚迪在科马罗姆工业园启用其首座欧洲生产工厂，计划年产四百辆电动客车。政府公布项目投资为六十二亿福林，其中九亿二千五百万福林为政府提供的无偿支持。工厂还计划为英国合作组装的客车制造底盘，开幕时未公布实际年产量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2017-04-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "匈牙利"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ]
+    },
+    {
+      "id": "402f9412ecef2ea5",
+      "key": "gb plug in van grant n2 n3 extension 2016",
+      "source": {
+        "url": "https://www.gov.uk/government/news/4-million-boost-to-help-businesses-switch-vans-and-trucks-to-electric",
+        "name": "英国政府",
+        "official": true
+      },
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "title": "英国扩大插电式厢式车补助范围，覆盖符合条件的中重型车辆",
+      "summary": "英国政府宣布为插电式厢式车补助计划追加四百万英镑，将资格扩大至符合要求的较大型电动车辆。当时方案纳入总质量超过3.5吨至12吨的中型车辆及超过12吨的重型车辆，单车最高补助20,000英镑。经销商在客户购车时直接从车价中扣减适用的补助金额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2016-10-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "英国交通部"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡",
+        "VAN"
+      ],
+      "tags": [
+        "补贴",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "81b252846b6ab7ac",
+      "key": "bg sofia yutong 110 inauguration 2016",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/market-express/2016/2016IEQKbhAUbx.html",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通110辆欧六公交车在保加利亚索非亚投入运营",
+      "summary": "宇通披露，索非亚市政府为110辆宇通公交车举行启用仪式，车辆进入当地公共交通系统。该批车辆按欧盟标准生产，达到欧六排放水平。宇通与保加利亚方面于2015年十二月签订这批车辆的采购合同，此次披露的是合同履行情况。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2016-09-02",
+      "eventDate": "2016-08-31",
+      "related": [],
+      "countries": [
+        "保加利亚"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "75a126201676359f",
+      "key": "fr psa sevelnord expert jumpy reveal 2016",
+      "source": {
+        "url": "https://www.media.stellantis.com/em-en/psa-archive/press/sales-offensive-in-light-commercial-vehicles-psa-unveils-the-new-peugeot-expert-and-citroen-jumpy",
+        "name": "PSA 集团",
+        "official": true
+      },
+      "image": "https://www.media.stellantis.com/cache/f/a/l/l/b/fallback.jpg",
+      "title": "PSA 在法国发布新一代标致 Expert 和雪铁龙 Jumpy",
+      "summary": "PSA 集团在法国北部 Sevelnord 工厂展示新一代标致 Expert 和雪铁龙 Jumpy 厢式车，计划从2016年六月开始在欧洲销售。新车提供4.60米、4.95米和5.30米三种车长，紧凑版车高为1.90米。发布材料还列出了免手动开启车门和模块化驾驶室等配置。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2016-03-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "PSA",
+        "标致",
+        "雪铁龙"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "产品发布"
+      ]
+    },
+    {
+      "id": "8b518c2eb864bdb2",
+      "key": "th toyota hilux eighth generation launch 2015",
+      "source": {
+        "url": "https://global.toyota/en/detail/7924135/",
+        "name": "丰田汽车",
+        "official": true
+      },
+      "image": "",
+      "title": "丰田第八代 Hilux 在曼谷亮相并启动泰国销售",
+      "summary": "丰田在曼谷发布第八代 Hilux 皮卡，当天在泰国开售。新一代车型重新开发车架与悬架，强化车架纵梁，并调整钢板弹簧和减振器。丰田针对不同用途设计了标准、重载和舒适三种悬架方案，在泰国发布的车辆采用偏向铺装道路行驶的舒适设定。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2015-05-21",
+      "eventDate": "2015-05-21",
+      "related": [],
+      "countries": [
+        "泰国"
+      ],
+      "companies": [
+        "丰田"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市"
+      ]
+    },
+    {
+      "id": "3271b20306618e79",
+      "key": "gb plug in van grant extension 2015",
+      "source": {
+        "url": "https://www.gov.uk/government/news/government-backs-green-fleets-to-cut-emissions",
+        "name": "英国政府",
+        "official": true
+      },
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "title": "英国延长低排放插电式厢式车购置补助",
+      "summary": "英国交通部宣布延长插电式厢式车购置补助。当时符合要求的企业购车可获得车价20%的折扣，最高为8,000英镑。这项计划始于2012年，补助直接降低购车支出。政府同时列举了车辆消费税及伦敦拥堵费方面的优惠，相关待遇按当时的适用条件执行。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2015-03-25",
+      "eventDate": "2015-03-25",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "英国交通部"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "补贴",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
       }
     }
   ]
