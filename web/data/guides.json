@@ -599,7 +599,7 @@
       ],
       "models": "B12系列12米纯电动公交车",
       "status": "投产",
-      "milestone": "2017年电动客车厂投产，2025年累计生产第1000辆电动客车。布达佩斯公交系统采购的82辆B12均由该厂生产组装。",
+      "milestone": "2017年电动客车厂投产，2025年累计生产第1000辆电动客车。布达佩斯公交系统采购的82辆B12均由该厂生产组装。2025年6月27日扩建项目奠基。匈牙利投资促进局公布拟新增2.9万平方米厂房，引入卡车生产及研发测试实验室。",
       "sources": [
         {
           "name": "匈牙利投资促进局",
@@ -612,9 +612,18 @@
         {
           "name": "比亚迪匈牙利运营主体",
           "url": "https://en.byd.com/news/byd-etrucks-make-a-pure-electric-entry-into-hungary/"
+        },
+        {
+          "name": "匈牙利政府 · 科马罗姆扩建奠基与投资规模",
+          "url": "https://kormany.hu/hirek/a-kinai-byd-ujabb-nagyberuhazasa-620-uj-munkahelyet-teremt-komaromban"
         }
       ],
-      "id": "ce8423d63830"
+      "id": "ce8423d63830",
+      "verifiedAt": "2026-12-25",
+      "region": "欧洲",
+      "capacity": "扩建后电动客车和卡车合计规划年产1250辆，未公布卡车单项产能。",
+      "investment": "扩建投资为320亿福林，匈牙利投资促进局以7570万欧元披露，两者对应同一项目。",
+      "verification": "匈牙利政府与投资促进局确认扩建项目及规划规模。已投产状态仅指原有客车业务，尚未核实卡车量产。"
     },
     {
       "brand": "比亚迪",
@@ -875,7 +884,7 @@
       ],
       "models": "HOWO、SITRAK，产品规划包括牵引车、自卸车、专用底盘及环卫车",
       "status": "投产",
-      "milestone": "2026年12月15日哈方宣布新厂开业，具备驾驶室及底盘制造、焊接、涂装和检测能力。全厂设计年产1万台，含工程机械。哈方同日披露已产80台设备，未单列卡车数量。",
+      "milestone": "2026年12月15日哈方宣布新厂开业，具备驾驶室及底盘制造、焊接、涂装和检测能力。全厂设计年产1万台，含工程机械。哈方同日披露已产80台设备，未单列卡车数量。2026年12月25日哈方披露与中国重汽签署两份备忘录，2027年生产目标为最多3000台设备，拟在合资企业引入制造执行系统。轻型卡车、燃气及电动产品属后续规划。",
       "sources": [
         {
           "name": "哈萨克斯坦工业和建设部·新厂开业",
@@ -884,11 +893,15 @@
         {
           "name": "QazTehna·合资协议",
           "url": "https://qaztehna.kz/news/sovmestnoe-predpriyatie-s-sinotruk-sozdano-v-kazahstane/?lang=en"
+        },
+        {
+          "name": "哈萨克斯坦工业和建设部 · 2026年12月25日合作备忘录",
+          "url": "https://www.gov.kz/org/mps/press/news/details/1356118?lang=ru"
         }
       ],
       "id": "bcb0d8d8785b",
-      "verifiedAt": "2026-12-21",
-      "verification": "政府开业公告确认已生产",
+      "verifiedAt": "2026-12-25",
+      "verification": "政府开业公告确认已生产。哈方公告确认备忘录，目标涵盖设备，未单列卡车数量，亦未确认系统上线。",
       "capacity": "全厂设计年产最多1万台，含工程机械",
       "region": "中亚及独联体"
     },
@@ -3291,6 +3304,91 @@
         }
       ],
       "facilityId": "ke-mombasa-ava"
+    },
+    {
+      "id": "iq-karbala-buraq-shacman",
+      "country": "伊拉克",
+      "region": "中东",
+      "city": "卡尔巴拉（市级示意）",
+      "lat": 32.61603,
+      "lon": 44.02488,
+      "brand": "陕汽",
+      "site": "Buraq Al-Qimma 卡尔巴拉卡车组装厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "partner": "阿巴斯圣陵下属 Buraq Al-Qimma 在当地组装陕汽 SHACMAN 卡车，未核实股权合作。",
+      "models": "首款为 SHACMAN X3000，后续包括牵引车、各类底盘、自卸车和混凝土搅拌车。",
+      "milestone": "2024年12月22日组装厂揭幕。项目方披露一期涉及6款车型，起步规模为每年400辆，原定目标为每年1400辆。2026年10月8日公司负责人称已生产十余款陕汽卡车。",
+      "capacity": "2026年10月公司披露卡车年产能约1500辆，未披露实际年产量。",
+      "investment": null,
+      "verification": "业主项目资料与运营方公告确认已组装。散件形式、投资额及分车型产能未核实，地图仅定位至城市。",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {
+          "name": "阿巴斯圣陵项目库 · 卡车组装厂",
+          "url": "https://projects.alkafeel.net/project/452"
+        },
+        {
+          "name": "阿巴斯圣陵新闻中心 · 运营方披露产能",
+          "url": "https://www.main.home.alkafeel.net/news/42217?lang=ar"
+        },
+        {
+          "name": "伊拉克《晨报》· 卡尔巴拉工厂开业",
+          "url": "https://alsabaah.iq/index.php?newsid=107624"
+        },
+        {
+          "name": "Plant & Equipment · 陕汽车型",
+          "url": "https://www.plantandequipment.com/news/trucks/buraq-al-qimma-expands-shacman-truck-assembly-in-iraq"
+        },
+        {
+          "name": "GeoNames · 卡尔巴拉市坐标",
+          "url": "https://www.geonames.org/94824/karbala.html"
+        }
+      ]
+    },
+    {
+      "id": "uz-andijan-vum-faw",
+      "country": "乌兹别克斯坦",
+      "region": "中亚及独联体",
+      "city": "安集延（市级示意）",
+      "lat": 40.78306,
+      "lon": 72.34389,
+      "brand": "一汽解放",
+      "site": "VAN Universal Motors 安集延 FAW 卡车厂",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "当地企业 VAN Universal Motors（VUM）建厂生产 FAW 卡车。中国一汽与 VUM 有经销协议，未核实双方持股比例。",
+      "models": "首产车型为 FAW Tiger V 系列，厂方确认已启动 N2 类货车生产。",
+      "milestone": "VUM 成立于2018年，2022年与中国一汽签订正式经销协议。厂方另行确认安集延工厂已投产，厂区面积14750平方米。2026年6月23日当地政府报道工科学生到访该生产企业。",
+      "capacity": "厂方披露年产能3000辆卡车，未披露实际产量。",
+      "investment": null,
+      "verification": "企业资料与政府实地活动报道交叉核实本地生产。未查明具体投产日、工序、散件形式及投资额。经销签约日期不作投产日，坐标为城市示意。",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {
+          "name": "FAW 乌兹别克斯坦 · 生产企业与厂区",
+          "url": "https://faw.uz/en/about/"
+        },
+        {
+          "name": "FAW 乌兹别克斯坦 · Tiger V 及 Tiger VR",
+          "url": "https://faw.uz/en/news/faw-tiger-v-va-tiger-vr-yuk-mashinalari/"
+        },
+        {
+          "name": "安集延州政府 · FAW Truck 企业实践活动",
+          "url": "https://gov.uz/en/andijan/news/view/182750"
+        },
+        {
+          "name": "联合国地名专家组 · 安集延市坐标",
+          "url": "https://ungegn.un.org/dashboard/cities/details?id=1094"
+        }
+      ]
     }
   ],
   "laws": [

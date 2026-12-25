@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-25T06:47:45+00:00",
+  "updatedAt": "2026-12-25T12:32:25+00:00",
   "items": [
+    {
+      "id": "d79f64f8051ecf3d",
+      "key": "kz-saran-sinotruk-mes-production-mou-2027",
+      "source": {
+        "url": "https://www.gov.kz/org/mps/press/news/details/1356118?lang=ru",
+        "name": "哈萨克斯坦工业和建设部",
+        "official": true
+      },
+      "image": "https://www.gov.kz/uploads/2026/12/25/058355db89b3235373a089f107f46454b7526179a7e3dee4bdcc9e8a03c4561c_original.298504.jpg",
+      "title": "哈方与中国重汽签署两份备忘录，萨兰工厂拟引入制造执行系统",
+      "summary": "哈萨克斯坦工业和建设部披露，哈方在北京与中国重汽签署两份合作备忘录，涉及2027年生产最多三千台设备，以及在萨兰合资企业 Saran Machinery 引入制造执行系统。工厂还计划拓展轻型卡车、燃气和电动产品。公告未细分各车型数量，备忘录中的生产目标也不代表已取得客户订单。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "中国重汽",
+        "Saran Machinery"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "专用车"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产"
+      ]
+    },
+    {
+      "id": "5df05439121c6a21",
+      "key": "vn-transerco-hanoi-03a-diesel-replacement-dec26",
+      "source": {
+        "url": "https://nhandan.vn/ha-noi-bo-sung-xe-buyt-dien-suc-chua-lon-vao-hoat-dong-tren-tuyen-03a-post1013171.html",
+        "name": "越南《人民报》",
+        "official": false
+      },
+      "image": "",
+      "title": "河内公交03A线以11辆电动客车替换全部柴油车",
+      "summary": "越南河内运输总公司于12月25日在03A线投入11辆大容量电动公交车，替换该线全部柴油车辆。同日，连接河内龙边与北宁的54线增配一辆同型电动公交车。新车采用低地板设计，配备无障碍辅助设备。截至当日，该公司在公交网络中投入运营的各类电动公交车累计达到453辆。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-25",
+      "eventDate": "2026-12-25",
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "Transerco"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
     {
       "id": "e86cddddfd6c3080",
       "key": "br-novo-pac-matias-vereda-funding-selection-dec2026",
@@ -617,6 +680,45 @@
         "phase": "已通过",
         "effective": "2027-01-12"
       }
+    },
+    {
+      "id": "62712365f2e7bf2a",
+      "key": "tj-dushanbe-shacman-xcenter-x5000e-batch",
+      "source": {
+        "url": "https://www.shacmanexport.com/news/shacman-x-center-opens-in-dushanbe-x6000-x5000e-launch/",
+        "name": "SHACMAN Export",
+        "official": false
+      },
+      "image": "",
+      "title": "陕汽杜尚别 X-Center 开业，现场交付一批 X5000e 重卡",
+      "summary": "陕汽在塔吉克斯坦首都杜尚别举行 X-Center 开业活动，与当地合作伙伴介绍销售和售后服务安排。活动现场，旗舰车型 X6000 揭幕，另有一批 X5000e 新能源重卡交给当地客户。报道未披露交车数量、客户名单或开业的确切日期，也没有确认 X6000 同步交付。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://www.chinatruck.org/news/202612/13_145477.html",
+          "name": "卡车网",
+          "official": false,
+          "published": "2026-12-24"
+        }
+      ],
+      "countries": [
+        "塔吉克斯坦"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "渠道拓展",
+        "产品发布",
+        "售后服务"
+      ]
     },
     {
       "id": "f225b81c8eff8ab8",
@@ -4183,6 +4285,39 @@
       ]
     },
     {
+      "id": "24d7f9a875a0809d",
+      "key": "us-fmcsa-eld-10-revoked-dec15-2026",
+      "source": {
+        "url": "https://www.fmcsa.dot.gov/newsroom/fmcsa-removes-10-devices-list-registered-electronic-logging-devices-0",
+        "name": "美国联邦机动车运输安全管理局 FMCSA",
+        "official": true
+      },
+      "image": "",
+      "title": "美国撤销10款电子行车记录设备登记，须在2027年2月14日前换装",
+      "summary": "美国联邦机动车运输安全管理局因设备未达到最低技术要求，将10款电子行车记录设备移出注册名单，要求受影响承运人停用并改用纸质日志或记录软件，在2027年2月14日前换装合规设备。自该日起，继续使用仍被撤销登记的设备将按未配备设备处理。供应商完成整改并获认可后，设备可重新列入注册名单。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "FMCSA"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -5048,6 +5183,36 @@
       ]
     },
     {
+      "id": "650e723684fe66d7",
+      "key": "us-new-flyer-anniston-expansion-groundbreaking-2026",
+      "source": {
+        "url": "https://www.newflyer.com/2026/12/new-flyer-breaks-ground-on-8-06-million-expansion-of-anniston-manufacturing-facility/",
+        "name": "New Flyer",
+        "official": true
+      },
+      "image": "https://www.newflyer.com/site-content/uploads/2026/12/IMG_2268-1-1024x618.png",
+      "title": "New Flyer 美国安尼斯顿客车厂扩建开工，拟提高周产能力",
+      "summary": "New Flyer 宣布位于美国阿拉巴马州安尼斯顿的客车厂扩建工程已正式动工。项目投资八百零六万美元，计划新增约三万零五百平方英尺生产空间，重新布置厂内工序，并新增45个岗位。企业目标是把每周生产能力由15个提高至16个客车当量，实际产量还取决于工程进度及投产安排。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "NFI Group"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "海外建厂"
+      ]
+    },
+    {
       "id": "f39980e0c2b93f9b",
       "published": "2026-12-09",
       "eventDate": "2026-12-08",
@@ -5437,6 +5602,37 @@
       "tags": [
         "客户订单",
         "车队运营"
+      ]
+    },
+    {
+      "id": "4a6df8633b5915e5",
+      "key": "us-prt-new-flyer-102-options-2026",
+      "source": {
+        "url": "https://www.newflyer.com/2026/12/pittsburgh-regional-transit-exercises-options-for-102-new-flyer-xcelsior-buses/",
+        "name": "New Flyer",
+        "official": true
+      },
+      "image": "https://www.newflyer.com/site-content/uploads/2026/12/Xcelsior-Clean-Diesel-Hero.jpg",
+      "title": "匹兹堡公交行使增购权，向 New Flyer 订购102辆客车",
+      "summary": "美国匹兹堡区域交通局行使既有合同的增购权，向 New Flyer 订购102辆公交车。订单包括96辆用于更新老旧车辆的柴油公交车，以及六辆拟投放既有快速公交线路的纯电动铰接车。该批车辆已计入集团第三季度确定订单，折合164个生产当量。此次披露未确认车辆已交付。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-08",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "Pittsburgh Regional Transit"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -6707,6 +6903,70 @@
         "属地化生产",
         "海外建厂",
         "新能源"
+      ]
+    },
+    {
+      "id": "3d1578d43cc45fbe",
+      "key": "my-rapid-penang-foton-golden-dragon-trial-oct26",
+      "source": {
+        "url": "https://www.truckandbusnews.net/rapid-penang-begins-electric-bus-trial-runs-foton-golden-dragon/",
+        "name": "Truck & Bus News 马来西亚",
+        "official": false
+      },
+      "image": "",
+      "title": "马来西亚槟城公交公布福田与金旅电动客车线路测试安排",
+      "summary": "马来西亚 Rapid Bus 公布槟城公交的两日试车计划，分别安排福田12米电动公交和金旅8.25米电动公交在选定线路测试。运营方拟结合不同路况和车流，评估实际能耗、充电表现、乘客安全及舒适性，为后续车辆替换提供依据。公告未披露测试结果或采购决定。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-10-06",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "福田",
+        "金旅",
+        "Rapid Bus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
+    },
+    {
+      "id": "888cd0902d22a9ac",
+      "key": "my-konsortium-pd-yonming-shacman-x5000pro-handover",
+      "source": {
+        "url": "https://www.truckandbusnews.net/konsortium-pd-takes-delivery-shacman-x5000-pro-trucks-yonming/",
+        "name": "Truck & Bus News 马来西亚",
+        "official": false
+      },
+      "image": "",
+      "title": "陕汽六辆 X5000 Pro 交付马来西亚壳牌燃油承运商",
+      "summary": "马来西亚燃油运输企业 Konsortium PD 在波德申芦骨的车场接收六辆陕汽 X5000 Pro 重卡，由当地合作伙伴 YonMing 集团交付。车队为壳牌承运燃油，壳牌代表出席交车活动。承运商在现场强调，选车时重视安全、运行稳定性与故障停驶风险。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-10-05",
+      "eventDate": "2026-09-25",
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "陕汽",
+        "Konsortium PD",
+        "YonMing",
+        "Shell"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付"
       ]
     },
     {
@@ -8212,6 +8472,37 @@
       "key": "policy-2025-11-17-欧盟"
     },
     {
+      "id": "b32292a4af0f1d4a",
+      "key": "it-asf-como-yutong-e10-e12-seven-2025",
+      "source": {
+        "url": "https://www.sustainable-bus.com/news/como-yutong-electric-buses-asf/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "image": "https://www.sustainable-bus.com/wp-content/uploads/2025/11/IMG_20251111_115527-scaled-1.jpg",
+      "title": "意大利科莫新增七辆宇通纯电公交，运营商同步建成充电设施",
+      "summary": "科莫公交运营商 ASF 展示新接收的七辆宇通纯电客车，涉及 E10 和 E12 两款车型。计入本批车辆，其宇通电动公交规模达到32辆。运营商还在当地车场建成充电设施，可同时为最多16辆电动公交充电，设备接入调度控制中心，支持实时监控。报道未列明两种车型各自的交车数量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-11-11",
+      "eventDate": "2025-11-11",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "宇通",
+        "ASF Como"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "充换电"
+      ]
+    },
+    {
       "source": {
         "url": "https://www.gov.za/news/media-statements/western-cape-mobility-invites-applications-smart-truck-permits-carry-higher",
         "name": "南非西开普省政府",
@@ -8912,6 +9203,37 @@
       "image": "",
       "outbound": true,
       "id": "3249bb2b7debefa4"
+    },
+    {
+      "id": "8ab33d5ed6841c14",
+      "key": "it-arriva-brescia-byd-k9ud-fleet-2025",
+      "source": {
+        "url": "https://www.autobusweb.com/arriva-italia-autobus-elettrici-byd-brescia/",
+        "name": "AUTOBUS",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2025/04/IMG_20250407_103552-scaled.jpg",
+      "title": "Arriva 在意大利布雷西亚展示五辆比亚迪纯电公交，其中两辆已运营",
+      "summary": "Arriva Italia 在布雷西亚车场展示五辆比亚迪 K9UD 电动客车，拟加强市内与市郊公交服务。展示时已有两辆投入市内运营。该车型车长12.2米，载客量约80人，采购获得意大利国家复苏与韧性计划资金支持。当天车场还展示了服务既有天然气车辆的新加气设施。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-04-07",
+      "eventDate": "2025-04-07",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪",
+        "Arriva Italia"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
     },
     {
       "key": "fuso-swiss-tit-imhof-ecanter-container-2025",
@@ -10054,6 +10376,37 @@
       ]
     },
     {
+      "id": "fcc932debee37a6b",
+      "key": "kz-qaztehna-yutong-ckd-opening-2021",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2021IMQMIKwtlV.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通披露哈萨克斯坦 QazTehna 客车全散件组装厂开业情况",
+      "summary": "宇通客车披露，其与当地伙伴合作建设的 QazTehna 全散件组装厂举行开业仪式，哈萨克斯坦总理到场并参观车间及检测线。工厂具备焊接、涂装、总装和检测能力。宇通当时预计项目建成后每年可生产约1200辆客车，工程机械另计。该数字为当时的规划口径，未披露当年实际客车产量。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2021-09-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "宇通",
+        "QazTehna"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "海外建厂"
+      ]
+    },
+    {
       "id": "01eaabe330a77fa8",
       "key": "qa yutong karwa 741 first fleet arrival 2021",
       "source": {
@@ -10324,6 +10677,37 @@
       "companies": [
         "Solaris",
         "ALSA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "充换电"
+      ]
+    },
+    {
+      "id": "accc5cd887e7bc3a",
+      "key": "pl-mzk-konin-solaris-six-ebus-three-chargers-2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/solaris-to-fill-order-for-six-electric-buses-for-konin-1173",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "波兰科宁公交采购六辆 Solaris 电动客车和三台充电设备",
+      "summary": "Solaris 公布波兰科宁市公交运营商 MZK 的采购合同，范围包括六辆电动公交车及三台充电设备，合同总额略高于一千六百万兹罗提。双方约定车辆与充电设备分别享受36个月和72个月质保，车辆原定于次年五月底前交付。公告说明了供货和质保条件，未确认实际到货日期。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-09-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris",
+        "MZK Konin"
       ],
       "products": [
         "客车"
