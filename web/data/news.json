@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:31:48+00:00",
+  "updatedAt": "2026-12-25T06:47:45+00:00",
   "items": [
     {
       "id": "e86cddddfd6c3080",
@@ -209,6 +209,45 @@
         "phase": "已生效",
         "effective": "2026-12-24"
       }
+    },
+    {
+      "id": "fde299dba09b47e7",
+      "key": "italy-cal-byd-electric-bus-framework-award-dec2026",
+      "source": {
+        "url": "https://eutenders.initask.com/notice/902834-2026",
+        "name": "TED中标公告（公开数据转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪欧洲中标意大利伦巴第201辆纯电公交框架的全部标段",
+      "summary": "12月24日TED公布结果。意大利CAL联盟12月4日决议将全部三个标段授予比亚迪欧洲，48个月框架上限201辆（150辆城市、21辆城郊、30辆铰接）。未税整车中标单价前两类均为340,000.00欧元，铰接526,000.00欧元；全服务维保20,737,800.00欧元，含维保总额94,657,800.00欧元。实际采购须由联盟成员根据资金签订执行合同，非已下单或交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-24",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "CAL采购方董事会决议（原件）",
+          "url": "https://consorzio-cal.it/wp-content/uploads/gara-201-autobus-elettrici/verbale-aggiudicazione-4-dicembre-2026.pdf",
+          "official": true,
+          "published": "2026-12-04"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源",
+        "售后服务"
+      ]
     },
     {
       "id": "fefd46c1c6c8b305",
