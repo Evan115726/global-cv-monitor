@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-24",
+  "plantsReviewed": "2026-12-25",
   "plants": [
     {
       "brand": "福田",
@@ -435,7 +435,8 @@
           "url": "https://www.marklines.com/en/news/347669"
         }
       ],
-      "id": "7fd037904464"
+      "id": "7fd037904464",
+      "facilityId": "ke-mombasa-ava"
     },
     {
       "brand": "中国重汽",
@@ -3169,6 +3170,127 @@
           ]
         }
       ]
+    },
+    {
+      "id": "my-kulim-inokom-byd",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "吉打州居林（厂区示意）",
+      "lat": 5.485,
+      "lon": 100.602,
+      "brand": "比亚迪",
+      "site": "Inokom 居林工厂",
+      "mode": "CKD",
+      "status": "规划",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "比亚迪马来西亚选定森那美汽车旗下 Inokom Corporation 承接组装。",
+      "models": "SHARK 6 四驱皮卡，首款拟导入车型",
+      "milestone": "2026年10月15日确认 CKD 合作方。11月26日公布首款拟组装车型，依托既有厂房和配套网络。12月14日经销商仍以计划口径介绍项目。",
+      "capacity": null,
+      "investment": null,
+      "verification": "企业公告确认厂区、模式及车型。未核实量产启动、项目投资额或分配给该车型的产能。",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {
+          "name": "森那美汽车 · 2026年10月确认 CKD 合作方",
+          "url": "https://simemotors.com/media/byd-malaysia-appoints-sime-motors-for-local-assembly-at-inokom"
+        },
+        {
+          "name": "森那美汽车 · 2026年11月公布车型",
+          "url": "https://simemotors.com/media/BYD-Sime-Motors-local-assembly-Malaysia"
+        },
+        {
+          "name": "BYD Sime Motors · 2026年12月项目说明",
+          "url": "https://byd.simemotors.my/blog/byd-sime-motors-celebrates.html"
+        },
+        {
+          "name": "Mapcarta · Inokom 厂区位置",
+          "url": "https://mapcarta.com/W810758129"
+        }
+      ]
+    },
+    {
+      "id": "my-kulim-ft-jac",
+      "country": "马来西亚",
+      "region": "东南亚",
+      "city": "吉打州居林（城市示意）",
+      "lat": 5.365,
+      "lon": 100.562,
+      "brand": "江淮",
+      "site": "FT Assembly 居林皮卡组装厂",
+      "mode": "CKD",
+      "status": "签约",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "江淮经销商 Evolvelectric Motors 与 Feytech Holdings 全资子公司 FT Assembly 签署组装协议。",
+      "models": "江淮 T9 插电混动、柴油及纯电动皮卡",
+      "milestone": "2026年9月28日披露签约。11月11日插混版上市时仍为中国整车进口。厂方计划11月开始组装插混版，随后导入柴油版，纯电版目标为2027年1月。",
+      "capacity": "厂方预计首年可组装3000辆，覆盖各动力版本，实际产量未核实。",
+      "investment": "FT Assembly 披露已投入360万林吉特，厂房面积8.4万平方英尺。",
+      "verification": "厂方披露组装安排及最高30%的本地配套目标，媒体核实签约与进口销售。尚未核实首车下线，坐标仅标至城市。",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {
+          "name": "Feytech Holdings · 江淮 T9 组装项目说明",
+          "url": "https://my.linkedin.com/company/feytech-holdings-berhad"
+        },
+        {
+          "name": "Paul Tan · 组装合同、产能和投资",
+          "url": "https://paultan.org/2026/09/28/jac-t9-ev-phev-diesel-to-be-ckd-via-ft-assembly-first-ev-phev-pick-up-trucks-to-be-assembled-in-malaysia/"
+        },
+        {
+          "name": "Paul Tan · 插混版上市时的整车进口安排",
+          "url": "https://paultan.org/2026/11/11/jac-t9-phev-malaysia-launch/"
+        },
+        {
+          "name": "GeoNames · 居林市位置",
+          "url": "https://www.geonames.org/1734393"
+        }
+      ]
+    },
+    {
+      "id": "ke-mombasa-ava-byd",
+      "country": "肯尼亚",
+      "region": "非洲",
+      "city": "蒙巴萨米里蒂尼（厂区示意）",
+      "lat": -4.011,
+      "lon": 39.593,
+      "brand": "比亚迪",
+      "site": "AVA 蒙巴萨组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "BasiGo 引进部分组装的比亚迪客车，由 Associated Vehicle Assemblers（AVA）在当地完成总装。",
+      "models": "比亚迪 K6 纯电动客车，25座",
+      "milestone": "2022年11月，15辆部分组装的 K6 运抵蒙巴萨。2023年1月，AVA 完成这批客车的总装。后续合作的千辆目标涵盖更大范围，不能计为 K6 产能。",
+      "capacity": null,
+      "investment": null,
+      "verification": "到港报道与完工资料可核对同一批次，厂方确认蒙巴萨厂址。未核实散件拆分等级、专属投资、年产能或目前是否继续生产。",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {
+          "name": "CleanTechnica · 2022年11月 K6 到港与总装安排",
+          "url": "https://cleantechnica.com/2022/11/30/shipment-of-15-byd-k6-electric-buses-for-basigo-arrives-into-port-of-mombasa-kenya/"
+        },
+        {
+          "name": "BasiGo · 与 AVA 的合作公告",
+          "url": "https://ke.linkedin.com/posts/basigo_basigo-partners-with-ava-to-assemble-1000-activity-7023683132709113858-lGnx"
+        },
+        {
+          "name": "CleanTechnica · 2023年1月首批总装完成",
+          "url": "https://cleantechnica.com/2023/01/25/ava-basigo-partner-to-assemble-kenyas-first-electric-buses-1000-buses-over-3-years-creating-at-least-600-jobs/"
+        },
+        {
+          "name": "AVA · 工厂所在地",
+          "url": "https://ava.co.ke/contact"
+        }
+      ],
+      "facilityId": "ke-mombasa-ava"
     }
   ],
   "laws": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:31:30+00:00",
+  "updatedAt": "2026-12-25T00:31:48+00:00",
   "items": [
     {
       "id": "e86cddddfd6c3080",
@@ -34,6 +34,180 @@
       ],
       "policy": {
         "phase": "方案公布"
+      }
+    },
+    {
+      "id": "790e07431127ec90",
+      "key": "uz-nukus-bus-auto-magistral-17-ebus-first-dispatch",
+      "source": {
+        "url": "https://www.uzdaily.uz/en/nukus-to-receive-17-new-electric-buses-from-china/",
+        "name": "UzDaily",
+        "official": false
+      },
+      "image": "https://www.uzdaily.uz/media/filer_public/ab/5d/ab5dcc37-9501-4b2c-861a-fe709191ddf7/mintranstavtobus2412_20261224142233.webp",
+      "title": "乌兹别克斯坦努库斯采购17辆中国电动公交，首批已发运",
+      "summary": "据乌兹别克斯坦海关委员会消息，努库斯为城市公交系统采购了17辆中国制造的纯电动客车，由当地企业 Bus Auto Magistral 负责供货。车辆在费尔干纳州办理简化通关手续，首批已发往努库斯。报道未公布品牌和首批数量，其余车辆预计随后抵达，尚未确认全批交付或载客运营。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "Bus Auto Magistral"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆发运",
+        "新能源"
+      ]
+    },
+    {
+      "id": "a7a7faf9e092b3ac",
+      "key": "dz-sayoud-local-bus-assembly-apn-dec26",
+      "source": {
+        "url": "https://www.tsa-algerie.com/said-sayoud-des-bus-made-in-algeria-sortiront-des-usines-en-2027/",
+        "name": "TSA Algérie",
+        "official": false
+      },
+      "image": "",
+      "title": "阿尔及利亚多家企业正建设客车组装厂，交通部长预计2027年将有客车下线",
+      "summary": "阿尔及利亚交通部长赛义德·萨尤德在国民议会答询时表示，多家企业正在建设客车组装厂，需满足工业部规定的本地配套比例，预计2027年将有本地组装客车下线。为更新全国客运车队而启动的一万辆客车进口计划仍在执行。答询未列出各厂合作车企、设计产能或具体投产日期。",
+      "region": "非洲",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "related": [],
+      "documents": [
+        {
+          "name": "阿尔及利亚国家通讯社 APS",
+          "url": "https://www.aps.dz/fr/economie/industrieenergie-et-mines/my1tmkxh-les-projets-de-fabrication-locale-d-autobus-ont-atteint-des-stades-tres-avances",
+          "official": false,
+          "published": "2026-12-24"
+        }
+      ],
+      "countries": [
+        "阿尔及利亚"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "海外建厂"
+      ]
+    },
+    {
+      "id": "dcc7f441b6e8c6b0",
+      "key": "br-mdic-386-mover-plant-product-carbon-dec26",
+      "source": {
+        "url": "https://www.in.gov.br/web/dou/-/portaria-gm/mdic-n-386-de-23-de-dezembro-de-2026-752655880",
+        "name": "巴西联邦政府公报（发展、工业、贸易和服务部）",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西公布 Mover 碳申报规则，客货车首阶段核算三类材料",
+      "summary": "巴西发展、工业、贸易和服务部第386号令于12月23日签署，次日公布生效。销往巴西的车辆按境内外总装厂编制碳排放清单，与产品碳足迹分开申报。M2、M3类客车和N2、N3类货车首阶段计入钢、铸铁和铝的质量，具体核算方法另行规定。选择分步申报的客车车身厂可从2027年起提交工厂清单。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车",
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-24"
+      }
+    },
+    {
+      "id": "f6188a6418b29637",
+      "key": "br-mcid-43-avancar-public-electric-charging-credit",
+      "source": {
+        "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-mcid-n-43-de-22-de-dezembro-de-2026-752656923",
+        "name": "巴西联邦政府公报（城市部）",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西公共交通融资新规要求电动车采购项目说明充电保障",
+      "summary": "巴西城市部于12月22日签署第43号规范性指令，24日公布生效。参与 Avançar Cidades 城市交通公共部门信贷项目的申请方，如拟购置电动车辆，须在方案中安排充电设施，或证明已有设施具备服务拟购车辆的能力。该计划支持公共交通等领域的投资，公共部门通过这一渠道采购电动公交也需满足该条件。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车辆融资",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-24"
+      }
+    },
+    {
+      "id": "602ccc22a26fc084",
+      "key": "br-mcid-38-fgts-pro-transporte-allocation-2026",
+      "source": {
+        "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-mcid-n-38-de-18-de-dezembro-de-2026-752656844",
+        "name": "巴西联邦政府公报（城市部）",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西调整城市交通融资预算，东南部获全国逾七成额度",
+      "summary": "巴西城市部第38号规范性指令于12月18日签署，24日公布生效，重新分配雇员工龄保障基金在住房和城市交通等项目间的预算。调整后，Pró-Transporte 城市交通计划2026年度融资额度为八十三亿雷亚尔，其中东南部为六十一亿六千三百万雷亚尔。该额度涵盖车辆、公交走廊和场站等用途，具体项目仍须申报和审批。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "documents": [
+        {
+          "name": "Diário do Transporte",
+          "url": "https://diariodotransporte.com.br/2026/12/24/urgente-lula-amplia-para-r-83-bilhoes-dinheiro-do-pro-transporte-prorroga-mais-uma-vez-subvencao-de-r-212-ao-diesel-estabelece-regras-para-financiar-onibus-eletricos-e-estende-as-concessoes-com/",
+          "official": false,
+          "published": "2026-12-24"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-24"
       }
     },
     {
@@ -5979,6 +6153,38 @@
       ]
     },
     {
+      "id": "e1c00eb67ab62e92",
+      "key": "my-byd-sime-inokom-shark6-first-planned-model",
+      "source": {
+        "url": "https://simemotors.com/media/BYD-Sime-Motors-local-assembly-Malaysia",
+        "name": "森那美汽车 Sime Motors",
+        "official": true
+      },
+      "image": "",
+      "title": "比亚迪选定 SHARK 6 为马来西亚首款拟本地组装车型",
+      "summary": "比亚迪马来西亚与森那美汽车在吉隆坡宣布，四驱皮卡 SHARK 6 将成为双方本地组装计划的首款车型。项目选址吉打州居林，由森那美旗下 Inokom 利用现有组装设施、技术人员和当地供应商网络推进。比亚迪自2025年起在当地展示这款皮卡，本次公布了选型，尚未披露量产日期和车型产能。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-11-26",
+      "eventDate": "2026-11-26",
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "比亚迪",
+        "Sime Motors",
+        "Inokom"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "战略合作"
+      ]
+    },
+    {
       "key": "volvo-culina-uk-order-1051-fh-aero",
       "source": {
         "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/nov/volvo-trucks-receives-record-order-in-the-uk.html",
@@ -6301,6 +6507,37 @@
       "id": "ea593a7a0f80d6b8"
     },
     {
+      "id": "b7d99f6d62ff4ca9",
+      "key": "my-jac-t9-phev-import-launch",
+      "source": {
+        "url": "https://paultan.org/2026/11/11/jac-t9-phev-malaysia-launch/",
+        "name": "Paul Tan 汽车网",
+        "official": false
+      },
+      "image": "https://paultan.org/image/2026/11/2026-JAC-T9-PHEV-launch-ext-2-1200x800.jpg",
+      "title": "江淮 T9 插电混动皮卡在马来西亚上市，首批采用整车进口",
+      "summary": "江淮 T9 插电混动皮卡在马来西亚上市，初期由中国整车进口。当地推出普通版和 Adventure 版，后者增加全地形轮胎和黑色多辐轮圈。按不含保险的上路价格计算，插混版定价介于同系列柴油版和纯电版之间。报道仍将吉打州居林工厂的本地组装列为下一步安排。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-11-11",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "江淮",
+        "FT Assembly"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
+      ]
+    },
+    {
       "id": "9e05c8b50874416e",
       "published": "2026-11-09",
       "eventDate": "2026-11-03",
@@ -6431,6 +6668,38 @@
         "属地化生产",
         "海外建厂",
         "新能源"
+      ]
+    },
+    {
+      "id": "063ea8619bc1b0eb",
+      "key": "my-jac-t9-evolvelectric-ft-assembly-ckd-agreement",
+      "source": {
+        "url": "https://paultan.org/2026/09/28/jac-t9-ev-phev-diesel-to-be-ckd-via-ft-assembly-first-ev-phev-pick-up-trucks-to-be-assembled-in-malaysia/",
+        "name": "Paul Tan 汽车网",
+        "official": false
+      },
+      "image": "https://paultan.org/image/2024/09/JAC-T9-pick-up-truck.jpg",
+      "title": "江淮马来西亚经销商与 FT Assembly 签署 T9 皮卡组装协议",
+      "summary": "江淮在马来西亚的经销商 Evolvelectric Motors 与当地企业 FT Assembly 签署组装协议，拟在吉打州居林以全散件方式组装 T9 皮卡。项目计划先导入插电混动版，再引入柴油版和纯电版。首年产能预计为3000辆，本地配套比例目标最高为30%。报道未确认实际下线数量。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-09-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "江淮",
+        "FT Assembly",
+        "Evolvelectric Motors"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产"
       ]
     },
     {
@@ -8505,6 +8774,39 @@
       "id": "87d23209c2261b08"
     },
     {
+      "id": "3c41fbefc393d283",
+      "key": "nz-faw-kam-transport-jh6-550-first-handover",
+      "source": {
+        "url": "https://transporttalk.co.nz/news/first-faw-jh6-550hp-handed-over-in-new-zealand",
+        "name": "TransportTalk",
+        "official": false
+      },
+      "image": "https://transporttalk.co.nz/wp-content/uploads/2025/04/image-18-688x458.png",
+      "title": "新西兰首辆一汽解放 JH6 550马力重卡交付 Kam Transport",
+      "summary": "新西兰运输企业 Kam Transport 在汉密尔顿的维修服务场地接收了该国首辆一汽解放 JH6 550马力重卡。车辆在中国制造，采用13升六缸涡轮增压柴油发动机。当地进口商及总经销商 Intertruck 已指定 TRT 承担解放车辆的零部件供应和维修服务，交车仪式在其服务设施内举行。",
+      "region": "澳新",
+      "outbound": true,
+      "published": "2025-04-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "一汽解放",
+        "Kam Transport",
+        "Intertruck",
+        "TRT"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
+      ]
+    },
+    {
       "key": "foton-brazil-local-light-truck-2025",
       "source": {
         "url": "https://www.imsilkroad.com/news/p/535259.html",
@@ -8820,6 +9122,37 @@
         "新能源"
       ],
       "id": "cf9aba88e5b1d0d2"
+    },
+    {
+      "id": "4495b0d1df743a65",
+      "key": "gb-yutong-pelican-fleet-orders-nov2024",
+      "source": {
+        "url": "https://www.sustainable-bus.com/news/yutong-uk-pelican-interview-ian-downie/",
+        "name": "Sustainable Bus",
+        "official": false
+      },
+      "image": "https://www.sustainable-bus.com/wp-content/uploads/2024/11/AGP1115ElectricBusPelican-Yutong-261.jpg",
+      "title": "英国经销商 Pelican 披露宇通电动车在运规模与在手订单",
+      "summary": "据英国经销商 Pelican 在伯明翰客车展期间接受的采访，截至报道时，其宇通电动车已有超过500辆投入运营，另有450辆在订。该公司从2014年开始进口宇通柴油公路客车，随后扩展产品线，引入零排放车型。两组数据分别反映当时已运营的车辆和待履行订单，未披露全部订单的交付时间。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-11-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "宇通",
+        "Pelican"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "渠道拓展",
+        "新能源"
+      ]
     },
     {
       "key": "foton-cp-thailand-localization",
@@ -9928,6 +10261,37 @@
       "tags": [
         "客户订单",
         "框架中标"
+      ]
+    },
+    {
+      "id": "739c59ebcd6e9211",
+      "key": "es-alsa-solaris-bilbao-urbino12-contract-2019",
+      "source": {
+        "url": "https://www.solarisbus.com/en/press/solaris-electric-buses-are-going-to-bilbao-1197",
+        "name": "Solaris",
+        "official": true
+      },
+      "image": "https://www.solarisbus.com/public/assets/site/img/fb_share.jpg?v=2",
+      "title": "西班牙 ALSA 为毕尔巴鄂签订两辆 Solaris 纯电公交及配套充电设备合同",
+      "summary": "Solaris 宣布与西班牙运营商 ALSA 签订供货合同，向毕尔巴鄂公交线路提供两辆 Urbino 12 纯电动客车及两台固定式充电设备。车辆配置240千瓦时电池，采用插接式充电，单车可容纳至少75名乘客，其中26人有座位。公告发布时车辆尚待交付，未披露实际投运日期。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2019-10-03",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "Solaris",
+        "ALSA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "充换电"
       ]
     },
     {
