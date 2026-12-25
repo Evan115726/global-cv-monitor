@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:32:25+00:00",
+  "updatedAt": "2026-12-25T14:45:45+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -3302,6 +3302,40 @@
       ],
       "policy": {
         "phase": "项目获批"
+      }
+    },
+    {
+      "id": "96e90d9f118cd2f6",
+      "key": "eu-reg-2026-2751-truck-co2-reference-adjustment",
+      "source": {
+        "url": "https://publications.europa.eu/resource/cellar/1775260a-f9bb-11f1-b38b-01aa75ed71a1.0006.01/DOC_1",
+        "name": "欧盟官方公报",
+        "official": true
+      },
+      "image": "",
+      "title": "欧盟修正六个货车子组的2021基准CO₂排放值",
+      "summary": "欧委会12月16日通过实施条例(EU)2026/2751，十七日公报发布。针对以2021报告期为基准的1、2、3、11、12、16货车子组，因认证模拟工况、换挡程序和辅助驾驶评估调整，重新确定CO₂基准值，修正值均低于未修正值。例如第1组由424.28降至411.77克/吨公里。修正值适用于2025报告期及以后，法规公布后第二十日生效，并非修改现行减排目标百分比。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [
+        "欧盟委员会"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已通过"
       }
     },
     {
