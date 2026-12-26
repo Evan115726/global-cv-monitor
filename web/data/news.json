@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:45:46+00:00",
+  "updatedAt": "2026-12-26T05:44:59+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -5909,6 +5909,38 @@
       ]
     },
     {
+      "id": "cb4a8bd28f11788a",
+      "key": "norway-einride-postnord-21-truck-2027-expansion",
+      "source": {
+        "url": "https://www.einride.tech/press/3416943",
+        "name": "Einride",
+        "official": true
+      },
+      "image": "",
+      "title": "Einride计划2027年将挪威PostNord电动集装箱运输车队扩至21辆",
+      "summary": "Einride十二月八日宣布扩大与PostNord挪威公司的合作，2027年计划将电动集装箱运输卡车车队增至21辆，为挪威东部大型物流站点提供定班干线运力。现有运输覆盖奥斯陆及克里斯蒂安桑方向，结合联网电动车与Saga AI线路调度平台。双方2023年从7辆启动合作；本次为运力扩张计划，未公布新增车辆品牌、采购合同金额及实际交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-08",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "Einride",
+        "PostNord"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车队运营",
+        "商业模式",
+        "新能源"
+      ]
+    },
+    {
       "id": "157f74ba85925941",
       "published": "2026-12-07",
       "eventDate": null,
@@ -6409,6 +6441,38 @@
       ],
       "tags": [
         "市场销量"
+      ]
+    },
+    {
+      "id": "b41615e13ddc396d",
+      "key": "spain-palma-emt-mercedes-34-service",
+      "source": {
+        "url": "https://www.europapress.es/illes-balears/noticia-emt-palma-incorpora-34-nuevos-autobuses-electricos-preve-llegada-otros-11-semana-20261201144000.html",
+        "name": "Europa Press",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙帕尔马34辆奔驰纯电公交投运，多品牌项目继续履约",
+      "summary": "据Europa Press十二月一日报道，帕尔马市政府确认EMT新增34辆奔驰纯电公交已上路运营，单车采购金额接近800,000欧元。连同五月已推出的23辆比亚迪纯电公交，累计新增57辆；当时另预计11辆Irizar铰接电动公交到达。此次为实际投运进展，不是新订单；该市规划采购上限为113辆，仍需区分后续到货及运营节点。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "奔驰卡车",
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营",
+        "新能源"
       ]
     },
     {
