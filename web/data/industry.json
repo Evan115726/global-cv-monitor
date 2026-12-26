@@ -802,6 +802,24 @@
       "text": "位于 N1 干线旁，提供车辆销售、金融保险、维修和配件服务。可供挂车停放，按需安排司机住宿。",
       "source": "1cdde06e45b6877c",
       "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "th-nex-point-sinotruk",
+      "company": "中国重汽",
+      "brand": "SINOTRUK",
+      "countries": [
+        "泰国"
+      ],
+      "city": "",
+      "operator": "Nex Point",
+      "roles": [
+        "经销商"
+      ],
+      "scope": "渠道合作",
+      "status": "已披露",
+      "text": "Nex Point 在泰国国际汽车博览会展示中国重汽纯电轻卡与皮卡并公布展期报价。行业媒体将其列为当地经销商，未核实独家授权或具体门店。",
+      "source": "fee265d2f91d9d72",
+      "verifiedAt": "2026-12-26"
     }
   ]
 }

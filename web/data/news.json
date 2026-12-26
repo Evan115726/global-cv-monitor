@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:45:55+00:00",
+  "updatedAt": "2026-12-26T12:25:19+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -933,6 +933,79 @@
         "车辆交付",
         "新能源",
         "充换电"
+      ]
+    },
+    {
+      "id": "f49b5dc546cb17e9",
+      "key": "br-sptrans-cobradores-340-weekend-dec26",
+      "source": {
+        "url": "https://www.sptrans.com.br/noticias/onibus-poderao-circular-sem-cobradores-aos-sabados-e-domingos-para-atender-a-escala-5x2-empregos-serao-mantidos/",
+        "name": "圣保罗市公共交通管理机构 SPTrans",
+        "official": true
+      },
+      "image": "https://www.sptrans.com.br/media/16416/og-image-noticias.png",
+      "title": "圣保罗新增340条公交线路可在周六不配售票员，车辆支持驾驶位开闸",
+      "summary": "圣保罗市交通部门和 SPTrans 公布周末公交人员配置调整。自十二月二十六日起，新增340条线路获准在周六不配售票员，周日免费乘车期间授权覆盖全网。周六另有337条线路仍保留售票员，涉及专用走廊或左侧站点。车辆已完成技术调整，司机可在驾驶位为无交通卡的乘客开闸。运营商将按自身条件逐步执行。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://diariodotransporte.com.br/2026/12/26/comeca-hoje-onibus-de-sao-paulo-passam-a-circular-sem-cobradores-em-mais-linhas-aos-sabados-e-em-toda-a-rede-aos-domingos-veja-15-orientacoes-para-os-passageiros/",
+          "name": "Diário do Transporte",
+          "official": false,
+          "published": "2026-12-26"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "SPTrans"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2026-12-26"
+      }
+    },
+    {
+      "id": "d901eb14f517e8af",
+      "key": "my-emutiara-sks-man-rr5-146-10-handover",
+      "source": {
+        "url": "https://www.truckandbusnews.net/konsortium-e-mutiara-10-man-rr5-14-6m-single-deck-coaches/",
+        "name": "Truck & Bus News 马来西亚",
+        "official": false
+      },
+      "image": "",
+      "title": "马来西亚 E-Mutiara 接收10辆本地组装的 MAN 长途客车",
+      "summary": "据马来西亚《Truck & Bus News》报道，长途客运企业 E-Mutiara 在雪兰莪州蒲种接收10辆本地组装的单层客车。车辆采用 MAN RR5 底盘和 SKS 车身，车长14.6米，配备可转向后桥，设有36个座位，采用二加一布局。交车活动在车身厂总部举行，报道未披露具体交车日及首批运营线路。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "MAN",
+        "SKS Coachbuilder",
+        "E-Mutiara"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "属地化生产"
       ]
     },
     {
@@ -6243,6 +6316,45 @@
       ]
     },
     {
+      "id": "fee265d2f91d9d72",
+      "key": "th-sinotruk-nex-5t-bolden-ev-expo26",
+      "source": {
+        "url": "https://www.motorexpo.co.th/en/news/5601",
+        "name": "泰国国际汽车博览会",
+        "official": true
+      },
+      "image": "https://www.motorexpo.co.th/data/content/1240_2026120407324230.jpg",
+      "title": "泰国车展公布中国重汽纯电轻卡及皮卡优惠价，轻卡按货厢配置分档",
+      "summary": "泰国国际汽车博览会主办方披露，Nex Point 为中国重汽四轮纯电轻卡公布展期优惠价。配备64千瓦时电池的车型不带货厢报价999,000泰铢，带货厢报价1,190,000泰铢。轻卡的电池质保为八年或六十万公里，以先到者为准。同期展出的中国重汽 Bolden EV 纯电皮卡优惠价为1,090,000泰铢。以上均为展期报价。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-12-04",
+      "eventDate": null,
+      "related": [
+        {
+          "url": "https://www.truckandbusnews.net/sinotruk-bolden-ev-5-ton-truck-thailand-motor-expo-2026/",
+          "name": "Truck & Bus News 马来西亚",
+          "official": false,
+          "published": "2026-12-23"
+        }
+      ],
+      "countries": [
+        "泰国"
+      ],
+      "companies": [
+        "中国重汽",
+        "Nex Point"
+      ],
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ]
+    },
+    {
       "id": "3d35d857f3cb96e3",
       "published": "2026-12-03",
       "eventDate": null,
@@ -10797,6 +10909,36 @@
       ]
     },
     {
+      "id": "ada9364379552ca3",
+      "key": "nl-daf-eindhoven-electric-assembly-opening-apr23",
+      "source": {
+        "url": "https://www.daf.com/en/news-and-media/news-articles/global/2023/24-04-2023-new-daf-electric-truck-assembly-plant-officially-opened",
+        "name": "DAF",
+        "official": true
+      },
+      "image": "https://www.daf.com/-/media/images/press-releases/milestones/2023/1-daf-electric-truck-assembly-officially-opened.jpg?h=320&hash=5DD267BF43560A3D759F91FCC6E4A25C&rev=81d34f6b57e047419af20f06106fe54d&w=320",
+      "title": "DAF 埃因霍温电动卡车装配厂正式揭幕，客户车辆量产另有安排",
+      "summary": "2023年四月二十四日，荷兰经济事务与气候大臣为 DAF 埃因霍温电动卡车装配厂揭幕。新厂面积为5000平方米，设两条分装线，负责准备电池包及电驱动模块，主装配线长近一百五十米。厂方当日表示，即将开始质量验证车辆的生产，XD 和 XF 电动卡车客户车辆计划于当年夏季批量生产。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2023-04-24",
+      "eventDate": "2023-04-24",
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "DAF"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "海外建厂",
+        "新能源"
+      ]
+    },
+    {
       "id": "3c7118a17ebf82e2",
       "key": "ma rabat arma volvo fe electric refuse delivery 2023",
       "source": {
@@ -11570,6 +11712,37 @@
       "tags": [
         "车辆交付",
         "车队运营"
+      ]
+    },
+    {
+      "id": "78b59de3873e753b",
+      "key": "es-sant-cugat-moventis-byd-trial-2016",
+      "source": {
+        "url": "https://www.autobusweb.com/anche-la-terza-citta-della-spagna-scopre-i-bus-elettrici-di-byd/",
+        "name": "AUTOBUS",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2016/04/Schermata-2016-04-13-alle-17.43.31.png",
+      "title": "比亚迪纯电公交抵达西班牙圣库加特，Moventis 拟开展测试",
+      "summary": "据意大利客车行业媒体 AUTOBUS 报道，比亚迪一辆纯电动公交车抵达巴塞罗那附近的圣库加特，当地运营商 Moventis 计划在随后数月开展测试。车辆采用低地板设计，车长12米，可载70人，配备磷酸铁锂电池。报道所列单次充电续航为250公里，未披露当地线路实测结果或批量采购决定。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2016-04-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "比亚迪",
+        "Moventis"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
       ]
     },
     {

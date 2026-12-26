@@ -252,9 +252,9 @@
       "products": [
         "中轻卡"
       ],
-      "models": "江淮卡车，当地产品资料包括 JAC N 系列",
+      "models": "江淮卡车，当地产品资料包括 JAC N 系列。当地商业资料具体列明 N56。",
       "status": "投产",
-      "milestone": "2024年9月，江淮商用车 CKD 生产线正式投产。江淮称这是哈萨克斯坦首条卡车 CKD 生产线，未逐一列出采用该工艺的车型。",
+      "milestone": "2024年9月，江淮商用车 CKD 生产线正式投产。江淮称这是哈萨克斯坦首条卡车 CKD 生产线，未逐一列出采用该工艺的车型。2026年12月25日，Kolesa.kz 刊载的商业资料说明 N56 自2024年起在科斯塔奈 Allur 工厂按 CKD 方式生产，工序包括车身部件焊接、涂装和总装。",
       "sources": [
         {
           "name": "江淮集团·CKD 生产线投产",
@@ -263,9 +263,16 @@
         {
           "name": "江淮哈萨克斯坦·生产企业及厂址",
           "url": "https://jac-motors.kz/storage/products/June2022/tBHjrjYiIykvOMOeZB4d.pdf#page=24"
+        },
+        {
+          "name": "Kolesa.kz · N56 制造过程（商业推广资料）",
+          "url": "https://kolesa.kz/content/advertising/ot-svarki-do-okraski-kak-v-nbsp-kazahstane-proizvodyat-kommercheskij-jac-n56/"
         }
       ],
-      "id": "kz-kostanay-jac"
+      "id": "kz-kostanay-jac",
+      "verifiedAt": "2026-12-26",
+      "region": "中亚及独联体",
+      "verification": "江淮确认产线投产。N56 车型和工序依据当地商业推广资料，未获独立产量数据。未将该工艺推及全部 N 系列车型。"
     },
     {
       "brand": "比亚迪",
@@ -3471,6 +3478,92 @@
         {
           "name": "GeoNames · 彼得马里茨堡",
           "url": "https://www.geonames.org/965301/pietermaritzburg.html"
+        }
+      ]
+    },
+    {
+      "id": "id-cikarang-wuling",
+      "country": "印度尼西亚",
+      "region": "东南亚",
+      "city": "西爪哇省勿加泗县中芝卡朗区（区级示意）",
+      "lat": -6.351,
+      "lon": 107.177,
+      "brand": "五菱",
+      "site": "上汽通用五菱印尼芝卡朗工厂",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "VAN",
+        "微卡",
+        "客车"
+      ],
+      "partner": "PT SGMW Motor Indonesia（Wuling Motors）运营，厂址位于 Deltamas 的 GIIC 工业园。",
+      "models": "Formo 系列、Formo Max 及纯电动 Mitra EV。Mitra EV 提供封闭货运版和小型客车版。",
+      "milestone": "2015年8月20日工厂项目奠基，2017年7月11日开厂并开始量产，首批产品为乘用车。厂方此后确认当地生产 Formo 系列和 Formo Max，并另行确认 Mitra EV 在该厂生产。",
+      "capacity": "2017年投产公告披露全厂设计年产12万辆，包括乘用车。未单列商用车产能。",
+      "investment": "2015年奠基公告披露项目投资约7亿美元，涵盖厂区建设，非商用车专线投资。",
+      "verification": "企业分期公告确认整车生产及车型。工厂开业日不代表各商用车型的投产日，未据车辆销售或客户订单推算产量。坐标为行政区示意。",
+      "verifiedAt": "2026-12-26",
+      "sources": [
+        {
+          "name": "五菱印尼 · 厂址及项目投资",
+          "url": "https://wuling.id/en/blog/press-release/wuling-motors-holds-ground-breaking-ceremony-for-its-first-plant-in-indonesia"
+        },
+        {
+          "name": "五菱印尼 · 工厂量产公告",
+          "url": "https://wuling.id/id/blog/press-release/pabrik-wuling-motors-gunakan-global-manufacturing-system"
+        },
+        {
+          "name": "五菱印尼 · 当地量产车型清单",
+          "url": "https://wuling.id/id/blog/press-release/wuling-merayakan-produksi-160-000-unit-di-pabrik-indonesia-dan-ekspor-cloud-ev-ke-asean"
+        },
+        {
+          "name": "五菱印尼 · Mitra EV 产地和车身版本",
+          "url": "https://wuling.id/id/blog/press-release/wuling-berkolaborasi-dengan-jne-tangerang-untuk-perkuat-logistik-green-expedition"
+        },
+        {
+          "name": "OpenAdminData · 中芝卡朗区坐标",
+          "url": "https://openadmindata.org/id/districts/cikarang-pusat-3216022/"
+        }
+      ]
+    },
+    {
+      "id": "gh-tema-japan-motors-foton",
+      "country": "加纳",
+      "region": "非洲",
+      "city": "特马（市级示意）",
+      "lat": 5.6698,
+      "lon": -0.01657,
+      "brand": "福田",
+      "site": "Japan Motors 特马车辆组装厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "Japan Motors Trading Company（JMTC，后启用 JM Mobility 品牌）承担当地组装，福田工程师提供技术支持。",
+      "models": "福田轻卡，含两吨级卡车。未将展示的重卡或经销商产品目录全部计入本地生产。",
+      "milestone": "Japan Motors 于2022年3月启用特马组装厂。2023年11月加纳媒体报道该厂启动福田车型组装，企业官网确认福田轻卡与日产 Navara 均在该厂组装。2026年12月8日企业公告披露新品牌 JM Mobility。",
+      "capacity": "未查到福田专属产能。厂方公布的日产项目产能不计入福田。",
+      "investment": null,
+      "verification": "运营方资料确认轻卡已组装。当地报道还提及16座客车，未独立核实批产，暂不列入已投产车型。散件形式、投资金额及实际产量待核，坐标为城市示意。",
+      "verifiedAt": "2026-12-26",
+      "sources": [
+        {
+          "name": "Japan Motors · 组装厂与福田轻卡",
+          "url": "https://japanmotors.com/about%20jm/about-jmtcl.html"
+        },
+        {
+          "name": "加纳 Daily Graphic · 当地组装车型与技术支持",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-japan-motors-starts-local-assembly-of-foton-trucks-buses.html"
+        },
+        {
+          "name": "Japan Motors · 特马厂址与品牌变更",
+          "url": "https://www.japanmotors.com/jm-news/Japan%20Motors%20Unveils%20New%20Corporate%20Identity%20%E2%80%93%20JM%20Mobility%2C%20Ushering%20in%20a%20New%20Era%20of%20Mobility.html"
+        },
+        {
+          "name": "GeoNames · 特马坐标",
+          "url": "https://www.geonames.org/2294700"
         }
       ]
     }
