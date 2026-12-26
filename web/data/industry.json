@@ -321,7 +321,7 @@
       ],
       "title": "萨兰工厂的整车制造能力",
       "projectId": "bcb0d8d8785b",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-26",
       "facts": [
         {
           "label": "统计口径",
@@ -331,10 +331,48 @@
       ],
       "events": [
         {
+          "id": "mes-memoranda",
+          "title": "哈方公布两份合作备忘录",
+          "text": "2027年拟生产最多3000台设备，并计划引入制造执行系统。未单列卡车数量，不能计作订单或实际产量。",
+          "source": "d79f64f8051ecf3d",
+          "eventDate": null
+        },
+        {
           "id": "open",
           "title": "政府公布开业及首批生产情况",
           "text": "Saran Machinery 具备焊接、涂装、驾驶室与底盘制造及整车检测能力。",
           "source": "4cb90b5b2e4fd54a",
+          "eventDate": null
+        }
+      ]
+    },
+    {
+      "id": "byd-campinas-chassis",
+      "company": "比亚迪",
+      "countries": [
+        "巴西"
+      ],
+      "title": "坎皮纳斯电动客车底盘生产",
+      "projectId": "be0f6b2ca1a3",
+      "verifiedAt": "2026-12-26",
+      "facts": [
+        {
+          "label": "产品与用途",
+          "text": "第1000副底盘为 BC10LE，采用刀片电池，紧凑车身可适应较窄道路。",
+          "source": "37f6f752ad9544d8"
+        },
+        {
+          "label": "生产节奏",
+          "text": "2026年8月披露周产约30副，统计对象为底盘，不能据此推算整车交付量。",
+          "source": "37f6f752ad9544d8"
+        }
+      ],
+      "events": [
+        {
+          "id": "thousandth",
+          "title": "企业披露累计第1000副底盘下线",
+          "text": "比亚迪回顾首副底盘于2016年交付，至2023年累计生产约200副。未披露第1000副下线的确切日期。",
+          "source": "37f6f752ad9544d8",
           "eventDate": null
         }
       ]
@@ -744,6 +782,26 @@
       "text": "地址为 45 Great North Road, Grey Lynn, Auckland 1021。门店提供电动厢式车展示、试驾预约、售后服务和配件咨询。",
       "source": "giltrap-nz35",
       "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "za-motus-midrand",
+      "company": "中国重汽",
+      "brand": "SITRAK / HOWO",
+      "countries": [
+        "南非"
+      ],
+      "city": "米德兰与森哥利恩交界处",
+      "operator": "Motus Sinotruk Midrand",
+      "roles": [
+        "经销商",
+        "维修站",
+        "配件销售"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "位于 N1 干线旁，提供车辆销售、金融保险、维修和配件服务。可供挂车停放，按需安排司机住宿。",
+      "source": "1cdde06e45b6877c",
+      "verifiedAt": "2026-12-26"
     }
   ]
 }

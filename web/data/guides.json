@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-25",
+  "plantsReviewed": "2026-12-26",
   "plants": [
     {
       "brand": "福田",
@@ -732,9 +732,9 @@
       "products": [
         "客车"
       ],
-      "models": "D9W纯电动公交车底盘",
+      "models": "D9W纯电动公交车底盘、BC10LE 紧凑型纯电公交底盘",
       "status": "投产",
-      "milestone": "2015年，比亚迪在坎皮纳斯开设巴西首座电动客车底盘厂。2025年4月交付圣保罗市的17辆D9W采用该厂生产的底盘。",
+      "milestone": "2015年，比亚迪在坎皮纳斯开设巴西首座电动客车底盘厂。2025年4月交付圣保罗市的17辆D9W采用该厂生产的底盘。2026年8月25日公司披露累计第1000副电动公交底盘下线，车型为 BC10LE。首副底盘于2016年交付，至2023年累计下线约200副。",
       "sources": [
         {
           "name": "比亚迪巴西可持续发展报告",
@@ -743,9 +743,17 @@
         {
           "name": "比亚迪巴西D9W交付公告",
           "url": "https://bydbrasil.com.br/sao-paulo-recebe-17-novos-onibus-100-eletricos-da-byd-fabricados-em-campinas/"
+        },
+        {
+          "name": "比亚迪巴西 · 第1000副底盘与周产量",
+          "url": "https://bydbrasil.com.br/byd-chega-a-historica-marca-de-1-000-chassis-para-onibus-eletricos-produzidos-no-brasil/"
         }
       ],
-      "id": "be0f6b2ca1a3"
+      "id": "be0f6b2ca1a3",
+      "region": "拉美",
+      "verifiedAt": "2026-12-26",
+      "verification": "企业原文确认累计下线及周产量，仅统计底盘。公告当时提到后续扩建，未据此判定扩建已完成。",
+      "capacity": "2026年8月企业披露当时周产约30副电动公交底盘，非设计年产能。"
     },
     {
       "brand": "一汽解放",
@@ -3387,6 +3395,82 @@
         {
           "name": "联合国地名专家组 · 安集延市坐标",
           "url": "https://ungegn.un.org/dashboard/cities/details?id=1094"
+        }
+      ]
+    },
+    {
+      "id": "ng-ikotun-elizade-jac",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "拉各斯 Ikotun（市级示意）",
+      "lat": 6.45407,
+      "lon": 3.39467,
+      "brand": "江淮",
+      "site": "Elizade JAC 组装厂",
+      "mode": "SKD",
+      "status": "投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "Elizade JAC Autoland（EJAL）负责当地组装和经销。尼日利亚汽车设计与发展委员会名录列名 Elizade Autoland Nig. Ltd。",
+      "models": "名录覆盖 JAC 汽车和卡车。经销协议明确涵盖轻卡，未确认分车型下线清单。",
+      "milestone": "2017年 EJAL 与江淮签订独家经销协议。企业另行确认在 Ikotun 组装江淮车辆。尼日利亚汽车设计与发展委员会2025年名录第31项将该厂列为 SKD，地址为 Ikotun Egbe 的 7 Segun Irefin Street。",
+      "capacity": "2025年名录登记全厂装机产能每年2000辆，含乘用车，未披露卡车专属产能或实产。",
+      "investment": null,
+      "verification": "厂方确认本地组装，政府名录核实卡车范围与散件形式。签约日并非投产日，未核实投产日期、投资额及各车型当前开工情况。地图为市级示意。",
+      "verifiedAt": "2026-12-26",
+      "sources": [
+        {
+          "name": "江淮尼日利亚 · 当地组装与经销协议",
+          "url": "https://jacnigeria.com/about-us/"
+        },
+        {
+          "name": "尼日利亚汽车设计与发展委员会 · 2025年组装厂名录第31项",
+          "url": "https://www.naddc.gov.ng/portals/assembly-plants"
+        },
+        {
+          "name": "GeoNames · 拉各斯",
+          "url": "https://www.geonames.org/2332459/lagos.html"
+        }
+      ]
+    },
+    {
+      "id": "za-pmb-powerstar-beiben",
+      "country": "南非",
+      "region": "非洲",
+      "city": "彼得马里茨堡（市级示意）",
+      "lat": -29.61679,
+      "lon": 30.39278,
+      "brand": "北奔",
+      "site": "Ever Star Industries · Powerstar 组装厂",
+      "mode": "SKD",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "Ever Star Industries 运营当地工厂。厂方访谈披露北奔重汽等于2010年参与投资，未确认现时持股比例。",
+      "models": "Powerstar 旗下北奔超重型卡车系列，未单列分车型产量。",
+      "milestone": "前身 Africa Truck Assemblers 于2004年成立，后在南非组装中国北奔卡车。Ever Star Industries 于2010年成立。2025年9月厂方披露该线累计第1万辆 Powerstar 卡车下线，采用半散件并配装当地部件。",
+      "capacity": "2025年9月厂方披露依车型不同日产三至八辆，未公布设计年产能。累计下线数涵盖多款车型。",
+      "investment": null,
+      "verification": "运营方确认组装厂位于 Mkondeni 的 24 CB Downes Road。散件模式和生产节奏取自 IOL 刊载的企业合作访谈，非年度产销统计。投资金额未核实，地图为市级示意。",
+      "verifiedAt": "2026-12-26",
+      "sources": [
+        {
+          "name": "Ever Star Industries · 组装业务",
+          "url": "https://www.everstarindustries.com/?p=1405"
+        },
+        {
+          "name": "Ever Star Industries · PMB 组装厂地址",
+          "url": "https://www.everstarindustries.com/south-africa"
+        },
+        {
+          "name": "IOL · Powerstar 负责人访谈（合作内容）",
+          "url": "https://iol.co.za/motoring/industry-news/2025-09-03-powerstar-celebrates-10000th-truck-built-simple-built-strong/"
+        },
+        {
+          "name": "GeoNames · 彼得马里茨堡",
+          "url": "https://www.geonames.org/965301/pietermaritzburg.html"
         }
       ]
     }

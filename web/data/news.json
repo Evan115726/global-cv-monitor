@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:45:45+00:00",
+  "updatedAt": "2026-12-26T00:26:32+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -62,6 +62,67 @@
       "tags": [
         "车队运营",
         "新能源"
+      ]
+    },
+    {
+      "id": "48acc98a7b392307",
+      "key": "uz-qashqadaryo-karshi-shakhrisabz-yutong-aziastar-dec26",
+      "source": {
+        "url": "https://www.uzdaily.uz/en/kashkadarya-acquires-40-new-buses-from-china/",
+        "name": "UzDaily",
+        "official": false
+      },
+      "image": "https://www.uzdaily.uz/media/filer_public/e9/58/e9588d73-e5c4-495c-a0c5-3d98d530c38c/avtoankai1407_20260714224744.webp",
+      "title": "乌兹别克斯坦卡什卡达里亚州接收40辆中国客车，分配至两市",
+      "summary": "据乌兹别克斯坦媒体 UzDaily 援引交通部消息，卡什卡达里亚州五家运输企业采购的40辆中国客车已送达。Dil-Samo Nur 购入10辆宇通客车，其余四家企业分别接收 AZIASTAR 客车。卡尔希车队新增32辆，沙赫里萨布兹车队新增八辆。报道未披露具体交车日及线路投运日。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "宇通",
+        "AZIASTAR"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
+      "id": "86ea03ecc9ac105f",
+      "key": "br-curitiba-kfw-neutral-program-signing-schedule-dec26",
+      "source": {
+        "url": "https://www.curitiba.pr.gov.br/noticias/curitiba-assina-financiamento-de-100-milhoes-com-banco-alemao-para-investir-no-programa-carbono-neutro/86615",
+        "name": "库里蒂巴市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "库里蒂巴拟与德国复兴信贷银行签约，电动公交和充电设施纳入融资计划",
+      "summary": "巴西库里蒂巴市政府12月25日公布，拟于12月28日在巴西利亚与德国复兴信贷银行签署一亿欧元贷款和一百五十万欧元赠款协议。贷款将支持东西向快速公交和 Interbairros II 线的电动公交采购、充电设施建设及公共建筑光伏项目。赠款用于研究与培训。市政府尚未在公告中确认采购合同或交付数量。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "KfW"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "新能源",
+        "充换电"
       ]
     },
     {
@@ -4352,6 +4413,37 @@
       }
     },
     {
+      "id": "c90c71fa906482ab",
+      "key": "br-refrota-9-proposals-euro6-fgts-dec26",
+      "source": {
+        "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2461/",
+        "name": "巴西城市部",
+        "official": true
+      },
+      "image": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2461/whatsapp-image-2026-12-15-at-15-05-13.jpeg/@@images/60f80279-6c41-40f0-b09b-545c576fa1d6.jpeg",
+      "title": "巴西遴选九项民营公交更新融资方案，涉及143辆欧六客车",
+      "summary": "巴西城市部公布新一批公交车队更新融资遴选结果。九项入选方案面向民营公共交通运营商，拟通过工龄保障基金提供合计1.2976亿雷亚尔融资，用于购置143辆欧六客车。其中南里奥格兰德州涉及103辆，巴拉那州和戈亚斯州各20辆。入选规模不代表车辆已订购或交付。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -7099,6 +7191,37 @@
       "id": "0e4756a4434947c5"
     },
     {
+      "id": "1cdde06e45b6877c",
+      "key": "za-motus-midrand-sinotruk-opening",
+      "source": {
+        "url": "https://focusontransport.co.za/motus-plants-sinotruk-flag-on-gautengs-busiest-freight-corridor/",
+        "name": "Focus on Transport",
+        "official": false
+      },
+      "image": "https://focusontransport.co.za/wp-content/uploads/2026/09/sinotruk_1.webp",
+      "title": "Motus 在南非 N1 干线旁开设中国重汽销售与维修网点",
+      "summary": "南非 Motus 集团在米德兰与森哥利恩交界处开设中国重汽经销网点，毗邻 N1 运输干线。门店提供车辆销售、金融保险、维修及配件服务，并设有挂车停车空间，可按需安排司机过夜。门店负责人将 SITRAK 牵引车列为长途运输业务重点，同时看好 HOWO 工程车辆的应用机会。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-09-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "中国重汽",
+        "Motus"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "渠道拓展",
+        "售后服务"
+      ]
+    },
+    {
       "key": "chery-delivan-germany-portfolio-2026",
       "source": {
         "url": "https://www.delivan.global/news/detail-550.shtml",
@@ -7294,6 +7417,36 @@
       "image": "",
       "outbound": true,
       "id": "9bc4c8666fce0175"
+    },
+    {
+      "id": "37f6f752ad9544d8",
+      "key": "br-byd-campinas-1000th-bc10le",
+      "source": {
+        "url": "https://bydbrasil.com.br/byd-chega-a-historica-marca-de-1-000-chassis-para-onibus-eletricos-produzidos-no-brasil/",
+        "name": "比亚迪巴西",
+        "official": true
+      },
+      "image": "https://bydbrasil.com.br/wp-content/uploads/2026/08/byd-1000-onibus-scaled.webp",
+      "title": "比亚迪巴西坎皮纳斯工厂第1000副电动公交底盘下线",
+      "summary": "比亚迪巴西公司披露，坎皮纳斯工厂累计生产的第1000副电动公交底盘为 BC10LE，采用刀片电池，紧凑设计便于车辆在较窄道路运行。该厂首副电动公交底盘于2016年交付，截至2023年累计下线约200副。公司在此次公告中披露当时每周生产约30副，未将这一数字列为设计产能。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-08-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ]
     },
     {
       "key": "farizon-dragonsea-37-uk-lease",
@@ -7703,6 +7856,37 @@
       "id": "dba07d06ad5ec8ae"
     },
     {
+      "id": "ed4d2e89b6827130",
+      "key": "se-vr-scania-sodertalje-91-fencer",
+      "source": {
+        "url": "https://www.mynewsdesk.com/se/vr-sverige/pressreleases/vr-sverige-satsar-paa-eldrift-och-stark-lokal-foerankring-i-soedertaelje-3455265",
+        "name": "VR Sverige",
+        "official": true
+      },
+      "image": "",
+      "title": "瑞典 VR 订购91辆斯堪尼亚纯电公交，配套南泰利耶运营合同",
+      "summary": "瑞典运营商 VR Sverige 与斯堪尼亚瑞典公司签订91辆纯电公交车采购协议，计划于2027年六月随南泰利耶地区新运营合同启动投入服务。订单采用 Fencer f1 平台，两种车轴配置分别为32辆和59辆，电池容量均为445千瓦时。底盘在欧洲生产，电池系统在南泰利耶组装。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-04-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞典"
+      ],
+      "companies": [
+        "斯堪尼亚",
+        "VR Sverige"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
       "key": "chery-delivan-birmingham-debut-2026",
       "source": {
         "url": "https://www.delivan.global/news/detail-270.shtml",
@@ -7731,6 +7915,36 @@
         "新能源"
       ],
       "id": "490b14974acde949"
+    },
+    {
+      "id": "9f189d9a62da32fa",
+      "key": "tr-man-ankara-lions-city-e-series",
+      "source": {
+        "url": "https://press.mantruckandbus.com/corporate/electric-lions-from-ankara-man-ebus-production-launched-at-turkish-bus-plant/",
+        "name": "MAN Truck & Bus",
+        "official": true
+      },
+      "image": "",
+      "title": "MAN 在土耳其安卡拉启动纯电城市客车批量生产",
+      "summary": "MAN 宣布安卡拉客车厂已启动纯电城市客车 Lion’s City E 的批量生产，首批车辆已在公告前数周陆续下线。土耳其工厂成为继波兰斯塔拉霍维采和南非奥利凡茨方丹之后，MAN 第三座具备电动客车生产能力的工厂。企业当时另计划于年底交付首批电动长途客车，两类产品所处阶段不同。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-04-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "MAN"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
+      ]
     },
     {
       "source": {
@@ -8723,6 +8937,36 @@
       "image": "",
       "outbound": true,
       "id": "b60d4db87c060bd6"
+    },
+    {
+      "id": "34e4e5fc8119bd5d",
+      "key": "za-powerstar-pmb-10000th-assembled-truck",
+      "source": {
+        "url": "https://iol.co.za/motoring/industry-news/2025-09-03-powerstar-celebrates-10000th-truck-built-simple-built-strong/",
+        "name": "IOL",
+        "official": false
+      },
+      "image": "",
+      "title": "南非 Powerstar 组装线累计下线一万辆卡车，北奔重卡为主力产品",
+      "summary": "南非媒体 IOL 刊载的企业合作报道显示，Powerstar 在彼得马里茨堡的组装线累计下线一万辆卡车。工厂接收半散件，加入本地零部件后完成装配。报道援引厂方介绍，因车型不同，当时每天产出三至八辆，北奔超重型卡车系列为主力。累计下线量涵盖该组装线不同车型，不能作为北奔单一品牌销量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2025-09-03",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "北奔",
+        "Powerstar"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产"
+      ]
     },
     {
       "key": "tz-foton-auman-107-delivered",
