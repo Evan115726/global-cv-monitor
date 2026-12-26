@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:26:32+00:00",
+  "updatedAt": "2026-12-26T03:47:09+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -779,6 +779,82 @@
         "渠道拓展",
         "产品发布",
         "售后服务"
+      ]
+    },
+    {
+      "id": "794541f4deafbf3f",
+      "key": "pl-swinoujscie-ka-mini-electric-bus-origin-tender-amendment-2026-12-23",
+      "source": {
+        "url": "https://przetarghub.pl/przetarg/1302246-zakup-zeroemisyjnych-autobusow-mini-na-potrzeby-transportu-miejskiego-w-swinoujs/",
+        "name": "PrzetargHub（TED 898356-2026公告转录）",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰希维诺乌伊希切公交招标更正放开第三国投标，保留电芯及模组产地评分",
+      "summary": "波兰希维诺乌伊希切公交公司更新2辆纯电MINI公交招标，原公告规定合格原产地产品价值须超过50%，更正公告改为允许非GPA等第三国企业参与，删除原否决条款。电芯及模组生产全部在欧盟、EEA或GPA签署国得15分，非GPA第三国生产得0分。采购方援引欧盟重型车CO₂法规2024/1610，非IAA新规；尚未开标，投标截止十二月三十日。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Procuris（TED 822596-2026原公告转录）",
+          "url": "https://procuris.pl/notice/922035",
+          "official": false,
+          "published": "2026-11-26"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "供应链",
+        "新能源"
+      ]
+    },
+    {
+      "id": "26ef0e2e03cec9b4",
+      "key": "pl-brodnica-yutong-e12-five-arrival-acceptance",
+      "source": {
+        "url": "https://www.portal.brodnica.pl/aktualnosc-5919-autobusy_elektryczne_w_brodnicy.html",
+        "name": "Brodnica市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰布罗德尼察五辆宇通E12已到城，进入技术验收",
+      "summary": "波兰布罗德尼察市政府确认五辆约12米的宇通E12低地板纯电公交已到城，正在进行技术验收及运营准备，预计2027年第一季度投入载客。采购合同总额13,222,500.00兹罗提，包含两座双枪充电站及一座移动充电桩，欧盟支持该项目85%资金。市长此前书面答复确认合同签于2025年十一月四日，补充协议约定2026年十一月三十日完成履约；此次尚未确认最终验收及是否计收违约金。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Brodnica市长书面答复",
+          "url": "https://bip.brodnica.pl/bip/28_umbrodnica/fckeditor/file/upload/UMB-Brodnica/biuro_rady_miejskiej/2026/interpelacje/09_29_BRM.0003.72.2026odp.pdf",
+          "official": true,
+          "published": "2026-09-28"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "充换电"
       ]
     },
     {
