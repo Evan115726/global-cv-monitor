@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:47:09+00:00",
+  "updatedAt": "2026-12-26T04:45:46+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -847,6 +847,37 @@
       ],
       "companies": [
         "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "0324c363fe575c2e",
+      "key": "lithuania-kedainiai-king-long-pev7-pev9-handover",
+      "source": {
+        "url": "https://kedainiai.lt/naujienos/249/kedainiu-gatvemis-riedes-10-nauju-elektriniu-autobusu:15205",
+        "name": "Kėdainių rajono savivaldybė",
+        "official": true
+      },
+      "image": "",
+      "title": "立陶宛凯代尼艾市车队新增10辆金龙纯电公交",
+      "summary": "凯代尼艾市政府十二月二十三日确认，运营商Kėdbusas车队新增10辆金龙纯电公交，含五辆低地板PEV7微型公交与五辆PEV9中型公交，用于区域线路。车辆采购总额2.74百万欧元（未税），其中1.4百万欧元来自欧盟区域发展基金，另建充电基础设施。市政府已确认车辆入队，但尚未披露实际载客运营日期。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "立陶宛"
+      ],
+      "companies": [
+        "金龙"
       ],
       "products": [
         "客车"
@@ -1961,6 +1992,46 @@
         "属地化生产",
         "新能源"
       ]
+    },
+    {
+      "id": "46bdcd318a0bc0ba",
+      "key": "lithuania-via-toll-2027-integration",
+      "source": {
+        "url": "https://viatoll.lt/en/2026/12/21/the-first-obu-partner-has-been-integrated-into-the-via-toll-system/",
+        "name": "Via Toll / Via Lietuva",
+        "official": true
+      },
+      "image": "",
+      "title": "立陶宛商用车道路收费将改按实际里程，首家OBU供应商完成接入",
+      "summary": "Via Lietuva十二月二十一日确认首家车载收费设备供应商Magveda完成接入。2027年1月1日起，立陶宛N1、N2、N3及M2、M3车辆从按时段通行证改为按实际收费路段里程缴费，M1不适用。政府此前批准过渡安排：一月份已正常记录行程但余额不足者可在72小时内补缴，二月起为24小时；未记录的行程不能据此补缴。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Via Toll / Via Lietuva",
+          "url": "https://viatoll.lt/en/2026/12/18/during-the-first-month-of-via-toll-additional-means-to-help-carriers-adapt-more-easily/",
+          "official": true,
+          "published": "2026-12-18"
+        }
+      ],
+      "countries": [
+        "立陶宛"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "6221bbd2569b94a0",
