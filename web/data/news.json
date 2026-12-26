@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:45:10+00:00",
+  "updatedAt": "2026-12-26T11:45:55+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -5083,6 +5083,46 @@
         "渠道拓展",
         "售后服务"
       ]
+    },
+    {
+      "id": "5200e968228b5d30",
+      "key": "germany-galabau-craft-toll-exemption-2026-12",
+      "source": {
+        "url": "https://www.galabau.de/news/20518/willkommenslotsen-im-galabau.aspx",
+        "name": "德国园林景观行业协会 BGL",
+        "official": true
+      },
+      "image": "",
+      "title": "德国拟将园林景观施工纳入轻型货车手工业道路收费豁免",
+      "summary": "德国园林景观行业协会BGL于十二月十四日披露，联邦交通部决定将园林景观施工纳入道路收费手工业豁免范围，联邦物流与交通局拟更新职业清单。现有豁免适用于技术允许总质量大于三点五吨、低于七点五吨的符合条件自用作业运输车辆，不包括普通第三方商业货运。该协会称正式实施时间尚待明确，建议企业目前继续缴费并提出退费申请。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-14",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "德国联邦交通部长12月8日签署函",
+          "url": "https://www.galabau-bayern.de/schreibenbundesministerium-verkehr-8.12.2026.pdfx",
+          "official": true,
+          "published": "2026-12-08"
+        }
+      ],
+      "countries": [
+        "德国"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
     },
     {
       "id": "189a328420c109b6",
