@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:44:59+00:00",
+  "updatedAt": "2026-12-26T06:45:10+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -372,6 +372,53 @@
         "新能源",
         "售后服务"
       ]
+    },
+    {
+      "id": "dfecc05ace44f0b2",
+      "key": "spain-dgt-cyberincident-registration-deadlines-dec2026",
+      "source": {
+        "url": "https://www.antena3.com/noticias/economia/paralizadas-matriculaciones-ciberataque-dgt-compradores-pueden-recibir-sus-vehiculos_202612246b2cebf0187d0d4959beba07.html",
+        "name": "Antena 3 Noticias",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙DGT网络安全事件导致商用车上牌受阻，行政程序期限暂停",
+      "summary": "据十二月二十四日披露，西班牙交通总局DGT因网络安全事件暂停线上服务，运输协会FENADISMER确认数百辆运输车辆的上牌或过户手续受阻。内政部公开的正式决定自二〇二六年十二月二十二日起暂停DGT管辖行政程序的期限计算，直至相关服务安全恢复。服务恢复将另行通知，未公布确定日期；协会表示若阻塞持续将请求临时授权，尚非获批措施。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Ministerio del Interior / DGT",
+          "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/Resolucion_ampliacion_plazos_ciberincidente.pdf.pdf",
+          "official": true,
+          "published": "2026-12-22"
+        },
+        {
+          "name": "FENADISMER",
+          "url": "https://www.fenadismer.es/el-ciberataque-a-dgt-paraliza-la-matriculacion-y-trasferencia-de-cientos-de-vehiculos-de-transporte/",
+          "official": true,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营",
+        "市场销量"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-22"
+      }
     },
     {
       "id": "fefd46c1c6c8b305",
