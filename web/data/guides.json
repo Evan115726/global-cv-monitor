@@ -3628,6 +3628,38 @@
           "url": "https://www.avtotor.ru/news/2457-avtotor-ob-yavlyaet-o-starte-proizvodstva-kommercheskikh-elektromobilej-v-kaliningradskoj-oblasti"
         }
       ]
+    },
+    {
+      "id": "eg-ramadan-atg-shineray",
+      "country": "埃及",
+      "region": "非洲",
+      "city": "东部省斋月十日城工业区（城市示意）",
+      "lat": 30.29,
+      "lon": 31.7493,
+      "brand": "鑫源",
+      "site": "ATG 斋月十日城鑫源厢式车组装项目",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "VAN"
+      ],
+      "partner": "General Misr 与 ATG 合作，使用 ATG 在斋月十日城工业区的工厂组装中国鑫源（Shineray）车辆。",
+      "models": "鑫源厢式车。未核实具体在产型号及散件拆分级别，不将产品目录内的全部车型计入。",
+      "milestone": "General Misr 官网披露当地组装合作。2026年9月15日，埃及媒体报道该厂已在组装鑫源厢式车，首次下线日期未披露。",
+      "capacity": null,
+      "investment": null,
+      "verification": "埃方合作伙伴确认组装地点和品牌，厢式车在产信息由当地媒体佐证。企业另提及的自建工厂扩张计划未计入本厂。",
+      "verifiedAt": "2026-12-27",
+      "sources": [
+        {
+          "name": "General Misr｜当地组装与 ATG 合作",
+          "url": "https://shinerayegypt.com/?lang=en"
+        },
+        {
+          "name": "Egyin｜ATG 厂现有厢式车组装业务",
+          "url": "https://www.egyin.com/article/147443/%D8%B4%D9%8A%D9%86%D8%B1%D8%A7%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AA%D8%AD%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9-%D9%81%D9%8A"
+        }
+      ]
     }
   ],
   "laws": [

@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-27T00:28:30+00:00",
+  "updatedAt": "2026-12-27T12:24:25+00:00",
   "items": [
+    {
+      "id": "75d6cb8642eb303d",
+      "key": "de-logistik-xxl-braunschweig-electric-fleet-plan-2027",
+      "source": {
+        "url": "https://www.electrive.net/2026/12/27/einfach-mal-machen-logistik-in-xxl-betreibt-schon-54-e-lkw/",
+        "name": "electrive 德国",
+        "official": false
+      },
+      "image": "https://www.electrive.net/media/2026/12/ws-live58-volkerasche.png",
+      "title": "德国物流商Logistik in XXL披露电动卡车运输报价与扩充计划",
+      "summary": "德国物流商Logistik in XXL负责人在electrive刊发的访谈中表示，公司已有54辆电动卡车，MAN eTGX与奔驰eActros 600已用于长途运输，部分客户可获得与柴油车相同的运输报价。布伦瑞克场站的电网接入能力在部分时段已难以满足需求。公司计划在2027年增配15辆电动卡车，未披露该批次的品牌分配。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "Logistik in XXL",
+        "MAN",
+        "奔驰卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营",
+        "充换电"
+      ]
+    },
     {
       "id": "d79f64f8051ecf3d",
       "key": "kz-saran-sinotruk-mes-production-mou-2027",
@@ -3734,6 +3767,36 @@
       "policy": {
         "phase": "已通过"
       }
+    },
+    {
+      "id": "933f2a6aab810795",
+      "key": "br-amep-curitiba-062026-revised-fleet",
+      "source": {
+        "url": "https://www.amep.pr.gov.br/Noticia/Modernizacao-Amep-publica-edital-atualizado-da-nova-concessao-do-transporte-metropolitano",
+        "name": "巴拉那州大都市事务局",
+        "official": true
+      },
+      "image": "https://www.amep.pr.gov.br/sites/comec/files/styles/share/public/imagem/2026-12/20251202_141255.jpg.webp?itok=I3-0-PGW",
+      "title": "巴西库里蒂巴都市圈修订公交特许经营招标，参考车队规模745辆",
+      "summary": "巴拉那州大都市事务局12月17日披露，库里蒂巴都市圈公交特许经营招标于12月16日重新发布。项目覆盖29个市，分四个标段，经营期从原方案的20年缩短至15年。车辆须符合欧六排放标准，参考平均车龄不超过六年，车龄上限为12年。745辆为运营参考规模，未明确新购数量。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Amep"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "排放标准"
+      ]
     },
     {
       "id": "5cd9fceae508cae2",
@@ -11658,6 +11721,36 @@
       "tags": [
         "试运行",
         "新能源"
+      ]
+    },
+    {
+      "id": "b9f2c37f3427f34b",
+      "key": "it-kinglong-dierre-market-reentry-2018",
+      "source": {
+        "url": "https://www.autobusweb.com/king-long-torna-in-italia-grazie-dierre/",
+        "name": "AUTOBUS",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2018/05/DSC_8797-1024x680.jpg",
+      "title": "金龙客车与罗马配件商Dierre签约，重返意大利市场",
+      "summary": "意大利行业媒体AUTOBUS于2018年五月报道，金龙客车与罗马企业Dierre于当年初签约，借助该合作方重返意大利市场。Dierre长期经营商用车和客车配件，当时在意大利有14处经营场所。其负责人表示，具体主推哪些产品仍需根据当地市场反馈确定，报道未披露新车订单。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2018-05-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "金龙",
+        "Dierre"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "渠道拓展"
       ]
     },
     {
