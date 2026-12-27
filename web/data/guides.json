@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-26",
+  "plantsReviewed": "2026-12-27",
   "plants": [
     {
       "brand": "福田",
@@ -3564,6 +3564,68 @@
         {
           "name": "GeoNames · 特马坐标",
           "url": "https://www.geonames.org/2294700"
+        }
+      ]
+    },
+    {
+      "id": "pk-manga-regal-dfsk",
+      "country": "巴基斯坦",
+      "region": "南亚",
+      "city": "拉合尔 Manga Mandi，Multan Road 42公里处（镇级示意）",
+      "lat": 31.2991,
+      "lon": 74.0695,
+      "brand": "东风小康",
+      "site": "Regal 拉合尔 Prince 商用车组装厂",
+      "mode": "CKD",
+      "status": "历史投产",
+      "products": [
+        "微卡",
+        "VAN"
+      ],
+      "partner": "Regal Automobiles Industries Limited 运营，DFSK Motor 供应散件。",
+      "models": "Prince K01 微卡、K07 微型厢式车。同期 C37 为整车进口，未计入组装。",
+      "milestone": "2018年5月完成建厂，6月推出进口整车，7月开始生产微型厢式车。Regal 在招股书草案中列明 K01 和 K07 的 CKD 供应安排。",
+      "capacity": "截至2021年6月整厂双班年产能为5,000辆，2021年8月增加涂装车间后为9,000辆，含其他车型。",
+      "investment": "2018年《黎明报》报道建厂投资超过8亿巴基斯坦卢比，属整厂口径。",
+      "verification": "巴基斯坦证券交易所披露的企业招股书草案确认厂址、生产节点与散件车型。当前分车型产量和在产情况未核实。",
+      "verifiedAt": "2026-12-27",
+      "sources": [
+        {
+          "name": "巴基斯坦证券交易所｜Regal 招股书草案，厂史及 CKD 供应协议",
+          "url": "https://psx.com.pk/psx/themes/psx/uploads/Notice__Draft_Prospectus.pdf"
+        },
+        {
+          "name": "Dawn｜拉合尔厂投资和技术合作",
+          "url": "https://www.dawn.com/news/1392380"
+        }
+      ]
+    },
+    {
+      "id": "ru-pereslavskoe-avtotor-brock",
+      "country": "俄罗斯",
+      "region": "中亚及独联体",
+      "city": "加里宁格勒州佩列斯拉夫斯科耶（村镇级示意）",
+      "lat": 54.8169,
+      "lon": 20.2717,
+      "brand": "福田",
+      "site": "Avtotor 与福田 BROCK 电动卡车项目",
+      "mode": "本地生产",
+      "status": "历史投产",
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "partner": "俄罗斯 Avtotor 与福田合作生产，面向俄罗斯市场使用 BROCK 品牌。",
+      "models": "BROCK 75 和 BROCK 160 纯电动商用车，车辆总质量分别为7.5吨和16吨。",
+      "milestone": "2023年9月8日，Avtotor 在佩列斯拉夫斯科耶厂区举行两款电动商用车工业化生产启动仪式。",
+      "capacity": null,
+      "investment": null,
+      "verification": "俄方厂商公告确认投产地点、合作方及产品。未确认散件拆分层级、焊涂工序和当前产量，不计作已核实的 CKD 或 SKD。",
+      "verifiedAt": "2026-12-27",
+      "sources": [
+        {
+          "name": "Avtotor｜2023年9月8日 BROCK 投产公告",
+          "url": "https://www.avtotor.ru/news/2457-avtotor-ob-yavlyaet-o-starte-proizvodstva-kommercheskikh-elektromobilej-v-kaliningradskoj-oblasti"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:25:19+00:00",
+  "updatedAt": "2026-12-27T00:28:30+00:00",
   "items": [
     {
       "id": "d79f64f8051ecf3d",
@@ -419,6 +419,36 @@
         "phase": "已生效",
         "effective": "2026-12-22"
       }
+    },
+    {
+      "id": "4d67e457069eac26",
+      "key": "uz-sinotruk-dongjiazhen-kd-rail-dispatch-dec26",
+      "source": {
+        "url": "https://m.sohu.com/a/1119242877_267106",
+        "name": "新华社（搜狐转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "中国重汽KD件从济南发往乌兹别克斯坦，专列按生产计划安排班期",
+      "summary": "12月23日下午，装载中国重汽KD件的中欧班列从济南董家镇铁路物流园发出，计划经霍尔果斯运往乌兹别克斯坦。铁路部门与企业按车型、配件分类装箱，并根据生产计划调整班期。新华社报道确认的是零部件和总成发运，未披露收货厂名、到厂时间及组装数量。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "中国重汽"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "供应链",
+        "零部件"
+      ]
     },
     {
       "id": "fefd46c1c6c8b305",
@@ -1399,6 +1429,45 @@
       ],
       "tags": [
         "车队运营"
+      ]
+    },
+    {
+      "id": "4d88f2330e968036",
+      "key": "np-maw-foton-kathmandu-service-exam",
+      "source": {
+        "url": "https://foton-global.com/news/baic-foton-deepens-localized-service-layout-in-nepal.html",
+        "name": "福田汽车",
+        "official": true,
+        "published": "2026-12-26"
+      },
+      "image": "https://foton-global.com/fotonmotor/58e6687bbb5a4f08a25c5e7b6a185179.jpg",
+      "title": "福田在尼泊尔加德满都为服务中心和新能源车实操考点揭牌",
+      "summary": "12月22日，MAW VRIDDHI福田服务中心与福田、中国汽车维修行业协会合作的新能源汽车实操考试中心在加德满都举行揭牌仪式。升级后的服务中心强化故障诊断、维修和配件支持，考点将开展电池、电机和电控系统实训与技能考核。福田称，当地在运的福田新能源车已超过3,000辆。",
+      "region": "南亚",
+      "outbound": true,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [
+        {
+          "url": "https://nepalautomart.com/news/maw-vriddhi-opens-nepal-s-largest-ev-commercial-service-centre-in-pepsicola",
+          "name": "Nepal Auto Mart",
+          "official": false,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "尼泊尔"
+      ],
+      "companies": [
+        "福田",
+        "MAW VRIDDHI"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "售后服务",
+        "新能源"
       ]
     },
     {
@@ -5876,6 +5945,37 @@
       ],
       "tags": [
         "客户订单"
+      ]
+    },
+    {
+      "id": "32879abc4706ffcc",
+      "key": "it-cotral-monterotondo-be258ae803-tender",
+      "source": {
+        "url": "https://pubblicitalegale.anticorruzione.it/avvisi/794c5eb6-f917-416a-a1a8-53d84ef8533f",
+        "name": "意大利国家反腐败局公共采购公告平台",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利Cotral招标采购15辆纯电动客车，包含十年维保和场站充电工程",
+      "summary": "意大利公共采购公告显示，Cotral就15辆电池电动客车启动公开招标，车辆用于公共交通线路。采购范围还包括十年综合维保，以及在蒙特罗通多车场建设配套充电设施。项目识别码为BE258AE803，投标截止日为2027年02月10日，采用综合评审方式，本公告未公布中标方。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-09",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "Cotral"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "充换电",
+        "售后服务"
       ]
     },
     {
@@ -11371,6 +11471,37 @@
       "tags": [
         "客户订单",
         "框架中标"
+      ]
+    },
+    {
+      "id": "63a5f3be9d6a8532",
+      "key": "it-martini-venice-yutong-ice12-delivery",
+      "source": {
+        "url": "https://en.yutong.com/af/pressmedia/news2/media-report/2019/1788014851860336640.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "威尼斯运营商Martini Bus接收宇通ICE12纯电动客车",
+      "summary": "宇通披露，意大利威尼斯民营客运企业Martini Bus已接收宇通ICE12纯电动客车，拟用于当地机场与火车站之间的旅客接驳。该企业长期经营旅游客运，负责人在采购前曾赴法国和卢森堡考察宇通客车运营情况。公告未明确车辆交接日及接驳服务的开通日期。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2019-10-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "宇通",
+        "Martini Bus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
       ]
     },
     {

@@ -820,6 +820,24 @@
       "text": "Nex Point 在泰国国际汽车博览会展示中国重汽纯电轻卡与皮卡并公布展期报价。行业媒体将其列为当地经销商，未核实独家授权或具体门店。",
       "source": "fee265d2f91d9d72",
       "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "np-kathmandu-maw-foton",
+      "company": "福田",
+      "brand": "FOTON",
+      "countries": [
+        "尼泊尔"
+      ],
+      "city": "加德满都 Pepsicola",
+      "operator": "MAW VRIDDHI",
+      "roles": [
+        "维修站"
+      ],
+      "scope": "实体网点",
+      "status": "已启用",
+      "text": "福田新能源商用车服务中心，提供故障诊断、维修与原厂配件支持。同址实训与技能考核设施不另计为维修网点。",
+      "source": "4d88f2330e968036",
+      "verifiedAt": "2026-12-27"
     }
   ]
 }
