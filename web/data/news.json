@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:45:39+00:00",
+  "updatedAt": "2026-12-28T19:45:53+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -5919,6 +5919,37 @@
       "policy": {
         "phase": "方案公布"
       }
+    },
+    {
+      "id": "df0ae7e163300e7b",
+      "key": "fr-idfm-catp-clean-bus-coach-procurement-2029-2032",
+      "source": {
+        "url": "https://presse.iledefrance-mobilites.fr/plus-de-2-500-nouveaux-bus-et-cars-neufs-et-propres-supplementaires-commandes/?lang=fr",
+        "name": "法兰西岛交通管理局",
+        "official": true
+      },
+      "image": "",
+      "title": "巴黎大区批准2029—2032年2,560辆清洁能源客车采购安排",
+      "summary": "法兰西岛交通管理局（IDFM）公布董事会批准与公共交通集中采购机构CATP的新协议，拟在2029—2032年采购2,560辆清洁能源公交及公路客车，预算十六亿欧元，由IDFM全额出资。该机构自2020年直接购买生物甲烷及电动客车并交由运营商使用；新协议为后续采购安排，并非已下单，未披露各动力类型数量及供应商。另计划投入五百万欧元建设车载远程信息系统。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-14",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Île-de-France Mobilités"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "战略合作",
+        "新能源",
+        "商业模式"
+      ]
     },
     {
       "id": "189a328420c109b6",
