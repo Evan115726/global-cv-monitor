@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:47:29+00:00",
+  "updatedAt": "2026-12-28T15:46:09+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -7507,6 +7507,46 @@
       "related": [],
       "key": "宇通在智利开设拉美首家直营服务中心",
       "local": true
+    },
+    {
+      "id": "aad2debb1466dd79",
+      "key": "fr-fraikin-man-etgl-12-customer-route-trial",
+      "source": {
+        "url": "https://supply-chain.net/poids-lourd-electrique-man-fraikin/",
+        "name": "Supply Chain Net（据Fraikin新闻稿）",
+        "official": false
+      },
+      "image": "",
+      "title": "法国Fraikin计划向15家客户提供MAN纯电中卡试用",
+      "summary": "法国租赁商Fraikin在十一月三十日披露，计划将MAN eTGL 12吨纯电配送卡车向15家主要客户开放为期三个月的真实线路试用，重点面向城市及城郊商超配送。该车与旗下Giraudon Carrosserie合作打造轻量化货厢，载重4,840公斤，标称续航260公里；已完成Fraikin内部首日试验，拟进入客户日常运行，尚未披露实际试用结果或批量订单。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-11-30",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "JDL Groupe",
+          "url": "https://jdlgroupe.com/2026/11/30/fraikin-confie-son-12-tonnes-electrique-a-15-clients-pour-trois-mois-de-tournees/",
+          "official": false,
+          "published": "2026-11-30"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "MAN",
+        "Fraikin"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "试运行",
+        "金融租赁",
+        "新能源"
+      ]
     },
     {
       "id": "762657952d7e3099",
