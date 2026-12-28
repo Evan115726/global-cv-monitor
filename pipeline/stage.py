@@ -4,6 +4,7 @@ from collect import NEWS, CACHE, save
 from editor import delta, snapshot
 from sync import validate
 import insights
+from monitoring import staged
 
 
 def prepare(history, leads, edits, photos):
@@ -24,7 +25,8 @@ def main():
         return json.loads(path.read_text('utf-8'))
     output = CACHE / 'news.json'
     review_output = CACHE / 'insights.json'
-    for path in (output, review_output):
+    metrics = CACHE/'stage-coverage.json'
+    for path in (output, review_output, metrics):
         path.unlink(missing_ok=True)
     history = read(NEWS)
     photos = NEWS.parent.parent/'photos.json'
@@ -39,6 +41,7 @@ def main():
     result = prepare(history, leads, edits,
                      read(photos) if photos.exists() else {})
     if result is None:
+        save(metrics, staged(history, result))
         print('No news changes. Keep the existing file and timestamp.')
         return
     previous = insights.read()
@@ -46,6 +49,7 @@ def main():
     if reviewed != previous:
         save(review_output, reviewed)
         print('Staged', len(reviewed), 'editorial reviews in', review_output)
+    save(metrics, staged(history, result))
     save(output, result)
     print('Staged', len(result['items']), 'items in', output)
 
