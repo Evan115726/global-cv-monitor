@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:46:04+00:00",
+  "updatedAt": "2026-12-28T11:45:48+00:00",
   "items": [
     {
       "id": "75d6cb8642eb303d",
@@ -6178,6 +6178,38 @@
         "充换电",
         "售后服务"
       ]
+    },
+    {
+      "id": "13f025d3e6f815ba",
+      "key": "netherlands-ers-research-budget-reallocation",
+      "source": {
+        "url": "https://www.vrachtwagenheffing.nl/vwh-nieuws/2026/geen-vervolgonderzoek-naar-electric-road-systems",
+        "name": "荷兰卡车道路收费官网",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰停止架空式公路动态充电研究，释放一亿一千五百万欧元预算",
+      "summary": "荷兰基础设施与水管理部停止继续研究通过架空接触网为行驶中货车充电的ERS方案，保留对国际进展的监测，不再筹备建设。官方认为电池价格下降快于预期、邻国不计划大规模部署，且车企和电网机构倾向静态充电。原本为ERS预留的一亿一千五百万欧元卡车收费返还预算将释放，具体再分配尚未决定，可能支持零排放货车及充电设施。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-09",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
     },
     {
       "id": "57f1ee1998118cb7",
