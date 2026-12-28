@@ -3771,6 +3771,114 @@
         }
       ],
       "facilityId": "py-luque-reimpex"
+    },
+    {
+      "id": "tz-kigamboni-saturn-sinotruk",
+      "country": "坦桑尼亚",
+      "region": "非洲",
+      "city": "达累斯萨拉姆基甘博尼区（区级示意）",
+      "lat": -6.83,
+      "lon": 39.32,
+      "brand": "中国重汽",
+      "site": "Saturn 豪沃重卡组装厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "坦桑尼亚土星公司（Saturn Corporation Limited）负责当地装配，中国重汽为整车品牌及技术合作方。",
+      "models": "已确认组装豪沃（HOWO）重卡。二期涉及轻型商用车，尚未核实批量投产。",
+      "milestone": "2024年5月9日工厂揭幕，驻坦使馆确认当时已组装销售豪沃卡车。2026年3月10日使馆复访重卡生产线，5月24日双方举行二期签约仪式。",
+      "capacity": "坦工贸部长2026年5月介绍，工厂装配能力由2024年的每日10辆升至每日30辆。每日100辆为远期目标。",
+      "investment": "据坦工贸部长2026年5月披露，已投资超过650亿坦桑尼亚先令，二期单独金额未核实。",
+      "verification": "驻坦使馆确认重卡产品与生产进度，坦方报道补充厂区、投资和产能。未区分 CKD 或 SKD，产能不代表实际产量。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "中国驻坦桑尼亚使馆｜2024年投产初期走访",
+          "url": "https://www.mfa.gov.cn/gjhdq_676201/gj_676203/fz_677316/1206_678574/1206x2_678594/202405/t20240511_11303164.shtml"
+        },
+        {
+          "name": "坦桑尼亚 Daily News｜2024年5月揭幕地点",
+          "url": "https://dailynews.co.tz/samia-inaugurates-truck-manufacturing-assembly-plant-in-dar/"
+        },
+        {
+          "name": "中国驻坦桑尼亚使馆｜2026年3月生产线考察",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/fz_677316/1206_678574/1206x2_678594/202603/t20260313_11874507.shtml"
+        },
+        {
+          "name": "中国驻坦桑尼亚使馆｜2026年5月二期签约",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/zwbd_674895/202605/t20260527_11918692.shtml"
+        },
+        {
+          "name": "坦桑尼亚 Daily News｜工贸部长披露装配能力和投资",
+          "url": "https://dailynews.co.tz/tanzania-hails-howo-assembly-plants-growth-in-production-creating-jobs-government-revenue/"
+        }
+      ]
+    },
+    {
+      "id": "tz-dar-faw-jiefang",
+      "country": "坦桑尼亚",
+      "region": "非洲",
+      "city": "达累斯萨拉姆工业区（城市示意）",
+      "lat": -6.8,
+      "lon": 39.28,
+      "brand": "一汽解放",
+      "site": "解放达累斯萨拉姆 KD 厂",
+      "mode": "KD",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "一汽解放与坦桑尼亚当地合作方共同推进。一汽指导厂房设计、工艺布局和人员培训，原文未注明合作方法人全称。",
+      "models": "一汽解放 NEW J5P 牵引车。",
+      "milestone": "2013年提出项目，2020年建成投产。2021年4月14日，第100辆卡车在当地下线，厂内已配置总装、涂装、改装和检测工序。",
+      "capacity": "第100辆为截至该次仪式的累计下线节点，设计年产能未核实。",
+      "investment": "未核实投资金额。",
+      "verification": "一汽官方报道确认 KD 装配及历史投产，未细分 CKD 或 SKD。近期是否连续生产待核。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "FAW TRUCKS｜2021年5月18日坦桑尼亚工厂下线记录",
+          "url": "https://www.fawtrucks-global.com/EN/EVENTS/304.html"
+        }
+      ]
+    },
+    {
+      "id": "ph-angeles-qsj-faw",
+      "country": "菲律宾",
+      "region": "东南亚",
+      "city": "邦板牙省安赫莱斯市（按合作方装配厂所在城市示意）",
+      "lat": 15.15,
+      "lon": 120.58,
+      "brand": "一汽解放",
+      "site": "QSJ 菲律宾解放卡车 KD 项目",
+      "mode": "KD",
+      "status": "历史投产",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "一汽解放与 QSJ Motors Philippines 合作，由 QSJ 当地工厂组装解放卡车。",
+      "models": "解放卡车。2025年一汽在该厂向极兔交付 Tiger V 轻卡，交付地点不足以确认该车型在厂内组装。",
+      "milestone": "QSJ 记载其装配厂于2013年启用。双方自2015年开展合作，2023年3月一汽公布第6000辆散件组装的解放卡车下线。2025年6月一汽披露在厂内交付首批36辆极兔用车。",
+      "capacity": "6000辆为历史累计下线节点，未核实设计产能。",
+      "investment": "未核实项目投资额。",
+      "verification": "一汽与 QSJ 双方资料相互印证 KD 历史。未披露散件细分、装配车间精确地址及近期产量。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "FAW TRUCKS｜解放卡车 KD 下线里程碑",
+          "url": "https://www.fawtrucks-global.com/EN/EVENTS/483.html"
+        },
+        {
+          "name": "QSJ Motors｜装配厂地点与解放合作年表",
+          "url": "https://qsjmotors.com.ph/company"
+        },
+        {
+          "name": "FAW TRUCKS｜2025年极兔菲律宾车队交接",
+          "url": "https://www.fawtrucks-global.com/EN/COMPANY%20NEWS/628.html"
+        }
+      ]
     }
   ],
   "laws": [

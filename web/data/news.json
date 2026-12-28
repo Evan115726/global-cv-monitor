@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-28T11:45:48+00:00",
+  "updatedAt": "2026-12-28T12:35:09+00:00",
   "items": [
+    {
+      "id": "f6724692332be83b",
+      "key": "kz-turkistan-yutong-dmt-first-week-consumption",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2137448499090952192.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通披露哈萨克斯坦混动公交实测数据，首周平均油耗每百公里22.37升",
+      "summary": "宇通披露，哈萨克斯坦突厥斯坦市十辆混动公交参与的节油测试，首周平均油耗为每百公里22.37升。测试于十一月25日启动，车辆在日常载客线路上采集数据。参测车型为宇通ZK6116CHEVG，采用同轴双电机，制动时回收的能量储存在超级电容中，用于后续起步和加速。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "6270df3cffdd1079",
+      "key": "de-moin-lueneburg-electric-solo-articulated-tender-2026",
+      "source": {
+        "url": "https://ted.europa.eu/en/notice/-/detail/904015-2026",
+        "name": "欧盟公共采购公报 TED",
+        "official": true
+      },
+      "image": "",
+      "title": "德国吕讷堡MOIN招标两类纯电公交，要求核验电池寿命末期续航",
+      "summary": "德国吕讷堡县公交企业MOIN拟采购12辆纯电铰接车和7辆纯电单体公交，分为两个标段。铰接车电池容量至少700千瓦时，单体车至少490千瓦时。两类车辆在电池寿命末期充满电且途中不补能时，正常天气续航须达到400公里，全年任一天至少370公里。采购方还要求车辆与充电设施兼容。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MOIN"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "be752473d6d33717",
+      "key": "it-contram-mobilita-bus-framework-four-lots-award-2026",
+      "source": {
+        "url": "https://ted.europa.eu/en/notice/-/detail/903902-2026",
+        "name": "欧盟公共采购公报 TED",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利Contram公交采购框架四个标段均由Maresca & Fiorentino中标",
+      "summary": "意大利Contram Mobilità公布多标段公交供货框架结果，四个标段均由Maresca & Fiorentino中标，公告所列合同签订日均为12月23日。各标段上限分别为柴油城际客车7辆、天然气城市公交2辆、天然气城际客车5辆及纯电城际客车8辆。实际采购量取决于后续下单情况。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "Contram Mobilità",
+        "Maresca & Fiorentino"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源"
+      ]
+    },
+    {
+      "id": "d1d4f5e6174f9ad1",
+      "key": "es-fenadismer-international-haulage-2027-inspection-request",
+      "source": {
+        "url": "https://www.fenadismer.es/las-empresas-extranjeras-ya-controlan-el-40-del-transporte-internacional-en-espana/",
+        "name": "西班牙 FENADISMER",
+        "official": true
+      },
+      "image": "https://www.fenadismer.es/wp-content/uploads/D8B486B4-0825-46B9-AC64-12FA97E964D3-e1638872436439.jpeg",
+      "title": "西班牙运输协会提议将虚假迁址经营列入2027年重点检查",
+      "summary": "西班牙运输协会FENADISMER向交通部门提出建议，要求在2027年运输检查计划中优先核查涉嫌通过虚假迁址压低成本的跨境车队，并与劳动部门及各自治区协调执法。协会引用的统计期为2024年，外籍车队占以西班牙为起点或终点的国际公路货运周转量的38.6%。该比例按吨公里计算。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "FENADISMER"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "提案"
+      }
+    },
+    {
+      "id": "c578438ea9edc0e6",
+      "key": "it-napoli-asia-056-2026-refuse-tender-deadline-extension",
+      "source": {
+        "url": "https://ted.europa.eu/en/notice/-/detail/903454-2026",
+        "name": "欧盟公共采购公报 TED",
+        "official": true
+      },
+      "image": "",
+      "title": "那不勒斯18辆后装压缩式垃圾车招标延长投标期",
+      "summary": "那不勒斯市与ASIA Napoli的环卫车项目更新了招标公告，投标截止日延至2027年1月20日。采购范围为18辆四轴垃圾车，每辆总质量40吨，配备30立方米后装式压缩装置，用于分类收集垃圾。供货范围还包括24个月售后维护。此次为原项目调整期限，公告采购量保持不变。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "ASIA Napoli"
+      ],
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "tags": [
+        "项目用车",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "dcd965e137bf96ed",
+      "key": "ie-dublin-city-road-sweepers-9751826-competition",
+      "source": {
+        "url": "https://ted.europa.eu/en/notice/-/detail/904651-2026",
+        "name": "欧盟公共采购公报 TED",
+        "official": true
+      },
+      "image": "",
+      "title": "都柏林市议会就大型车载扫路车分设柴油和纯电标段",
+      "summary": "都柏林市议会在项目编号9751826的招标文件中，将大型车载扫路车分为柴油和纯电两个标段，拟通过单一供应商框架安排供货与交付。采购方列出的项目估值为5,000,000欧元，并明确项目以资金落实为前提。公告所列投标截止日为2027年02月03日，暂未确定实际购车数量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "爱尔兰"
+      ],
+      "companies": [
+        "都柏林市议会"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源"
+      ]
+    },
     {
       "id": "75d6cb8642eb303d",
       "key": "de-logistik-xxl-braunschweig-electric-fleet-plan-2027",
@@ -32,6 +218,69 @@
         "新能源",
         "车队运营",
         "充换电"
+      ]
+    },
+    {
+      "id": "e16c5516cd00b7bb",
+      "key": "tr-izmir-eshot-izulas-2026-buses-in-service-144",
+      "source": {
+        "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-in-nazar-boncugu-otobusleri-cok-sevildi/60116/156",
+        "name": "伊兹密尔市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "土耳其伊兹密尔市披露两家运营单位年内已有144辆新公交投运",
+      "summary": "伊兹密尔市政府披露，本届市长任内，ESHOT和İZULAŞ车队共新增201辆公交，其中144辆于2026年投入服务。若合并İZTAŞIT同期新增的102辆，任内累计新增303辆。市政府还重申2027年引入630辆新车的目标，其中包含100辆纯电单体公交，尚不能按已签订单统计。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-12-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "ESHOT",
+        "İZULAŞ",
+        "İZTAŞIT"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "a46661586a835fa1",
+      "key": "nl-vggm-man-fire-apparatus-parts-roordink-intent-631155",
+      "source": {
+        "url": "https://www.tenderned.nl/aankondigingen/overzicht/455458",
+        "name": "荷兰公共采购平台 TenderNed",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰海尔德兰中部拟向Roordink采购MAN消防车原厂件与维修支持",
+      "summary": "荷兰海尔德兰中部安全与卫生机构发布自愿事前透明公告，披露其于12月23日选定Roordink Bedrijfswagens，拟采购MAN原厂零件及维修车间技术支持，以维持消防车辆整车保修条件。公告列明框架期限为120个月，最高金额为2,250,000欧元。尚不能据此确认合同已签或实际支出。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-26",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "MAN",
+        "Roordink Bedrijfswagens"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "零部件",
+        "售后服务"
       ]
     },
     {
@@ -156,6 +405,35 @@
         "车辆融资",
         "新能源",
         "充换电"
+      ]
+    },
+    {
+      "id": "7d1e23025909267e",
+      "key": "tr-iett-red-city-buses-first-20-in-service",
+      "source": {
+        "url": "https://www.iett.istanbul/arsiv/38509/stanbulun-yen-krmz-otobuslern-stanbullular-co",
+        "name": "伊斯坦布尔公交局 İETT",
+        "official": true
+      },
+      "image": "",
+      "title": "伊斯坦布尔首批20辆新款红色公交已在两岸多区载客",
+      "summary": "伊斯坦布尔公交局披露，首批20辆新款红色公交已在该市欧洲和亚洲两侧多个区同步投入客运。车辆采用电子后视镜、盲区探测、车前行人识别及驾驶员疲劳提醒系统，支持远程监测车辆运行状态。公交局此前公布的三年车辆投资计划另含快速公交车辆和纯电公交，本批未披露动力类型。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-12-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "İETT"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
@@ -1138,6 +1416,71 @@
       "policy": {
         "phase": "已通过"
       }
+    },
+    {
+      "id": "fc6cfd1a12f703e4",
+      "key": "at-lueg-2027-heavy-truck-driving-ban-bgbl-385-2026",
+      "source": {
+        "url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html",
+        "name": "奥地利联邦法律信息系统 RIS",
+        "official": true
+      },
+      "image": "",
+      "title": "奥地利公布2027年卢埃格大桥施工期间货车分向限行安排",
+      "summary": "奥地利公布第385号条例，对跨越卢埃格大桥指定路段的货车及半挂汽车列车设定限行日，门槛为最高允许总质量超过7.5吨，带挂货车按两车合计。南行涉及A12、A13和A14，北行涉及A13指定路段。首个限行日为2027年1月9日，当地时间7时至15时。两方向后续日期不同，符合条件的多式联运可豁免。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "奥地利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "运输准入",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "实施日期已公布"
+      }
+    },
+    {
+      "id": "f260bc936342e04b",
+      "key": "cl-soprole-fuso-ecanter-10-delivery",
+      "source": {
+        "url": "https://www.rutamotor.com/noticias/novedades/kaufmann-entrega-10-nuevos-camiones-electricos-fuso-ecanter-a-soprole/",
+        "name": "Rutamotor",
+        "official": false
+      },
+      "image": "",
+      "title": "智利Soprole接收10辆三菱扶桑纯电冷藏轻卡",
+      "summary": "智利经销商Kaufmann向乳品企业Soprole交付10辆三菱扶桑eCanter 918L纯电冷藏卡车。车辆将从伦卡和圣贝尔纳多的配送中心出发，为圣地亚哥首都大区的零售网点配送乳制品。制冷系统不使用内燃机。Soprole的电动卡车车队增至15辆，Enel X同期展示了新增充电设施。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "三菱扶桑",
+        "Kaufmann",
+        "Soprole"
+      ],
+      "products": [
+        "中轻卡",
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
     },
     {
       "id": "f225b81c8eff8ab8",
@@ -3934,6 +4277,38 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "3fb66364ec50de1e",
+      "key": "nz-wellington-metlink-kauri-depot-stage-one-opening",
+      "source": {
+        "url": "https://www.gw.govt.nz/your-region/news/new-home-for-metlinks-electric-bus-fleet-opens-in-miramar/",
+        "name": "大惠灵顿地区议会",
+        "official": true
+      },
+      "image": "",
+      "title": "新西兰惠灵顿启用米拉马尔电动公交场站，一期可容纳68辆车",
+      "summary": "大惠灵顿地区议会为米拉马尔考里街电动公交场站举行启用仪式。场站一期可容纳68辆电动公交，设充电、停车及维修设施，配有独立供电和屋顶光伏。Zenobē参与建设充电系统。约10辆机场快线电动公交预计于2027年初进驻，其他运营商使用场站仍需达成协议。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "Metlink",
+        "Zenobē",
+        "Wellington Electricity"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "车队运营"
       ]
     },
     {
@@ -6806,6 +7181,37 @@
       "tags": [
         "产品发布",
         "客户订单"
+      ]
+    },
+    {
+      "id": "3d2058d88b5179ae",
+      "key": "ar-jorge-soto-vaca-muerta-scania-super-11-delivery",
+      "source": {
+        "url": "https://www.scania.com/ar/es/home/about-scania/newsroom/news/2026/el-nuevo-scania-super-de-11-litros-llega-a-vaca-muerta.html",
+        "name": "斯堪尼亚阿根廷",
+        "official": true
+      },
+      "image": "",
+      "title": "斯堪尼亚向阿根廷油气服务商Jorge Soto交付一辆11升Super卡车",
+      "summary": "斯堪尼亚阿根廷公司披露，油气服务商Jorge Soto接收一辆搭载11升发动机的Super卡车，功率为350马力，将在内乌肯盆地瓦卡穆埃尔塔油气区运输设备及模块化营房。计入本次交付，该客户拥有六辆不同配置的斯堪尼亚卡车。企业未公布本次交车的具体日期。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-03",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "阿根廷"
+      ],
+      "companies": [
+        "斯堪尼亚",
+        "Jorge Soto"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "项目用车"
       ]
     },
     {
@@ -11888,6 +12294,36 @@
       "tags": [
         "客户订单",
         "充换电"
+      ]
+    },
+    {
+      "id": "f2d36b015a8a2741",
+      "key": "uz-yutong-coaches-168-2019-handover-training",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2019FbSMlt3ZGe.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通向乌兹别克斯坦交付168辆客车，同期签署技术培训备忘录",
+      "summary": "宇通在乌兹别克斯坦举行168辆客车交接仪式，当地交通部门及客运、旅游和公共交通运营方代表出席。宇通同时与乌兹别克斯坦客运服务公司签署技术培训备忘录，计划利用当地客运场站和宇通工厂，为驾驶员及技术人员提供驾驶、车辆技术和维修培训。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2019-06-28",
+      "eventDate": "2019-06-18",
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "售后服务"
       ]
     },
     {
