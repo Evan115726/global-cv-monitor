@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:46:09+00:00",
+  "updatedAt": "2026-12-28T18:45:39+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -251,6 +251,49 @@
         "车队运营",
         "新能源"
       ]
+    },
+    {
+      "id": "5d2cf077f6b64d6c",
+      "key": "fr-e-trans-programme-extension-2030",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/12/16/ECOR2634194A/jo/texte",
+        "name": "法国政府公报（DILA）",
+        "official": true
+      },
+      "image": "",
+      "title": "法国E-TRANS重型车辆电动化支持计划延至2030年底",
+      "summary": "法国政府公报公布修改E-TRANS计划的部长令，将节能证书机制下该计划期限由2028年底延长至2030年底，自公布次日起生效。由ADEME实施，支持重卡、公交及长途客车等重型道路车辆和工程、农业机械的购置、长期租赁或电动化改造及配套充电。计划至少支持1,500辆电动道路重型车辆（以货车为主）；并非新增订单或统一申报期限，具体申请须按项目规定。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-27",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "documents": [
+        {
+          "name": "L’EnerGeek",
+          "url": "https://lenergeek.com/2026/12/27/e-trans-camions-engins-electriques-prolongation-2030/",
+          "official": false,
+          "published": "2026-12-27"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "客车",
+        "专用车"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "新能源",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "已生效"
+      }
     },
     {
       "id": "a46661586a835fa1",
