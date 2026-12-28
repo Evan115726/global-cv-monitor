@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:19:59+00:00",
+  "updatedAt": "2026-12-28T05:46:04+00:00",
   "items": [
     {
       "id": "75d6cb8642eb303d",
@@ -3864,6 +3864,76 @@
       "tags": [
         "车队运营",
         "排放标准"
+      ]
+    },
+    {
+      "id": "51fb72ea228876f6",
+      "key": "lt-vilnius-vvt-man-electric-bus-delivery-start",
+      "source": {
+        "url": "https://judu.lt/naujieji-elektriniai-autobusai-isvaziuoja-i-sostines-gatves/",
+        "name": "维尔纽斯公共交通管理机构JUDU",
+        "official": true
+      },
+      "image": "",
+      "title": "维尔纽斯112辆MAN纯电公交项目进入分批投运阶段",
+      "summary": "十二月十七日，维尔纽斯VVT展示首批MAN纯电公交，四辆拟于次日上线。四月签约的112辆含84辆12米及28辆18米车，两份合同总值六千九百八十万欧元（不含税），当地供应商Adampolis承担五年规定维保及非保修维修。2027年计划全部投运，同年八月底前计划建成108个充电车位。另33辆小型纯电公交正在采购，尚未确认中标方。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "立陶宛"
+      ],
+      "companies": [
+        "MAN"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "d3131b743d299c8a",
+      "key": "es-seville-tussam-iveco-48-cng-hybrid-delivery",
+      "source": {
+        "url": "https://www.iveco.com/worldwide/Press/pages/2026/IVECO-BUS-delivers-48-URBANWAY-HYBRID-CNG-buses-to-TUSSAM-for-the-Seville-network17122026",
+        "name": "IVECO BUS",
+        "official": true
+      },
+      "image": "",
+      "title": "依维柯向西班牙塞维利亚交付48辆CNG混动城市公交",
+      "summary": "依维柯客车十二月十七日确认向塞维利亚市公交运营商TUSSAM交付48辆URBANWAY HYBRID CNG，包括38辆12米及10辆18米铰接车，十五日举行交付仪式。车辆使用天然气发动机和48V混动系统。市政府同期展示的新增车辆另含5辆奔驰纯电公交，并在2027年预算中列入37辆新增计划（32辆混动、5辆纯电），并非新签订单。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "documents": [
+        {
+          "name": "塞维利亚市政府",
+          "url": "https://www.sevilla.org/actualidad/noticias/2026/el-alcalde-sanz-presenta-53-nuevos-autobuses-de-ultima-generacion-que-se-incorporan-a-la-flota-de-tussam-tras-una-inversion-historica-de-casi-60-millones-de-euros-a-traves-del-plan-de-renovacion-2024-2027-1",
+          "official": true,
+          "published": "2026-12-15"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "IVECO",
+        "Mercedes-Benz"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
       ]
     },
     {
