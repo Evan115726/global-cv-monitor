@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:24:25+00:00",
+  "updatedAt": "2026-12-28T00:19:59+00:00",
   "items": [
     {
       "id": "75d6cb8642eb303d",
@@ -481,6 +481,43 @@
       "tags": [
         "供应链",
         "零部件"
+      ]
+    },
+    {
+      "id": "d84890a8bb4b1918",
+      "key": "br-agerba-salvador-emergency-02-2026-award",
+      "source": {
+        "url": "https://minutozero.com.br/linhas-onibus-metropolitanas-salvador-agerba-homologa-4-lotes/",
+        "name": "Minuto Zero",
+        "official": false
+      },
+      "image": "https://minutozero.com.br/wp-content/uploads/2026/12/onibus-intermunicipais-centro-administrativo-bahia-arquivo.jpg",
+      "title": "巴西萨尔瓦多都市圈确定公交应急运营商，涉及67条线路",
+      "summary": "巴伊亚州监管机构Agerba于12月23日核准萨尔瓦多都市圈公交应急遴选结果，次日公布。Expresso Luxo Vitória获得前两个标段，RMS联合体获得其余两个标段。招标草案所列67条线路合计参考配车270辆，其中两方分别对应137辆和133辆，公告未列明开运日。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-23",
+      "related": [
+        {
+          "url": "https://diariodotransporte.com.br/2026/12/27/consorcio-da-atlantico-e-via-metro-assume-dois-lotes-de-onibus-metropolitanos-em-salvador/",
+          "name": "Diário do Transporte",
+          "official": false,
+          "published": "2026-12-27"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Expresso Luxo Vitória",
+        "Consórcio RMS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
@@ -1070,6 +1107,37 @@
         "车辆交付",
         "属地化生产"
       ]
+    },
+    {
+      "id": "5d08be05219db15b",
+      "key": "br-15432-art27-urban-transit-toll-promulgation",
+      "source": {
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15432.htm",
+        "name": "巴西总统府（12月23日公布的原否决条款）",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西公布城市公交车辆免通行费条款，适用范围取决于合同签订时间",
+      "summary": "巴西总统公布第15.432号法律中此前遭否决的部分条款。第27条规定，城市及具有城市交通性质的公共客运服务用车，可按规定免缴公路通行费，适用条件是合同在该法生效之日或之后签订。该法规定自正式公布满一年后生效，不能将本次公布日视为所有在运公交开始免收费的日期。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "f225b81c8eff8ab8",
@@ -6518,6 +6586,36 @@
       ]
     },
     {
+      "id": "2a4c0bbe36801a10",
+      "key": "fr-idfm-bus-orders-2027-dsp-dec",
+      "source": {
+        "url": "https://presse.iledefrance-mobilites.fr/plus-de-240-nouveaux-bus-mis-en-circulation-en-ile-de-france-dici-fin-2026-plus-de-1200-commandes-pour-2027/?lang=fr",
+        "name": "法兰西岛交通管理局",
+        "official": true
+      },
+      "image": "https://presse.iledefrance-mobilites.fr/wp-content/themes/idf-mobilite/assets/img/thumbnail-logo.jpg",
+      "title": "法兰西岛交通管理局披露2027年客车订单，覆盖42个运营委托项目",
+      "summary": "法兰西岛交通管理局披露，面向2027年车队更新，已有1,245辆公交车及公路客车下单，涉及42个公共服务委托项目。管理局还公布了分区接车安排，其中凡尔赛及周边地区拟接收42辆电动公交和11辆生物甲烷公交。管理局同步推进场站能源改造，未披露上述年度订单的完整厂商分配。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-04",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Île-de-France Mobilités"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
       "id": "3d35d857f3cb96e3",
       "published": "2026-12-03",
       "eventDate": null,
@@ -8488,6 +8586,36 @@
         "新能源"
       ],
       "id": "490b14974acde949"
+    },
+    {
+      "id": "2045dfc077307280",
+      "key": "br-byd-bahia-6x2-internal-logistics-tests",
+      "source": {
+        "url": "https://transportemoderno.com.br/2026/04/17/byd-testa-caminhoes-eletricos-pesados-no-brasil-e-prepara-nova-geracao-para-avancar/",
+        "name": "Transporte Moderno",
+        "official": false
+      },
+      "image": "",
+      "title": "比亚迪在巴西巴伊亚州厂内测试纯电动牵引车",
+      "summary": "比亚迪巴西卡车和客车底盘销售负责人向当地行业媒体透露，约十辆纯电动牵引车在巴伊亚州工厂从事内部货物转运。车辆采用6×2驱动配置，报道时仍处验证阶段，尚未完成面向巴西市场的适配。受访企业当时未公布商业上市时间，报道也未显示这批车已交付外部客户。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-04-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
     },
     {
       "id": "9f189d9a62da32fa",
@@ -11596,6 +11724,37 @@
       "tags": [
         "客户订单",
         "充换电"
+      ]
+    },
+    {
+      "id": "18d7294d20a115e1",
+      "key": "fr-transdev-aix-yutong-ice12-service-2019",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2019IbJ7BuVCI3.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "法国普罗旺斯地区艾克斯启用10辆宇通纯电动城际客车",
+      "summary": "宇通披露，法国运营商Transdev采购的10辆宇通ICe12纯电动城际客车于2019年七月底交付，经过近两个月试运行，于同年九月十九日在普罗旺斯地区艾克斯正式投入运营。此次披露的是车辆由试运行转入正式服务的进展，交付与开线属于同一批车辆。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2019-09-28",
+      "eventDate": "2019-09-19",
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "宇通",
+        "Transdev"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
       ]
     },
     {

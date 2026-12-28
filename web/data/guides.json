@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-27",
+  "plantsReviewed": "2026-12-28",
   "plants": [
     {
       "brand": "福田",
@@ -3660,6 +3660,117 @@
           "url": "https://www.egyin.com/article/147443/%D8%B4%D9%8A%D9%86%D8%B1%D8%A7%D9%8A-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%AA%D8%AD%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9-%D9%81%D9%8A"
         }
       ]
+    },
+    {
+      "id": "et-addis-na-sinotruk",
+      "country": "埃塞俄比亚",
+      "region": "非洲",
+      "city": "亚的斯亚贝巴 Haile Garment 一带（片区示意）",
+      "lat": 8.938,
+      "lon": 38.734,
+      "brand": "中国重汽",
+      "site": "NA Metal 重卡组装厂",
+      "mode": "CKD",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "埃方 N.A Metal Industry & Engineering 投资建厂，与中国重汽合作组装车辆。",
+      "models": "载货车底盘及牵引车，未核实具体型号。",
+      "milestone": "2016年4月签订组装协议，2017年9月安装调试设备，首批42台份 CKD 散件于10月底到厂。2017年11月25日工厂开业。",
+      "capacity": "开业时中文媒体报道预计每年组装600辆，埃塞《Capital》报道工厂组装能力为每年1,200辆。前者为预期组装量，后者为能力口径，实际产量未核实。",
+      "investment": "埃方投资2.5亿埃塞俄比亚比尔（2017年开业披露）。",
+      "verification": "中埃媒体交叉确认开业、投资与合作方，CKD 批次据同期中文报道。未核实当前运营情况。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "Capital Ethiopia｜厂址、投资及组装能力",
+          "url": "https://capitalethiopia.com/2017/12/04/sinotruck-assembly-plant-opens-addis-ababa/"
+        },
+        {
+          "name": "搜狐汽车｜协议、组装线与首批 CKD 到厂",
+          "url": "https://www.sohu.com/a/206612436_100052371"
+        },
+        {
+          "name": "eTamrit｜NA Metal 企业地址",
+          "url": "https://www.etamrit.et/web/nametalindustrialengineering/about"
+        }
+      ]
+    },
+    {
+      "id": "py-luque-reimpex-jac",
+      "country": "巴拉圭",
+      "region": "拉美",
+      "city": "中央省卢克市 Campo Grande 片区（城市示意）",
+      "lat": -25.267,
+      "lon": -57.493,
+      "brand": "江淮",
+      "site": "Reimpex 卢克商用车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "中轻卡",
+        "皮卡"
+      ],
+      "partner": "巴拉圭 Grupo Reimpex 负责组装。江淮与福田旗下 Forland共用厂址，投资与产能仅计一次。",
+      "models": "江淮卡车及两驱皮卡，具体组装车型编号未核实。",
+      "milestone": "Reimpex 年表记载2014年卢克工厂开业并开始组装江淮卡车。2016年3月当地媒体确认已组装江淮卡车及皮卡。",
+      "capacity": "2014年开业报道披露整厂双班日产能60辆，非单一品牌产能或实际日产量。",
+      "investment": "2014年披露整厂投资1,200万美元，未披露分品牌金额。",
+      "verification": "企业年表及当地报道交叉核实。未确认拆件方式和当前产量，2022年江淮电动卡车销售记录不计入本地生产。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "Reimpex｜企业年表与卢克工厂",
+          "url": "https://reimpex.com.py/nosotros"
+        },
+        {
+          "name": "ABC Color｜2014年卡车厂开业及投资",
+          "url": "https://www.abc.com.py/edicion-impresa/politica/comienza-la-produccion-de-camiones-made-in-paraguay-1291304.html"
+        },
+        {
+          "name": "ABC Color｜2016年已组装车型回访",
+          "url": "https://www.abc.com.py/edicion-impresa/economia/en-marcha-primer-auto-ensamblado-en-paraguay-1465452.html"
+        }
+      ],
+      "facilityId": "py-luque-reimpex"
+    },
+    {
+      "id": "py-luque-reimpex-forland",
+      "country": "巴拉圭",
+      "region": "拉美",
+      "city": "中央省卢克市 Campo Grande 片区（城市示意）",
+      "lat": -25.267,
+      "lon": -57.493,
+      "brand": "福田",
+      "site": "Reimpex 卢克商用车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "巴拉圭 Grupo Reimpex 负责组装。江淮与福田旗下 Forland共用厂址，投资与产能仅计一次。",
+      "models": "Forland 卡车，具体下线型号和吨位未核实。",
+      "milestone": "2014年9月当地媒体报道卢克 Forland 卡车厂举行揭幕仪式。2016年3月报道确认 Reimpex 已组装 Forland 卡车。",
+      "capacity": "2014年开业报道披露整厂双班日产能60辆，非单一品牌产能或实际日产量。",
+      "investment": "2014年披露整厂投资1,200万美元，未披露分品牌金额。",
+      "verification": "由开业及后续组装报道核实，不以早期经销记录认定投产。未确认 CKD 或 SKD 层级及当前生产状态。",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "name": "Reimpex｜企业年表与卢克工厂",
+          "url": "https://reimpex.com.py/nosotros"
+        },
+        {
+          "name": "ABC Color｜2014年卡车厂开业及投资",
+          "url": "https://www.abc.com.py/edicion-impresa/politica/comienza-la-produccion-de-camiones-made-in-paraguay-1291304.html"
+        },
+        {
+          "name": "ABC Color｜2016年已组装车型回访",
+          "url": "https://www.abc.com.py/edicion-impresa/economia/en-marcha-primer-auto-ensamblado-en-paraguay-1465452.html"
+        }
+      ],
+      "facilityId": "py-luque-reimpex"
     }
   ],
   "laws": [
