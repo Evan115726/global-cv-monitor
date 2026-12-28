@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:35:09+00:00",
+  "updatedAt": "2026-12-28T12:47:29+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -4674,6 +4674,41 @@
       ],
       "tags": [
         "客户订单"
+      ]
+    },
+    {
+      "id": "4fdc375525881029",
+      "key": "es-mitms-road-freight-costs-october-2026",
+      "source": {
+        "url": "https://www.fenadismer.es/transporte-de-mercancias-mas-coste-y-menos-actividad-en-internacional-en-3-trimestre-2026/",
+        "name": "FENADISMER",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙普货柴油重卡年运营成本同比上升15.7%",
+      "summary": "西班牙交通部十二月十六日发布公路货运成本观察数据。截至10月31日，四十吨普货柴油牵引车与挂车按年行驶120,000公里测算，年运营成本183,991.96欧元，同比上升15.7%、较七月底上升7.7%；燃油费用63,194.38欧元，占34.3%。全部行驶里程成本为1.5333欧元/公里，按载货里程分摊为1.8038欧元/公里。该数据为统一经营假设下的全国成本基准，非某车队实际支出。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "documents": [
+        {
+          "name": "西班牙交通与可持续交通部成本观察报告",
+          "url": "https://cdn.transportes.gob.es/portal-web-transportes/transporte-terrestre/actividades-servicios/observatorios-costes-transporte-mercancias/2026/observatorio-costes-mercancias_2026-10-octubre.pdf",
+          "official": true,
+          "published": "2026-12-16"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
