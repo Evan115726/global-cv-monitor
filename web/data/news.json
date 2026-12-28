@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:45:53+00:00",
+  "updatedAt": "2026-12-28T22:45:29+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -1955,6 +1955,47 @@
       "tags": [
         "售后服务",
         "新能源"
+      ]
+    },
+    {
+      "id": "1cbcbb6e8d297669",
+      "key": "no-unibuss-yes-eu-crrc-contract-dispute-district-court",
+      "source": {
+        "url": "https://www.fagbladet.no/nyheter/unibuss-unngar-erstatningskrav-pa-en-halv-milliard-kroner/768642",
+        "name": "Fagbladet",
+        "official": false
+      },
+      "image": "",
+      "title": "挪威地方法院驳回YES-EU中车客车采购争议索赔",
+      "summary": "据挪威Fagbladet报道，奥斯陆地方法院于十二月二十二日驳回YES-EU向Unibuss提出的5.069亿挪威克朗索赔，认定双方未成立具约束力的购车协议。Unibuss在2021年以拟采用中车客车的方案中标公交运营合同，2022年改签183辆Solaris客车。YES-EU主张原供货协议上限250辆；NTB称Ruter曾提出安全及人权顾虑，但否认要求更换供应商。目前尚未确认是否上诉。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "documents": [
+        {
+          "name": "Teknisk Ukeblad（NTB）",
+          "url": "https://www.tu.no/samferdsel/unibuss-unngar-erstatningskrav-pa-en-halv-milliard-kroner/7197340",
+          "official": false,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "中车",
+        "YES-EU",
+        "Solaris",
+        "Unibuss"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "商业模式"
       ]
     },
     {
