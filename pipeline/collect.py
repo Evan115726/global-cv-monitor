@@ -1,5 +1,9 @@
 """Fetch publisher feeds and verify the original publications. No LLM or keys required."""
 import argparse
+from html import unescape
+from itertools import zip_longest
+
+import procurement
 import concurrent.futures as futures
 import datetime as dt
 import json
@@ -22,14 +26,15 @@ SOURCES = json.loads((ROOT/'pipeline/sources.json').read_text())
 CAT = json.loads((DATA/'catalog.json').read_text())
 ARCHIVE_START = dt.date(2015, 1, 1)
 RECENT_DAYS = 30
+ARTICLE_LIMIT = 320
 CN = dt.timezone(dt.timedelta(hours=8))
 AGENT = 'CV-Monitor/1.0 (+public-news-reader)'
 # Keywords identify leads only. Editorial checks determine eligibility.
 CORE = re.compile(
     r'connected vehicles?|vehicle connectivity|auto(?:mobile)? (?:ban|imports?|tariffs?)|Chinese (?:vehicles?|cars?|autos?)|'
     r'motor vehicle (?:imports?|manufactur|safety)|H\.?\s*R\.?\s*8730\b|联网汽车|汽车禁令|汽车准入|商用车进口|'
-    r'heavy.duty|light.duty|commercial vehicle|truck|tractor.trailer|charging hub|fleet|lorry|coach\b|'
-    r'\b(bus(es)?|vans?|vans?pace|LCV|HGV|pickup|pick-up|e-?bus|H2haul|IAA|MAN|DAF|JAC|Fuso|Ford Pro)\b|'
+    r'heavy.duty|light.duty|commercial vehicle|truck|tractor.trailer|charging hub|fleet|lorry|(?:motor|electric |intercity |touring |luxury )coach(?:es)?\b|'
+    r'\b(bus(es)?|vans?|vans?pace|LCV|HGV|pickup|pick-up|e-?bus|H2haul|IAA|(?-i:MAN)|DAF|JAC|Fuso|Ford Pro)\b|'
     r'industri(al|el) accelerator|road freight|transporter|semitrailer|eSprinter|'
     r'camion|lkw|lastwagen|transporter|nutzfahrzeug|autobus|autocar|utilitaire|poids lourd|'
     r'camión|furg[oó]|autob[uú]s|vehículos industriales|caminh|ônibus|pesados|picape|'
@@ -37,11 +42,45 @@ CORE = re.compile(
     r'autocarri|furgoni|trasporto merci|autotrasport|fermo mezzi|autocarro|pesanti|'
     r'trekker|vrachtwagen|bestelwagen|bedrijfswagen|bussen|truk\b|kendaraan niaga|angkutan barang|'
     r'الشاحنات|شاحنة|شاحنات|الحافلات|حافلة|أتوبيس|المركبات التجارية|'
+    r'ciężarów|ciezarow|pojazd.{0,8}użytkow|ciągnik siodłowy|autokar|dostawcz|'
+    r'lastbil|ladddepå|ellastbil|elbuss|tunga fordon|lastvogn|lastebil|'
+    r'kamyon|otobüs|otobus|çekici|ticari araç|hafif ticari|minibüs|'
+    r'รถบรรทุก|รถโดยสาร|รถบัส|รถกระบะ|รถตู้|xe tải|xe buýt|xe khách|xe đầu kéo|xe bán tải|'
+    r'tractor unit|prime mover|jeepney|matatu|busway|mobil niaga|'
+    r'camiones|caminhões|colectivos|onibus|ônibus|microb[uú]s|tractocami[oó]n|'
+    r'Einride|flotas? de carga|flotas? de transporte|transporte de carga|autotransporte|Geotab|'
+    r'e-mobility transition|electric mobility policy|commercial e-mobility|'
+    r'электробус|грузоперевоз|коммерческ.{1,4} транспорт|газель|фуры|'
+    r'重卡|轻卡|中卡|微卡|专用车|公交车|客车|卡车|牵引车|环卫车|商用车|'
     r'fleet emissions|zero.emission heavy|heavy vehicle|vehicle emissions|truck toll|road charging|tachograph|goods vehicle|AFIF|Euro 7|road freight|Foton|BYD|Sinotruk|FAW |Dongfeng|Shacman|Yutong|Zhongtong|King Long|Chery|Delivan|Maxus|'
-    r'Farizon|Sany |XCMG|Daimler|Mercedes-Benz|Volvo|Scania|Iveco|Isuzu|Hino|Milence|'
+    r'Farizon|Sany |XCMG|Daimler|Mercedes-Benz|Volvo|Scania|Iveco|Isuzu|\bHino\b|Milence|'
     r'出海|海外|出口|国际市场|在外|印尼|东南亚|南美|非洲|欧洲|中东|巴西|越南|俄罗斯|澳大利亚|泰国|'
     r'马来西亚|新加坡|缅甸|中亚|沙特|埃及|墨西哥|哈萨克|巴基斯坦|印度|英国|法国|西班牙|德国|南非', re.I)
-AVOID = re.compile(r'\b(vagas|empregos|obituary|quiz|podcast|webinar|trainee|sponsored|recrutement)\b|招聘|人才招募', re.I)
+AVOID = re.compile(r'^test$|^jaaroverzicht\b|\b(vagas|empregos|obituary|quiz|podcast|webinar|trainee|sponsored|recrutement)\b|招聘|人才招募', re.I)
+
+def keywords(words):
+    # Bound Latin names (e.g. DLL, UPS) without requiring spaces in Chinese.
+    terms = [re.escape(w) if re.search('[一-鿿]', w) else r'(?<!\w)' + re.escape(w) + r'(?!\w)'
+             for w in words]
+    return re.compile('|'.join(terms), re.I)
+
+
+TOPICS = keywords([word for words in CAT['tracking'].values() for word in words])
+PARTNERS = keywords(CAT['trackingContext'])
+FIRMS = keywords([*CAT['china'], *(n for n in CAT['foreign'] if n != 'MAN'), 'Zoomlion', 'JMC', 'Golden Dragon',
+                  'Ankai', 'SuperPanther', 'DeepWay', 'Higer', 'Tata Motors', 'Ashok Leyland',
+                  'Hyundai Truck', 'Freightliner', 'Peterbilt', 'Kenworth', 'LDV Maxus',
+                  'Синотрак', 'Шакман', 'Ютонг', 'Донгфенг', 'XCIENT', 'Aumark', 'Auman'])
+CONTEXT = re.compile(r'\b(?:commercial|depot|leasing|freight|logistics|haulage|delivery vehicles?|'
+                     r'powertrain|fuel cells?|axles?|refuse|traction batteries|telematics)\b|'
+                     r'物流车|公交|动力电池|车队|重载|城配|车桥|氢能', re.I)
+
+
+OVERSEAS = keywords([
+    *'海外 出海 境外 出口 国际市场 全球化 全球布局 外贸 海外版 亚太 东盟 欧盟 南美 北欧 北非 美洲 一带一路 印尼 沙特 越南 俄语区 海湾 中东欧'.split(),
+    *CAT['regions'], *(c for countries in CAT['regions'].values() for c in countries.split())
+])
+
 
 def today():
     return dt.datetime.now(CN).date()
@@ -74,10 +113,15 @@ class SafeRedirect(HTTP.HTTPRedirectHandler):
             raise ValueError('redirect left publisher domain')
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
-def download(url):
+def download(url, *, payload=None):
     for retry in range(2):
         try:
-            req=HTTP.Request(url,headers={'User-Agent':AGENT,'Accept':'text/html,application/rss+xml,application/xml,*/*;q=0.5'})
+            headers={'User-Agent':AGENT,'Accept':'text/html,application/rss+xml,application/xml,*/*;q=0.5'}
+            data=None
+            if payload is not None:
+                headers.update({'Content-Type':'application/json','Accept':'application/json'})
+                data=json.dumps(payload).encode('utf-8')
+            req=HTTP.Request(url,data=data,headers=headers)
             with HTTP.build_opener(SafeRedirect).open(req,timeout=14) as resp:
                 body=resp.read(3500001)
                 if len(body)>3500000: raise ValueError('size limit')
@@ -143,10 +187,24 @@ def index(raw,src):
         u=U.urljoin(src['url'],a['href'])
         if not re.search(src['pattern'],u):continue
         title=clean(a.get_text(' ',strip=True) or a.get('title') or '')
+        if src['name']=='卡车网' and len(clean(a.get('title'))) > len(title.replace('【新闻】','')):
+            title=clean(a['title'])
         if len(title)<6:continue
         parent=a.find_parent(['li','article']) or a
         node=parent.select_one('time,.card-subtitle__date,.articlelist__headerTimeDate,.cmp-list__item-date,.atr-column span')
         pub=day(node.get('datetime') or node.text) if node else None
+        if host(src['url']) == 'lta.gov.sg':
+            date_label = parent.select_one('span.date')
+            if date_label:
+                pub = day(date_label.get_text(strip=True)) or pub
+        elif host(src['url']) == 'daf.com':
+            # DAF's English listing prints month/day, not day/month.
+            label = a.select_one('.card-date')
+            if label:
+                try:
+                    pub = dt.datetime.strptime(clean(label.text).split()[0], '%m/%d/%Y').date()
+                except (ValueError, IndexError):
+                    pass
         if not pub:
             m=re.match(r'[a-zA-Z]+ \d{1,2},\s*20\d\d',title)
             if m:pub=day(m.group())
@@ -155,23 +213,74 @@ def index(raw,src):
 def relevant(src,url,title):
     # Exclude domain names like "truck..." from keyword matching.
     path=U.unquote(U.urlsplit(url).path).replace('-',' ')
-    return src.get('specialist') or src.get('scanContent') or bool(CORE.search(title+' '+path))
+    text = title + ' ' + path
+    if src.get('lang') == 'nl':
+        # Dutch 'van' is usually a preposition, not a light commercial vehicle.
+        text = re.sub(r'\bvan\b', '', text, flags=re.I)
+    if src.get('requireCV'):
+        # Passenger-car news often has just a shared group name. Require
+        # a vehicle, trade measure or industry topic on general auto indexes.
+        text = re.sub(r'\b(?:BYD|Chery|Volvo|Mercedes-Benz|Geely|Isuzu)\b', '', text, flags=re.I)
+    return bool(src.get('specialist') or src.get('scanContent') or CORE.search(text)
+                or TOPICS.search(text) or FIRMS.search(text)
+                or (PARTNERS.search(text) and CONTEXT.search(text)))
+
+
+def wp_rows(raw):
+    posts = json.loads(raw)
+    if not isinstance(posts, list):
+        raise ValueError('invalid publisher response')
+    return [(p['link'], clean(unescape(p['title']['rendered'])), day(p['date'])) for p in posts]
+
+
+def search_index(src, days, slot):
+    # Query the publisher directly. Only the title, link and original date
+    # are used for discovery. The article must pass the usual checks.
+    terms = src['search']
+    term = terms[(slot + sum(map(ord, src['name']))) % len(terms)]
+    start = today() - dt.timedelta(days=days)
+    url = U.urljoin(src['url'], '/wp-json/wp/v2/posts') + '?' + U.urlencode({
+        'search':term, 'after':str(start)+'T00:00:00', 'per_page':12, '_fields':'link,date,title'})
+    if not approved(url, src):
+        raise ValueError('unexpected search host')
+    return term, filter_index(src, days, wp_rows(download(url)))
+
 
 def discover(src,days):
     content=download(src['url'])
+    if src.get('format') == 'wp':
+        entries = wp_rows(content)
+    elif 'pattern' in src:
+        entries = index(content,src)
+    else:
+        entries = rss(content,src.get('scanContent',False))
+    rows, total = filter_index(src, days, entries)
+    if not total:raise ValueError('no parseable publisher entries')
+    return rows, total
+
+
+def filter_index(src, days, entries):
     found={}
     total=0
-    for url,title,pub in (index(content,src) if 'pattern' in src else rss(content,src.get('scanContent',False))):
+    for url,title,pub in entries:
         url=canon(url)
         if not approved(url,src) or not title:continue
         total+=1
         if pub and not fresh(pub,days+1):continue
+        # Pinned links can be several years old. Use the directory only
+        # to skip stale listings, never as evidence of a publication date.
+        if not pub and host(url) == 'chinabuses.com':
+            folder = re.search(r'/overseas/(20\d\d)/(\d\d)(\d\d)/', url)
+            if folder:
+                hint = day('-'.join(folder.groups()))
+                if hint and (today()-hint).days > days:
+                    continue
         if AVOID.search(title):continue
+        if src['name']=='卡车网' and not OVERSEAS.search(title):continue
         special=src['name'] in {'福田汽车','宇通客车','沃尔沃卡车','斯堪尼亚','MAN','客车网','Sustainable Bus','Sustainable Truck & Van','Van Fleet World','TRM24','戴姆勒卡车','France Routes'}
-        if not special and not relevant(src,url,title):continue
+        if not special and src['name']!='卡车网' and not relevant(src,url,title):continue
         if url not in found:found[url]=(src,url,title[:300],pub)
-    if not total:raise ValueError('no parseable publisher entries')
-    return list(found.values())[:10],total
+    return list(found.values()),total
 
 def article_date(doc, publisher=''):
     # Local date labels take precedence over timestamps stored in UTC.
@@ -245,62 +354,156 @@ def read_article(row,days,*,archive=False):
         text=' … '.join(text[start:end] for start,end in spans)
     text=text[:7200]
     if len(text)<180 or not title or re.search('captcha|access denied|just a moment|one moment, please|404 not found|attention required',title,re.I):return None
-    if src['name']=='卡车网' and not CORE.search(headline):return None
+    if src['name']=='卡车网' and not OVERSEAS.search(headline+' '+title+' '+text):return None
     return dict(url=url,name=src['name'],official=src['official'],lang=src['lang'],published=str(pub),headline=title[:250],body=text,image=image)
 
 def urls(row):
     return {canon(x['url']) for x in [row['source'],*row.get('related',[])]}
 
-def collect(history,days=RECENT_DAYS,limit=180):
-    known=set().union(*(urls(i) for i in history))
-    known.update(canon(doc['url']) for row in history for doc in row.get('documents',[]))
-    counts={};failed={};leads={};errors=[]
-    def parallel(fn,items,workers):
+def interleave(groups):
+    return [r for layer in zip_longest(*groups) for r in layer if r is not None]
+
+
+def rotate(rows, slot):
+    if not rows:
+        return rows
+    n = slot % len(rows)
+    return rows[n:] + rows[:n]
+
+
+def select_queue(leads, limit, slot):
+    """Cover fresh feeds first, rotate the backlog within each region and publisher."""
+    buckets = {}
+    for row in leads:
+        src, _, _, pub = row
+        # The index often has only a date. Include the boundary day and
+        # leave exact 72-hour validation to the editor with the original.
+        tier = 0 if fresh(pub, 4) else 1 if not pub or fresh(pub, 7) else 2
+        buckets.setdefault(tier, {}).setdefault(src.get('region', '跨区域'), {}).setdefault(
+            src['name'], []).append(row)
+    queues = [[], [], []]
+    for tier, regions in sorted(buckets.items()):
+        groups = []
+        for region in rotate(sorted(regions), slot):
+            sources = []
+            for name, rows in sorted(regions[region].items()):
+                rows.sort(key=lambda r: r[3] or dt.date.min, reverse=True)
+                # Keep the first lead in the current week. Rotate the rest
+                # between daily runs so the same headlines cannot monopolize it.
+                if tier == 2:
+                    rows = rotate(rows, slot)
+                elif rows:
+                    rows = rows[:1] + rotate(rows[1:], slot)
+                sources.append(rows)
+            sources = rotate(sources, slot)
+            sources.sort(key=lambda rows: not rows[0][0]['official'])
+            groups.append(sources)
+        # One turn per region, one article per publisher before a second.
+        queues[tier] = interleave(interleave(groups))
+    # Fill remaining capacity from this week and undated sources, leaving
+    # one place in five for older leads while both queues still have entries.
+    fresh_rows, week, backlog = queues
+    result = fresh_rows[:limit]
+    left = limit - len(result)
+    older = min(len(backlog), max(left // 5, left - len(week)))
+    return result + week[:left - older] + backlog[:older]
+
+
+def collect(history, days=RECENT_DAYS, limit=ARTICLE_LIMIT):
+    from monitoring import report
+    known = {link for i in history for link in urls(i)}
+    known.update(canon(doc['url']) for row in history for doc in row.get('documents', []))
+    now = dt.datetime.now(CN)
+    slot = now.date().toordinal()*2 + now.hour//12
+    counts, failed, leads, errors = {}, {}, {}, []
+    queries, search_errors, discovered = {}, {}, {}
+    stats = {s['name']:dict(region=s.get('region','跨区域'), eligible=0, known=0,
+                            duplicate=0, discovered=0, tried=0, dated=0, errors=0)
+             for s in SOURCES}
+
+    def parallel(fn, items, workers):
         with futures.ThreadPoolExecutor(workers) as pool:
-            tasks={pool.submit(fn,t,days):t for t in items}
+            tasks = {pool.submit(fn, t, days):t for t in items}
             for f in futures.as_completed(tasks):
-                yield tasks[f],f
-    for source,f in parallel(discover,SOURCES,7):
+                yield tasks[f], f
+
+    print(f'Scanning {len(SOURCES)} publisher indexes', flush=True)
+    for source, f in parallel(discover, SOURCES, 7):
+        name = source['name']
         try:
-            rows,total=f.result()
-            counts[source['name']]=total
-            for row in rows:
-                if row[1] not in known:leads[row[1]]=row
-        except Exception as e:failed[source['name']]=str(e)[:140]
-    # Fair interleaving prevents one large feed from taking the whole scan.
-    buckets={}
-    for r in leads.values():buckets.setdefault(r[0]['name'],[]).append(r)
-    groups=sorted(buckets.values(),key=lambda a:(not a[0][0]['official'],a[0][0]['name']))
-    # Preserve room for recent stories before filling the queue with archive leads.
-    mixed=[a[i] for i in range(10) for a in groups if len(a)>i]
-    queue=sorted(mixed,key=lambda r:0 if r[3] and fresh(r[3],3) else 1)[:limit]
-    items=[]
-    for row,f in parallel(read_article,queue,6):
+            discovered[name], counts[name] = f.result()
+        except Exception as exc:
+            failed[name] = str(exc)[:140]
+
+    extra = [s for s in SOURCES if s.get('search')]
+    for source, f in parallel(lambda s, d: search_index(s, d, slot), extra, 5):
+        name = source['name']
         try:
-            item=f.result()
-            if item:items.append(item)
-        except Exception as e:errors.append([row[1],type(e).__name__])
-    items.sort(key=lambda r:(r['published'],r['official'],r['url']),reverse=True)
-    status=dict(checkedAt=dt.datetime.now(CN).isoformat(timespec='seconds'),feeds=counts,failed=failed,
-                articleErrors=errors,discovered=len(leads),tried=len(queue),verified=len(items))
+            term, (rows, total) = f.result()
+            queries[name] = dict(term=term, index=total, eligible=len(rows))
+            discovered.setdefault(name, []).extend(rows)
+        except Exception as exc:
+            search_errors[name] = str(exc)[:140]
+
+    # Resolve duplicate URLs independently of network completion order.
+    for source in sorted(SOURCES, key=lambda s: not s['official']):
+        name = source['name']
+        stat = stats[name]
+        for row in discovered.get(name, []):
+            stat['eligible'] += 1
+            url = row[1]
+            if url in known:
+                stat['known'] += 1
+            elif url in leads:
+                stat['duplicate'] += 1
+            else:
+                stat['discovered'] += 1
+                leads[url] = row
+    queue = select_queue(leads.values(), limit, slot)
+    print(f'Reading {len(queue)} of {len(leads)} distinct links', flush=True)
+    items = []
+    for row, f in parallel(read_article, queue, 6):
+        stat = stats[row[0]['name']]
+        stat['tried'] += 1
+        try:
+            item = f.result()
+            if item:
+                items.append(item)
+                stat['dated'] += 1
+        except Exception as exc:
+            stat['errors'] += 1
+            errors.append([row[1], type(exc).__name__])
+    items.sort(key=lambda r:(r['published'], r['official'], r['url']), reverse=True)
+    status = dict(checkedAt=now.isoformat(timespec='seconds'), feeds=counts, failed=failed,
+                  articleErrors=errors, discovered=len(leads), tried=len(queue), verified=len(items),
+                  searches=queries, searchFailures=search_errors, sources=stats,
+                  deferred=len(leads)-len(queue))
     save(CACHE/'health.json',status)
     save(CACHE/'candidates.json',items)
+    report(CACHE, CAT, history, status, slot, save)
     print(f"Parsed {len(counts)}/{len(SOURCES)} sources. {len(queue)} links checked, {len(items)} dated articles. Failed feeds: {list(failed)}",flush=True)
-    if len(counts)<len(SOURCES)//3 or (len(queue)>=6 and len(errors)>=len(queue)*.8):
+    if len(counts)*3 < len(SOURCES) or (len(queue)>=6 and len(errors)>=len(queue)*.8):
         raise RuntimeError('Insufficient source coverage; archive was not changed')
     return items
+
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--days',type=int,default=RECENT_DAYS,choices=range(1,RECENT_DAYS+1))
-    p.add_argument('--limit',type=int,default=180)
+    p.add_argument('--limit',type=int,default=ARTICLE_LIMIT)
     p.add_argument('--history',type=Path,default=NEWS)
     p.add_argument('--recent-only',action='store_true',help='skip the independent archive scan')
     a=p.parse_args()
+    if a.limit < 1:
+        p.error('--limit must be positive')
     history=json.loads(a.history.read_text())['items']
-    for path in (CACHE/'archive.json',CACHE/'archive-health.json'):
-        path.unlink(missing_ok=True)
+    for filename in ('archive.json','archive-health.json','procurement.json','stage-coverage.json',
+                     'health.json','candidates.json','coverage.json','search-plan.json'):
+        (CACHE/filename).unlink(missing_ok=True)
     collect(history,a.days,a.limit)
+    notices = procurement.scan(today(), download, lambda url, data: download(url, payload=data))
+    save(CACHE/'procurement.json', notices)
+    print('Procurement leads:',len(notices['notices']),'failed indexes:',list(notices['failed']),flush=True)
     if not a.recent_only:
         from archive import scan, current_slot
         scan(history,current_slot())

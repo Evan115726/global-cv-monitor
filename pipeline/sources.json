@@ -50,32 +50,37 @@
     "lang": "en",
     "url": "https://bydeurope.com/news-cases-list",
     "pattern": "/article/\\d+",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "欧洲议会",
     "lang": "en",
     "url": "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "欧盟委员会交通总司",
     "lang": "en",
     "url": "https://transport.ec.europa.eu/news-events/news_en",
     "pattern": "/news-events/news/.+-20\\d\\d-\\d\\d-\\d\\d_en",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "英国交通部",
     "lang": "en",
     "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "SMMT",
     "lang": "en",
     "url": "https://www.smmt.co.uk/feed/",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "卡车网",
@@ -109,7 +114,8 @@
     "name": "Van Fleet World",
     "lang": "en",
     "url": "https://vanfleetworld.co.uk/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "electrive",
@@ -128,25 +134,29 @@
     "name": "electrive 德国",
     "lang": "de",
     "url": "https://www.electrive.net/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "TRM24",
     "lang": "fr",
     "url": "https://www.trm24.fr/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "France Routes",
     "lang": "fr",
     "url": "https://www.franceroutes.fr/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "Diario de Transporte",
     "lang": "es",
     "url": "https://www.diariodetransporte.com/rss",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "electrive 西班牙语",
@@ -158,113 +168,130 @@
     "name": "Frota & Cia",
     "lang": "pt",
     "url": "https://www.frotacia.com.br/feed/",
-    "official": false
+    "official": false,
+    "region": "拉美"
   },
   {
     "name": "Motorindia",
     "lang": "en",
     "url": "https://www.motorindiaonline.in/feed/",
     "official": false,
-    "archiveFrom": 2015
+    "archiveFrom": 2015,
+    "region": "南亚"
   },
   {
     "name": "Heavy Duty Trucking",
     "lang": "en",
     "url": "https://www.truckinginfo.com/rss",
-    "official": false
+    "official": false,
+    "region": "北美"
   },
   {
     "name": "Focus on Transport",
     "lang": "en",
     "url": "https://focusontransport.co.za/feed/",
     "official": false,
-    "archiveFrom": 2019
+    "archiveFrom": 2019,
+    "region": "非洲"
   },
   {
     "name": "Truck & Fleet Middle East",
     "lang": "en",
     "url": "https://truckandfleetme.com/feed/",
-    "official": false
+    "official": false,
+    "region": "中东"
   },
   {
     "name": "TransportTalk",
     "lang": "en",
     "url": "https://transporttalk.co.nz/feed/",
     "official": false,
-    "archiveFrom": 2015
+    "archiveFrom": 2015,
+    "region": "澳新"
   },
   {
     "name": "New Zealand Trucking",
     "lang": "en",
     "url": "https://www.nztrucking.co.nz/feed/",
     "official": false,
-    "archiveFrom": 2018
+    "archiveFrom": 2018,
+    "region": "澳新"
   },
   {
     "name": "UzDaily",
     "lang": "en",
     "url": "https://www.uzdaily.uz/en/rss/",
-    "official": false
+    "official": false,
+    "region": "中亚及独联体"
   },
   {
     "name": "Kolesa",
     "lang": "ru",
     "url": "https://kolesa.kz/content/feed/",
-    "official": false
+    "official": false,
+    "region": "中亚及独联体"
   },
   {
     "name": "Bus & Coach Buyer",
     "lang": "en",
     "url": "https://www.busandcoachbuyer.com/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "新加坡陆路交通管理局",
     "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom.html",
     "lang": "en",
     "official": true,
-    "pattern": "/newsroom/20"
+    "pattern": "/newsroom/20",
+    "region": "东南亚"
   },
   {
     "name": "欧盟基础设施执行局",
     "url": "https://cinea.ec.europa.eu/news-events/news_en",
     "lang": "en",
     "official": true,
-    "pattern": "/news-events/news/"
+    "pattern": "/news-events/news/",
+    "region": "欧洲"
   },
   {
     "name": "英国驾驶员与车辆标准局",
     "url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom",
     "lang": "en",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "美国参议院新闻处",
     "lang": "en",
     "url": "https://www.dailypress.senate.gov/feed/",
     "official": true,
-    "scanContent": true
+    "scanContent": true,
+    "region": "北美"
   },
   {
     "name": "美国众议院能源与商业委员会",
     "lang": "en",
     "url": "https://energycommerce.house.gov/posts",
     "official": true,
-    "pattern": "/news/documentsingle\\.aspx\\?DocumentID=\\d+"
+    "pattern": "/news/documentsingle\\.aspx\\?DocumentID=\\d+",
+    "region": "北美"
   },
   {
     "name": "美国交通部",
     "lang": "en",
     "url": "https://www.transportation.gov/newsroom/press-releases",
     "official": true,
-    "pattern": "/briefing-room/[^/]+$"
+    "pattern": "/briefing-room/[^/]+$",
+    "region": "北美"
   },
   {
     "name": "美国参议院商务委员会",
     "lang": "en",
     "url": "https://www.commerce.senate.gov/press/",
     "official": true,
-    "pattern": "/press/(?:dem|rep)/release/[^/]+/?$"
+    "pattern": "/press/(?:dem|rep)/release/[^/]+/?$",
+    "region": "北美"
   },
   {
     "name": "Solaris",
@@ -277,7 +304,8 @@
       "pattern": "?page={page}",
       "first": 2,
       "last": 78
-    }
+    },
+    "region": "欧洲"
   },
   {
     "name": "斯堪尼亚比利时",
@@ -285,7 +313,8 @@
     "url": "https://www.scania.com/be/nl/home/about-scania/newsroom/news.html",
     "official": true,
     "pattern": "/news/20\\d\\d/[^/?]+\\.html$",
-    "specialist": true
+    "specialist": true,
+    "region": "欧洲"
   },
   {
     "name": "DAF",
@@ -293,7 +322,8 @@
     "url": "https://www.daf.com/en/news-and-media/news-articles",
     "official": true,
     "pattern": "/news-articles/global/20\\d\\d/[^/?]+$",
-    "specialist": true
+    "specialist": true,
+    "region": "欧洲"
   },
   {
     "name": "New Flyer",
@@ -301,7 +331,8 @@
     "url": "https://www.newflyer.com/feed/",
     "official": true,
     "specialist": true,
-    "archiveFrom": 2016
+    "archiveFrom": 2016,
+    "region": "北美"
   },
   {
     "name": "福田阿根廷",
@@ -309,7 +340,8 @@
     "url": "https://foton.com.ar/feed/",
     "official": true,
     "specialist": true,
-    "archiveFrom": 2023
+    "archiveFrom": 2023,
+    "region": "拉美"
   },
   {
     "name": "国际道路运输联盟 IRU",
@@ -329,14 +361,16 @@
     "url": "https://www.fenadismer.es/feed/",
     "official": true,
     "specialist": true,
-    "archiveFrom": 2016
+    "archiveFrom": 2016,
+    "region": "欧洲"
   },
   {
     "name": "美国卡车运输协会 ATA",
     "lang": "en",
     "url": "https://www.trucking.org/rss.xml",
     "official": true,
-    "specialist": true
+    "specialist": true,
+    "region": "北美"
   },
   {
     "name": "美国联邦机动车运输安全管理局 FMCSA",
@@ -344,20 +378,23 @@
     "url": "https://www.fmcsa.dot.gov/newsroom/press-releases",
     "official": true,
     "pattern": "/newsroom/[^/?]{22,}$",
-    "specialist": true
+    "specialist": true,
+    "region": "北美"
   },
   {
     "name": "英国 Cenex",
     "lang": "en",
     "url": "https://www.cenex.co.uk/feed/",
-    "official": true
+    "official": true,
+    "region": "欧洲"
   },
   {
     "name": "Vado e Torno",
     "lang": "it",
     "url": "https://www.vadoetornoweb.com/feed/",
     "official": false,
-    "specialist": true
+    "specialist": true,
+    "region": "欧洲"
   },
   {
     "name": "AUTOBUS",
@@ -365,32 +402,37 @@
     "url": "https://www.autobusweb.com/feed/",
     "official": false,
     "specialist": true,
-    "archiveFrom": 2016
+    "archiveFrom": 2016,
+    "region": "欧洲"
   },
   {
     "name": "TrasportoEuropa",
     "lang": "it",
     "url": "https://www.trasportoeuropa.it/feed/",
-    "official": false
+    "official": false,
+    "region": "欧洲"
   },
   {
     "name": "Diário do Transporte",
     "lang": "pt",
     "url": "https://diariodotransporte.com.br/feed/",
     "official": false,
-    "archiveFrom": 2015
+    "archiveFrom": 2015,
+    "region": "拉美"
   },
   {
     "name": "FreightWaves",
     "lang": "en",
     "url": "https://www.freightwaves.com/feed",
-    "official": false
+    "official": false,
+    "region": "北美"
   },
   {
     "name": "Trucking Dive",
     "lang": "en",
     "url": "https://www.truckingdive.com/feeds/news/",
-    "official": false
+    "official": false,
+    "region": "北美"
   },
   {
     "name": "Truck & Bus News 马来西亚",
@@ -398,56 +440,647 @@
     "url": "https://www.truckandbusnews.net/feed/",
     "official": false,
     "specialist": true,
-    "archiveFrom": 2019
+    "archiveFrom": 2019,
+    "region": "东南亚"
   },
   {
     "name": "Truck & Bus News 澳大利亚",
     "lang": "en",
     "url": "https://www.truckandbus.net.au/feed/",
     "official": false,
-    "specialist": true
+    "specialist": true,
+    "region": "澳新"
   },
   {
     "name": "The Driven",
     "lang": "en",
     "url": "https://thedriven.io/feed/",
-    "official": false
+    "official": false,
+    "region": "澳新"
   },
   {
     "name": "MobilKomersial",
     "lang": "id",
     "url": "https://mobilkomersial.com/feed/",
     "official": false,
-    "specialist": true
+    "specialist": true,
+    "region": "东南亚"
   },
   {
     "name": "Middle East Construction News",
     "lang": "en",
     "url": "https://meconstructionnews.com/feed",
-    "official": false
+    "official": false,
+    "region": "中东"
   },
   {
     "name": "Algérie Eco",
     "lang": "fr",
     "url": "https://www.algerie-eco.com/feed/",
-    "official": false
+    "official": false,
+    "region": "非洲"
   },
   {
     "name": "Egypt Automotive",
     "lang": "ar",
     "url": "https://www.egyptautomotive.com/feed/",
-    "official": false
+    "official": false,
+    "region": "非洲"
   },
   {
     "name": "Cape Business News",
     "lang": "en",
     "url": "https://www.cbn.co.za/feed/",
-    "official": false
+    "official": false,
+    "region": "非洲"
   },
   {
     "name": "The Astana Times",
     "lang": "en",
     "url": "https://astanatimes.com/feed/",
-    "official": false
+    "official": false,
+    "region": "中亚及独联体"
+  },
+  {
+    "name": "Transporte Moderno",
+    "lang": "pt",
+    "url": "https://transportemoderno.com.br/feed/",
+    "official": false,
+    "region": "拉美",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Blog do Caminhoneiro",
+    "lang": "pt",
+    "url": "https://blogdocaminhoneiro.com/feed/",
+    "official": false,
+    "region": "拉美",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Camiones y Buses",
+    "lang": "es",
+    "url": "https://www.camionesybuses.com.ar/feed/",
+    "official": false,
+    "region": "拉美",
+    "specialist": true,
+    "archiveFrom": 2017
+  },
+  {
+    "name": "Transporte Mundial Argentina",
+    "lang": "es",
+    "url": "https://transportemundial.com.ar/feed/",
+    "official": false,
+    "region": "拉美",
+    "specialist": true
+  },
+  {
+    "name": "Transporte.mx",
+    "lang": "es",
+    "url": "https://www.transporte.mx/feed/",
+    "official": false,
+    "region": "拉美",
+    "search": [
+      "autobuses",
+      "camiones",
+      "tractocamiones"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Rutamotor",
+    "lang": "es",
+    "url": "https://www.rutamotor.com/feed/",
+    "official": false,
+    "region": "拉美",
+    "search": [
+      "camiones",
+      "autobuses",
+      "furgones"
+    ],
+    "archiveFrom": 2017
+  },
+  {
+    "name": "Colectibondi",
+    "lang": "es",
+    "url": "https://www.revistacolectibondi.com.ar/feed/",
+    "official": false,
+    "region": "拉美",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Revista Turbo",
+    "lang": "es",
+    "url": "https://www.revistaturbo.com/feed/",
+    "official": false,
+    "region": "拉美",
+    "search": [
+      "camiones",
+      "buses",
+      "camioneta"
+    ],
+    "archiveFrom": 2023,
+    "requireCV": true
+  },
+  {
+    "name": "40ton",
+    "lang": "pl",
+    "url": "https://40ton.net/feed/",
+    "official": false,
+    "region": "欧洲",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "TruckFocus",
+    "lang": "pl",
+    "url": "https://www.truckfocus.pl/feed/",
+    "official": false,
+    "region": "欧洲",
+    "specialist": true
+  },
+  {
+    "name": "Truck.pl",
+    "lang": "pl",
+    "url": "https://www.truck.pl/feed/",
+    "official": false,
+    "region": "欧洲"
+  },
+  {
+    "name": "Transport Online",
+    "lang": "nl",
+    "url": "https://www.transport-online.nl/feed/",
+    "official": false,
+    "region": "欧洲"
+  },
+  {
+    "name": "Transportmedia",
+    "lang": "nl",
+    "url": "https://transportmedia.be/feed/",
+    "official": false,
+    "region": "欧洲"
+  },
+  {
+    "name": "Transporama",
+    "lang": "nl",
+    "url": "https://www.transporama.be/feed/",
+    "official": false,
+    "region": "欧洲",
+    "archiveFrom": 2023
+  },
+  {
+    "name": "Transport + Energy",
+    "lang": "en",
+    "url": "https://transportandenergy.com/feed/",
+    "official": false,
+    "region": "欧洲"
+  },
+  {
+    "name": "FleetPoint",
+    "lang": "en",
+    "url": "https://www.fleetpoint.org/feed/",
+    "official": false,
+    "region": "欧洲",
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Coach & Bus Week",
+    "lang": "en",
+    "url": "https://cbwmagazine.com/feed/",
+    "official": false,
+    "region": "欧洲",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Revista Viajeros",
+    "lang": "es",
+    "url": "https://www.revistaviajeros.com/feed/",
+    "official": false,
+    "region": "欧洲",
+    "specialist": true,
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Allt om Elbil",
+    "lang": "sv",
+    "url": "https://alltomelbil.se/feed/",
+    "official": false,
+    "region": "欧洲",
+    "requireCV": true
+  },
+  {
+    "name": "Trasporti-Italia",
+    "lang": "it",
+    "url": "https://www.trasporti-italia.com/feed/",
+    "official": false,
+    "region": "欧洲"
+  },
+  {
+    "name": "TSA Algérie",
+    "lang": "fr",
+    "url": "https://www.tsa-algerie.com/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "camions",
+      "autobus",
+      "utilitaires",
+      "assemblage"
+    ],
+    "archiveFrom": 2017
+  },
+  {
+    "name": "Algérie360",
+    "lang": "fr",
+    "url": "https://www.algerie360.com/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "autobus",
+      "camions",
+      "usine"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "KBC Kenya",
+    "lang": "en",
+    "url": "https://www.kbc.co.ke/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "buses",
+      "truck",
+      "assembly"
+    ]
+  },
+  {
+    "name": "Invest Kenya",
+    "lang": "en",
+    "url": "https://www.investkenya.go.ke/feed/",
+    "official": true,
+    "region": "非洲",
+    "search": [
+      "assembly",
+      "vehicles",
+      "mobility"
+    ]
+  },
+  {
+    "name": "JoyNews Ghana",
+    "lang": "en",
+    "url": "https://www.myjoyonline.com/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "buses",
+      "truck"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "BusinessDay Nigeria",
+    "lang": "en",
+    "url": "https://businessday.ng/feed/",
+    "official": false,
+    "region": "非洲"
+  },
+  {
+    "name": "Daily News Egypt",
+    "lang": "en",
+    "url": "https://www.dailynewsegypt.com/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "buses",
+      "trucks",
+      "assembly"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Capital Ethiopia",
+    "lang": "en",
+    "url": "https://capitalethiopia.com/feed/",
+    "official": false,
+    "region": "非洲",
+    "search": [
+      "buses",
+      "truck",
+      "assembly"
+    ]
+  },
+  {
+    "name": "Truck and Freight",
+    "lang": "en",
+    "url": "https://www.truckandfreight.co.za/feed/",
+    "official": false,
+    "region": "非洲"
+  },
+  {
+    "name": "Paul Tan",
+    "lang": "en",
+    "url": "https://paultan.org/feed/",
+    "official": false,
+    "region": "东南亚",
+    "search": [
+      "truck",
+      "pickup",
+      "buses"
+    ],
+    "archiveFrom": 2015,
+    "requireCV": true
+  },
+  {
+    "name": "GAIKINDO",
+    "lang": "id",
+    "url": "https://www.gaikindo.or.id/feed/",
+    "official": true,
+    "region": "东南亚",
+    "search": [
+      "truk",
+      "bus",
+      "kendaraan niaga"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Headlightmag",
+    "lang": "th",
+    "url": "https://www.headlightmag.com/feed/",
+    "official": false,
+    "region": "东南亚",
+    "requireCV": true
+  },
+  {
+    "name": "AutoLife Thailand",
+    "lang": "th",
+    "url": "https://autolifethailand.tv/feed/",
+    "official": false,
+    "region": "东南亚",
+    "requireCV": true
+  },
+  {
+    "name": "VnExpress Ô tô",
+    "lang": "vi",
+    "url": "https://vnexpress.net/rss/oto-xe-may.rss",
+    "official": false,
+    "region": "东南亚",
+    "requireCV": true
+  },
+  {
+    "name": "BusinessWorld Philippines",
+    "lang": "en",
+    "url": "https://www.bworldonline.com/feed/",
+    "official": false,
+    "region": "东南亚",
+    "search": [
+      "buses",
+      "trucks",
+      "jeepney"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Commercial Vehicle India",
+    "lang": "en",
+    "url": "https://commercialvehicle.in/feed/",
+    "official": false,
+    "region": "南亚",
+    "specialist": true,
+    "search": [
+      "truck",
+      "buses",
+      "assembly"
+    ],
+    "archiveFrom": 2015
+  },
+  {
+    "name": "PakWheels",
+    "lang": "en",
+    "url": "https://www.pakwheels.com/blog/feed/",
+    "official": false,
+    "region": "南亚",
+    "requireCV": true
+  },
+  {
+    "name": "ProPakistani",
+    "lang": "en",
+    "url": "https://propakistani.pk/feed/",
+    "official": false,
+    "region": "南亚",
+    "search": [
+      "buses",
+      "truck",
+      "assembly"
+    ],
+    "requireCV": true
+  },
+  {
+    "name": "MotorBeam",
+    "lang": "en",
+    "url": "https://www.motorbeam.com/feed/",
+    "official": false,
+    "region": "南亚",
+    "requireCV": true
+  },
+  {
+    "name": "EVreporter",
+    "lang": "en",
+    "url": "https://evreporter.com/feed/",
+    "official": false,
+    "region": "南亚",
+    "archiveFrom": 2023
+  },
+  {
+    "name": "Taşıma Dünyası",
+    "lang": "tr",
+    "url": "https://www.tasimadunyasi.com/rss/",
+    "official": false,
+    "region": "中东"
+  },
+  {
+    "name": "LOJİPORT",
+    "lang": "tr",
+    "url": "https://www.lojiport.com/rss/",
+    "official": false,
+    "region": "中东"
+  },
+  {
+    "name": "LogisticsGulf",
+    "lang": "en",
+    "url": "https://logisticsgulf.com/feed/",
+    "official": false,
+    "region": "中东"
+  },
+  {
+    "name": "Construction Business News ME",
+    "lang": "en",
+    "url": "https://www.cbnme.com/feed/",
+    "official": false,
+    "region": "中东"
+  },
+  {
+    "name": "Spot.uz",
+    "lang": "ru",
+    "url": "https://www.spot.uz/ru/rss/",
+    "official": false,
+    "region": "中亚及独联体"
+  },
+  {
+    "name": "Gazeta.uz",
+    "lang": "ru",
+    "url": "https://www.gazeta.uz/ru/rss/",
+    "official": false,
+    "region": "中亚及独联体"
+  },
+  {
+    "name": "Kursiv Казахстан",
+    "lang": "ru",
+    "url": "https://kz.kursiv.media/ru/feed/",
+    "official": false,
+    "region": "中亚及独联体",
+    "requireCV": true
+  },
+  {
+    "name": "The Times of Central Asia",
+    "lang": "en",
+    "url": "https://timesca.com/feed/",
+    "official": false,
+    "region": "中亚及独联体"
+  },
+  {
+    "name": "Charged EVs",
+    "lang": "en",
+    "url": "https://chargedevs.com/feed/",
+    "official": false,
+    "region": "北美",
+    "archiveFrom": 2015
+  },
+  {
+    "name": "Electric Autonomy Canada",
+    "lang": "en",
+    "url": "https://electricautonomy.ca/feed/",
+    "official": false,
+    "region": "北美"
+  },
+  {
+    "name": "School Transportation News",
+    "lang": "en",
+    "url": "https://stnonline.com/feed/",
+    "official": false,
+    "region": "北美",
+    "specialist": true,
+    "archiveFrom": 2023
+  },
+  {
+    "name": "CALSTART",
+    "lang": "en",
+    "url": "https://calstart.org/feed/",
+    "official": true,
+    "region": "北美",
+    "archiveFrom": 2017
+  },
+  {
+    "name": "ChargePoint",
+    "lang": "en",
+    "url": "https://www.chargepoint.com/feed/",
+    "official": true,
+    "region": "北美"
+  },
+  {
+    "name": "Electric Vehicle Council Australia",
+    "lang": "en",
+    "url": "https://www.electricvehiclecouncil.com.au/feed/",
+    "official": true,
+    "region": "澳新",
+    "archiveFrom": 2017
+  },
+  {
+    "name": "Australasian Fleet Management Association",
+    "lang": "en",
+    "url": "https://afma.org.au/feed/",
+    "official": true,
+    "region": "澳新",
+    "archiveFrom": 2017
+  },
+  {
+    "name": "Australian Manufacturing",
+    "lang": "en",
+    "url": "https://www.australianmanufacturing.com.au/feed/",
+    "official": false,
+    "region": "澳新",
+    "archiveFrom": 2023
+  },
+  {
+    "name": "Bus-News",
+    "lang": "en",
+    "url": "https://bus-news.com/feed/",
+    "official": false,
+    "region": "跨区域",
+    "specialist": true,
+    "archiveFrom": 2023
+  },
+  {
+    "name": "Trucksplanet",
+    "lang": "en",
+    "url": "https://www.trucksplanet.com/feed/",
+    "official": false,
+    "region": "跨区域",
+    "specialist": true
+  },
+  {
+    "name": "ACEA 商用车注册公告",
+    "lang": "en",
+    "url": "https://www.acea.auto/wp-json/wp/v2/pr-cv?per_page=10&_fields=link,date,title",
+    "official": true,
+    "region": "欧洲",
+    "format": "wp",
+    "specialist": true
+  },
+  {
+    "name": "ACEA 新闻稿",
+    "lang": "en",
+    "url": "https://www.acea.auto/wp-json/wp/v2/pr-regular?per_page=20&_fields=link,date,title",
+    "official": true,
+    "region": "欧洲",
+    "format": "wp"
+  },
+  {
+    "name": "ACEA 行业动态",
+    "lang": "en",
+    "url": "https://www.acea.auto/wp-json/wp/v2/news-articles?per_page=20&_fields=link,date,title",
+    "official": true,
+    "region": "欧洲",
+    "format": "wp"
+  },
+  {
+    "name": "欧委会内部市场、工业、创业与中小企业总司",
+    "lang": "en",
+    "url": "https://single-market-economy.ec.europa.eu/news_en",
+    "official": true,
+    "region": "欧洲",
+    "pattern": "/news/[^/]+-20\\d\\d-\\d\\d-\\d\\d_en$"
+  },
+  {
+    "name": "欧委会气候行动总司",
+    "lang": "en",
+    "url": "https://climate.ec.europa.eu/news-your-voice/news_en",
+    "official": true,
+    "region": "欧洲",
+    "pattern": "/news-other-reads/news/[^/]+-20\\d\\d-\\d\\d-\\d\\d_en$"
+  },
+  {
+    "name": "Steyr Automotive",
+    "lang": "de",
+    "url": "https://steyr-automotive.com/news-presse/",
+    "official": true,
+    "region": "欧洲",
+    "pattern": "/news-presse/single/[^/?]+/?$",
+    "specialist": true
   }
 ]
