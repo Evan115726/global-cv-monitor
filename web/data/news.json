@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:45:13+00:00",
+  "updatedAt": "2026-12-29T04:46:16+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -6508,6 +6508,47 @@
       "tags": [
         "产品发布"
       ]
+    },
+    {
+      "id": "aa59625ff4187ca2",
+      "key": "italy-parliament-menarini-third-country-procurement-dec11",
+      "source": {
+        "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0760/stenografico.pdf",
+        "name": "意大利众议院议事记录",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利政府重申特殊行业公共采购第三国成品原产地规则",
+      "summary": "意大利交通部副部长十二月十一日就Menarini客车厂经营困境答复议会，重申十月五日两部委通函对公共采购法第170条的解释：特殊行业货物采购及含供货的混合合同中，若未获对等准入的第三国产品价值超过50%，采购方可拒绝投标；不拒绝须说明理由并向ANAC提交报告。通函要求按可独立交易的成品价值计算，禁止人为拆分以提高欧洲原产比例。并非所有公共采购的统一属地化门槛。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "related": [],
+      "documents": [
+        {
+          "name": "意大利MIT/MIMIT联合通函原文（公开副本）",
+          "url": "https://www.certifico.com/component/attachments/download/65301",
+          "official": false,
+          "published": "2026-10-05"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "Menarini"
+      ],
+      "products": [
+        "客车",
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
     },
     {
       "id": "f0e4d518eee56389",
