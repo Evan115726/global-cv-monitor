@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:31:54+00:00",
+  "updatedAt": "2026-12-29T21:46:31+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -380,6 +380,84 @@
       "tags": [
         "客户订单",
         "项目用车"
+      ]
+    },
+    {
+      "id": "5beb57b4dc037db6",
+      "key": "es-2027-public-ev-charging-network-tariff",
+      "source": {
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27471",
+        "name": "西班牙官方公报 BOE / CNMC",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙正式公布2027年公共充电站输配电及系统收费标准",
+      "summary": "西班牙官方公报于十二月二十九日公布输配电费及电力系统收费标准，自2027年1月1日起适用。对符合条件、接入电压高于1kV且低于30kV的公共充电站，6.1 TDVE高峰时段输配电量费从年初标准0.161150降至0.145174欧元/kWh，另有3 VE电力系统电量费0.058767欧元/kWh。两项均非终端充电价，专用场站不能直接套用。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "documents": [
+        {
+          "name": "西班牙官方公报 BOE / MITECO",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27419",
+          "official": true,
+          "published": "2026-12-29"
+        },
+        {
+          "name": "西班牙官方公报 BOE / 2026年输配电费",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26348",
+          "official": true,
+          "published": "2025-12-22"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "0ba4ade108a85c8c",
+      "key": "be-magetra-luxembourg-volvo-first-two-electric-tractors",
+      "source": {
+        "url": "https://transportmedia.be/fr/2026/12/magetra-achete-ses-deux-premiers-camions-electriques/",
+        "name": "Transportmedia（采访Magetra总经理）",
+        "official": false
+      },
+      "image": "",
+      "title": "比利时Magetra首次采购两辆沃尔沃纯电牵引车",
+      "summary": "比利时运输企业Magetra总经理Damien Schils向媒体确认，集团通过旗下卢森堡公司Magetralux购入两辆Volvo FH Aero Electric牵引车，配备八组电池，预计翌年春季运营，计划日行驶450公里。他表示卢森堡零排放车辆补贴申请已获接受，但金额未披露；集团在Eupen总部已有四辆车的充电能力，并投资增设光伏、储能及能源管理系统。尚未确认车辆交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时",
+        "卢森堡"
+      ],
+      "companies": [
+        "沃尔沃"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "充换电"
       ]
     },
     {
