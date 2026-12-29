@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:29:04+00:00",
+  "updatedAt": "2026-12-29T09:45:27+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -472,6 +472,38 @@
       ],
       "tags": [
         "客户订单"
+      ]
+    },
+    {
+      "id": "5f0b96687182a798",
+      "key": "norway-rema-asko-contracted-haulage-fossil-free-2026-update",
+      "source": {
+        "url": "https://www.logistikkinside.no/asko-elektriske-lastebiler-fossilfri-transport/tre-biler-og-tre-uker-unna-malet/1385357",
+        "name": "Logistikk Inside（运营商负责人采访）",
+        "official": false
+      },
+      "image": "",
+      "title": "挪威REMA愿以更长运输合同推动外包车队新能源转型",
+      "summary": "挪威REMA Distribusjon负责人披露，自有车队距离无化石燃料目标仅差三辆尚未注册的奔驰卡车，液化生物气涨价使未来投资可能更偏向纯电。REMA承担外包运输燃油附加费，相关柴油支出每月增加二百五十万挪威克朗，计划2030年底前实现外包运输无化石燃料，愿以更长期合同加快承运商转型。ASKO也因交付延迟未达年度目标，部分线路仍受充电覆盖限制。尚无新增车辆订单披露。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "REMA Distribusjon",
+        "ASKO",
+        "Mercedes-Benz"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
       ]
     },
     {
