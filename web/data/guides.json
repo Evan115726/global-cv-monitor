@@ -1082,7 +1082,8 @@
           "url": "https://www.dangote.com/lq-project/health-and-safety/"
         }
       ],
-      "id": "60ed413e87a7"
+      "id": "60ed413e87a7",
+      "facilityId": "ng-emene-anammco"
     },
     {
       "brand": "福田",
@@ -4021,6 +4022,186 @@
         {
           "name": "VKTR｜工厂工艺及整厂产能",
           "url": "https://vktr.id/our-business/our-facilities"
+        }
+      ]
+    },
+    {
+      "country": "阿根廷",
+      "region": "拉美",
+      "city": "拉普拉塔（城市示意）",
+      "lat": -34.92,
+      "lon": -57.95,
+      "facilityId": "ar-la-plata-ralitor",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "verifiedAt": "2026-12-29",
+      "id": "ar-la-plata-ralitor-jac",
+      "brand": "江淮",
+      "site": "Ralitor 拉普拉塔厂江淮轻卡组装项目",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "江淮在阿根廷的进口商 Sideco 集团与当地组装企业 Ralitor 合作。",
+      "models": "JAC X200 轻卡",
+      "milestone": "2025年5月当地媒体报道 X200 已在 Ralitor 拉普拉塔工厂开始组装，同年6月的报道再次确认该车型在厂组装。扩展到其他车型的意向未计入投产范围。",
+      "capacity": "Sideco 当时计划每月组装12至15辆，未披露实际月产量或专线产能。",
+      "investment": "未核实该车型项目投资额。",
+      "verification": "企业资料确认厂址，两家行业媒体确认车型及组装事实。散件形式、本地零件占比及当前开工情况待核。",
+      "sources": [
+        {
+          "name": "Ralitor｜生产设施与所在地",
+          "url": "https://www.camionesjmc.com.ar/index.php/nosotros"
+        },
+        {
+          "name": "A Rodar Post｜江淮与 Ralitor 组装合作",
+          "url": "https://arodarpost.com.ar/comenzo-jac-motors-a-ensamblar-camiones-en-argentina-en-acuerdo-con-ralitor/"
+        },
+        {
+          "name": "Autoweb｜X200 启动组装及月度计划",
+          "url": "https://www.autoweb.com.ar/2025/05/06/jac-comenzo-a-ensamblar-la-x200-en-la-plata/"
+        },
+        {
+          "name": "Autoweb｜2025年6月生产情况",
+          "url": "https://www.autoweb.com.ar/2025/06/26/jac-anticipa-cuatro-novedades-y-mas-produccion-local/"
+        }
+      ]
+    },
+    {
+      "country": "阿根廷",
+      "region": "拉美",
+      "city": "拉普拉塔（城市示意）",
+      "lat": -34.92,
+      "lon": -57.95,
+      "facilityId": "ar-la-plata-ralitor",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "verifiedAt": "2026-12-29",
+      "id": "ar-la-plata-ralitor-shineray",
+      "brand": "鑫源",
+      "site": "Ralitor 拉普拉塔厂鑫源 T30 组装项目",
+      "products": [
+        "微卡",
+        "皮卡"
+      ],
+      "partner": "Ralitor 获重庆华晨鑫源（Brilliance Shineray Chongqing Automobile）许可，在当地组装。",
+      "models": "Shineray T30 微型货车（当地按皮卡报道）",
+      "milestone": "2021年12月当地媒体报道 T30 进入预生产。2025年5月行业报道回溯确认，该厂自2021年底起生产 T30，后与江淮 X200 共用厂区。",
+      "capacity": "企业在预生产阶段提出2022年生产400辆的目标，实际产量及设计产能未核实。",
+      "investment": "未核实 T30 单项投资额。",
+      "verification": "当地报道分别确认许可、预生产及后续生产。未核实 CKD 或 SKD 形式，现阶段是否连续生产待核。",
+      "sources": [
+        {
+          "name": "Ralitor｜拉普拉塔工厂",
+          "url": "https://www.camionesjmc.com.ar/index.php/nosotros"
+        },
+        {
+          "name": "Ámbito｜T30 许可、预生产和年度计划",
+          "url": "https://www.ambito.com/autos/camiones/luz-verde-produccion-shineray-argentina-n5330734"
+        },
+        {
+          "name": "Autoweb｜同厂既有车型和组装历史",
+          "url": "https://www.autoweb.com.ar/2025/05/06/jac-comenzo-a-ensamblar-la-x200-en-la-plata/"
+        }
+      ]
+    },
+    {
+      "id": "ng-emene-anammco-dongfeng",
+      "brand": "东风",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "埃努古州埃梅内工业区（区域示意）",
+      "lat": 6.48,
+      "lon": 7.58,
+      "facilityId": "ng-emene-anammco",
+      "verifiedAt": "2026-12-29",
+      "site": "ANAMMCO 埃梅内厂东风重卡组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "ANAMMCO 获东风卡车在尼日利亚的组装及经销授权。",
+      "models": "东风重卡。当地披露产品包括 KR 载货车底盘和 KL 牵引车，未逐一确认各型号的本地组装批次。",
+      "milestone": "2023年4月当地媒体引述厂方代表确认已组装东风重卡。同年7月 ANAMMCO 公布组装及经销授权。该厂也曾为陕汽组装车辆。",
+      "capacity": "厂方披露全厂单班年产能为卡车7500辆及客车1000辆，未单列东风产能。",
+      "investment": "未核实东风项目独立投资额。",
+      "verification": "厂方确认授权、厂址及全厂能力，实际组装由当地媒体引述厂方证实。厂区具备 CKD 和 SKD 能力，东风工艺及当前开工情况待核。",
+      "sources": [
+        {
+          "name": "ANAMMCO｜东风组装与经销授权",
+          "url": "https://anammco.com.ng/stg/anammco-authorized-assemblers-and-distributors-of-dongfeng-trucks-in-nigeria/"
+        },
+        {
+          "name": "ANAMMCO｜厂址、工艺和全厂产能",
+          "url": "https://anammco.com.ng/frequently-asked-questions/"
+        },
+        {
+          "name": "Nairametrics｜引述厂方介绍重卡组装及产品",
+          "url": "https://nairametrics.com/2023/04/01/car-production-anammco-now-assembling-heavy-duty-trucks-in-nigeria/"
+        }
+      ]
+    },
+    {
+      "id": "za-springs-baw-sasuka",
+      "brand": "北京汽车制造厂",
+      "country": "南非",
+      "region": "非洲",
+      "city": "豪登省斯普林斯 New Era（城市示意）",
+      "lat": -26.25,
+      "lon": 28.44,
+      "verifiedAt": "2026-12-29",
+      "site": "BAW 斯普林斯小巴合资组装厂",
+      "mode": "SKD",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "据2017年披露，BAW 持股51%，南非工业发展公司（IDC）和 Golden Gate Trust 各持股24.5%。",
+      "models": "Sasuka 009 等16座小巴，供当地小巴客运市场使用。",
+      "milestone": "2012年11月13日举行工厂启用仪式。2017年5月报道确认正在用 SKD 套件组装 Sasuka，并披露拟于2018年3月转为 CKD 组装的扩建计划。",
+      "capacity": "扩建方案提出单班月产500辆，未核实扩建后实际产能。",
+      "investment": "启动阶段项目总投资估计为1.96亿兰特。2017年另公布2.5亿兰特升级投资计划，实际支出待核。",
+      "verification": "南非政府资料确认厂址和车型，行业媒体确认当时 SKD 生产及合资结构。未核实 CKD 改造投产或当前运营状态。",
+      "sources": [
+        {
+          "name": "南非政府｜New Era 工厂启用",
+          "url": "https://www.gov.za/news/speeches/economic-development-minister-ebrahim-patel-speaks-launch-and-opening-new-beijing"
+        },
+        {
+          "name": "南非政府 Vuk’uzenzele｜车型、培训与初期投资",
+          "url": "https://www.vukuzenzele.gov.za/gauteng-plant-gears-locals-assemble-taxis"
+        },
+        {
+          "name": "Engineering News｜SKD 生产及扩建方案",
+          "url": "https://www.engineeringnews.co.za/article/baw-invests-r250m-to-move-to-upgrade-springs-taxi-plant-2017-05-08"
+        }
+      ]
+    },
+    {
+      "id": "uz-yozyovon-tenglong-gig",
+      "brand": "襄阳腾龙",
+      "country": "乌兹别克斯坦",
+      "region": "中亚及独联体",
+      "city": "费尔干纳州 Yozyovon 区（区治示意）",
+      "lat": 40.66,
+      "lon": 71.74,
+      "verifiedAt": "2026-12-29",
+      "site": "Ijodkor 特别工业区电动客车制造项目",
+      "mode": "整车制造",
+      "status": "在建",
+      "products": [
+        "客车"
+      ],
+      "partner": "襄阳腾龙（Xiang Yang Tenglong Automobile）与 GIG Investments 参与合作，股权比例未核实。",
+      "models": "电动客车，具体型号未披露。电动卡车属于远期设想。",
+      "milestone": "2026年8月24日费尔干纳州政府通报项目已开工，选址在 Ijodkor 社区特别工业区，占地10公顷。计划于2027年12月启用，尚未确认试制或下线。",
+      "capacity": "规划年产700辆电动客车。",
+      "investment": "州政府公布项目总值1.7亿美元，未披露已到位金额。",
+      "verification": "州政府确认开工、合作方和规划规模。整车制造为建厂目标，具体工序、散件进口方式和本地化比例待核。",
+      "sources": [
+        {
+          "name": "乌兹别克斯坦费尔干纳州政府｜Yozyovon 电动客车项目开工",
+          "url": "https://gov.uz/oz/ferghana/news/view/209812"
         }
       ]
     }

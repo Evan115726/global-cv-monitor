@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:45:23+00:00",
+  "updatedAt": "2026-12-29T12:31:54+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -201,6 +201,186 @@
       "policy": {
         "phase": "执行通报"
       }
+    },
+    {
+      "id": "810b8ad8fe93b5ab",
+      "key": "tr-abd-uluslararasi-man-tgx18480-fleet-delivery-202612",
+      "source": {
+        "url": "https://www.tasimadunyasi.com/abd-uluslararasi-nakliyattan-35-adet-man-tgx-yatirimi",
+        "name": "Taşıma Dünyası",
+        "official": false
+      },
+      "image": "",
+      "title": "土耳其物流商ABD再购MAN，35辆TGX牵引车已入列",
+      "summary": "土耳其国际运输企业ABD Uluslararası Nakliyat已接收35辆MAN TGX 18.480 Fleet牵引车，用于扩充国际运输车队。客户董事长在交车仪式上表示，车队已使用MAN多年，此次再次选用该品牌，依据包括既有车辆的实际使用表现和服务体验。MAN及其经销商Metinler的代表参加了交车仪式。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "MAN",
+        "ABD Uluslararası Nakliyat"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "cc52f33ff74a2dae",
+      "key": "au-janus-moorebank-standdown-20261227",
+      "source": {
+        "url": "https://weblink-asx-announcements.old-mountain-2586.workers.dev/pdf/JNS/21719135.pdf",
+        "name": "Janus Electric · ASX 公告原件（转载）",
+        "official": true
+      },
+      "image": "",
+      "title": "澳大利亚穆尔班克充电站起火，Janus要求在澳客户暂停用车及充换电",
+      "summary": "Janus Electric公告称，澳大利亚新南威尔士州穆尔班克充电站内的早期电池包发生热事件，火势波及旁边一辆卡车，未造成人员受伤，起因尚未查明。公司已要求客户暂停在澳全部Janus卡车及场站的运营、充电和换电，将完成旧电池更换列为恢复运营的前提。美国项目另行增加安全检查。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-27",
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "Janus Electric",
+        "Electrovaya"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "充换电",
+        "车队运营",
+        "新能源",
+        "供应链"
+      ]
+    },
+    {
+      "id": "8a7ba415df889144",
+      "key": "es-xativa-16179-2026-electric-minibus-charger-tender",
+      "source": {
+        "url": "https://ted.europa.eu/es/notice/-/detail/905658-2026",
+        "name": "欧盟 TED · 905658-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙哈蒂瓦招标采购纯电动小巴和充电点，电机功率单列20分",
+      "summary": "西班牙哈蒂瓦市政府公开招标采购一辆纯电动城市小巴及一个充电点，项目估值314,249欧元，投标截止日为2027年02月01日。报价占42分，电机功率和动力电池容量分别占20分和16分，延长质保、缩短交期及提供视障乘客辅助系统也可得分。公告尚未确定车辆供应商。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "充换电",
+        "新能源"
+      ]
+    },
+    {
+      "id": "b43b3bf09b029dfc",
+      "key": "es-ocana-8268-2026-accessible-minibus-dc-tender",
+      "source": {
+        "url": "https://ted.europa.eu/es/notice/-/detail/906625-2026",
+        "name": "欧盟 TED · 906625-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙奥卡尼亚为按需公交招标采购无障碍电动小巴及直流充电机",
+      "summary": "西班牙奥卡尼亚市政府计划为梅萨德奥卡尼亚地区的按需公交服务采购一辆无障碍电动小巴和一台直流充电机，项目估值225,000欧元。招标将车辆和充电设备纳入同一采购范围，报价占75分，缩短交付期占20分，额外质保占5分。投标截止日为2027年02月02日。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "8727de53500fa954",
+      "key": "ro-mehedinti-green-school-3-phev-minibuses-202612-tender",
+      "source": {
+        "url": "https://ted.europa.eu/ro/notice/-/detail/906996-2026",
+        "name": "欧盟 TED · 906996-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "罗马尼亚梅赫丁茨县招标采购3辆插电混动校车，设置续航门槛",
+      "summary": "罗马尼亚梅赫丁茨县为学生绿色通学项目招标采购3辆插电式混合动力小巴，合同期自双方签署起算8个月。按公告，WLTP续航低于50公里的投标将被否决，刚好达到门槛时该项得零分，达到71至80公里可得15分。报价权重为40%，质保期占20%，另考核电驱动系统最大功率和电池容量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源"
+      ]
+    },
+    {
+      "id": "86ceaf3f0e2ad270",
+      "key": "nl-ameland-bedrijfswagen-service-friesland-waste-contract-20261216",
+      "source": {
+        "url": "https://ted.europa.eu/nl/notice/-/detail/907061-2026",
+        "name": "欧盟 TED · 907061-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰阿默兰市签署3辆环卫车采购合同，三种上装合并采购",
+      "summary": "荷兰阿默兰市公布环卫车辆采购结果，合同由Bedrijfswagen Service Friesland取得，金额为1,072,055.5欧元。一个标段包含带吊机的拉臂车、后装式和侧装式收集车各一辆，共收到一份投标。公告将3辆车均列为清洁车辆，其中零排放车辆为零，未确认车辆已经交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-16",
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "Bedrijfswagen Service Friesland"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单",
+        "项目用车"
+      ]
     },
     {
       "id": "f6724692332be83b",
@@ -546,6 +726,39 @@
       ]
     },
     {
+      "id": "3a3e7bc9dc0f3d89",
+      "key": "ar-vw-camiones-santander-traton-dealer-credit-202612",
+      "source": {
+        "url": "https://www.16valvulas.com.ar/mas-alternativas-volkswagen-camiones-y-buses-y-santander-se-unen-para-ofrecer-creditos-a-tasa-0-y-financiacion-de-hasta-72-meses/",
+        "name": "16 Válvulas",
+        "official": false
+      },
+      "image": "",
+      "title": "大众卡客车与桑坦德银行在阿根廷合作，经销商将可受理购车贷款",
+      "summary": "大众卡客车与桑坦德银行阿根廷公司达成合作，TRATON金融服务参与，货运和客运客户将可通过品牌授权经销商申请购车贷款。银行将配备专门团队协助选贷和办理手续。首批计划包括面向特定产品和期限的零利率方案，另有最长72个月的贷款选项，具体利率和期限取决于各项产品条件。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "阿根廷"
+      ],
+      "companies": [
+        "大众卡客车",
+        "Santander Argentina",
+        "TRATON Financial Services"
+      ],
+      "products": [
+        "综合商用车",
+        "客车"
+      ],
+      "tags": [
+        "战略合作",
+        "车辆融资"
+      ]
+    },
+    {
       "id": "75d6cb8642eb303d",
       "key": "de-logistik-xxl-braunschweig-electric-fleet-plan-2027",
       "source": {
@@ -748,6 +961,42 @@
         "新能源",
         "售后服务"
       ]
+    },
+    {
+      "id": "81c68205c577f1b1",
+      "key": "id-jakarta-integrated-tariff-announcement-20261226",
+      "source": {
+        "url": "https://www.jakarta.go.id/siaran-pers/7353-SP-HMS-12-2026",
+        "name": "雅加达省政府",
+        "official": true
+      },
+      "image": "",
+      "title": "雅加达公布公交与轨道交通联程票价，跨方式出行三小时内设上限",
+      "summary": "雅加达省政府公布联程票价方案，覆盖Transjakarta公交、地铁、轻轨及Mikrotrans接驳服务。跨交通方式联程起价2,500印尼盾，每公里加收250印尼盾，三小时内最高10,000印尼盾。仅乘Transjakarta系统三小时内上限为5,000印尼盾。2027年元旦仍执行特别票价，新方案于1月2日实施。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-26",
+      "eventDate": "2026-12-26",
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "Transjakarta",
+        "MRT Jakarta",
+        "LRT Jakarta"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-02"
+      }
     },
     {
       "id": "d79f64f8051ecf3d",
@@ -2542,6 +2791,42 @@
         "竞争格局",
         "商业模式"
       ]
+    },
+    {
+      "id": "394ea137fb73fdce",
+      "key": "de-new-e-motion-hub-nrw-grant-handover-20261221",
+      "source": {
+        "url": "https://www.new.de/pressemitteilungen/pressemeldung/landesminister-oliver-krischer-uebergibt-foerderbescheid-fuer-einen-emissionsfreien-busverkehr-in-moenchengladbach-und-viersen",
+        "name": "NEW AG",
+        "official": true
+      },
+      "image": "",
+      "title": "德国北威州向两市共用电动公交场站项目授予五千万欧元资助",
+      "summary": "德国北威州向门兴格拉德巴赫和菲尔森两市的公交企业正式交付资助决定书，为NEW e-motion hub项目提供五千万欧元支持。两家公司计划在原军营地块共建公交场站，设置带顶棚的停车及充电区、整备车间和维修设施。场站设计可停放最多260辆电动公交车，公告未披露配套购车订单。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "NEW mobil und aktiv Mönchengladbach",
+        "NEW mobil und aktiv Viersen"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "车队运营",
+        "新能源",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
     },
     {
       "id": "123d910c656271e8",
@@ -9213,6 +9498,36 @@
       ]
     },
     {
+      "id": "a39cdb83eb3f2322",
+      "key": "us-nyct-mci-d45-crt-92-express-contract-202610",
+      "source": {
+        "url": "https://ir.nfigroup.com/news-releases/news-release-details/mci-deliver-92-d45-crt-commuter-coaches-new-york-city-express",
+        "name": "NFI Group",
+        "official": true
+      },
+      "image": "",
+      "title": "纽约市公交向MCI订购92辆D45 CRT通勤客车用于快线更新",
+      "summary": "NFI集团披露，旗下MCI获得纽约市公交公司授予的92辆D45 CRT通勤客车合同，用于替换快线现有老旧车辆。该项目由州、地方和纽约大都会运输署提供资金支持。集团已将订单计入2026年第三季度在手订单，十月公告披露的是合同及入账情况，未确认这批车辆已投入线路运营。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-10-06",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "MCI",
+        "New York City Transit"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单"
+      ]
+    },
+    {
       "id": "888cd0902d22a9ac",
       "key": "my-konsortium-pd-yonming-shacman-x5000pro-handover",
       "source": {
@@ -9242,6 +9557,37 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "a8d9171fdadb0358",
+      "key": "us-wmata-new-flyer-second-year-100-options-202610",
+      "source": {
+        "url": "https://www.nfigroup.com/news-releases/news-release-details/new-flyer-secures-additional-order-100-transit-buses-washington",
+        "name": "NFI Group",
+        "official": true
+      },
+      "image": "",
+      "title": "华盛顿都会区公交行使第二年采购选择权，向New Flyer订购100辆公交车",
+      "summary": "New Flyer披露，华盛顿都会区交通管理局已行使五年期500辆公交车合同中的第二年采购选择权。本批100辆均为四十英尺车型，包括75辆Xcelsior混合动力车和25辆Xcelsior CHARGE NG纯电动车，将用于替换退役车辆。采购资金来自联邦、州及地方项目，含联邦公共交通管理局低排放或零排放项目拨款。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-10-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "WMATA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -9368,6 +9714,36 @@
       "tags": [
         "渠道拓展",
         "售后服务"
+      ]
+    },
+    {
+      "id": "ca3089b411d0efdf",
+      "key": "us-houston-metro-new-flyer-xcelsior-cng-100-202609",
+      "source": {
+        "url": "https://ir.nfigroup.com/news-releases/news-release-details/houston-metro-awards-new-flyer-order-100-cng-buses-extending",
+        "name": "NFI Group",
+        "official": true
+      },
+      "image": "",
+      "title": "休斯敦公交订购100辆New Flyer压缩天然气公交车，采购额约九千三百万美元",
+      "summary": "New Flyer披露，休斯敦都会区公共交通管理局订购100辆Xcelsior系列40英尺压缩天然气公交车，用以替换达到使用年限的车辆。采购总额约九千三百万美元，资金支持包括美国联邦公共交通管理局低排放或零排放项目及公交车辆与设施项目。该订单已计入公司2026年第二季度确定订单。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-09-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "Houston METRO"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单"
       ]
     },
     {
