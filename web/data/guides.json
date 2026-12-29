@@ -3951,6 +3951,78 @@
           "url": "https://www.forbes.com.ec/negocios/tres-gigantes-industria-automotriz-lanzan-pacifico-paramo-camionetas-ecuador-n79507"
         }
       ]
+    },
+    {
+      "id": "ve-san-felipe-yutong",
+      "country": "委内瑞拉",
+      "region": "拉美",
+      "city": "亚拉奎州圣费利佩（城市示意）",
+      "lat": 10.34,
+      "lon": -68.74,
+      "brand": "宇通",
+      "site": "圣费利佩宇通客车组装厂",
+      "mode": "SKD",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "宇通与委内瑞拉政府共同出资，一期由当地工程公司 PILPERCA 承建。",
+      "models": "公交及公路客车。未核实目前在装车型。",
+      "milestone": "2015年12月2日工厂投产，一期采用 SKD 组装。承建方曾披露二期 CKD 工程计划，未核实完工投产。2026年4月8日当地媒体报道，交通部长到厂考察，提出修复存量车辆并恢复新车组装。",
+      "capacity": "宇通披露一期投产时月组装能力为90辆，全厂原计划年产3600辆。未核实当前产量或达产情况。",
+      "investment": "宇通确认双方共同出资，未核实各方金额及股权比例。",
+      "verification": "厂商确认一期投产，承建方确认工艺和所在地。近期恢复组装的目标尚无对应量产记录。",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "name": "宇通｜2015年12月第19期通讯",
+          "url": "https://es.yutong.com/res/upload/newsletter/20151224/2015LXPPRkcrrE.pdf"
+        },
+        {
+          "name": "PILPERCA｜一期 SKD 与二期规划",
+          "url": "https://pilperca.com/proyecto/fabrica-de-autobuses-yutong/"
+        },
+        {
+          "name": "Banca y Negocios｜交通部长到厂考察",
+          "url": "https://www.bancaynegocios.com/supervisan-la-planta-de-autobuses-yutong-trabajan-para-recuperar-la-flota-y-el-ensamblaje-de-nuevas-unidades/"
+        }
+      ]
+    },
+    {
+      "id": "id-magelang-vktr-byd-kd",
+      "country": "印度尼西亚",
+      "region": "东南亚",
+      "city": "中爪哇省马格朗（城市示意）",
+      "lat": -7.48,
+      "lon": 110.22,
+      "brand": "比亚迪",
+      "site": "马格朗 VKTR 商用车厂及比亚迪 KD 技术许可",
+      "mode": "KD",
+      "status": "签约",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "比亚迪汽车工业有限公司向 VKTR 旗下 PT VKTR Sakti Industries 授予组装生产权。",
+      "models": "厂方披露设有客车和卡车装配线，产品包括12米电动客车。许可披露未列明对应的比亚迪车型。",
+      "milestone": "2024年8月5日双方签署 KD 组装技术许可，约定期限至2029年8月4日。2026年4月9日马格朗工厂举行启用仪式。签约状态对应比亚迪许可，尚未核实该许可下的车型下线记录。",
+      "capacity": "厂方公布整厂年产能最高3000辆，未单列比亚迪授权车型产能。",
+      "investment": "未核实该项技术许可的投资额或许可费。",
+      "verification": "VKTR 财报确认合同、许可主体和所在地。工厂采用 CKD 工艺，但比亚迪协议仅注明 KD，未将整厂产能或交付量归入比亚迪。",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "name": "VKTR｜2026年三季度财报，子公司及 BYD 技术许可",
+          "url": "https://ir.vktr.id/newsroom/VKTR_30_September_2026_Final.pdf#page=88"
+        },
+        {
+          "name": "VKTR｜马格朗工厂启用公告",
+          "url": "https://vktr.id/news/president-prabowo-inaugurates-vktrs-electric-vehicle-factory-proclaiming-it-one-champions"
+        },
+        {
+          "name": "VKTR｜工厂工艺及整厂产能",
+          "url": "https://vktr.id/our-business/our-facilities"
+        }
+      ]
     }
   ],
   "laws": [

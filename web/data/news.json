@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-12-29T04:46:16+00:00",
+  "updatedAt": "2026-12-29T06:29:04+00:00",
   "items": [
+    {
+      "id": "a8584890ca4a6ae4",
+      "key": "de-bsr-1000004060-tender-extension-jan27",
+      "source": {
+        "url": "https://ted.europa.eu/de/notice/-/detail/905795-2026",
+        "name": "欧盟 TED · 905795-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "柏林环卫延长轻中卡框架招标，评标计入保底回购和全服务费用",
+      "summary": "柏林环卫公司BSR将轻中卡框架采购的投标截止日从2026年12月22日延至2027年1月15日。轻卡、中卡和带前置安装板的中卡三个标段分别预估约47辆、约69辆和约63辆，均包含电动车，实际采购量待定。评标考虑报价、保底回购价和全服务费用，投标人须列明柏林市内或距市界直线不超过100公里的自有或合作服务点。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟 TED · 867345-2026",
+          "url": "https://ted.europa.eu/de/notice/-/detail/867345-2026",
+          "official": true,
+          "published": "2026-12-14"
+        }
+      ],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "BSR"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "71c5d55918d686b0",
+      "key": "cz-rsd-dns-standard-n1-n2-n3-open-2026",
+      "source": {
+        "url": "https://ted.europa.eu/cs/notice/-/detail/905359-2026",
+        "name": "欧盟 TED · 905359-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "捷克公路管理机构拟建N1至N3类车辆动态采购系统，纳入两年保修服务",
+      "summary": "捷克公路与高速公路管理机构发布动态采购系统招标公告，拟分批采购N1类皮卡、厢式车及N2、N3类卡车等，预估总值五千五百万捷克克朗。供货范围包括两年质保期内的检查和维修，可要求加装警示灯或选配常规液压装置。清扫、除雪等定制上装不在此次采购范围内，公告未确定各车型订购量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "捷克"
+      ],
+      "companies": [
+        "ŘSD"
+      ],
+      "products": [
+        "皮卡",
+        "VAN",
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "项目用车",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "4233af2da2b83c31",
+      "key": "it-trentino-trasporti-74-buses-2026-tender",
+      "source": {
+        "url": "https://ted.europa.eu/it/notice/-/detail/906646-2026",
+        "name": "欧盟 TED · 906646-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利特伦蒂诺交通公司分五标段招标74辆公交车和城际客车",
+      "summary": "意大利特伦蒂诺交通公司公开招标74辆客车，按车长和用途分五个标段。城际用车均为柴油动力，包括33辆带无障碍坡道的短款车、19辆12米车和15辆18米铰接车。城市公交部分拟采购4辆中型柴油车和3辆18米天然气铰接车。项目将综合评估质量和价格，投标截止日为2027年2月24日。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "Trentino Trasporti"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "350d2240a7bf8c48",
+      "key": "es-lleida-edil-sub-obe-2026-0023-open",
+      "source": {
+        "url": "https://ted.europa.eu/es/notice/-/detail/905777-2026",
+        "name": "欧盟 TED · 905777-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙莱里达市为城市公交招标3辆电动客车",
+      "summary": "西班牙加泰罗尼亚自治区莱里达市政府启动公开招标，拟为市内公交服务采购3辆电动客车。项目列入当地综合发展战略及市政综合行动计划，公告标明涉及欧盟资金。供应商递交投标文件的截止日为2027年1月27日。此次公告尚未公布中标企业、车辆品牌或实际投运线路。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源"
+      ]
+    },
+    {
+      "id": "d957aa7f764ccc6a",
+      "key": "pt-metro-mondego-citidy-bus-amendment-18",
+      "source": {
+        "url": "https://ted.europa.eu/pt/notice/-/detail/906349-2026",
+        "name": "欧盟 TED · 906349-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "葡萄牙蒙德古公交项目延长科英布拉B站充电设施投用期限",
+      "summary": "葡萄牙Metro Mondego与Citidy Bus的电动公交合同签署第十八份补充协议，延长科英布拉B站充电设施投用、光学导引道路标线设计和全车队驾驶室耳麦插座加装等事项的期限。原合同包括35辆约18米长的纯电动铰接车、充电设施和15年维保，本次变更未披露增购车辆。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "葡萄牙"
+      ],
+      "companies": [
+        "Metro Mondego",
+        "Citidy Bus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "车队运营",
+        "新能源"
+      ]
+    },
     {
       "id": "f6724692332be83b",
       "key": "kz-turkistan-yutong-dmt-first-week-consumption",
@@ -249,6 +411,67 @@
       "tags": [
         "车辆融资",
         "战略合作"
+      ]
+    },
+    {
+      "id": "20e1ad1fb38bd76a",
+      "key": "se-telge-atervinning-4-electric-twin-compartment-2026",
+      "source": {
+        "url": "https://ted.europa.eu/sv/notice/-/detail/903931-2026",
+        "name": "欧盟 TED · 903931-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "瑞典Telge为垃圾回收业务招标4辆纯电动双舱垃圾车",
+      "summary": "瑞典采购公司Telge Inköp发布公开招标公告，为回收企业Telge Återvinning采购4辆纯电动双舱垃圾车。公告列出的项目预估总值为两千万瑞典克朗，投标截止日为2027年1月25日。公告各标段均列出双舱式车辆要求，未披露指定的底盘品牌、上装供应商及单车成交价格。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞典"
+      ],
+      "companies": [
+        "Telge Inköp",
+        "Telge Återvinning"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源"
+      ]
+    },
+    {
+      "id": "90f6c152a1234b9a",
+      "key": "it-aemme-linea-ambiente-oram-8-refuse-contract-dec26",
+      "source": {
+        "url": "https://ted.europa.eu/it/notice/-/detail/904522-2026",
+        "name": "欧盟 TED · 904522-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利ORAM获8辆翻斗式环卫车合同，价格为唯一授标标准",
+      "summary": "意大利环卫企业AEMME Linea Ambiente公布8辆城市保洁用车采购结果，车辆须配备可倾卸式收集箱和翻桶机构。项目通过公开程序收到7份投标，以价格作为唯一授标标准。项目于12月上旬授标，合同于12月23日签订，中标方为ORAM，中标报价为十九万八千欧元，未披露实际交车进度。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "AEMME Linea Ambiente",
+        "ORAM"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单"
       ]
     },
     {
@@ -1714,6 +1937,66 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "6df19e1a4be8aab1",
+      "key": "pl-kalisz-solaris-2-articulated-mobile-chargers-contract-2026",
+      "source": {
+        "url": "https://www.kalisz.pl/dla-mieszkanca/aktualnosci/dwa-nowe-autobusy-elektryczne-dla-kalisza-umowa-z-solarisem-podpisana%2C82448",
+        "name": "波兰卡利什市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰卡利什与Solaris签约，采购两辆纯电动公交车及移动充电机",
+      "summary": "波兰卡利什市政府宣布，已与Solaris签署两辆18米纯电动公交车和两台移动充电机的供货合同。此次公开招标仅收到该公司一份投标，合同含税总额为8,976,048兹罗提。市政府计划于2027年底接收并启用新车，优先投放至客流量较大的线路，替换车况较差的铰接公交车。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "充换电",
+        "新能源"
+      ]
+    },
+    {
+      "id": "c8fed8311b7bca8a",
+      "key": "mx-otay-avc-canacar-2026-dec23-capacity",
+      "source": {
+        "url": "https://www.elimparcial.com/tij/tijuana/2026/12/23/mas-de-90-de-los-camiones-son-enviados-a-revision-roja-y-saturan-la-garita-de-otay/?outputType=amp-type",
+        "name": "El Imparcial",
+        "official": false
+      },
+      "image": "",
+      "title": "墨西哥货运协会地方代表称蒂华纳奥泰口岸货车查验比例超过90%",
+      "summary": "墨西哥媒体《公正报》报道，货运协会Canacar地方代表称，蒂华纳奥泰口岸当天超过90%的过境货车被分流至海关查验，口岸货运通行量降至每小时不足80辆。进出口查验区出现拥堵，运输业者请企业通知客户暂缓派车。上述比例为当地代表对当天情况的描述，不能代表墨西哥全国口岸。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "Canacar"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
@@ -6551,6 +6834,39 @@
       }
     },
     {
+      "id": "f7a27c9d8b7b67dd",
+      "key": "id-vktr-mayasari-bakti-52-transjakarta-initial-dispatch",
+      "source": {
+        "url": "https://vktr.id/id/news/vktr-commences-delivery-electric-buses-transjakarta-through-mayasari-bakti",
+        "name": "VKTR",
+        "official": true
+      },
+      "image": "",
+      "title": "印尼VKTR启动雅加达公交订单首批两辆电动客车发运",
+      "summary": "印尼运营商Mayasari Bakti为雅加达公交系统订购52辆12米电动客车。VKTR于12月11日在中爪哇省翁加兰举行首批发车仪式，两辆车已完成组装，尚待交接。VKTR Sakti Industries负责底盘组装，Laksana负责车身。企业目标是年底前累计发运30辆，其余22辆计划于2027年分批发运。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "VKTR",
+        "Mayasari Bakti",
+        "Laksana"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆发运",
+        "新能源",
+        "属地化生产"
+      ]
+    },
+    {
       "id": "f0e4d518eee56389",
       "published": "2026-12-10",
       "eventDate": null,
@@ -7031,6 +7347,39 @@
       "policy": {
         "phase": "执行通报"
       }
+    },
+    {
+      "id": "2b99c6fff8c4c976",
+      "key": "id-ktb-fuso-trucks-1500k-cumulative-2026",
+      "source": {
+        "url": "https://www.ktbfuso.co.id/siaran-pers/mitsubishi-fuso-menjadi-merek-kendaraan-niaga-pertama-di-indonesia-yang-mencapai-15-juta-unit-raih-rekor-muri/",
+        "name": "三菱扶桑印尼总代理 KTB",
+        "official": true
+      },
+      "image": "",
+      "title": "三菱扶桑披露印尼经销网络，226家经销商覆盖170个市县",
+      "summary": "三菱扶桑印尼总代理KTB宣布，品牌在当地经营56年，商用车累计销量达到一百五十万辆。KTB披露，印尼生产体系获得超过100家本地供应商支持，Canter的本地成分指标为72.30%。品牌现有226家经销商，覆盖33个省的170个市县。该销量为历年累计数，本地成分比例仅对应所述车型。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-09",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "三菱扶桑",
+        "KTB"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "市场销量",
+        "售后服务",
+        "供应链"
+      ]
     },
     {
       "id": "57f1ee1998118cb7",
@@ -9774,6 +10123,36 @@
       "outbound": false,
       "id": "d68a0b9fa638e538",
       "key": "policy-2026-03-25-英国"
+    },
+    {
+      "id": "82d2d678e6327bb0",
+      "key": "mx-yutong-expo-foro-2026-highway-portfolio",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/2030831699289575424.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在墨西哥集中展示公路客车产品线，纯电与欧六柴油车型同台",
+      "summary": "宇通在墨西哥EXPO FORO展会上首次集中展示当地公路客车系列，面向旅游、城际客运和高端接驳等场景。展车包括符合欧六排放标准的C9、C11和C12柴油客车，以及纯电动C11E。宇通公布的C11E续航为530公里，采用C-WTVC测试工况，未给出墨西哥具体运营线路的实测里程。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-03-06",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ]
     },
     {
       "key": "ud-trucks-thailand-quester-my26",
@@ -12905,6 +13284,69 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "3b23b7842488281b",
+      "key": "ca-ttc-new-flyer-ten-additional-charge-2019",
+      "source": {
+        "url": "https://www.newflyer.com/2019/02/toronto-orders-an-additional-10-new-flyer-battery-electric-transit-buses/",
+        "name": "New Flyer",
+        "official": true
+      },
+      "image": "",
+      "title": "多伦多公交增购New Flyer纯电动客车，合同纳入五台直流充电机",
+      "summary": "加拿大多伦多公交委员会继2018年首笔订单后，再向New Flyer增购十辆纯电动公交车，累计订购量达到20辆。原合同当时另有20辆可选择增购，尚未计入已订购数量。本次采购还包括五台ABB直流场站充电机，采用标准化接口，可为市内其他兼容车型提供充电服务。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2019-02-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "加拿大"
+      ],
+      "companies": [
+        "New Flyer",
+        "TTC",
+        "ABB"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "f7c8a29114296b0d",
+      "key": "us-septa-new-flyer-fourth-installment-2019",
+      "source": {
+        "url": "https://www.newflyer.com/2019/02/philadelphia-exercises-options-for-an-additional-new-flyer-115-hybrid-electric-buses/",
+        "name": "New Flyer",
+        "official": true
+      },
+      "image": "",
+      "title": "美国费城公交行使增购权，New Flyer推进115辆混动客车生产",
+      "summary": "美国东南宾夕法尼亚交通局行使合同中的增购权，New Flyer宣布推进115辆柴油混合动力公交车的生产。这是双方2016年签订的五年期采购合同下的第四批安排，原合同覆盖525辆车。该批车辆属于既有合同范围，公告披露的是生产安排，未确认全部车辆已经交付。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2019-02-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "New Flyer",
+        "SEPTA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单"
       ]
     },
     {
