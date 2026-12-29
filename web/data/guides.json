@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-28",
+  "plantsReviewed": "2026-12-29",
   "plants": [
     {
       "brand": "福田",
@@ -3877,6 +3877,78 @@
         {
           "name": "FAW TRUCKS｜2025年极兔菲律宾车队交接",
           "url": "https://www.fawtrucks-global.com/EN/COMPANY%20NEWS/628.html"
+        }
+      ]
+    },
+    {
+      "id": "ng-ibadan-yp-yutong",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "奥约州伊巴丹（城市示意）",
+      "lat": 7.38,
+      "lon": 3.94,
+      "brand": "宇通",
+      "site": "伊巴丹原 Leyland 厂天然气客车组装项目",
+      "mode": "本地组装",
+      "status": "签约",
+      "products": [
+        "客车"
+      ],
+      "partner": "尼日利亚总统压缩天然气与电动车倡议（Pi-CNG & EV）、宇通与当地伙伴 YP Automobile 合作，拟通过 YP 在原 Leyland 厂组装。厂方称拟由宇通按 OEM 合作安排管理运营。",
+      "models": "压缩天然气（CNG）公交客车，具体车型待核实。",
+      "milestone": "2026年11月19日，尼日利亚总统府公布供车和后续组装安排。《Punch》报道各方当日在拉各斯签约。首批100辆原预计年底前抵达拉各斯，后续批次拟在伊巴丹组装。",
+      "capacity": "首阶段拟供300辆，宇通代表另提出本地组装1000辆的计划。两者批次关系未披露，不能相加，也未核实设计年产能。",
+      "investment": "未核实组装项目投资额。",
+      "verification": "总统府确认拟用厂址和分批供车安排，签约由当地媒体报道。未核实首批到车、产线开工、投产或散件类别。",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "name": "尼日利亚总统府｜项目安排与厂址",
+          "url": "https://statehouse.gov.ng/president-tinubu-moves-to-cut-transport-fares-as-worlds-largest-bus-manufacturer-yutong-sets-up-assembly-plant-in-nigeria/"
+        },
+        {
+          "name": "Punch｜拉各斯签约现场报道",
+          "url": "https://punchng.com/fg-chinese-firm-sign-deal-for-cng-bus-plant-in-ibadan/"
+        },
+        {
+          "name": "尼日利亚之声｜首批供车与后续组装",
+          "url": "https://von.gov.ng/president-tinubu-targets-lower-transport-costs-with-yutong-buses/"
+        }
+      ]
+    },
+    {
+      "id": "ec-quito-aymesa-ankai",
+      "country": "厄瓜多尔",
+      "region": "拉美",
+      "city": "基多南部（城市示意）",
+      "lat": -0.22,
+      "lon": -78.52,
+      "brand": "安凯",
+      "site": "AYMESA 基多皮卡组装项目",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "AYMESA 负责组装，ARMACAR 与 ASIAUTO 负责分销。项目方称中国零部件主要来自与江淮有关的供应商。",
+      "models": "Ankai Páramo 和 Pacífico 皮卡，以 La Camioneta de Ecuador 推广。",
+      "milestone": "2025年9月两款皮卡亮相。2026年1月 PCR 对 ARMACAR 的评级报告确认两款车由 AYMESA 在当地组装。3月项目方披露基多工厂负责发动机、车身及内饰装配和质量检测。",
+      "capacity": "项目方2026年3月披露初期安排为每日8辆，拟随需求提高至每日12辆。未核实实际日产量及设计年产能。",
+      "investment": "《福布斯》厄瓜多尔版报道三方合作项目投资1000万美元，未单列产线投资。",
+      "verification": "评级报告核对品牌与分销方，项目方核对工厂、车型和工序。未核实 CKD 或 SKD 细分方式及中方持股情况。",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "name": "项目方｜AYMESA 工序与生产安排",
+          "url": "https://lacamionetadeecuador.com/blog/2026/03/15/la-camioneta-de-ecuador-y-aymesa-impulsan-el-ensamblaje-nacional-de-camionetas/"
+        },
+        {
+          "name": "PCR｜ARMACAR 评级报告（2026年1月）",
+          "url": "https://lacamionetadeecuador.com/wp-content/uploads/2026/03/INFORME-FINAL-DE-CALIFICACION-ARMACAR.pdf"
+        },
+        {
+          "name": "Forbes Ecuador｜合作方与投资口径",
+          "url": "https://www.forbes.com.ec/negocios/tres-gigantes-industria-automotriz-lanzan-pacifico-paramo-camionetas-ecuador-n79507"
         }
       ]
     }

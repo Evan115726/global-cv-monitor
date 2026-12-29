@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:45:29+00:00",
+  "updatedAt": "2026-12-29T00:33:11+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -188,6 +188,70 @@
       ]
     },
     {
+      "id": "b527fce42fdf404b",
+      "key": "br-curitiba-kfw-carbon-neutral-loan-executed-2026",
+      "source": {
+        "url": "https://www.curitiba.pr.gov.br/noticias/curitiba-firma-contrato-com-banco-alemao-para-investimentos-de-100-milhoes-em-mobilidade-eletrica-e-energia-limpa/86619",
+        "name": "库里蒂巴市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西库里蒂巴签下一亿欧元贷款，拟为两条线路购置电动公交",
+      "summary": "库里蒂巴市政府12月28日在巴西利亚与德国复兴信贷银行签署一亿欧元贷款合同，市方另配套两千五百万欧元。资金将用于东西向快速公交和Interbairros II线的电动客车、充电设施及公共建筑光伏。协议还包括一百五十万欧元研究和培训赠款，市府未说明赠款是否单独签约，也未公布购车数量。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "KfW"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "充换电",
+        "新能源"
+      ]
+    },
+    {
+      "id": "3a0782fb51d3755c",
+      "key": "in-tata-suryoday-sfb-cv-finance-mou-dec26",
+      "source": {
+        "url": "https://commercialvehicle.in/tata-motors-and-suryoday-small-finance-bank-partner-to-expand-commercial-vehicle-financing-across-india/",
+        "name": "Commercial Vehicle India",
+        "official": false
+      },
+      "image": "",
+      "title": "塔塔汽车与Suryoday小型金融银行签署商用车融资备忘录",
+      "summary": "塔塔汽车与印度Suryoday小型金融银行签署谅解备忘录，拟为塔塔商用车客户提供购车融资，覆盖小型商用车和皮卡等产品。银行计划通过线上审批、精简申请材料缩短放款流程，特别提及首次购车者和小企业主的需求。双方未在报道中列明贷款利率、首付比例或已发放贷款规模。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "塔塔汽车",
+        "Suryoday Small Finance Bank"
+      ],
+      "products": [
+        "中轻卡",
+        "皮卡",
+        "综合商用车"
+      ],
+      "tags": [
+        "车辆融资",
+        "战略合作"
+      ]
+    },
+    {
       "id": "75d6cb8642eb303d",
       "key": "de-logistik-xxl-braunschweig-electric-fleet-plan-2027",
       "source": {
@@ -296,6 +360,37 @@
       }
     },
     {
+      "id": "3cc77065917c8d11",
+      "key": "et-addis-public-transport-digital-acceptance-directive-2026",
+      "source": {
+        "url": "https://capitalethiopia.com/2026/12/27/addis-to-require-digital-payment-options-on-buses-taxis/",
+        "name": "Capital Ethiopia",
+        "official": false
+      },
+      "image": "",
+      "title": "亚的斯亚贝巴要求公交车和出租车支持数字支付，执法起始日待定",
+      "summary": "据埃塞俄比亚《Capital》报道，亚的斯亚贝巴交通局已发出指令，要求市内公交车和出租车等公共交通运营商接受数字支付。交通局官员表示，执法前将先开展宣传，届时运营商不得以缺少设备为由拒收数字付款。报道未列出具体执法日期、处罚标准或存量公交车支付设施的改装办法。",
+      "region": "非洲",
+      "outbound": false,
+      "published": "2026-12-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "埃塞俄比亚"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
       "id": "a46661586a835fa1",
       "key": "nl-vggm-man-fire-apparatus-parts-roordink-intent-631155",
       "source": {
@@ -323,6 +418,40 @@
       ],
       "tags": [
         "零部件",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "1af7310d439468d6",
+      "key": "in-bengaluru-bmtc-evey-olectra-700-gcc-loa-2026",
+      "source": {
+        "url": "https://nsearchives.nseindia.com/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf",
+        "name": "Olectra Greentech 印度国家证券交易所公告",
+        "official": true
+      },
+      "image": "",
+      "title": "印度班加罗尔公交向Evey授标，700辆电动客车拟由Olectra供应",
+      "summary": "班加罗尔公交公司向Evey Trans发出授标函，项目涵盖700辆市内电动公交车的供应、运营与维护，采用为期12年的总成本合同模式。Evey将向关联方Olectra采购车辆，交付期为20个月。Olectra还将承担合同期内的维保，披露的约八十亿卢比仅为预计供车金额，未列运营合同总价。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-12-26",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "Olectra",
+        "Evey Trans",
+        "BMTC"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "车队运营",
+        "新能源",
         "售后服务"
       ]
     },
@@ -839,6 +968,37 @@
       ],
       "tags": [
         "车队运营"
+      ]
+    },
+    {
+      "id": "a60e7c223848b518",
+      "key": "in-ncrtc-amnex-pmebus-itms-contract-dec26",
+      "source": {
+        "url": "https://ncrtc.in/ncrtc-signs-contract-for-itms-for-electric-buses/",
+        "name": "印度国家首都区交通公司（NCRTC）",
+        "official": true
+      },
+      "image": "",
+      "title": "印度NCRTC与Amnex签订电动公交统一管理平台合同",
+      "summary": "印度国家首都区交通公司（NCRTC）与Amnex签订智能公交管理系统合同，涵盖系统设计、开发、运营和维护。印度住房和城市事务部指定NCRTC负责实施并统筹长期运营。该平台拟在PM-eBus Sewa计划下覆盖逾100座城市、约一万辆电动公交车。覆盖目标不代表已接入车数或新增整车订单。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "NCRTC",
+        "Amnex Infotechnologies"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
       ]
     },
     {
@@ -1523,6 +1683,37 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "ec06365d9c743e4d",
+      "key": "es-mobility-bus-higer-v10-jesus-alvarez-dec26",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/19889-nueva-entrega-un-higer-v10-a-autocares-jesus-alvarez/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2026/12/huchy.1.jpg",
+      "title": "海格V10交付西班牙托莱多省客运商，客户再次选用海格",
+      "summary": "西班牙经销商Mobility Bus Spain在比斯开省扎穆迪奥交车，托莱多省托里霍斯的客运商Autocares Jesús Álvarez接收一辆海格V10。该运营商从事旅游包车、员工通勤和校车等业务。经销商表示客户此前已选用海格，本次未披露此前采购的车型、数量及新车具体运营线路。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "苏州金龙",
+        "Mobility Bus Spain",
+        "Autocares Jesús Álvarez"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
       ]
     },
     {
@@ -5475,6 +5666,39 @@
       }
     },
     {
+      "id": "e2c88de0ad557dc1",
+      "key": "eu-automotive-omnibus-ix-0422-ep-partial-vote-referral-2026",
+      "source": {
+        "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0422%28COD%29",
+        "name": "欧洲议会立法观察站",
+        "official": true
+      },
+      "image": "",
+      "title": "欧洲议会就汽车技术要求简化案部分表决，交回委员会开展机构间谈判",
+      "summary": "欧洲议会在12月15日就机动车技术要求与测试程序简化案进行一读阶段的部分表决，通过文本T10-0423/2026，并将议案交回主管委员会开展机构间谈判。案号2025/0422涉及车辆型式批准、一般安全及欧七排放等规则。立法观察站仍列为等待议会一读立场，尚无最终法规。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "客车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -6438,6 +6662,37 @@
       ],
       "tags": [
         "海外建厂"
+      ]
+    },
+    {
+      "id": "7e681df8b63d7ce8",
+      "key": "id-hino-besan-2026-workshops-parts-depots",
+      "source": {
+        "url": "https://www.hino.co.id/news-detail/593/bengkel-siaga-hino-dampingi-pelanggan-selama-libur-akhir-tahun-hadirkan-17-bengkel-siaga-dan-4-depo-suku-cadang",
+        "name": "日野印尼",
+        "official": true
+      },
+      "image": "",
+      "title": "日野印尼公布跨年服务安排，17家维修网点与4座配件库参与",
+      "summary": "日野印尼公布年末保障计划，拟于十二月二十四日至次年一月三日安排17家经销商维修网点值守，提供到店维修、移动应急服务和原厂配件。位于丹格朗、巨港、泗水及望加锡的4座配件库也列入假期运营安排。服务重点覆盖燃料运输、快消品配送及客运车队。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "日野"
+      ],
+      "products": [
+        "综合商用车",
+        "客车"
+      ],
+      "tags": [
+        "售后服务",
+        "零部件"
       ]
     },
     {
@@ -8102,6 +8357,38 @@
       "tags": [
         "属地化生产",
         "海外建厂"
+      ]
+    },
+    {
+      "id": "579b4245f1e8aba2",
+      "key": "ng-ibadan-yutong-yp-leyland-cng-agreement-nov26",
+      "source": {
+        "url": "https://punchng.com/fg-chinese-firm-sign-deal-for-cng-bus-plant-in-ibadan/",
+        "name": "Punch",
+        "official": false
+      },
+      "image": "",
+      "title": "宇通与尼日利亚伙伴签署天然气客车合作协议，拟在伊巴丹组装",
+      "summary": "尼日利亚联邦政府与宇通、当地企业YP Automobile在拉各斯签署合作协议，拟在奥约州伊巴丹的Leyland厂开展压缩天然气客车组装。宇通代表提出与当地伙伴组装1,000辆的计划，厂方称拟由宇通参与运营管理。签约时未公布投资额、建设进度或投产日期，计划数量不能作为年产能。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-11-19",
+      "eventDate": "2026-11-19",
+      "related": [],
+      "countries": [
+        "尼日利亚"
+      ],
+      "companies": [
+        "宇通",
+        "YP Automobile",
+        "Leyland Nigeria"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产"
       ]
     },
     {
@@ -12641,6 +12928,35 @@
       ]
     },
     {
+      "id": "e589c0a8292a3aa3",
+      "key": "br-jac-v260-light-truck-launch-2018",
+      "source": {
+        "url": "https://transportemoderno.com.br/2018/02/23/jac-comeca-vender-caminhao-leve-no-brasil/",
+        "name": "Transporte Moderno",
+        "official": false
+      },
+      "image": "",
+      "title": "江淮在巴西推出V260城市轻卡，上市时覆盖22家经销商",
+      "summary": "据巴西《Transporte Moderno》报道，江淮在当地推出城市配送轻卡V260，当时报价为69,990雷亚尔，已在22家经销商门店销售。车型总质量3,200公斤，有效载荷1,510公斤，搭载云内2.0升柴油发动机。江淮巴西负责人当时提出年销600辆的预期，报道未提供实际销量。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2018-02-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "江淮"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "产品上市"
+      ]
+    },
+    {
       "id": "d027adb1556bb93d",
       "key": "us mn metro transit new flyer xcelsior electric order 2017",
       "source": {
@@ -12699,6 +13015,66 @@
       "tags": [
         "客户订单",
         "新能源"
+      ]
+    },
+    {
+      "id": "4e94e6ebfd7315e4",
+      "key": "es-monbus-kinglong-c9-c10-delivery-sep2017",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/10554-cuatro-unidades-king-long-autoportantes-para-monbus/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2024/04/kinglongc9monbus59bb97d276f81.webp",
+      "title": "西班牙Monbus接收四辆金龙C9和C10客车",
+      "summary": "西班牙客运商Monbus收到四辆金龙承载式客车，涵盖车长9米的C9和10米的C10。两款车均配备康明斯6.7升欧六发动机和采埃孚自动变速箱，提供紧急制动辅助及车道偏离预警。此次交付车辆还配有可调座椅、USB充电接口和发动机舱自动灭火系统，报道未细分各车型数量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2017-09-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "金龙",
+        "Monbus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
+      "id": "1fd855ddee0bfd53",
+      "key": "es-alosa-kinglong-c9-three-coaches-sep2017",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/10548-tres-unidades-king-long-c9-para-alosa/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2024/04/kinglongc9avanza59b29373e1bfd.webp",
+      "title": "西班牙客运商Alosa启用三辆金龙C9客车",
+      "summary": "西班牙客运商Alosa启用三辆新一代金龙C9承载式客车。车辆搭载康明斯6.7升欧六发动机，功率为233千瓦，匹配采埃孚自动变速箱。交付配置包括紧急制动辅助、车道偏离预警、预热装置、双层深色车窗和发动机舱自动灭火系统，车内还配有可调座椅和双显示屏。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2017-09-08",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "金龙",
+        "Alosa"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
       ]
     },
     {
