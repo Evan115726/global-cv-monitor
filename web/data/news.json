@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:33:11+00:00",
+  "updatedAt": "2026-12-29T02:45:13+00:00",
   "items": [
     {
       "id": "f6724692332be83b",
@@ -7364,6 +7364,38 @@
       "policy": {
         "phase": "公开征询"
       }
+    },
+    {
+      "id": "b71ae8390fab326d",
+      "key": "be-fr-van-mieghem-eactros-cross-border-fleet-operation",
+      "source": {
+        "url": "https://transportmedia.be/fr/2026/12/van-mieghem-met-trois-mercedes-eactros-600-en-service/",
+        "name": "Transportmedia",
+        "official": false
+      },
+      "image": "https://transportmedia.be/wp-content/uploads/2026/12/30_Connect2_Vanmieghem-1-scaled.jpg",
+      "title": "比利时Van Mieghem新增三辆奔驰纯电牵引车用于跨境运输",
+      "summary": "比利时Van Mieghem Logistics已将三辆奔驰eActros 600纯电牵引车投入比利时与法国之间的跨境运输，纯电卡车规模增至六辆。负责人在Febetra行业协会采访中称，早期充电设备使用五年后已落后，计划更新设备，并于2027年下半年在Tubize 2推进风电项目。按其经验，比利时自发电有助于改善TCO，法国当地电价下则接近柴油车；未披露实际电价、载荷和成本账。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时",
+        "法国"
+      ],
+      "companies": [
+        "奔驰卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营",
+        "充换电"
+      ]
     },
     {
       "id": "11d271016e48c73c",
