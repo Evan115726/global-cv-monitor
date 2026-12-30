@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:44:13+00:00",
+  "updatedAt": "2026-12-30T12:45:49+00:00",
   "items": [
     {
       "id": "dddc5d6b4c28b193",
@@ -257,6 +257,48 @@
       ],
       "tags": [
         "客户订单"
+      ]
+    },
+    {
+      "id": "c25b8ccfd8b03d0d",
+      "key": "fr-lamberet-prive-holding-court-restructuring-decision",
+      "source": {
+        "url": "https://www.leprogres.fr/economie/2026/12/30/reprise-de-lamberet-le-groupe-turc-prive-holding-choisi-650-emplois-sauvegardes-et-tous-les-sites-maintenus",
+        "name": "Le Progrès",
+        "official": false
+      },
+      "image": "",
+      "title": "法国法院选定土耳其Prive Holding接管中资冷藏车上装企业Lamberet",
+      "summary": "据法国《Le Progrès》12月30日报道，里昂法院选定土耳其Prive Holding的Lamberet接管方案，未选德国Schmitz Cargobull支持的备选方案。涉及694个岗位，拟保留650个并维持全部站点。Lamberet专营冷藏车上装，2015年由中航工业旗下Xinfei France全资收购，2026年七月进入司法重整。具体资产范围、交割及后续运营安排尚待确认。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Lamberet官方公告",
+          "url": "https://www.lamberet.fr/uk/upload_presse/Communique_-_Lamberet_SAS_-_11052015_-_en.pdf",
+          "official": true,
+          "published": "2015-05-11"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "Lamberet",
+        "中航工业",
+        "Prive Holding",
+        "Schmitz Cargobull"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "投资并购",
+        "竞争格局",
+        "供应链"
       ]
     },
     {
