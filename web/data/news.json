@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:45:15+00:00",
+  "updatedAt": "2026-12-30T07:45:28+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -683,6 +683,39 @@
       ],
       "policy": {
         "phase": "执行通报"
+      }
+    },
+    {
+      "id": "227c697571cf20f4",
+      "key": "fr-permis-b-alternative-fuel-4250",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/eli/decret/2026/12/26/INTS2630036D/jo/texte",
+        "name": "法国政府公报（JORF）",
+        "official": true
+      },
+      "image": "",
+      "title": "法国普通B照放宽至4250公斤替代燃料车辆",
+      "summary": "法国政府公报十二月二十九日发布第2026-1261号法令，次日生效。持B类驾照满两年可驾驶总质量超过3500公斤且不超过4250公斤、全部或部分采用替代燃料的车辆，房车除外；牵引挂车时组合总质量不得超过5000公斤。持BE类驾照满两年者可驾驶同等质量的替代燃料牵引车搭配不超过3500公斤的挂车。法令修改的是驾驶许可范围，不改变整车原有认证类别。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-26",
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已生效"
       }
     },
     {
