@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-30T07:45:28+00:00",
+  "updatedAt": "2026-12-30T09:45:17+00:00",
   "items": [
+    {
+      "id": "dddc5d6b4c28b193",
+      "key": "es-dgt-public-statement-gradual-registration-resumption-dec30",
+      "source": {
+        "url": "https://cadenaser.com/nacional/2026/12/30/la-dgt-retoma-la-matriculacion-de-vehiculos-tras-el-ciberataque-cadena-ser/",
+        "name": "Cadena SER（Servimedia，引述DGT声明）",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙DGT公开确认恢复车辆注册，优先资料齐全申请",
+      "summary": "西班牙媒体十二月三十日转引交通总局DGT公开声明，确认自前一天下午至当天上午已经逐步恢复车辆注册，优先办理资料齐全的申请，再于后续数日扩大范围。线上服务拟分阶段恢复，部分业务仍通过现场方式办理。DGT尚未公布全面恢复日期、各类别商用车实际登记完成量或统一跨年追溯规则；临时行驶许可不能直接视为正式上牌完成。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "documents": [
+        {
+          "name": "El País（转引DGT同日声明）",
+          "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+          "official": false,
+          "published": "2026-12-30"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
+    },
     {
       "id": "a8584890ca4a6ae4",
       "key": "de-bsr-1000004060-tender-extension-jan27",
