@@ -527,7 +527,8 @@
           "url": "https://ghandharaautomobiles.com.pk/uploads/files/CBS_Presentation_2026.pdf#page=6"
         }
       ],
-      "id": "79e1b688af21"
+      "id": "79e1b688af21",
+      "facilityId": "pk-qasim-ghandhara"
     },
     {
       "brand": "宇通",
@@ -4491,6 +4492,257 @@
         {
           "name": "Contrapunto｜工厂货运卡车装配实地报道",
           "url": "https://contrapunto.com/economia/empresas/jac-motors-venezuela-ensambla-mas-de-50-vehiculos-diarios-en-su-planta-de-yaracuy/"
+        }
+      ]
+    },
+    {
+      "id": "pk-qasim-ghandhara-dongfeng",
+      "brand": "东风",
+      "country": "巴基斯坦",
+      "region": "南亚",
+      "city": "卡拉奇卡西姆港",
+      "lat": 24.806,
+      "lon": 67.352,
+      "verifiedAt": "2026-12-30",
+      "site": "Ghandhara 卡西姆港组装厂",
+      "mode": "CKD",
+      "status": "投产",
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "partner": "Ghandhara Automobiles 通过子公司 Ghandhara DF 经营东风卡车 CKD 业务，集团同时从事整车进口。",
+      "models": "东风商用车及东风轻型车。产品目录包含牵引车、自卸车和载货车，未逐款披露组装比例。",
+      "milestone": "集团沿革将东风商用车和轻型车业务分别追溯至2011年和2013年。2026年11月业绩说明材料确认卡西姆港厂组装东风、江淮和五十铃车辆。各业务起始年份未作为首车下线日。",
+      "capacity": "2026财年披露全厂单班年产能11,000辆，三个品牌合计组装11,673辆，未单列东风产量。",
+      "investment": "未核实东风单独投资额。",
+      "verification": "运营方披露 CKD 与整车进口两种业务。本项目与江淮共用厂区，产能和产量不可跨品牌重复加总。",
+      "sources": [
+        {
+          "name": "Ghandhara Automobiles｜2026财年说明会，集团分工与制造设施",
+          "url": "https://ghandharaautomobiles.com.pk/uploads/files/CBS_Presentation_2026.pdf"
+        },
+        {
+          "name": "Ghandhara Automobiles｜2025财年卡车厂业务",
+          "url": "https://ghandharaautomobiles.com.pk/uploads/files/files/CBS_Presentation_2025.pdf"
+        }
+      ],
+      "facilityId": "pk-qasim-ghandhara"
+    },
+    {
+      "id": "bf-bobo-naigaiba-sinotruk",
+      "brand": "中国重汽",
+      "country": "布基纳法索",
+      "region": "非洲",
+      "city": "博博迪乌拉索（产业园所在城市示意）",
+      "lat": 11.18,
+      "lon": -4.29,
+      "verifiedAt": "2026-12-30",
+      "site": "Naigaiba 重卡组装项目",
+      "mode": "SKD",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "Naigaiba Auto Industrie 在布基纳法索组装中国重汽车辆。Kangala Holding 在其业务目录中列出该组装商。",
+      "models": "T7S 牵引车。运营方也列有 HOWO 6×4 和 TX 自卸车，未确认这些车型使用同一散件方案。",
+      "milestone": "据运营方厂史，2022年启动博博迪乌拉索41公顷产业园建设，2023年与中国重汽建立制造合作，同年工厂启用、首车下线。另有 T7S 车队的本地组装交付案例，未注明交付日期。",
+      "capacity": "年产能与连续产量未披露。",
+      "investment": "未核实项目投资额。",
+      "verification": "当地组装商明确 T7S 使用 SKD 套件，集团资料可核实其组装业务。瓦加杜古另有总部及车间，具体批次的作业车间、当前排产和客户身份待核。",
+      "sources": [
+        {
+          "name": "Naigaiba｜厂史、开工与首车下线",
+          "url": "https://naigaiba.com/fr/about"
+        },
+        {
+          "name": "Naigaiba｜T7S 散件组装及交付案例",
+          "url": "https://naigaiba.com/projects/logistics-fleet-delivery"
+        },
+        {
+          "name": "Naigaiba｜总部与产业园区位",
+          "url": "https://naigaiba.com/fr/contact"
+        },
+        {
+          "name": "Kangala Holding｜卡车制造业务",
+          "url": "https://kangalaholding.com/fr/companies/naigaiba"
+        },
+        {
+          "name": "Naigaiba｜中国重汽产品线",
+          "url": "https://naigaiba.com/manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "ir-tabriz-siba-faw",
+      "brand": "一汽解放",
+      "country": "伊朗",
+      "region": "中东",
+      "city": "东阿塞拜疆省大不里士（城市示意）",
+      "lat": 38.08,
+      "lon": 46.29,
+      "verifiedAt": "2026-12-30",
+      "site": "Siba Motor 大不里士卡车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "partner": "当地生产企业 Siba Motor 与中国一汽合作。德黑兰总部兼有维修与备件职能。",
+      "models": "FAW 牵引车、卡车底盘及轻型卡车，具体在产车型待核。",
+      "milestone": "2024年4月17日当地行业资料介绍大不里士生产基地的装配车间和散件仓库，列明 FAW 卡车生产业务。2026年9月的企业资料仍列有当地组装职能，未公布最近批次。",
+      "capacity": "未核实年产能及当前产量。",
+      "investment": "未核实投资额。",
+      "verification": "两份企业和行业资料均指向大不里士，未获厂方当前排产记录。仅有 CKD 仓库信息不足以判断各款车型的装配深度。",
+      "sources": [
+        {
+          "name": "ACT Group｜Siba Motor 厂区与 FAW 产品",
+          "url": "https://actgroup.ir/siba-motor/"
+        },
+        {
+          "name": "Hormuz Index｜Siba Motor 生产及售后地点",
+          "url": "https://hormuz.group/companies/siba-motor-company/"
+        }
+      ]
+    },
+    {
+      "id": "bd-aci-foton-ckd",
+      "brand": "福田",
+      "country": "孟加拉国",
+      "region": "南亚",
+      "city": "厂址待核（仅作国别示意）",
+      "lat": 23.69,
+      "lon": 90.35,
+      "verifiedAt": "2026-12-30",
+      "site": "ACI Motors 商用车 CKD 合作协议",
+      "mode": "CKD",
+      "status": "签约",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "ACI Motors Ltd. 与福田汽车集团签订独家经销及本地 CKD 组装协议。",
+      "models": "商用车。经销范围含皮卡、自卸车、搅拌车等，未核实其中哪些车型纳入装配。",
+      "milestone": "2018年8月27日双方在 ACI 总部签约。同期报道披露建厂意向，未取得可核实该协议后续建厂及下线情况的材料。",
+      "capacity": "未核实产线规模。",
+      "investment": "签约时未披露投资额。",
+      "verification": "合作方公告明确包含本地组装条款。仅确认历史签约，当前履行情况待核，未将经销产品或签约地当作工厂产出和厂址。",
+      "sources": [
+        {
+          "name": "ACI 集团｜福田本地组装与经销协议",
+          "url": "https://www.aci-bd.com/all-news/agreement-signed-between-foton-motor-group-aci-motors.html"
+        },
+        {
+          "name": "The Daily Star｜福田当时的建厂意向",
+          "url": "https://www.thedailystar.net/news/business/chinas-foton-assemble-vehicles-bangladesh-1625551"
+        }
+      ]
+    },
+    {
+      "id": "br-sc-deepway",
+      "brand": "深向",
+      "country": "巴西",
+      "region": "拉美",
+      "city": "圣卡塔琳娜州（候选州示意，城市未定）",
+      "lat": -27.25,
+      "lon": -50.4,
+      "verifiedAt": "2026-12-30",
+      "site": "DeepWay 巴西电动重卡本地化计划",
+      "mode": "规划组装",
+      "status": "规划",
+      "products": [
+        "重卡"
+      ],
+      "partner": "深向南美团队披露与州政府沟通选址，未公布当地制造或合资伙伴。",
+      "models": "首款拟进口车型为 Starway 6×4 纯电动重卡。未来本地组装车型待定。",
+      "milestone": "2026年9月15日，深向南美负责人在专访中提出先进口整车，计划在2029至2030年间推进 SKD，随后争取转入 CKD。尚未核实最终选址或开工。",
+      "capacity": "未披露设计产能。首批约100辆为进口计划。",
+      "investment": "2027至2030年拟投入约1亿巴西雷亚尔，涵盖进口、分销、服务网络和工厂，未单列建厂金额。",
+      "verification": "依据企业负责人访谈列为规划。未核实投资到账、施工或下线，未计入已实施的 KD 项目。",
+      "sources": [
+        {
+          "name": "Transporte Moderno｜深向南美负责人 Guan Wang 专访",
+          "url": "https://transportemoderno.com.br/2026/09/15/deepway-anuncia-entrada-no-brasil-e-preve-fabrica-em-sc-ate-2030/"
+        }
+      ]
+    },
+    {
+      "id": "ru-vladivostok-sollers-st6",
+      "brand": "江淮",
+      "country": "俄罗斯",
+      "region": "中亚及独联体",
+      "city": "符拉迪沃斯托克（城市示意）",
+      "lat": 43.12,
+      "lon": 131.89,
+      "verifiedAt": "2026-12-30",
+      "site": "Sollers ST6 皮卡原组装线（江淮平台）",
+      "mode": "本地组装",
+      "status": "已停产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "当地生产方为 Sollers 旗下 Automobile Industrial Technologies。江淮为基础车型来源，未确认中方持股。",
+      "models": "Sollers ST6 四驱皮卡，由江淮 T6 衍生，以当地品牌销售。",
+      "milestone": "2023年9月11日 Sollers 发布量产下线消息。2025年1月乌里扬诺夫斯克生产线启动，AUTOSTAT 确认原址 ST6 生产已经结束并全部转移。",
+      "capacity": "原址 ST6 年产能未核实。",
+      "investment": "未核实单独投资额。",
+      "verification": "俄方公告确认原址量产，车型来源及转产据行业媒体。停产仅指原址 ST6 产线，未据此判断整个厂区停业。",
+      "sources": [
+        {
+          "name": "Sollers｜符拉迪沃斯托克 ST6 量产",
+          "url": "https://www.sollers-auto.com/en/press-center/news-and-events/sollers-group-launches-serial-production-of-pickup-trucks-at-relaunched-plant-in-vladivostok/"
+        },
+        {
+          "name": "AUTOSTAT｜ST6 与江淮 T6 的车型关系",
+          "url": "https://eng.autostat.ru/news/24074/"
+        },
+        {
+          "name": "AUTOSTAT｜原址停产与转移",
+          "url": "https://eng.autostat.ru/news/25768/"
+        },
+        {
+          "name": "Sollers｜新厂区投产",
+          "url": "https://sollers-auto.com/press-center/news/gruppa-sollers-nachala-proizvodstvo-pikapov-sollers-st6-i-st8-po-tekhnologii-polnogo-tsikla-v-ulyano/"
+        }
+      ]
+    },
+    {
+      "id": "ru-ulyanovsk-uaz-st6",
+      "brand": "江淮",
+      "country": "俄罗斯",
+      "region": "中亚及独联体",
+      "city": "乌里扬诺夫斯克（城市示意）",
+      "lat": 54.32,
+      "lon": 48.4,
+      "verifiedAt": "2026-12-30",
+      "site": "UAZ 工厂 Sollers ST6 皮卡生产线（江淮平台）",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "俄方 Sollers 在乌里扬诺夫斯克汽车厂（UAZ）组织生产。按江淮衍生车型收录，中方投资或授权合同细节未核实。",
+      "models": "基于江淮 T6 的 Sollers ST6 皮卡。与 ST8 共用部分生产设施。",
+      "milestone": "2025年1月30日 Sollers 宣布 ST6 和 ST8 首批量产车下线。厂内新增130米焊接线和底盘装配线，改造涂装及总装设施，承接符拉迪沃斯托克原有 ST6 生产。",
+      "capacity": "官方列明 UAZ 全厂设计年产能11万辆，含多种车型，未单列 ST6。",
+      "investment": "未核实该车型独立投资额。",
+      "verification": "集团公告与厂区资料确认当地工艺，行业媒体说明车型渊源和迁移。原址与现址分别保留，不能作为两处同时在产的基地。",
+      "sources": [
+        {
+          "name": "Sollers｜乌里扬诺夫斯克全工序生产启动",
+          "url": "https://sollers-auto.com/press-center/news/gruppa-sollers-nachala-proizvodstvo-pikapov-sollers-st6-i-st8-po-tekhnologii-polnogo-tsikla-v-ulyano/"
+        },
+        {
+          "name": "Sollers 集团｜UAZ 产品与全厂产能",
+          "url": "https://www.sollers-auto.com/en/about/assets/"
+        },
+        {
+          "name": "AUTOSTAT｜ST6 车型来源",
+          "url": "https://eng.autostat.ru/news/24074/"
+        },
+        {
+          "name": "AUTOSTAT｜生产转移情况",
+          "url": "https://eng.autostat.ru/news/25768/"
         }
       ]
     }

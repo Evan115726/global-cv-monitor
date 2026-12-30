@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:45:17+00:00",
+  "updatedAt": "2026-12-30T12:44:13+00:00",
   "items": [
     {
       "id": "dddc5d6b4c28b193",
@@ -39,6 +39,225 @@
       "policy": {
         "phase": "执行通报"
       }
+    },
+    {
+      "id": "2abb15c7ff1c73c8",
+      "key": "nl-ebusco-gotion-annex-ix-filing-20261229",
+      "source": {
+        "url": "https://www.ebusco.com/ebusco-publishes-an-information-document-1226/",
+        "name": "Ebusco",
+        "official": true
+      },
+      "image": "",
+      "title": "Ebusco披露国轩转股上市文件，计入高管奖励股份后国轩预计持股15.25%",
+      "summary": "荷兰电动客车制造商Ebusco披露，已于12月29日收盘后向荷兰金融市场管理局提交新股上市信息文件。国轩德国公司拟获64,788,732股，单独计算转股后预计持股15.26%。若同时计入拟向首席财务官发行的216,262股奖励股份，国轩预计持股15.25%。该文件未经监管机构审核批准，股份是否已发行仍待确认。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "documents": [
+        {
+          "name": "Ebusco｜附件九上市信息文件",
+          "url": "https://www.ebusco.com/wp-content/uploads/Ebusco-Annex-IX-Document-29-December-2026.pdf",
+          "official": true,
+          "published": "2026-12-29"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "国轩高科",
+        "Gotion GmbH",
+        "Ebusco"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "投资并购"
+      ]
+    },
+    {
+      "id": "6bdfa69bc694edb6",
+      "key": "br-campinas-concession-2027-session-notice",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/30/campinas-sp-marca-licitacao-dos-onibus-para-10-de-marco-de-2027-apos-prefeito-prometer-conclusao-em-fevereiro-veja-historico-de-mais-de-dez-anos-de-tentativas/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西坎皮纳斯公布公交特许经营招标日程，拟于2027年3月举行公开招标会议",
+      "summary": "据巴西《交通日报》报道，坎皮纳斯市于十二月三十日在联邦官方公报公布公交招标日程。投标企业须于2027年3月3日在圣保罗证券交易所提交文件，公开会议定于同月10日举行。项目涵盖常规公交、无障碍接送、枢纽和快速公交车站管理、电子票务及运营监控，本次招标尚未确定车辆采购量。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "坎皮纳斯市政府"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "商业模式"
+      ]
+    },
+    {
+      "id": "cefcfd16698c3f53",
+      "key": "uz-tashkent-2027-city-transport-plan-dec26",
+      "source": {
+        "url": "https://www.gazeta.uz/ru/2026/12/30/city/",
+        "name": "Gazeta.uz",
+        "official": false
+      },
+      "image": "https://www.gazeta.uz/media/img/2026/12/aj6ojfmekoqbarmDWSH17986050164363_214372_og.webp?r=1798610556",
+      "title": "塔什干提出2027年采购500辆公交车，拟增设快速公交专用道",
+      "summary": "据乌兹别克斯坦媒体Gazeta.uz报道，总统主持的会议听取了塔什干2027年基础设施计划，拟采购500辆公交车，在8条街道增设合计30.1公里的快速公交专用道。会议还提出在10条线路投入200辆公交车，连接市区和周边地区。报道未说明这批线路用车是否来自拟购车辆，也未明确供应商与动力类型。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "塔什干市"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
+    {
+      "id": "3a22b2a1c0dc7f73",
+      "key": "cz-prague-dpp-electric-midibus-framework-tender-909159",
+      "source": {
+        "url": "https://ted.europa.eu/cs/notice/-/detail/909159-2026",
+        "name": "欧盟 TED · 909159-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "布拉格招标采购最多20辆纯电中巴，车宽一项占20分",
+      "summary": "捷克布拉格公交公司拟选一家供应商签订纯电中巴框架协议，采购上限为20辆，实际数量取决于后续订单。价格占55分，不含动力电池的车辆质保占25分，最低质保期为60个月。车宽不超过2.45米可获20分，2.46至2.55米不得分，超过2.55米将被淘汰。采购方还保留增购替换电池的选择权。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "捷克"
+      ],
+      "companies": [
+        "布拉格公交公司 DPP"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "feb23b119d179cf3",
+      "key": "ro-constanta-ctbus-25-ev-charging-tender-908512",
+      "source": {
+        "url": "https://ted.europa.eu/ro/notice/-/detail/908512-2026",
+        "name": "欧盟 TED · 908512-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "罗马尼亚康斯坦察将25辆电动公交和34座充电设施合并招标",
+      "summary": "罗马尼亚康斯坦察市拟采购25辆12米纯电动公交车及34座充电设施，包括9座快充和25座慢充。两个项目分别对应10辆和15辆车，合并签订一份合同并分开验收。供应商负责充电设施的安装、测试与投运，电网接入工程由采购方另行安排。报价占40分，牵引电耗和车辆续航各占15分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [
+        "康斯坦察市政府"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "97ac41050b29d28d",
+      "key": "pl-kielce-rpziuk-tipper-lease-910570",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/910570-2026",
+        "name": "欧盟 TED · 910570-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰凯尔采市政企业拟租用两辆自卸作业车，要求固定利率和期末买断",
+      "summary": "波兰凯尔采市政企业RPZiUK通过经营租赁招标引进两辆带自卸上装的班组作业车。招标要求首付10%，采用固定利率，租金分47个月支付，期末按租赁物不含税价值的1%另加增值税买断。评标时价格占80分，交期及质保期后的巡检服务各占10分，提供24个月保外巡检可获该项满分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "RPZiUK"
+      ],
+      "products": [
+        "中轻卡",
+        "专用车"
+      ],
+      "tags": [
+        "金融租赁",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "22fe7e425c31dd48",
+      "key": "pt-ambisousa-soma-biowaste-contract-20261222",
+      "source": {
+        "url": "https://ted.europa.eu/pt/notice/-/detail/908300-2026",
+        "name": "欧盟 TED · 908300-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "葡萄牙SOMA获八辆生物垃圾收集车合同，覆盖两个总重级别",
+      "summary": "葡萄牙跨市废弃物处理企业Ambisousa公布生物垃圾收集车采购结果。SOMA Environmental Solutions取得两个标段，合同总额为1,576,000欧元，签约日期为十二月二十二日。其中一个标段为5辆总重14至16吨的车辆，另一个为3辆总重3.5吨的车辆。两个标段均只有一家投标，公告未确认车辆交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "葡萄牙"
+      ],
+      "companies": [
+        "Ambisousa",
+        "SOMA Environmental Solutions"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单"
+      ]
     },
     {
       "id": "a8584890ca4a6ae4",
@@ -756,6 +975,133 @@
       "policy": {
         "phase": "已生效"
       }
+    },
+    {
+      "id": "66b03affc234e5ba",
+      "key": "in-ashok-leyland-hlfl-ndl-effective-20261229",
+      "source": {
+        "url": "https://nsearchives.nseindia.in/corporate/ASHOK_30122026090713_59PR.pdf",
+        "name": "阿肖克雷兰德｜印度国家证券交易所披露的公司新闻稿",
+        "official": true
+      },
+      "image": "",
+      "title": "阿肖克雷兰德旗下车辆金融公司并入NDL Ventures，重组已生效",
+      "summary": "印度商用车企业阿肖克雷兰德公告，旗下车辆金融公司Hinduja Leyland Finance并入NDL Ventures的方案于十二月二十九日生效。孟买公司法庭于十一月三日批准方案，合并基准日为四月一日。原金融公司的业务、资产、权利和债务由存续公司承接，原公司解散且无需清算。NDL Ventures成为集团重要上市子公司。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "阿肖克雷兰德",
+        "Hinduja Leyland Finance",
+        "NDL Ventures"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "投资并购",
+        "车辆融资"
+      ]
+    },
+    {
+      "id": "efb022955103196a",
+      "key": "in-jk-mobility-jsw-ampstar-tyres-service-202612",
+      "source": {
+        "url": "https://www.autocarpro.in/news/jk-mobility-solutions-signs-tyre-as-a-service-deal-with-jsw-greentech-for-ampstar-electric-buses-136872",
+        "name": "Autocar Professional",
+        "official": false
+      },
+      "image": "",
+      "title": "印度JSW Greentech为Ampstar电动客车和卡车签订长期轮胎服务协议",
+      "summary": "印度JK轮胎旗下车队服务企业JK Mobility Solutions与JSW Greentech签订长期轮胎服务协议，覆盖Ampstar品牌的电动客车和卡车。协议将轮胎全寿命管理与胎压监测结合，旨在减少车辆停驶并控制使用成本。报道未披露覆盖车辆数、具体合同年限及费用结算标准。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "JK Mobility Solutions",
+        "JSW Greentech"
+      ],
+      "products": [
+        "客车",
+        "重卡"
+      ],
+      "tags": [
+        "零部件",
+        "售后服务",
+        "商业模式"
+      ]
+    },
+    {
+      "id": "88ea700b2bd41d79",
+      "key": "us-fmc-2026-0595-pierpass-consultation",
+      "source": {
+        "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26369/in-the-matter-of-west-coast-marine-terminal-operators-agreement-fmc-no-201143",
+        "name": "美国联邦公报 · 联邦海事委员会",
+        "official": true
+      },
+      "image": "",
+      "title": "美国就洛杉矶、长滩两港集卡预约制度及闸口收费征求意见",
+      "summary": "美国联邦海事委员会就洛杉矶港和长滩港的集装箱卡车进闸政策公开征求意见，截止日为2027年3月1日。两港自2018年调整制度后实行强制预约，高峰及非高峰时段均收取交通缓解费。调查将评估工作日拥堵是否缓解、非高峰服务成本是否合理及不同时段的费用分摊是否公平，尚未决定调整收费。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "美国联邦海事委员会"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "公开征询"
+      }
+    },
+    {
+      "id": "973aa438e9f4f4d4",
+      "key": "mx-daimler-truck-saltillo-jan27-workweek",
+      "source": {
+        "url": "https://transporte.mx/daimler-truck-saltillo-baja-a-46-horas-la-jornada-en-enero/",
+        "name": "Transporte.mx",
+        "official": false
+      },
+      "image": "",
+      "title": "戴姆勒卡车墨西哥萨尔蒂约工厂计划将标准周工时缩至46小时",
+      "summary": "墨西哥媒体Transporte.mx援引工厂内部通知报道，戴姆勒卡车萨尔蒂约工厂计划在2027年一月将工会员工的标准周工时从48小时调至46小时。为保障年初生产，厂方同时要求第一班和第二班员工每周加班2.5小时。通知所列安排仅涉及当月，报道未披露产量目标或人员调整。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "戴姆勒卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产"
+      ]
     },
     {
       "id": "f6724692332be83b",
@@ -2817,6 +3163,37 @@
       ],
       "tags": [
         "车队运营"
+      ]
+    },
+    {
+      "id": "89c7631434a2a76e",
+      "key": "pl-bogatynia-ecovia-zonson-contract-20261223",
+      "source": {
+        "url": "https://bogatynia.pl/aktualnosci/podpisanie-umowy-na-zakup-autobusow-elektrycznych/",
+        "name": "博加蒂尼亚市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰博加蒂尼亚签约采购三辆Zonson纯电动公交车",
+      "summary": "波兰博加蒂尼亚市政府十二月二十三日与ECOVIA签订三辆纯电动公交车采购合同，含税金额为6,808,050.00波兰兹罗提。供货方选用Zonson品牌，车辆将配备乘客信息、售票、监控和客流统计系统，计划于2027年八月底前交付。市政府还计划另购三台移动充电设备，具体采购日期未披露。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Zonson",
+        "ECOVIA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -10319,6 +10696,37 @@
       "id": "302eb87873ce5a50"
     },
     {
+      "id": "98e5e8b204e126f4",
+      "key": "br-deepway-starway-entry-santa-catarina-roadmap-202609",
+      "source": {
+        "url": "https://transportemoderno.com.br/2026/09/15/deepway-anuncia-entrada-no-brasil-e-preve-fabrica-em-sc-ate-2030/",
+        "name": "Transporte Moderno",
+        "official": false
+      },
+      "image": "",
+      "title": "深向披露巴西电动重卡进入计划，拟先进口再组装",
+      "summary": "深向南美负责人在九月接受巴西媒体采访时表示，公司拟从中国进口Starway 6×4纯电动重卡，首批商业进口计划约100辆，当时尚未与潜在客户签约。公司正与圣卡塔琳娜州评估设厂条件，拟在2029至2030年间转向SKD组装，后续再推进CKD。约一亿雷亚尔的投资计划还包括进口、分销和服务网络。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-09-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "深向"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "市场进入",
+        "海外建厂",
+        "新能源"
+      ]
+    },
+    {
       "key": "volvo-tuve-electric-series-2026",
       "source": {
         "url": "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/sep/volvo-starts-series-production-of-electric-trucks-with-up-to-700.html",
@@ -11252,6 +11660,39 @@
         "新能源"
       ],
       "id": "028507337f5e287f"
+    },
+    {
+      "id": "2dd68291e7028c6d",
+      "key": "in-tgsrtc-evey-olectra-1085-gcc-awards-20260223",
+      "source": {
+        "url": "https://www.autocarpro.in/news/tgsrtc-awards-olectra-unit-order-for-1085-e-buses-worth-rs-1800-cr-131322",
+        "name": "Autocar Professional",
+        "official": false
+      },
+      "image": "",
+      "title": "印度特伦甘纳邦发出两份授标函，Evey Trans获1,085辆电动公交运营项目",
+      "summary": "印度特伦甘纳邦道路运输公司向Evey Trans发出两份授标函，涉及1,085辆城市纯电动公交车，包括1,025辆非空调车和60辆空调车。项目采用为期12年的总成本合同模式，Evey Trans负责向Olectra采购车辆并承担运营，Olectra负责合同期内的维保。按授标时安排，车辆将在20个月内分批交付。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2026-02-23",
+      "eventDate": "2026-02-23",
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "Evey Trans",
+        "Olectra Greentech",
+        "TGSRTC"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "车队运营",
+        "新能源"
+      ]
     },
     {
       "source": {
@@ -12846,6 +13287,38 @@
       "id": "927387dd53548623"
     },
     {
+      "id": "41b701e8d160390b",
+      "key": "gb-pelican-yutong-te7-support-launch-plan-202501",
+      "source": {
+        "url": "https://pelicanyutong.co.uk/zero-emission-yutong-truck-range-to-be-launched-in-the-uk-by-pelican/",
+        "name": "Pelican Engineering",
+        "official": true
+      },
+      "image": "https://pelicanyutong.co.uk/wp-content/uploads/2025/01/T75e-YUtongElectricTruck.jpg",
+      "title": "宇通拟通过英国客车合作伙伴Pelican引进7.5吨电动卡车",
+      "summary": "英国经销商Pelican Engineering在一月公告中披露，计划于2025年第二季度在英国推出宇通7.5吨纯电动卡车，由其负责销售和服务。该企业此前已在英国与宇通合作开展电动客车业务。公告正文将拟推出的车型称为TE7，可适配厢式、自卸和侧帘等上装，拟由卡斯尔福德总部团队提供售后支持。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-01-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "宇通",
+        "Pelican Engineering"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "市场进入",
+        "渠道拓展",
+        "新能源"
+      ]
+    },
+    {
       "key": "farizon-jameel-distribution-au",
       "source": {
         "url": "https://alj.com/en/news/jameel-motors-and-geely-farizon-enter-australian-market-with-distribution-of-new-energy-vehicles/",
@@ -13546,6 +14019,37 @@
       "image": "",
       "outbound": true,
       "id": "634bf36fdfb75773"
+    },
+    {
+      "id": "d5cd74572da77da4",
+      "key": "be-de-lijn-byd-92-12m-order-202401",
+      "source": {
+        "url": "https://delijn.prezly.com/de-lijn-bestelt-92-standaard-e-bussen-bij-byd-europe",
+        "name": "De Lijn",
+        "official": true
+      },
+      "image": "",
+      "title": "比利时De Lijn向比亚迪欧洲订购92辆纯电动公交车",
+      "summary": "比利时弗拉芒地区公交运营商De Lijn向比亚迪欧洲订购92辆12米纯电动公交车，投资超过四千三百万欧元。该批车辆计划在匈牙利生产，按当时安排自2025年初起交付，配置电动无障碍坡板和车内信息屏。双方框架协议上限为500辆，运营商同时保留与Van Hool和VDL的框架协议。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-01-04",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时"
+      ],
+      "companies": [
+        "比亚迪",
+        "De Lijn"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
     },
     {
       "key": "byd-ride-creator-hvip-202401",
