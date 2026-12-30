@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:36:25+00:00",
+  "updatedAt": "2026-12-30T02:45:15+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -653,6 +653,37 @@
         "客户订单",
         "售后服务"
       ]
+    },
+    {
+      "id": "e465383458b2f797",
+      "key": "es-dgt-faconauto-provisional-vehicle-documents-dec29",
+      "source": {
+        "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/29/ciberataque-dgt-paraliza-matriculaciones-frena-examenes-conducir-fecha-restablecer-servicio/00031798549123135711783.htm",
+        "name": "La Voz de Galicia（引述Faconauto）",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙Faconauto确认新车临时文件可办理，正式登记文件仍受阻",
+      "summary": "西班牙当地媒体十二月二十九日傍晚报道，DGT新车线上登记业务部分恢复。汽车经销商协会Faconauto确认，经销商可向客户提供临时行驶许可和临时车辆技术文件，但尚不能取得正式文件。其他业务如车辆过户仍然受阻。该报道未披露商用车各类别具体登记结果；正式注册完成情况、跨年统计追溯安排和全面恢复日期仍待官方确认。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
     },
     {
       "id": "f6724692332be83b",
