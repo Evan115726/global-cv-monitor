@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:46:31+00:00",
+  "updatedAt": "2026-12-30T00:36:25+00:00",
   "items": [
     {
       "id": "a8584890ca4a6ae4",
@@ -461,6 +461,200 @@
       ]
     },
     {
+      "id": "82b831d18ee82e0f",
+      "key": "nl-ebusco-gotion-partial-conversion-agreement-202612",
+      "source": {
+        "url": "https://www.ebusco.com/gotion-to-convert-eur-4-6-million-of-its-convertible-loan-into-ebusco-shares-further-strengthening-ebuscos-balance-sheet-and-ebusco-confirms-progress-on-its-eur-12-million-equity-investment/",
+        "name": "Ebusco",
+        "official": true
+      },
+      "image": "",
+      "title": "国轩与荷兰电动客车商Ebusco达成部分债转股协议，发行后持股拟升至15.26%",
+      "summary": "Ebusco宣布与国轩高科旗下德国公司达成协议，拟将可转贷款中的四百六十万欧元按每股0.071欧元转股。公司预计在年底前发行64,788,732股新股，届时国轩持股比例将由1.74%升至15.26%。因股权登记日已过，这批新股在次年一月的临时股东大会上没有表决权。公告尚未确认发行完成。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "国轩高科",
+        "Gotion GmbH",
+        "Ebusco"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "投资并购",
+        "战略合作"
+      ]
+    },
+    {
+      "id": "67212fdcb4d2e9d2",
+      "key": "id-mayasari-invi-higer-22-handover-20261228",
+      "source": {
+        "url": "https://mix.co.id/read/103936/percepat-elektrifikasi-transjakarta-invi-serahkan-22-unit-bus-listrik-higer-ke-mayasari-bakti",
+        "name": "MIX Marcomm",
+        "official": false
+      },
+      "image": "",
+      "title": "印尼invi向雅加达公交运营商Mayasari Bakti交付22辆海格电动客车",
+      "summary": "印尼商用电动车供应商invi在Cibubur车场向Mayasari Bakti移交22辆海格快速公交客车，车长12米，采用纯电驱动，拟用于雅加达公交系统。这批车属于运营商第二阶段采购的73辆电动公交车。双方直接开展商业合作，省政府负责监管。报道未逐车确认上线运营时间。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "苏州金龙",
+        "invi",
+        "Mayasari Bakti"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "e4ee9789699d1979",
+      "key": "kz-kazakhmys-express4kz-kamaz43118-10-fleet-202612",
+      "source": {
+        "url": "https://www.kazakhmys.kz/ru/news/kazaxmys-obnovliaet-transportnyi-park-postupilo-10-novyx-vaxtovyx-avtobusov",
+        "name": "Kazakhmys",
+        "official": true
+      },
+      "image": "",
+      "title": "哈萨克铜业车队新增10辆矿区通勤车，首批三辆已抵达使用单位",
+      "summary": "哈萨克铜业集团披露，旗下企业车队新增10辆采用卡玛斯底盘的矿区通勤车，车辆将列入合作方Express 4KZ的资产负债表。三辆已到达卡拉盖雷生产单位，另五辆拟发往杰兹卡兹甘、两辆拟发往巴尔喀什。集团另称，合作方年内还采购了90辆普通客车，包括40辆宇通和50辆巴甫洛沃客车。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "Kazakhmys",
+        "Express 4KZ",
+        "卡玛斯",
+        "宇通"
+      ],
+      "products": [
+        "客车",
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "d0d3c4fd0787b46f",
+      "key": "be-nl-simonloos-heiwo-albert-heijn-wetstraat-electric-rigid-202612",
+      "source": {
+        "url": "https://www.transport-online.nl/149625/simon-loos-ontwikkelt-speciale-elektrische-bakwagen-voor-lastige-loslocatie-albert-heijn/",
+        "name": "Transport Online",
+        "official": false
+      },
+      "image": "",
+      "title": "为适配安特卫普超市卸货入口，Simon Loos与奔驰、Heiwo定制纯电冷藏车",
+      "summary": "比利时安特卫普一家超市的卸货入口存在地面折坡和限高，常规电动厢式货车底盘下的电池包难以安全通过。物流商Simon Loos与奔驰及上装厂Heiwo调整车身尺寸和结构，采用紧凑型制冷机。这批车共六辆，前两辆已抵达荷兰沃赫讷姆，另四辆在途，计划从蒂尔堡出发配送。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "比利时",
+        "荷兰"
+      ],
+      "companies": [
+        "Simon Loos",
+        "奔驰卡车",
+        "Heiwo",
+        "Albert Heijn"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源",
+        "车辆交付"
+      ]
+    },
+    {
+      "id": "894e4fc040a8ee01",
+      "key": "ro-romgaz-bus-minibus-service-tender-202612",
+      "source": {
+        "url": "https://ted.europa.eu/ro/notice/-/detail/904896-2026",
+        "name": "欧盟 TED · 904896-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "罗马尼亚天然气企业Romgaz招标采购客车，将质保期保养纳入合同",
+      "summary": "罗马尼亚天然气企业Romgaz招标采购一辆大客车和三辆小巴，采购范围包含质保期内的规定保养服务。项目估值为3,582,450罗马尼亚列伊，投标截止日为2027年01月29日。报价权重为60%，两类车型的发动机功率、额外质保和行驶噪声分别参与评分，尚未公布中标方。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [
+        "Romgaz"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "2cffa9a68db760d9",
+      "key": "de-kempten-bucher-sweeper-057-26eu-contract-20261221",
+      "source": {
+        "url": "https://ted.europa.eu/de/notice/-/detail/905170-2026",
+        "name": "欧盟 TED · 905170-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "德国肯普滕市与Bucher Municipal签订扫路车合同，招标接受纯电和柴油方案",
+      "summary": "肯普滕市公布卡车式扫路车采购结果，Bucher Municipal获得合同。项目收到三份投标，要求车辆总重不超过16吨、功率至少170千瓦，允许纯电或符合欧六最新版本要求的柴油方案。净报价权重为40%，其余评估技术性能、环保可持续性和维保服务。公告未明确中选车辆的实际动力形式。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "Bucher Municipal"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单",
+        "售后服务"
+      ]
+    },
+    {
       "id": "f6724692332be83b",
       "key": "kz-turkistan-yutong-dmt-first-week-consumption",
       "source": {
@@ -834,6 +1028,131 @@
       "tags": [
         "战略合作",
         "车辆融资"
+      ]
+    },
+    {
+      "id": "021d962e29c730f5",
+      "key": "tr-bursa-burulas-habas-75-battery-bus-agreement-202612",
+      "source": {
+        "url": "https://www.bursa.bel.tr/haber/bursada-75-elektrikli-otobus-icin-imzalar-atildi",
+        "name": "布尔萨市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "土耳其布尔萨市与HABAŞ签署75辆纯电动公交车采购协议",
+      "summary": "布尔萨市政府宣布，市属公交企业BURULAŞ与当地制造商HABAŞ等已签署采购协议。HABAŞ将生产75辆12米纯电动公交车，采用全低地板及无障碍设计。市方预计车辆于2027年三月交付，正在推进快速充电设备采购。该时间为交付计划，尚未确认车队已接收车辆。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "HABAŞ",
+        "BURULAŞ"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "371fce8c8739b9fa",
+      "key": "tr-talay-truckstore-used-50-actros-l-handover-202612",
+      "source": {
+        "url": "https://www.kamyonum.com.tr/haber/Talay-Logistics-Neden-Ilk-Kez-Ikinci-El-Cekici-Aldi/47634",
+        "name": "Kamyonum",
+        "official": false
+      },
+      "image": "",
+      "title": "土耳其Talay首次采购二手牵引车，接收50辆奔驰Actros L",
+      "summary": "土耳其物流商Talay Logistics在伊斯坦布尔接收从TruckStore购入的50辆二手奔驰Actros L，均为2022款。公司财务负责人称，这是车队首次采购二手车，新车交期延长和尽快发车的需要影响了采购决定。车辆将主要用于中东线路，本批交付后公司牵引车总数达到450辆。",
+      "region": "中东",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "Talay Logistics",
+        "奔驰卡车",
+        "TruckStore"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "37d0bb1623f39b56",
+      "key": "de-lit-duvenbeck-all-shares-closing-202612",
+      "source": {
+        "url": "https://www.lit.de/blog/l-i-t-schliesst-uebernahme-der-duvenbeck-gruppe-erfolgreich-ab",
+        "name": "L.I.T. Gruppe",
+        "official": true
+      },
+      "image": "",
+      "title": "德国物流集团L.I.T.完成对Duvenbeck的全资收购",
+      "summary": "L.I.T.集团宣布完成对德国汽车物流企业Duvenbeck全部股权的收购，双方于十月签署协议，交易价格未公开。Duvenbeck在欧洲设有超过五十个网点，提供运输和合同物流服务。收购方表示将继续推进重组，拓展南欧及东欧网络，并计划于2027年第一季度披露双方进一步合作安排。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "L.I.T.",
+        "Duvenbeck"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "投资并购",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "cddaea3de9b2bbcc",
+      "key": "nl-daf-eindhoven-euro7-engine-factory-progress-202612",
+      "source": {
+        "url": "https://www.ttm.nl/energie/euro67/daf-investeert-200-miljoen-euro-in-productie-euro-7-motoren/182013/",
+        "name": "TTM.nl",
+        "official": false
+      },
+      "image": "",
+      "title": "DAF埃因霍温发动机厂欧七改造进度约七成，涉及缸体及缸盖产线迁移",
+      "summary": "荷兰行业媒体援引DAF披露，埃因霍温发动机厂为欧七生产做准备的改造项目于2023年启动，总投资两亿欧元，工程已完成约七成。项目包括将MX-11发动机缸体及缸盖生产线迁到原配件仓库，搬迁期间需维持生产。整体方案涉及101台新设备及24台新增机器人，并配套更新精密测量设备。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "DAF"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "供应链",
+        "零部件"
       ]
     },
     {
@@ -9248,6 +9567,39 @@
       ]
     },
     {
+      "id": "7199dd9ab02286bf",
+      "key": "lu-inflow-stoll-renault-master-40-delivery-202611",
+      "source": {
+        "url": "https://transportmedia.be/fr/2026/11/40-renault-trucks-master-electriques-pour-post-luxembourg/",
+        "name": "Transportmedia",
+        "official": false
+      },
+      "image": "https://transportmedia.be/wp-content/uploads/2026/11/Inflow_Master_Electric-scaled.jpg",
+      "title": "卢森堡邮政旗下INFLOW接收40辆雷诺Master E-Tech纯电厢式车",
+      "summary": "卢森堡邮政旗下物流企业INFLOW通过雷诺卡车当地授权经销商Stoll Trucks接收40辆Master E-Tech纯电厢式车。该批车辆主要用于末端配送，日均行驶约85公里，可在四个场站充电，其中多数场站配有光伏设施。按当时披露的车队构成，新增车辆到位后，超过160辆的车队中约一半为电动车。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-11-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "卢森堡"
+      ],
+      "companies": [
+        "雷诺卡车",
+        "INFLOW",
+        "Stoll Trucks"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
       "key": "byd-br-fenatran-2026",
       "source": {
         "url": "https://www.byd.com/br/da-ultima-milha-as-60-toneladas-BYD-estreia-na-Fenatran-com-bateria-Blade-nos-caminhoes-e-aposta-no-transporte-pesado",
@@ -10090,6 +10442,35 @@
       "id": "387e71eb9ab468a3"
     },
     {
+      "id": "1f5be5cb0740690d",
+      "key": "co-byd-t75-fedetranscarga-exhibit-202608",
+      "source": {
+        "url": "https://www.revistaturbo.com/byd-fedetranscarga-camione-electrico-colombia/",
+        "name": "Revista Turbo",
+        "official": false
+      },
+      "image": "https://www.revistaturbo.com/wp-content/uploads/2026/08/5-3.jpg",
+      "title": "比亚迪在哥伦比亚货运行业大会展示T75纯电城配底盘",
+      "summary": "比亚迪在哥伦比亚巴兰基亚举行的货运与物流企业大会上展示T75纯电动卡车底盘，面向城市货物配送。当地行业媒体披露，该底盘最高载重为4,550公斤，标称单次充电续航超过205公里，动力逆变器采用碳化硅半导体。上述参数来自展会产品介绍，未提供当地车队满载实测结果。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-08-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "比亚迪"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "新能源"
+      ]
+    },
+    {
       "key": "sinotruk-malay-ckd-10000",
       "source": {
         "url": "https://www.chinavehicle.org/news/52208.html",
@@ -10648,6 +11029,36 @@
       "outbound": false,
       "id": "d68a0b9fa638e538",
       "key": "policy-2026-03-25-英国"
+    },
+    {
+      "id": "ca68d0324a8d3809",
+      "key": "id-faw-jiefang-ln4x4-first-kd-rollout-2026",
+      "source": {
+        "url": "https://www.antaranews.com/berita/5484518/truk-berat-china-buka-jalan-baru-kerja-sama-mutualisme-di-indonesia",
+        "name": "安塔拉通讯社·新华社",
+        "official": false
+      },
+      "image": "",
+      "title": "一汽解放在印尼完成首辆LN四驱卡车KD组装，披露当地服务网络",
+      "summary": "印尼安塔拉通讯社援引新华社报道，一汽解放已在印度尼西亚散件组装工厂完成首辆LN四驱卡车组装并下线。报道同时介绍，解放在印尼的服务网络当时包括46个服务站、三个区域中心和配件仓储设施，企业承诺在72小时内到场响应。报道未披露该车型的批量产能或实际下线日期。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-03-19",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度尼西亚"
+      ],
+      "companies": [
+        "一汽解放"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "售后服务"
+      ]
     },
     {
       "id": "82d2d678e6327bb0",
@@ -13158,6 +13569,39 @@
       ],
       "tags": [
         "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "bb633ff0211617a1",
+      "key": "it-cremona-arriva-byd-six-presentation-20230512",
+      "source": {
+        "url": "https://www.autobusweb.com/arriva-italia-sei-byd-elettrici-per-il-tpl-di-cremona/",
+        "name": "AUTOBUS",
+        "official": false
+      },
+      "image": "https://www.autobusweb.com/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-12-at-11.32.44.jpeg",
+      "title": "意大利克雷莫纳展示首批六辆比亚迪电动公交，车场配套夜间充电",
+      "summary": "意大利运营商Arriva Italia在克雷莫纳市政广场展示首批6辆比亚迪纯电公交，属于当时规划的11辆车。车辆长12米，可载82人，配有23个座位，电池容量为348千瓦时。运营方案采用中心车场夜间充电，充满约需七小时。Enel X参与充电设施设计、设备供应和中压电网接入。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2023-05-12",
+      "eventDate": "2023-05-12",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪",
+        "Arriva Italia",
+        "Enel X"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "充换电",
         "车队运营"
       ]
     },

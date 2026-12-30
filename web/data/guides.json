@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-29",
+  "plantsReviewed": "2026-12-30",
   "plants": [
     {
       "brand": "福田",
@@ -4202,6 +4202,295 @@
         {
           "name": "乌兹别克斯坦费尔干纳州政府｜Yozyovon 电动客车项目开工",
           "url": "https://gov.uz/oz/ferghana/news/view/209812"
+        }
+      ]
+    },
+    {
+      "id": "ci-yopougon-yeshi-sinotruk",
+      "brand": "中国重汽",
+      "country": "科特迪瓦",
+      "region": "非洲",
+      "city": "阿比让约普贡工业区 PK 27（区域示意）",
+      "lat": 5.36,
+      "lon": -4.1,
+      "verifiedAt": "2026-12-30",
+      "site": "Yeshi Group 约普贡重卡组装厂",
+      "mode": "本地组装",
+      "status": "在建",
+      "products": [
+        "重卡"
+      ],
+      "partner": "科特迪瓦 Yeshi Group 与中国重汽合作建设，中方提供技术支持。",
+      "models": "重型卡车。电动卡车为后续导入计划。",
+      "milestone": "2026年11月8日举行开工仪式，11月10日中国驻科特迪瓦使馆经商处披露项目占地23公顷，建设期最长36个月。投资方计划用7至10年将零部件本地化配套率提高到25%至30%。",
+      "capacity": "规划年组装5,000辆重型车辆，尚无实产数据。",
+      "investment": "未核实投资金额。",
+      "verification": "科特迪瓦投资促进中心确认区位、合作方及规划产能，使馆材料确认开工节点。未确认设备投用、首车下线及散件拆分程度。",
+      "sources": [
+        {
+          "name": "科特迪瓦投资促进中心 CEPICI｜PK 27 重卡组装项目",
+          "url": "https://fr.linkedin.com/posts/cepici-centre-de-promotion-des-investissements-en-c%C3%B4te-d-ivoire_cepici-investinc%C3%B4tedivoire-activity-7526552476884312064-KbzB"
+        },
+        {
+          "name": "中国驻科特迪瓦使馆经商处｜重卡组装厂开工",
+          "url": "https://ci.mofcom.gov.cn/jmxw/art/2026/art_77beb77340f1426388184c406a410799.html"
+        }
+      ]
+    },
+    {
+      "id": "sn-rufisque-ccbm-sinotruk",
+      "brand": "中国重汽",
+      "country": "塞内加尔",
+      "region": "非洲",
+      "city": "达喀尔大区吕菲斯克（原 Bata 工厂，城市示意）",
+      "lat": 14.72,
+      "lon": -17.27,
+      "verifiedAt": "2026-12-30",
+      "site": "CCBM 吕菲斯克 HOWO 组装厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "CCBM Industries Automobiles 在当地组装中国重汽 HOWO。FBNBank Senegal 为融资合作方。",
+      "models": "HOWO 20立方米车型，具体底盘型号待核。",
+      "milestone": "CCBM 公开展示了吕菲斯克厂内的 HOWO 组装流程。2026年4月1日，CCBM 在原 Bata 厂区签署融资合作协议，目标是扩大生产能力并保障备件供应。首车下线日期未披露。",
+      "capacity": "未核实该车型年产能及扩建完成情况。",
+      "investment": "未核实项目总投资。",
+      "verification": "组装商提供厂址和具体车型装配记录。融资协议没有给出实际增产规模，现有材料不足以区分 CKD 和 SKD。",
+      "sources": [
+        {
+          "name": "CCBM Industries Automobiles｜工厂介绍",
+          "url": "https://ccbmauto.com/fr/a-propos/notre-usine"
+        },
+        {
+          "name": "CCBM｜吕菲斯克 HOWO 20 m³ 组装实录",
+          "url": "https://fr.linkedin.com/posts/ccbmindustries_ccbm-sinotruk-howo-activity-7533911655034843136-taYF"
+        },
+        {
+          "name": "CCBM｜厂区融资合作公告",
+          "url": "https://fr.linkedin.com/posts/ccbmindustries_ccbm-partenariat-sinotruk-activity-7445593626069401600-NsZ7"
+        }
+      ]
+    },
+    {
+      "id": "ph-tarlac-sinotruk",
+      "brand": "中国重汽",
+      "country": "菲律宾",
+      "region": "东南亚",
+      "city": "打拉市（Tarlac，城市示意）",
+      "lat": 15.48,
+      "lon": 120.6,
+      "verifiedAt": "2026-12-30",
+      "site": "中国重汽菲律宾打拉卡车组装厂",
+      "mode": "KD",
+      "status": "历史投产",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "中国重汽菲律宾区域 KD 团队与当地合作方共同推进，合作方法人名称待核。",
+      "models": "卡车，涉及底盘装配及本地货箱制造，首车具体型号待核。",
+      "milestone": "2025年9月5日在打拉市举行首辆整车下线仪式。9月9日行业报道披露当地底盘组装和货箱制造环节。",
+      "capacity": "未披露年产能及连续生产规模。",
+      "investment": "未核实投资金额。",
+      "verification": "中英文行业材料均记录首车下线。按已披露工序归入 KD，未确认 SKD 或 CKD 细分方式，近期生产状态待核。",
+      "sources": [
+        {
+          "name": "提加商用车（车家号）｜中国重汽打拉首车下线",
+          "url": "https://chejiahao.m.autohome.com.cn/info/21946835"
+        },
+        {
+          "name": "第一商用车网（转载）｜菲律宾组装厂首辆整车下线",
+          "url": "https://www-web.itiger.com/hant/news/2566641221"
+        },
+        {
+          "name": "howo-sinotruk.com｜菲律宾工厂首车英文报道",
+          "url": "https://howo-sinotruk.com/sinotruks-philippine-plant-rolls-out-its-first-vehicle/"
+        }
+      ]
+    },
+    {
+      "id": "vn-hue-jinbei-futa",
+      "brand": "金杯",
+      "country": "越南",
+      "region": "东南亚",
+      "city": "顺化市（合作方生产园区示意，具体车间待核）",
+      "lat": 16.25,
+      "lon": 108.0,
+      "verifiedAt": "2026-12-30",
+      "site": "沈阳金杯与越南方庄集团 KD 组装项目",
+      "mode": "KD",
+      "status": "历史投产",
+      "products": [
+        "VAN",
+        "客车"
+      ],
+      "partner": "金杯（沈阳）汽车有限公司与越南方庄集团（FUTA）旗下顺化金龙汽车（Kim Long Motor Huế）合作。",
+      "models": "金杯大海狮轻型客车。",
+      "milestone": "2025年5月7日双方签署战略合作协议，涉及整车贸易和散件组装。9月5日越南 KD 工厂首辆大海狮下线，9月10日沈阳金杯发布消息。",
+      "capacity": "年产能待核。首批3,000辆为订单数量，未披露其中本地组装比例。",
+      "investment": "首批订单金额超过3亿元人民币，建厂投资额待核。",
+      "verification": "中方公告确认合作关系及首车下线，越方资料用于定位园区。尚未核实散件细分方式、持续产量与订单履行进度。",
+      "sources": [
+        {
+          "name": "沈阳金杯｜与顺化金龙签署战略合作协议",
+          "url": "https://www.jinbeisy.com/newsinfo/12.html"
+        },
+        {
+          "name": "沈阳金杯｜越南 KD 工厂首车下线",
+          "url": "https://www.jinbeisy.com/newsinfo/19.html"
+        },
+        {
+          "name": "提加商用车（车家号）｜首车下线日期",
+          "url": "https://chejiahao.m.autohome.com.cn/info/21946835"
+        },
+        {
+          "name": "KIM LONG MOTOR｜顺化汽车生产园区",
+          "url": "https://kimlongmotor.vn/index.php/en/danh-muc/san-xuat-lap-rap-o-to"
+        }
+      ]
+    },
+    {
+      "id": "vn-chenglong-vinh-phat",
+      "brand": "东风",
+      "country": "越南",
+      "region": "东南亚",
+      "city": "厂址待核（仅作越南国别示意）",
+      "lat": 14.3,
+      "lon": 108.1,
+      "verifiedAt": "2026-12-30",
+      "site": "东风柳汽乘龙轻卡 CKD 合作项目",
+      "mode": "CKD",
+      "status": "签约",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "东风柳汽提供技术和装配工艺，Vĩnh Phát Motors 负责生产，Hải Âu 负责市场及服务。",
+      "models": "轻型卡车，具体型号尚待核实。",
+      "milestone": "2026年9月18日三方在中国南宁举行的中国—东盟博览会期间签约。9月22日越南媒体披露计划于2027年4月开始量产。",
+      "capacity": "计划年产1,000辆，尚未确认产线建成。",
+      "investment": "未核实投资金额。",
+      "verification": "东风柳汽确认签约及越南组装方向。签约地点与厂址分开记录，量产时间及产能均为规划口径，未核实开工或试产。",
+      "sources": [
+        {
+          "name": "东风柳汽乘龙｜越南 CKD 合作签约",
+          "url": "https://vi.chenglongtrucks.com/news/from-cbu-export-to-local-manufacturing-dflzm-and-vietnamese-partners-to-build-ckd-plant-in-vietnam/"
+        },
+        {
+          "name": "越南《青年报》｜三方分工及产能计划",
+          "url": "https://thanhnien.vn/dflzm-va-cac-doi-tac-viet-nam-xay-dung-nha-may-ckd-tai-caexpo-185260922172118015.htm"
+        }
+      ]
+    },
+    {
+      "id": "id-gmm-faw-ln",
+      "brand": "一汽解放",
+      "country": "印度尼西亚",
+      "region": "东南亚",
+      "city": "雅加达（合作方所在地示意，装配厂址待核）",
+      "lat": -6.2,
+      "lon": 106.83,
+      "verifiedAt": "2026-12-30",
+      "site": "GMM 印尼解放 LN 卡车 KD 项目",
+      "mode": "KD",
+      "status": "投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "一汽解放与印尼经销商 PT Gaya Makmur Mobil（GMM）合作，GMM 持有当地组装厂。",
+      "models": "LN 4×4 中型卡车，车辆总质量8吨，面向矿区与基建工况。",
+      "milestone": "据 Truck & Bus Builder 报道，首辆本地组装的 LN 于2026年2月下线。3月19日印尼安塔拉通讯社刊发下线消息，5月当地商用车媒体进一步披露 GMM 参与组装。",
+      "capacity": "年产能及已完成批量待核。",
+      "investment": "未核实投资金额。",
+      "verification": "通讯社与行业媒体交叉确认首车下线及 KD 模式。8吨为车辆总质量，具体 CKD 或 SKD 工序和属地配套比例待核。",
+      "sources": [
+        {
+          "name": "安塔拉通讯社转新华社｜当地首辆 LN 四驱卡车组装下线",
+          "url": "https://www.antaranews.com/berita/5484518/truk-berat-china-buka-jalan-baru-kerja-sama-mutualisme-di-indonesia"
+        },
+        {
+          "name": "Truck & Bus Builder｜印尼组装时间及合作方",
+          "url": "https://truckandbusbuilder.com/article/2026/04/09/faw-begins-truck-assembly-in-indonesia"
+        },
+        {
+          "name": "Mobil Komersial｜GMM 与解放 KD 项目",
+          "url": "https://mobilkomersial.com/2026/05/08/truk-faw-ln-4x4-resmi-dirakit-di-indonesia-simak-keunggulannya/"
+        }
+      ]
+    },
+    {
+      "id": "bg-bahovitsa-litex-gwm",
+      "brand": "长城汽车",
+      "country": "保加利亚",
+      "region": "欧洲",
+      "city": "洛维奇州巴霍维察村（Bahovitsa，村镇示意）",
+      "lat": 43.18,
+      "lon": 24.68,
+      "verifiedAt": "2026-12-30",
+      "site": "Litex Motors 巴霍维察 KD 工厂",
+      "mode": "KD",
+      "status": "已停产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "长城汽车与保加利亚 Litex Motors 合作。",
+      "models": "Steed 5 皮卡。厂内也曾组装乘用车型。",
+      "milestone": "2012年2月21日工厂投产，首款车型为乘用车。2015年2月当地媒体确认已组装 Steed 5 皮卡。2016年停产，Litex Motors 于2017年进入破产程序。",
+      "capacity": "长城披露全厂设计规模为5万辆，皮卡单独产能及实际产量未核实。",
+      "investment": "未核实皮卡产线独立投资。",
+      "verification": "中方厂史确认 KD 工厂及开业时间，保加利亚媒体分别确认皮卡装配和停产。2026年当地报道的后续项目未能证实原皮卡生产恢复。",
+      "sources": [
+        {
+          "name": "长城汽车｜保加利亚 KD 工厂投产",
+          "url": "https://www.gwm-global.com/news_detail-464.html"
+        },
+        {
+          "name": "Dnes.bg｜Steed 5 皮卡装配情况",
+          "url": "https://www.dnes.bg/a/8-koli/255460-avtomobilniyat-zavod-v-lovech-stana-na-tri"
+        },
+        {
+          "name": "保加利亚《现在报》｜巴霍维察工厂停产及后续情况",
+          "url": "https://www.segabg.com/hot/category-cars/bahovica-pak-shte-se-sglobyavat-koli-na-kitayskata-great-wall"
+        }
+      ]
+    },
+    {
+      "id": "ve-yaritagua-bel-jac",
+      "brand": "江淮",
+      "country": "委内瑞拉",
+      "region": "拉美",
+      "city": "亚拉奎州亚里塔瓜（Yaritagua，城市示意）",
+      "lat": 10.08,
+      "lon": -69.13,
+      "verifiedAt": "2026-12-30",
+      "site": "Auto Partes Lara 亚里塔瓜江淮组装厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "综合商用车"
+      ],
+      "partner": "Corporación BEL 的商业合作方 Auto Partes Lara 负责江淮车辆在当地的组装与销售。",
+      "models": "载货卡车，具体吨级待核。该厂同时装配其他车型。",
+      "milestone": "据 BEL 的项目沿革，工厂于2011年建设，2012年年中开始运营。2025年4月 JAC Motors Venezuela 披露工厂装配及质量检查流程，当地媒体现场报道确认货运卡车同厂组装。",
+      "capacity": "一期年产能为5,000辆卡车。现阶段卡车专属产能与实际产量待核。",
+      "investment": "未核实建厂投资金额。",
+      "verification": "集团、运营方及现场报道相互印证。运营方披露厂区面积75,000平方米，未细分 CKD 或 SKD 工序。全厂多车型产量不计作卡车产量。",
+      "sources": [
+        {
+          "name": "Corporación BEL｜汽车事业部沿革及一期产能",
+          "url": "https://corporacionbel.com/unidad-automotriz/"
+        },
+        {
+          "name": "Auto Partes Lara｜生产地点与运营范围",
+          "url": "https://autoparteslara.com.ve/"
+        },
+        {
+          "name": "JAC 委内瑞拉｜亚里塔瓜装配工厂",
+          "url": "https://jacvenezuela.com/jac-motors/"
+        },
+        {
+          "name": "Contrapunto｜工厂货运卡车装配实地报道",
+          "url": "https://contrapunto.com/economia/empresas/jac-motors-venezuela-ensambla-mas-de-50-vehiculos-diarios-en-su-planta-de-yaracuy/"
         }
       ]
     }
