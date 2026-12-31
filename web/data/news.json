@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-31T00:33:08+00:00",
+  "updatedAt": "2026-12-31T00:45:51+00:00",
   "items": [
+    {
+      "id": "314acb6c26d1447d",
+      "key": "es-autoplus-line2-2026-budget-overrun",
+      "source": {
+        "url": "https://www.eldiario.es/motor/ecomovilidad/plan-auto-ayudas-coches-electricos-acaba-2026-126-millones-lista-espera_1_13764974.html",
+        "name": "elDiario.es",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙Auto+企业补贴申请超过预算，N1轻型商用车申请3,053份",
+      "summary": "西班牙工业部十二月三十日统计显示，Auto+企业申报金额4,521万欧元，超过四千二百万欧元预算；个体经营者申报3,038万欧元，也超出八百万欧元预算。两类合计17,744份申请，其中N1轻型商用车3,053份，占17.21%，并非实际已获补贴或纯电车型数量。申报截止为十二月三十一日当地14:00，追加资金及2027年安排尚未获批。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "documents": [
+        {
+          "name": "西班牙工业和旅游部 Auto+ Línea 2 统计面板",
+          "url": "https://www.mintur.gob.es/PortalAyudas/programa-auto/Estadisticas/Estadisticas/PLAN%20AUTO%20-%20Panel%20L2.pdf",
+          "official": true,
+          "published": "2026-12-30"
+        },
+        {
+          "name": "西班牙官方公报 BOE-B-2026-30841",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-B-2026-30841",
+          "official": true,
+          "published": "2026-09-24"
+        }
+      ],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "VAN",
+        "中轻卡",
+        "皮卡"
+      ],
+      "tags": [
+        "补贴",
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "执行通报"
+      }
+    },
     {
       "id": "dddc5d6b4c28b193",
       "key": "es-dgt-public-statement-gradual-registration-resumption-dec30",
