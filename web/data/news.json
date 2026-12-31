@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:35:39+00:00",
+  "updatedAt": "2026-12-31T13:46:15+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -2718,6 +2718,36 @@
         "phase": "实施日期已公布",
         "effective": "2027-01-02"
       }
+    },
+    {
+      "id": "57abb802b4f5a857",
+      "key": "it-atvo-yutong-ic12e-planned-operation",
+      "source": {
+        "url": "https://www.nordest24.it/atvo-jesolo-tre-bus-elettrici-linee-extraurbane",
+        "name": "Nordest24",
+        "official": false
+      },
+      "image": "",
+      "title": "意大利ATVO计划年初投运三辆宇通IC12E纯电城际客车",
+      "summary": "当地媒体十二月二十六日报道，意大利威尼托东部公交运营商ATVO计划于2027年初投入三辆宇通IC12E纯电城际客车，尚待手续完成及实际载客运营。车辆为Class II，长12.66米，55座、另有5个站位，电池399千瓦时，公布续航超过300公里。报道指每辆成本约五十三万欧元，未注明税费与服务口径。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-26",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
     },
     {
       "id": "d79f64f8051ecf3d",
@@ -10161,6 +10191,36 @@
       "tags": [
         "客户订单",
         "新能源"
+      ]
+    },
+    {
+      "id": "506a6885791226f6",
+      "key": "it-schio-yutong-u10-service",
+      "source": {
+        "url": "https://www.comune.schio.vi.it/Novita/Comunicati/Trasporto-pubblico-entra-in-servizio-il-terzo-autobus-elettrico",
+        "name": "Comune di Schio",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利Schio市确认宇通U10纯电公交投入载客服务",
+      "summary": "Schio市十二月四日公告，La Linea运营的当地城市公交线路近日投入一辆新宇通U10纯电客车，为该服务车队第三辆纯电公交。车辆长约11米，容纳75人含30个座位，电机153千瓦，公布续航约500公里并非实测。该车通过威尼托大区公交车队更新资金支持购置；运营车队共有八辆车，含一辆柴油备用车。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-04",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
       ]
     },
     {
