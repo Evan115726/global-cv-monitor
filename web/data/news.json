@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:45:59+00:00",
+  "updatedAt": "2026-12-31T16:47:06+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -362,6 +362,47 @@
         "新能源",
         "充换电"
       ]
+    },
+    {
+      "id": "b45afeac2d689515",
+      "key": "france-budget-2027-promulgation-electric-truck-electricity-excise-2026-12-31",
+      "source": {
+        "url": "https://www.budget.gouv.fr/documentation/file-download/34655",
+        "name": "法国财政部 · 官方公报",
+        "official": true
+      },
+      "image": "",
+      "title": "法国2027年财政法正式公布，保留纯电货车低电力消费税",
+      "summary": "法国2027年财政法于十二月三十日签署、三十一日公布。第80条保留纯电道路货运车辆用电消费税0.5欧元/MWh的优惠税率，适用技术总质量至少7.5吨、符合注册及企业经营地等条件的货运车辆。该税率须待欧盟理事会授权，再由法国部长令确定实施日期，不是充电零售电价，尚不能作为现行成本优惠。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "documents": [
+        {
+          "name": "法国税费法典 L312-53（既有适用条件）",
+          "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000044595989/LEGISCTA000044598471/2026-09-04/",
+          "official": true,
+          "published": "2026-09-04"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "dddc5d6b4c28b193",
@@ -1032,6 +1073,40 @@
       ],
       "policy": {
         "phase": "方案公布"
+      }
+    },
+    {
+      "id": "db7f537d07d48634",
+      "key": "denmark-l40-road-toll-gazette-law-1512-2026-12-30",
+      "source": {
+        "url": "https://www.retsinformation.dk/eli/lta/2026/1512/pdf",
+        "name": "丹麦官方公报 Lovtidende A",
+        "official": true
+      },
+      "image": "",
+      "title": "丹麦货车里程收费扩围法正式公布，1月5日实施",
+      "summary": "丹麦第1512号法律于十二月二十九日签署、三十日刊登官方公报。2027年1月5日起，货运车辆公里收费下限由12吨降至超过3.5吨；技术允许总质量3,501至4,250千克的零排放车辆不纳入收费。新增轻型货车收费档中，二氧化碳排放类别1和5分别为0.78及0.13丹麦克朗/公里，指定环境区附加费另计。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "丹麦"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-05"
       }
     },
     {
