@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:47:06+00:00",
+  "updatedAt": "2026-12-31T17:45:55+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -7590,6 +7590,49 @@
       ],
       "tags": [
         "车队运营"
+      ]
+    },
+    {
+      "id": "6b4cfdf2a468e02f",
+      "key": "poland-myszkow-jedzmy-razem-m3-small-electric-bus-origin-tender-873943-2026",
+      "source": {
+        "url": "https://jedzmyrazem.logintrade.net/DocumentService,getAttachmentUnlogged,NjI5YzM1Y2RkNWE2Mzk2MzYyNzJmNTZjZGNjNjQ5OWZiMzlkNzBlNCQ2OGZhMzM3MjUwYTU4MzgzYzM5ZWM4M2MxMmM1NTk0MzhmNDhmM2Y2MmY1OTM1NTI3NTgyZDRiZWNlMTNjMWUyJFpBUFlUQU5JQV9PRkVSVE9XRSQxNDY3MDgw.html",
+        "name": "TED 873943-2026（采购人发布的原始公告）",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰Myszków纯电客车采购明确限制整车制造地",
+      "summary": "波兰Myszków跨市县公共交通协会发布采购公告，拟购1辆不超过8米的M3类B级纯电客车，整车质保至少48个月。招标文件第三章明确不接受在欧盟成员国、GPA成员及与欧盟订有对等采购市场准入协议的国家以外制造的客车。公告依据2014/24/EU指令，并注明该采购不在GPA覆盖范围内。投标截止2027年一月二十日，尚未授标。这是该项目整车制造地要求，并非IAA已生效。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-16",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Myszków采购人招标文件 SWZ 第三章",
+          "url": "https://jedzmyrazem.logintrade.net/DocumentService,getAttachmentUnlogged,MWNjYTg3YzYzMDI2MDEwMjdlNWNjY2NiMDQ0ZmNiN2E4MzI5MjJlNSRhNGMwZDcxNDVjOGJjNjYyYjZjMGM0ZjIxOWQzZThhYTc4MGQzY2E0NzE1Y2Q0MjEyZjU5ODQ3YmYwMDUzMjFmJFpBUFlUQU5JQV9PRkVSVE9XRSQxNDY3MDgy.html",
+          "official": true,
+          "published": "2026-12-16"
+        },
+        {
+          "name": "Jedźmy razem! 采购平台",
+          "url": "https://jedzmyrazem.logintrade.net/zapytania_email,248414,82d1fdea318e0efc3496a96fdbfe803f.html",
+          "official": true,
+          "published": "2026-12-16"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源",
+        "竞争格局"
       ]
     },
     {
