@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:45:55+00:00",
+  "updatedAt": "2026-12-31T19:46:35+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -4765,6 +4765,62 @@
       "policy": {
         "phase": "项目获批"
       }
+    },
+    {
+      "id": "97f5e5b55f1417fa",
+      "key": "poland-dzialdowo-busnex-electric-bus-rebid-open-2026-12-22",
+      "source": {
+        "url": "https://gmdzialdowo.ezamawiajacy.pl/pn/gmdzialdowo/demand/notice/public/243656/details?folder=0003",
+        "name": "Działdowo市采购人 · 12月22日开标文件",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰Działdowo纯电公交再次开标，宇通代理商为唯一报价方",
+      "summary": "波兰Działdowo市公布一辆纯电客车采购开标结果，宇通波兰独家代表Busnex Poland为唯一报价方。其含税报价2,751,510.00兹罗提，高于采购方公布的含税预算2,675,000.00兹罗提。该市此前曾通过Busnex采购宇通E9和E7客车。本次开标文件未披露实际投标车型，尚未公布评标结果或合同，不能视为新增订单。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "documents": [
+        {
+          "name": "Działdowo市采购人 · 预算文件",
+          "url": "https://gmdzialdowo.ezamawiajacy.pl/pn/gmdzialdowo/demand/notice/public/243656/details?folder=0001",
+          "official": true,
+          "published": "2026-12-22"
+        },
+        {
+          "name": "Działdowo市采购平台 · 12月14日招标变更公告",
+          "url": "https://gmdzialdowo.ezamawiajacy.pl/pn/gmdzialdowo/demand/notice/public/243656/details",
+          "official": true,
+          "published": "2026-12-14"
+        },
+        {
+          "name": "宇通 · 波兰独家代表关系",
+          "url": "https://dk.yutong.com/pressmedia/news/2099380218652397568.shtml",
+          "official": true,
+          "published": "2026-09-12"
+        },
+        {
+          "name": "Działdowo市 · 既有宇通采购",
+          "url": "https://www.dzialdowo.pl/juz-niedlugo-elektryczne-autobusy-na-naszych-ulicach/",
+          "official": true,
+          "published": "2023-08-10"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "新能源"
+      ]
     },
     {
       "id": "123d910c656271e8",
