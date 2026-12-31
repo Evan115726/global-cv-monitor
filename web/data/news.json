@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:45:26+00:00",
+  "updatedAt": "2026-12-31T12:35:39+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -48,6 +48,320 @@
       "policy": {
         "phase": "执行通报"
       }
+    },
+    {
+      "id": "e3a5828e481fb032",
+      "key": "hr8730-china-mfa-response-20261231",
+      "source": {
+        "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261231_12089413.shtml",
+        "name": "中国外交部",
+        "official": true
+      },
+      "image": "",
+      "title": "中国外交部回应美国《网联汽车安全法案》签署报道",
+      "summary": "12月31日，中国外交部回应有关美国总统签署《网联汽车安全法案》的提问，反对美方泛化国家安全概念，称相关措施损害美国消费者利益和全球供应链稳定。按H.R. 8730国会誊清文本，额定总质量超过4,536公斤的车辆，整车进口不适用延至2032年12月31日的特定过渡安排。记者提问引述知情人士，美方签署公告和公法编号仍待核实。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "documents": [
+        {
+          "name": "美国政府出版局 · H.R. 8730 国会誊清文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+          "official": true,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "美国"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "供应链"
+      ]
+    },
+    {
+      "id": "a8fd90bd250fbad9",
+      "key": "swinoujscie-mini-2026-bid-opening",
+      "source": {
+        "url": "https://transinfo.pl/infobus/turecka-oferta-na-dwa-elektrobusy-dla-ka-swinoujscie-ponad-budzetem/",
+        "name": "TransInfo · InfoBus",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰希维诺乌伊希切电动小巴开标，唯一报价超预算23.65%",
+      "summary": "希维诺乌伊希切公交公司于12月30日开启两辆纯电动小巴项目的投标文件。本次仅收到波兰经销商Kinetik的一份报价，涵盖两辆土耳其Karsan e-JEST及充电系统安装和调试。含税总价4,599,786.72兹罗提，较采购方3,720,000兹罗提的含税预算高23.65%。开标材料尚不能确认授标结果或电芯产地得分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Karsan",
+        "Kinetik"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "充换电",
+        "竞争格局"
+      ]
+    },
+    {
+      "id": "4f60c0c5ae48dfb3",
+      "key": "transerco-88-98-99-ev-service-20261231",
+      "source": {
+        "url": "https://dangcongsan.org.vn/boxaydung/tin-tuc-hoat-dong/ha-noi-transerco-dua-them-37-xe-buyt-dien-vao-khai-thac-mo-rong-chuyen-doi-xanh.html",
+        "name": "越南建设部 · 越共中央门户网站",
+        "official": true
+      },
+      "image": "",
+      "title": "越南河内三条公交线路投运37辆电动客车，替换31辆柴油车",
+      "summary": "河内运输总公司Transerco自12月31日起在88、98和99路投入37辆电动公交车，替换原有31辆柴油公交车。新投入车辆包括20辆中型车和17辆小型车。88路采用载客量60人的车型，98路和99路使用载客量30人的车型。此次披露的是线路实际用车调整，未公布新增采购合同。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "Transerco"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "bb35273ff2928bd8",
+      "key": "br-faixa-azul-motorcycles-bus-corridors-study-2026",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/31/em-primeira-mao-governo-federal-cria-grupo-para-discutir-faixa-azul-e-liberacao-de-motos-em-corredores-de-onibus-compartilhamento-com-outros-veiculos-pode-comprometer-transporte-coletivo/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西设工作组研究摩托车能否使用公交专用道",
+      "summary": "巴西联邦政府于十二月三十一日成立工作组，研究推广摩托车优先通行的蓝色车道方案，以及允许摩托车进入城市公交专用道和公交走廊的可行性。讨论涉及摩托车和行人安全，也关系到公交车辆运行速度和班次稳定性。此次成立工作组尚未赋予摩托车在全国公交专用道通行的权利。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
+    },
+    {
+      "id": "cc7b3575d7f5367a",
+      "key": "de-levelink-man-battery-buses-20261228",
+      "source": {
+        "url": "https://ted.europa.eu/de/notice/-/detail/910695-2026",
+        "name": "欧盟 TED · 910695-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "德国Levelink签约采购两辆曼恩纯电低地板公交车",
+      "summary": "欧盟公共采购平台披露，德国公交运营商Hermann Levelink与曼恩德国公司于十二月二十八日签订两辆纯电动低地板公交车采购合同，公告列示总额1,199,000.00欧元。采购方将不含税购车价、能耗和储能系统更换价格纳入同一评分项，权重50%。技术方案、服务方案及质保期限合计占另外50%。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MAN",
+        "Hermann Levelink"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "63fe97f5349014c3",
+      "key": "de-mba-neumuenster-tev-2027-tractors-tender",
+      "source": {
+        "url": "https://ted.europa.eu/de/notice/-/detail/911039-2026",
+        "name": "欧盟 TED · 911039-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "德国新明斯特环线运输招标采购两辆纯电动牵引车及配套服务",
+      "summary": "德国MBA Neumünster公司发布采购公告，拟为2027年的TEV环线运输采购2辆采用4×2驱动形式的纯电动半挂牵引车，采购范围包括车辆供应及配套服务。公告列出的投标截止时间为2027年一月二十九日当地上午十时。此次公开的是招标需求，供应商和最终合同金额尚待评标后确定。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MBA Neumünster"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "af93956800c3e026",
+      "key": "it-bus-company-daimler-two-tenders-20261223",
+      "source": {
+        "url": "https://ted.europa.eu/it/notice/-/detail/911349-2026",
+        "name": "欧盟 TED · 911349-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "戴姆勒客车在意大利取得Bus Company两项采购合同，涵盖纯电与柴油客车",
+      "summary": "欧盟两份采购结果公告显示，意大利Bus Company于十二月二十三日与戴姆勒客车意大利公司签约。一项含10辆高地板和1辆全低地板纯电客车，金额4,684,410.00欧元。另一项含不同长度的柴油或HVO客车各23辆和5辆，以及4辆高地板、6辆全低地板纯电客车，金额11,918,352.00欧元。各标段均要求全包服务选项报价，未确认该选项已被采购。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-23",
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟 TED · 912507-2026",
+          "url": "https://ted.europa.eu/it/notice/-/detail/912507-2026",
+          "official": true,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "戴姆勒客车",
+        "Bus Company"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "40c41582ca4bcc98",
+      "key": "ro-posta-romana-vans-financial-leasing-20261217",
+      "source": {
+        "url": "https://ted.europa.eu/ro/notice/-/detail/913471-2026",
+        "name": "欧盟 TED · 913471-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "罗马尼亚邮政签约融资租赁83辆厢式商用车，首付为零",
+      "summary": "罗马尼亚邮政在欧盟公共采购平台公布两项合同，签署日为十二月十七日，公告总额15,135,763.02列伊。采购涉及83辆新商用车，分为63辆Van和20辆Furgon。融资租赁期为4年，首付为零，服务包含4年车损险、一年机动车责任险以及保养和定期检验。采购方拟在租期结束时行使购车选择权。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [
+        "罗马尼亚邮政",
+        "RCI Leasing Romania"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "金融租赁",
+        "车辆融资",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "c547d8746ebcfcb6",
+      "key": "pl-czestochowa-zero-emission-buses-deadline-20270125",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/911186-2026",
+        "name": "欧盟 TED · 911186-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰琴斯托霍瓦延后四项零排放公交车招标截止日期",
+      "summary": "琴斯托霍瓦市公交公司发布四份更正公告，将零排放公交车项目的投标截止日期由2027年1月11日推迟至1月25日，各标分时截止。纯电动车部分涉及40辆MAXI、10辆MIDI和10辆MEGA，另有4辆MAXI级氢燃料电池车。采购文件同时列有插电式充电设施要求。此次调整的是招标日程，尚无中标或车辆交付结果。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟 TED · 912419-2026",
+          "url": "https://ted.europa.eu/pl/notice/-/detail/912419-2026",
+          "official": true,
+          "published": "2026-12-31"
+        },
+        {
+          "name": "欧盟 TED · 913132-2026",
+          "url": "https://ted.europa.eu/pl/notice/-/detail/913132-2026",
+          "official": true,
+          "published": "2026-12-31"
+        },
+        {
+          "name": "欧盟 TED · 913425-2026",
+          "url": "https://ted.europa.eu/pl/notice/-/detail/913425-2026",
+          "official": true,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "MPK Częstochowa"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "充换电"
+      ]
     },
     {
       "id": "dddc5d6b4c28b193",
@@ -657,6 +971,68 @@
         "新能源",
         "售后服务"
       ]
+    },
+    {
+      "id": "a9ce2412eda01c9c",
+      "key": "sptrans-d10-d11-civil-liability-failed-20261229",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/30/sptrans-declara-fracassada-licitacao-de-seguro-para-1-216-onibus-dos-antigos-lotes-da-transwolff-ainda-sem-novos-concessionarios/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "圣保罗两组公交线路责任险招标未成交，涉及1,216辆车",
+      "summary": "圣保罗市公交管理机构SPTrans于十二月二十九日签署招标失败声明。项目拟为原由Transwolff运营的D10和D11两组线路共1,216辆公交车采购民事责任保险，覆盖事故造成的乘客及第三方人身、财产和精神损害。原运营安排变动后，相关线路仍由市方负责。本轮未选出合格承保方，所涉车辆为既有车队。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "SPTrans",
+        "Transwolff"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
+    {
+      "id": "1c17ebf03507accc",
+      "key": "italy-cemt-2027-ranking-decree-20261221",
+      "source": {
+        "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261230&edizione=0&estensione=pdf&numeroGazzetta=302&numeroSupplemento=0&progressivo=0&tipoSerie=SG&tipoSupplemento=GU",
+        "name": "意大利共和国官方公报 · 第302期",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利公布2027年CEMT国际公路货运剩余许可分配排名",
+      "summary": "意大利官方公报刊登十二月二十一日签署的法令，批准2027年国际公路货运多边许可分配排名。续期后供排名分配的388份CEMT许可中，133份要求车辆至少符合欧五标准，255份要求至少符合欧六标准。按企业获配上限等条件分配后如有结余，主管部门可另发文件重开申请，暂未确定新的申请窗口。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
     },
     {
       "id": "a8584890ca4a6ae4",
@@ -2071,6 +2447,36 @@
       "tags": [
         "竞争格局",
         "新能源"
+      ]
+    },
+    {
+      "id": "092f41a9fc2d1695",
+      "key": "us-isuzu-cummins-b67-scr-calibration-202612",
+      "source": {
+        "url": "https://www.ntea.com/articles/member-news/isuzu-announces-cummins-engine-software-update",
+        "name": "NTEA · 会员企业消息",
+        "official": false
+      },
+      "image": "",
+      "title": "美国五十铃F系列推出康明斯排放故障限速软件更新",
+      "summary": "五十铃美国商用车公司宣布，配装康明斯B6.7柴油机的2022至2026款F系列卡车可选装新版选择性催化还原系统控制程序。符合条件的排放系统故障触发最终限速时，限速值由每小时5英里调整至25英里。现有车辆只需重新标定发动机控制模块，无需更换硬件。此次升级费用不在康明斯发动机保修范围内。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "五十铃",
+        "康明斯"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "售后服务"
       ]
     },
     {
@@ -9596,6 +10002,36 @@
       ]
     },
     {
+      "id": "ea9f3cdbe54ce5d0",
+      "key": "ph-port-x5000e-comparison-2026",
+      "source": {
+        "url": "https://www.shacman-group.com/news/case-study-electric-trucks-philippine-port-logistics/",
+        "name": "SHACMAN GROUP · 菲律宾港口案例",
+        "official": false
+      },
+      "image": "",
+      "title": "菲律宾港口引入四辆陕汽X5000E，开展集装箱短倒对比测试",
+      "summary": "据陕汽车型销售网站披露的菲律宾港口案例，当地运营商引入四辆陕汽X5000E纯电动牵引车，选取其中一辆与一辆X5000柴油牵引车在同一路线、相同时长下对比。港内集装箱短倒载荷为30至45吨，日均行驶约70公里。案例没有给出可供独立复核的购车及补能设施总投入，不能据此确认整车投资回收期。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-12-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "菲律宾"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "新能源",
+        "试运行"
+      ]
+    },
+    {
       "id": "11d271016e48c73c",
       "published": "2026-12-04",
       "eventDate": null,
@@ -14026,6 +14462,36 @@
       "id": "8dec61e878fa4079"
     },
     {
+      "id": "19ea8b41ee9219ca",
+      "key": "kg-shumkar-shacman-production-testing-202412",
+      "source": {
+        "url": "https://24.kg/ekonomika/314645_tnk_shumkar_nachala_vyipusk_tyajelyih_gruzovikov_/",
+        "name": "24.kg",
+        "official": false
+      },
+      "image": "",
+      "title": "吉尔吉斯斯坦Shumkar启动陕汽重卡生产并开展测试",
+      "summary": "吉尔吉斯斯坦总统新闻秘书阿斯卡特·阿拉戈佐夫披露，TNK Shumkar已经开始生产SHACMAN系列重型卡车，车辆测试进展顺利。当地报道将该企业列为国内较早从事重卡及专用车生产和销售的大型工厂之一。此次消息未说明具体开工日期、实际下线数量，也未确认专用车同步投产。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2024-12-18",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "吉尔吉斯斯坦"
+      ],
+      "companies": [
+        "陕汽",
+        "TNK Shumkar"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产"
+      ]
+    },
+    {
       "key": "qa-yutong-mowasalat-kd-groundbreaking",
       "published": "2024-12-17",
       "eventDate": "2024-12-15",
@@ -14629,6 +15095,38 @@
       "key": "policy-2024-04-12-欧盟"
     },
     {
+      "id": "4a086208989282dc",
+      "key": "eg-sadat-tvd-gb-auto-jmc-pickup-202402",
+      "source": {
+        "url": "https://www.alborsaanews.com/2024/02/27/1769810",
+        "name": "埃及《商报》Al Borsa",
+        "official": false
+      },
+      "image": "",
+      "title": "江铃本地组装皮卡在埃及上市，TVD披露产线投入",
+      "summary": "江铃皮卡埃及代理商TVD宣布推出当地组装的1.5吨级皮卡，搭载2.8升柴油发动机，生产地点为GB Auto位于萨达特市的工厂。TVD董事长称，公司为产线投入超过两百万美元，计划每月生产最多500辆皮卡。双排皮卡和轻中型卡车在当时仍属后续产品计划，尚无此次同时投产的依据。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2024-02-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "埃及"
+      ],
+      "companies": [
+        "江铃",
+        "TVD",
+        "GB Auto"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "产品上市"
+      ]
+    },
+    {
       "source": {
         "url": "https://www.transportation.gov/briefing-room/biden-harris-administration-announces-availability-15-billion-federal-funding",
         "name": "美国交通部",
@@ -14918,6 +15416,37 @@
       ]
     },
     {
+      "id": "4d1ae47e6f0d86f3",
+      "key": "tn-kinglong-medicars-xmq6128y-first-handover-202303",
+      "source": {
+        "url": "https://brands.com.tn/fr/2023/03/24/medicars-filiale-du-groupe-zouari-livre-ses-premiers-bus-entierement-assembles-en-tunisie/",
+        "name": "BrandsTn",
+        "official": false
+      },
+      "image": "https://brands.com.tn/fr/wp-content/uploads/2023/03/1-2.jpg",
+      "title": "突尼斯MEDICARS交付首批两辆本地组装的金龙XMQ 6128Y",
+      "summary": "据突尼斯媒体报道，Zouari集团旗下MEDICARS完成首批两辆本地组装金龙客车的交付。这批车辆的型号为XMQ 6128Y，车长12米、轴距6米，每辆共53座，配备康明斯ISLe375柴油发动机。报道未列明实际交车日期，首批交付数量也不能用来推算全年产量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2023-03-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "突尼斯"
+      ],
+      "companies": [
+        "金龙",
+        "MEDICARS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "属地化生产"
+      ]
+    },
+    {
       "id": "3c7118a17ebf82e2",
       "key": "ma rabat arma volvo fe electric refuse delivery 2023",
       "source": {
@@ -15040,6 +15569,36 @@
       "tags": [
         "属地化生产",
         "新能源"
+      ]
+    },
+    {
+      "id": "40f781f9ce3de248",
+      "key": "tn-kinglong-medicars-sousse-first-bus-20211029",
+      "source": {
+        "url": "https://www.webmanagercenter.com/2021/10/31/474829/lancement-du-premier-bus-king-long-monte-entierement-en-tunisie/",
+        "name": "Webmanagercenter／突尼斯通讯社",
+        "official": false
+      },
+      "image": "",
+      "title": "突尼斯苏塞推出首辆当地组装的金龙客车",
+      "summary": "突尼斯Zouari集团旗下MEDICARS于十月二十九日在苏塞推出首辆在当地完成组装的金龙客车。车辆共53座，座位数包含驾驶员。合作方披露其客车年产能约120辆，计划在第二阶段向马格里布及其他非洲市场供货。该产能为企业披露的生产能力，当时尚未公布金龙车型实际年产量或区域出口订单。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2021-10-31",
+      "eventDate": "2021-10-29",
+      "related": [],
+      "countries": [
+        "突尼斯"
+      ],
+      "companies": [
+        "金龙",
+        "MEDICARS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产"
       ]
     },
     {

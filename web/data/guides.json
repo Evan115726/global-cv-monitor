@@ -4969,6 +4969,151 @@
           "url": "https://www.chinatrucks.org/news/2017/0303/article_6914.html"
         }
       ]
+    },
+    {
+      "id": "kg-bishkek-shumkar",
+      "brand": "陕汽",
+      "country": "吉尔吉斯斯坦",
+      "region": "中亚及独联体",
+      "city": "比什凯克",
+      "lat": 42.87,
+      "lon": 74.6,
+      "verifiedAt": "2026-12-31",
+      "site": "Shumkar 比什凯克重卡组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "重卡",
+        "专用车"
+      ],
+      "partner": "当地企业 TNK Shumkar 与中方西安 Yuanchao 合作，租用比什凯克机械厂约7400平方米厂房。",
+      "models": "SHACMAN 重型卡车，合作范围还包括专用车。",
+      "milestone": "比什凯克市政府2024年8月30日报道工厂开业并披露组装协议及厂房安排。12月18日据总统新闻秘书介绍，重卡已开始生产并进行测试。2025年1月市政府回顾年度工业项目时再次提及该厂。",
+      "capacity": "规划年产1200辆，实际产量未核实。",
+      "investment": "未披露",
+      "verification": "市政府资料及总统新闻秘书披露支持重卡已启动生产。专用车投产、散件深度及当前产量待核。地图为城市示意。",
+      "sources": [
+        {
+          "name": "比什凯克市政府 · 组装合作和厂房",
+          "url": "https://www.bishkek.gov.kg/ru/post/29885"
+        },
+        {
+          "name": "24.kg · 总统新闻秘书介绍投产及测试",
+          "url": "https://24.kg/ekonomika/314645_tnk_shumkar_nachala_vyipusk_tyajelyih_gruzovikov_/"
+        },
+        {
+          "name": "卡巴尔国家通讯社 · 比什凯克工业项目",
+          "url": "https://en.kabar.kg/news/in-2024-bishkek-enterprises-produced-industrial-products-worth-kgs-888b/"
+        }
+      ]
+    },
+    {
+      "id": "eg-sadat-tvd-jmc",
+      "brand": "江铃",
+      "country": "埃及",
+      "region": "非洲",
+      "city": "萨达特市",
+      "lat": 30.37,
+      "lon": 30.51,
+      "verifiedAt": "2026-12-31",
+      "site": "TVD 与 GB Auto 萨达特市皮卡组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "当地代理商 TVD 与 GB Auto 合作，在后者的萨达特市工厂组装。",
+      "models": "JMC 1.5吨级柴油皮卡，排量2.8升。",
+      "milestone": "2024年2月27日当地媒体报道，TVD 推出在埃及组装的江铃皮卡。双排皮卡和卡车属后续计划，未计入已投产车型。",
+      "capacity": "企业提出月产500辆目标，未核实达产。",
+      "investment": "据 TVD 董事长介绍，产线投资超过200万美元。",
+      "verification": "当地财经媒体董事长访谈与汽车媒体报道相互印证首款皮卡本地组装。散件形式及目前排产待核。地图为城市示意。",
+      "sources": [
+        {
+          "name": "Al Borsa · TVD 董事长访谈",
+          "url": "https://www.alborsaanews.com/2024/02/27/1769810"
+        },
+        {
+          "name": "汽车今日 · JMC 埃及组装皮卡发布",
+          "url": "https://sayaratelyoum.com/%D8%B4%D8%B1%D9%83%D8%A9-tvd-%D8%AA%D8%B7%D9%84%D9%82-%D8%AC%D9%89-%D8%A7%D9%85-%D8%B3%D9%8A-jmc-%D9%88%D8%AD%D8%B4-%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D9%84%D8%AA-%D9%85%D8%AC%D9%85%D8%B9"
+        }
+      ]
+    },
+    {
+      "id": "tn-sousse-medicars-kinglong",
+      "brand": "金龙",
+      "country": "突尼斯",
+      "region": "非洲",
+      "city": "苏塞",
+      "lat": 35.83,
+      "lon": 10.63,
+      "verifiedAt": "2026-12-31",
+      "site": "MEDICARS 苏塞金龙客车组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "Zouari 集团旗下 MEDICARS 与金龙合作。",
+      "models": "金龙 XMQ 6128Y，车长12米，含驾驶员共53座。",
+      "milestone": "2021年10月29日首辆当地组装的金龙客车亮相。2023年3月24日当地媒体披露，首批两辆 XMQ 6128Y 已交付，具体交付日期未载明。",
+      "capacity": "2021年披露 MEDICARS 客车年产能约120辆，非金龙项目实际产量。",
+      "investment": "未披露",
+      "verification": "通讯社报道与交付记录支持本地组装。40%本地化率属目标值，当前生产规模和散件方式待核。地图为城市示意。",
+      "sources": [
+        {
+          "name": "突尼斯非洲通讯社／Webmanagercenter · 首车发布",
+          "url": "https://www.webmanagercenter.com/2021/10/31/474829/lancement-du-premier-bus-king-long-monte-entierement-en-tunisie/"
+        },
+        {
+          "name": "Business News · 苏塞工厂探访",
+          "url": "https://businessnews.com.tn/2021/10/31/article-1183387/1183387/"
+        },
+        {
+          "name": "BrandsTn · 首批客车交付",
+          "url": "https://brands.com.tn/fr/2023/03/24/medicars-filiale-du-groupe-zouari-livre-ses-premiers-bus-entierement-assembles-en-tunisie/"
+        }
+      ]
+    },
+    {
+      "id": "th-chonburi-mg-extender",
+      "brand": "上汽大通",
+      "country": "泰国",
+      "region": "东南亚",
+      "city": "春武里府",
+      "lat": 13.15,
+      "lon": 101.1,
+      "verifiedAt": "2026-12-31",
+      "site": "上汽正大 MG Extender 皮卡组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "上汽集团与泰国正大集团合资的 SAIC Motor-CP 负责组装，泰国市场采用 MG 品牌。",
+      "models": "上汽 MAXUS T70 泰国版 MG Extender，双排及排半皮卡。",
+      "milestone": "上汽泰国春武里府新工厂于2017年投产。2019年8月7日 MG Extender 在泰国上市，2021年车型报道明确由上汽正大在当地组装。",
+      "capacity": "新工厂设计年产10万辆，为多车型共用口径。皮卡专属产能未披露。",
+      "investment": "上汽披露新工厂投资逾10亿美元，非皮卡单项投资。",
+      "verification": "上汽公告确认车型关系，泰国及汽车媒体交叉核对生产地和组装主体。散件形式、当前连续生产情况待核。地图为府级示意。",
+      "sources": [
+        {
+          "name": "上汽集团 · MAXUS T70 泰国上市",
+          "url": "https://www.saicmotor.com/m/xwzx/xwk/2019/52119.shtml"
+        },
+        {
+          "name": "The Nation · 春武里府皮卡生产安排",
+          "url": "https://www.nationthailand.com/tech/30372898"
+        },
+        {
+          "name": "RushLane · MG Extender 组装主体",
+          "url": "https://www.rushlane.com/2021-mg-extender-pickup-gets-updated-12396828.html"
+        },
+        {
+          "name": "上汽集团 · 泰国新工厂投产",
+          "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2017/49588.shtml"
+        }
+      ]
     }
   ],
   "laws": [
