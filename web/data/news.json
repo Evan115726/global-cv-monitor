@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:45:41+00:00",
+  "updatedAt": "2026-12-31T06:45:22+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -1501,6 +1501,38 @@
       "tags": [
         "属地化生产"
       ]
+    },
+    {
+      "id": "e2e5a4069ddb8ab6",
+      "key": "it-bolzano-2027-commercial-electric-grant",
+      "source": {
+        "url": "https://news.provincia.bz.it/it/news/imprese-raddoppiati-gli-incentivi-per-l-acquisto-di-veicoli-elettrici",
+        "name": "博尔扎诺自治省政府",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利博尔扎诺提高企业纯电购车地方补贴至5,000欧元",
+      "summary": "意大利博尔扎诺自治省政府12月29日批准更新电动交通补助标准，替换年底到期的2023年方案。当地企业购置纯电动车的省级补贴由2,000欧元提高至5,000欧元，适用于客运和货运车辆，同时简化补贴申请与费用报销流程。公告未明确各商用车吨级的适用条件、新申请开放日期及与国家补贴的叠加规则，不能视为意大利全国统一补贴。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "f6724692332be83b",
