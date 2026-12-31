@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:45:49+00:00",
+  "updatedAt": "2026-12-31T00:33:08+00:00",
   "items": [
     {
       "id": "dddc5d6b4c28b193",
@@ -299,6 +299,315 @@
         "投资并购",
         "竞争格局",
         "供应链"
+      ]
+    },
+    {
+      "id": "e29ff5e0b636dc62",
+      "key": "br-sjc-caio-eletra-first-articulated-arrival-2026",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/30/videos-sao-jose-dos-campos-sp-recebe-primeiro-onibus-articulado-eletrico-de-fabricacao-da-caio-e-tecnologia-eletra/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西圣若泽杜斯坎普斯首辆纯电铰接公交到场",
+      "summary": "圣若泽杜斯坎普斯市长于十二月三十日确认，采用Caio车身和Eletra电驱技术的首辆纯电铰接公交已抵达，并公布车辆在充电站的照片。当地15年租赁合同共覆盖400辆公交，其中铰接车24辆，另有212辆Padron型和164辆基础型。首批车辆预计于2027年一月开始运营。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Caio",
+        "Eletra"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "商业模式"
+      ]
+    },
+    {
+      "id": "4d90a6c14513f601",
+      "key": "uz-freight-automatic-weighing-consultation-202612",
+      "source": {
+        "url": "https://www.spot.uz/ru/2026/12/30/truck-size-fines/",
+        "name": "Spot.uz",
+        "official": false
+      },
+      "image": "https://www.spot.uz/media/img/2025/10/nFvpQx17598208519033_l.webp",
+      "title": "乌兹别克斯坦征求货车超限自动取证意见，拟按设备区分误差容限",
+      "summary": "乌兹别克斯坦交通部公布行政责任法典修正草案，拟允许固定检测站自动记录货车重量和外廓尺寸超限。自动设备测得超重不超过10%、尺寸超限不超过5%时拟免罚。传统固定秤和移动秤的重量误差容限拟由2%调至5%。草案征求意见截至2027年1月8日，尚未生效。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "公开征询"
+      }
+    },
+    {
+      "id": "bade9df0b369a495",
+      "key": "it-adm-diesel-q4-2026-application-instructions",
+      "source": {
+        "url": "https://www.trasporti-italia.com/camion/rimborso-accise-gasolio-quarto-trimestre-2026/1630237/",
+        "name": "Trasporti-Italia",
+        "official": false
+      },
+      "image": "https://www.trasporti-italia.com/wp-content/uploads/2025/07/rimborso-accise-gasolio-autotrasporto-bonus-incentivi.jpg",
+      "title": "意大利明确第四季度商用柴油退税申报方式，抵扣须走海关电子系统",
+      "summary": "意大利海关于十二月二十八日公布2026年第四季度商用柴油消费税退还申报说明。符合条件的货运车辆总质量须达到7.5吨，排放等级为欧5及以上。企业可在2027年元旦至二月一日申报。选择税款抵扣须通过海关电子系统提交，现金退税仍可用认证邮箱。普通柴油按加油日期分段计算退税额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "2ffa29e30099d749",
+      "key": "br-rio-sistema-caixa-268-financing-202612",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/30/prefeitura-do-rio-de-janeiro-assina-financiamento-de-r-187-milhoes-para-comprar-268-onibus-do-sistema-rio-investimento-total-chega-a-r-1969-milhoes/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "里约签署公交融资合同，拟为新公交网采购268辆欧六车辆",
+      "summary": "里约热内卢市政府于12月28日与巴西联邦储蓄银行签署融资合同，用于为Sistema Rio公交网采购268辆欧六公交车，含196辆Mini型和72辆Básico型。融资资金来自新增长加速计划下的工龄保障基金，市政府另行配套出资。12月30日公布的是融资合同摘要，尚不能确认整车供应商。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Caixa Econômica Federal"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆融资",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "7cfa9df1f71a9c0a",
+      "key": "vn-hcm-futa-kimlong-seven-routes-announcement",
+      "source": {
+        "url": "https://tuoitre.vn/phuong-trang-dua-xe-buyt-dien-kimlong-vao-khai-thac-tren-7-tuyen-tai-tphcm-100261230152304552.htm",
+        "name": "Tuổi Trẻ",
+        "official": false
+      },
+      "image": "",
+      "title": "越南方庄公布胡志明市7条补贴公交线路的纯电运营安排",
+      "summary": "12月30日，方庄客运与胡志明市建设厅、公共交通管理中心在西贡公交站举行发布仪式。方庄计划自2027年1月1日起，在19、20、56、59、69、72和122路使用越南生产的KimLong纯电动公交车。上述线路享受运营补贴，其中19路连接滨城、灵中出口加工区和国家大学。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "FUTA Bus Lines",
+        "KimLong"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "059c5e65c4a46316",
+      "key": "cl-calama-40-ebus-charging-coordination-202612",
+      "source": {
+        "url": "https://noticias.calamaenlinea.cl/calama/ahora-si-realizan-reunion-clave-para-la-llegada-de-los-ansiados-40-buses-electricos-para-calama/",
+        "name": "Calama en Línea",
+        "official": false
+      },
+      "image": "",
+      "title": "智利卡拉马重启40辆电动公交配套协调，充电条件仍待落实",
+      "summary": "智利安托法加斯塔大区政府召集公交线路经营者、电力公司CGE、充电服务商Copec Voltex及车身厂，讨论卡拉马引入40辆电动公交的供电和充电条件。项目通过当地公交更新计划重新推进，现有充电设施仍难满足车队需求。会议披露了车辆安排，未披露当地的整车采购合同。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "CGE",
+        "Copec Voltex"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
+        "新能源"
+      ]
+    },
+    {
+      "id": "415dcfd53266e02b",
+      "key": "pl-wrzesnia-ecovia-bus-infrastructure-dec-2026-contract",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/907418-2026",
+        "name": "欧盟 TED · 907418-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰弗热希尼亚与Ecovia签订电动公交及配套设施合同",
+      "summary": "欧盟采购结果公告显示，波兰弗热希尼亚市镇于12月22日与Ecovia签约，采购一辆电动公交并配套建设基础设施，合同金额为1,620,000兹罗提。招标要求车长8至11米，座位不少于19个，总载客量不少于47人，电机功率不低于140千瓦，电池容量不低于190千瓦时。公告未确认具体整车品牌。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Ecovia"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "客户订单"
+      ]
+    },
+    {
+      "id": "ec82d381e8a83999",
+      "key": "hr-cakom-112-waste-truck-okteh-dec2026-contract",
+      "source": {
+        "url": "https://ted.europa.eu/hr/notice/-/detail/908703-2026",
+        "name": "欧盟 TED · 908703-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "克罗地亚环卫企业ČAKOM签约采购垃圾车，车辆与上装均设质保门槛",
+      "summary": "克罗地亚环卫企业GKP ČAKOM的垃圾运输车项目于十二月九日确定中标结果，当月22日与O-K-TEH签订合同，公告列示金额为228,300欧元。评标中价格占90分，质保期限占10分。车辆与上装的最低质保要求均为24个月，仅满足最低期限在该项不得分，延长质保可获加分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "克罗地亚"
+      ],
+      "companies": [
+        "GKP ČAKOM",
+        "O-K-TEH"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单",
+        "售后服务"
+      ]
+    },
+    {
+      "id": "30a7b0147c9b2d2a",
+      "key": "pl-sosnicowice-two-electric-buses-mobile-chargers-dec2026-tender",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/909064-2026",
+        "name": "欧盟 TED · 909064-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰索希尼采招标小型电动公交，整车质保与付款期限各占20分",
+      "summary": "波兰索希尼采市政府招标采购2辆车长不超过8米的全新电动公交车，以及2台与车辆兼容的移动充电机。价格最高可得60分。整车质保承诺24、36或48个月分别得零分、10分和20分。发票付款期限给出7天、14天或30天，对应得分同样为零分、10分和20分。采购方尚未在该公告中确定供货企业。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "充换电"
+      ]
+    },
+    {
+      "id": "365990f85719eeaf",
+      "key": "pl-wielicka-wst-five-electric-city-buses-dec2026-tender",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/908378-2026",
+        "name": "欧盟 TED · 908378-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰维利奇卡公交公司招标五辆电动客车，要求配套诊断工具和授权",
+      "summary": "波兰维利奇卡运输公司发布电动城市公交车招标公告，拟购入1辆12米级和4辆10米级新车。采购范围还包括维修车间设备、诊断工具、软件及使用许可，供货方须一并提供技术文件和培训。两种长度的客车纳入同一次采购，具体设备配置及培训条件以采购技术说明和合同附件为准。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Wielicka Spółka Transportowa"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "项目用车",
+        "新能源",
+        "售后服务"
       ]
     },
     {
@@ -2433,6 +2742,40 @@
       ]
     },
     {
+      "id": "a144a784dcb44262",
+      "key": "it-26a06666-road-freight-permanent-table-effective",
+      "source": {
+        "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261224&edizione=0&estensione=pdf&numeroGazzetta=299&numeroSupplemento=0&progressivo=0&tipoSerie=SG&tipoSupplemento=GU",
+        "name": "意大利官方公报第299期 · 第13至15页",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利设立公路货运和物流常设协商机制，纳入运输合同争议",
+      "summary": "意大利12月24日公布并于当日施行十月八日签署的部令，设立公路货运和物流常设协商机制。政府、承运人协会及货主代表等参与，每年至少开会两次。该机制可就欧盟运输规则落实、货运检查安排及运输委托合同争议提出意见，部令本身未设定统一运价。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2026-12-24"
+      }
+    },
+    {
       "id": "fefd46c1c6c8b305",
       "key": "nz nzta ancap heavy vehicle rating funding clarification dec 2026",
       "source": {
@@ -4498,6 +4841,35 @@
         "phase": "实施日期已公布",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "76c150fd7e28b537",
+      "key": "pl-lubiechow-osp-autobagi-kamaz-gcba-handover",
+      "source": {
+        "url": "https://malomice.pl/?p=6430",
+        "name": "Małomice 市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰卢别胡夫志愿消防队接收重型救援消防车",
+      "summary": "波兰马沃米采市政府在十二月二十一日披露，卢别胡夫志愿消防队已于当月18日接收一辆Autobagi Kamaz重型救援消防车，车辆类别为GCBA。采购项目含税总额为1,312,100兹罗提，由市政府、消防部门、国家和地方环保基金及赞助方等共同出资。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": "2026-12-18",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Autobagi Kamaz"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
     },
     {
       "id": "6221bbd2569b94a0",
@@ -10927,6 +11299,36 @@
       "id": "9bc4c8666fce0175"
     },
     {
+      "id": "b5d022a58d898304",
+      "key": "pe-dongfeng-new-config-trucks-august-2026-handover",
+      "source": {
+        "url": "https://finance.sina.com.cn/enterprise/central/2026-08-28/doc-inipvrtx4743676.shtml",
+        "name": "东风汽车集团（新浪财经刊载）",
+        "official": false
+      },
+      "image": "",
+      "title": "东风在秘鲁分批交付新配置中重卡和轻卡",
+      "summary": "东风进出口公司于当地时间8月18日在秘鲁举行4场商用车交付活动，向当地客户分别交付采用新配置的中重卡和轻卡。公司董事长王龙向客户代表移交新车钥匙，并向当地销售冠军颁发证书。东风披露的数字为交付活动场次，未列出各批次交付台数、车型构成及客户名称。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-08-28",
+      "eventDate": "2026-08-18",
+      "related": [],
+      "countries": [
+        "秘鲁"
+      ],
+      "companies": [
+        "东风"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
       "id": "37f6f752ad9544d8",
       "key": "br-byd-campinas-1000th-bc10le",
       "source": {
@@ -13011,6 +13413,45 @@
       "key": "policy-2025-05-27-欧盟"
     },
     {
+      "id": "62bb9196c540ea31",
+      "key": "nz-jac-t9-winger-napier-three-outlets-may-2025",
+      "source": {
+        "url": "https://autotalk.co.nz/jac-expands-nz-dealership-network/",
+        "name": "AutoTalk",
+        "official": false
+      },
+      "image": "https://autotalk.co.nz/wp-content/uploads/2025/05/Screen-Shot-2025-05-19-at-3.37.35-PM.png",
+      "title": "江淮T9在新西兰新增三处经销布局，覆盖奥克兰北岸等地",
+      "summary": "江淮新西兰业务宣布拓展T9皮卡销售网络，新增经销布局覆盖奥克兰北岸、汉密尔顿和内皮尔。Winger Motors获委任在北岸与汉密尔顿的商用车销售场地代理江淮品牌。霍克斯湾地区则由经营Bay European的团队负责内皮尔新经销点，报道未说明各网点的具体开业日期。",
+      "region": "澳新",
+      "outbound": true,
+      "published": "2025-05-19",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Winger Motors",
+          "url": "https://winger.co.nz/news/jac-arrive-at-winger-motors/",
+          "official": true,
+          "published": "2025-04-10"
+        }
+      ],
+      "countries": [
+        "新西兰"
+      ],
+      "companies": [
+        "江淮",
+        "Winger Motors",
+        "Bay European"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "渠道拓展"
+      ]
+    },
+    {
       "key": "ud-trucks-dp-world-south-africa-8-croner-2025",
       "source": {
         "url": "https://www.udtrucks.com/southafrica/news-and-stories/ud-trucks-southern-africa-underscores-its-partnership-dp-world-handover-8-new",
@@ -13327,6 +13768,37 @@
         "渠道拓展"
       ],
       "id": "927387dd53548623"
+    },
+    {
+      "id": "9230b4182606dee4",
+      "key": "pk-ptc-lahore-yutong-e12pro-27-delivery-feb2025",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1894656411271565312.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通向巴基斯坦旁遮普交通公司交付27辆E12PRO纯电公交",
+      "summary": "宇通披露，2025年二月十九日，巴基斯坦旁遮普省在拉合尔博览中心举行电动公交服务启动活动，宇通向旁遮普交通公司交付27辆E12PRO纯电公交车。该公司隶属省交通主管机构，承担本批车辆的采购与运营。省首席部长在现场刷卡乘车。据宇通介绍，这是该省首次部署电动公交车。",
+      "region": "南亚",
+      "outbound": true,
+      "published": "2025-02-21",
+      "eventDate": "2025-02-19",
+      "related": [],
+      "countries": [
+        "巴基斯坦"
+      ],
+      "companies": [
+        "宇通",
+        "Punjab Transport Company"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
     },
     {
       "id": "41b701e8d160390b",

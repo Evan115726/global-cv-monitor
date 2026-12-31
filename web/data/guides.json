@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-30",
+  "plantsReviewed": "2026-12-31",
   "plants": [
     {
       "brand": "福田",
@@ -4743,6 +4743,230 @@
         {
           "name": "AUTOSTAT｜生产转移情况",
           "url": "https://eng.autostat.ru/news/25768/"
+        }
+      ]
+    },
+    {
+      "id": "ng-lagos-lsm-jac",
+      "brand": "江淮",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "拉各斯 Amuwo-Odofin（区域示意）",
+      "lat": 6.46,
+      "lon": 3.31,
+      "verifiedAt": "2026-12-31",
+      "site": "Lanre Shittu Motors 拉各斯卡车组装厂",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "partner": "Lanre Shittu Motors（LSM）负责组装，江淮提供技术支持。",
+      "models": "江淮中型、重型卡车。首批具体车款未披露。",
+      "milestone": "2018年11月30日，当地媒体报道探厂时该厂已组装150辆江淮卡车。厂方提及具备全散件组装能力，尚不能确定这批车的散件深度。",
+      "capacity": "2018年厂方披露年组装能力为1,500辆卡车，当前江淮专属产能未核实。",
+      "investment": "未披露",
+      "verification": "当地媒体探厂和企业资料相互印证。与 Elizade 的 Ikotun 项目分列，当前产量待核。",
+      "sources": [
+        {
+          "name": "Independent Nigeria · 探厂及组装量",
+          "url": "https://independent.ng/lanre-shittu-coy-assembles-150-jac-trucks/"
+        },
+        {
+          "name": "THISDAY · 卡车组装项目",
+          "url": "https://www.thisdaylive.com/2018/12/08/jac-trucks-assembly-plant-in-lagos-to-produce-1500-units-annually/"
+        },
+        {
+          "name": "LSM · 企业资料",
+          "url": "https://lanreshittu.com/"
+        },
+        {
+          "name": "LSM · 江淮产品目录",
+          "url": "https://lanreshittu.com/brands/jac/"
+        }
+      ]
+    },
+    {
+      "id": "zw-mutare-quest-tunland",
+      "brand": "福田",
+      "country": "津巴布韦",
+      "region": "非洲",
+      "city": "穆塔雷（城市示意）",
+      "lat": -18.97,
+      "lon": 32.67,
+      "verifiedAt": "2026-12-31",
+      "site": "Quest 穆塔雷厂 · 皮卡与小型客车",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "皮卡",
+        "客车"
+      ],
+      "partner": "Quest Motor Corporation 在穆塔雷组装福田品牌车辆。",
+      "models": "Tunland 单排、双排皮卡及28座客车。",
+      "milestone": "2014年7月《先驱报》刊登双排皮卡装配现场照片。2015年2月厂方称单排车型尚在准备工装。2016年当地媒体已将单排、双排皮卡和28座客车列入组装产品。",
+      "capacity": "未核实该品牌单独产能。",
+      "investment": "未披露",
+      "verification": "现场图文及厂方访谈确认历史组装。与宇通客车共用厂区，具体散件方式及当前在产车型待核。",
+      "sources": [
+        {
+          "name": "The Herald · 双排皮卡组装现场",
+          "url": "https://www.heraldonline.co.zw/quest-motors-calls-for-govt-support/"
+        },
+        {
+          "name": "The Insider · 厂方访谈",
+          "url": "https://insiderzim.com/quest-motors-to-expand-range-of-locally-assembled-chinese-vehicle-brands/"
+        },
+        {
+          "name": "The Herald · 穆塔雷厂车型",
+          "url": "https://www.heraldonline.co.zw/quest-motors-capacity-utilisation-below-1-percent/"
+        },
+        {
+          "name": "The Chronicle · 客车装配",
+          "url": "https://www.heraldonline.co.zw/quest-motor-corp-starts-assembling-yutong-buses/"
+        }
+      ],
+      "facilityId": "zw-mutare-quest"
+    },
+    {
+      "id": "zw-mutare-quest-yutong",
+      "brand": "宇通",
+      "country": "津巴布韦",
+      "region": "非洲",
+      "city": "穆塔雷（城市示意）",
+      "lat": -18.97,
+      "lon": 32.67,
+      "verifiedAt": "2026-12-31",
+      "site": "Quest 穆塔雷厂 · 宇通公路客车",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "Quest Motor Corporation 负责当地装配，厂方称适配方案获宇通认可。",
+      "models": "63座公路客车，针对乡村道路强化。2016年8月厂方访谈称为 F11。",
+      "milestone": "2016年8月8日《纪事报》报道厂方已在穆塔雷组装宇通客车。该项目与同厂福田车辆按品牌分列。",
+      "capacity": "未核实该车型单独产能。",
+      "investment": "未披露",
+      "verification": "当地媒体引述厂方确认已组装。早期报道中的 H11 与 F11 型号有差异，未合并认定为同一车型。散件深度与持续生产情况待核。",
+      "sources": [
+        {
+          "name": "The Chronicle · 厂方访谈",
+          "url": "https://www.heraldonline.co.zw/quest-motor-corp-starts-assembling-yutong-buses/"
+        },
+        {
+          "name": "The Herald · 宇通客车组装",
+          "url": "https://www.heraldonline.co.zw/quest-motors-starts-assembling-yutong-buses/"
+        },
+        {
+          "name": "The Herald · 早期车型记录",
+          "url": "https://www.heraldonline.co.zw/quest-motors-capacity-utilisation-below-1-percent/"
+        }
+      ],
+      "facilityId": "zw-mutare-quest"
+    },
+    {
+      "id": "by-mogilev-zoomlion-maz",
+      "brand": "中联重科",
+      "country": "白俄罗斯",
+      "region": "中亚及独联体",
+      "city": "莫吉廖夫（城市示意）",
+      "lat": 53.9,
+      "lon": 30.33,
+      "verifiedAt": "2026-12-31",
+      "site": "中联重科与 MAZ 莫吉廖夫汽车起重机组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "专用车"
+      ],
+      "partner": "中联重科与明斯克汽车厂合资企业 Zoomlion-MAZ 利用 Mogilevtransmash 厂房组装。",
+      "models": "ZMC-25、ZMC-60 汽车起重机。中联重科提供上装，MAZ 提供底盘。",
+      "milestone": "2017年5月18日新华社报道首辆25吨汽车起重机组装完成。2018年9月当地行业报道确认60吨车型进入系列生产，采用 MAZ-6516 8×4 底盘。",
+      "capacity": "该车间产能未核实。",
+      "investment": "未披露",
+      "verification": "合资企业负责人访谈及行业资料确认历史装配。未确认底盘以散件组装，也未确认与中白工业园基地间的产线转移。",
+      "sources": [
+        {
+          "name": "新华社 · 人民网俄文版首车报道",
+          "url": "https://russian.peopledaily.com.cn/n3/2017/0518/c31519-9217043.html"
+        },
+        {
+          "name": "СпецТехника и Коммерческий Транспорт · 60吨车型生产",
+          "url": "https://st-kt.ru/news/%C2%ABzumlion-maz%C2%BB-nachal-vypusk-60-tonnykh-avtokranov"
+        }
+      ]
+    },
+    {
+      "id": "by-great-stone-zoomlion",
+      "brand": "中联重科",
+      "country": "白俄罗斯",
+      "region": "中亚及独联体",
+      "city": "中白工业园（园区示意）",
+      "lat": 53.88,
+      "lon": 28.03,
+      "verifiedAt": "2026-12-31",
+      "site": "中联重科中白工业园生产基地",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "专用车"
+      ],
+      "partner": "中联重科白俄罗斯子公司在园区组装，公开展示车型配套 MAZ 底盘。",
+      "models": "25吨、60吨汽车起重机，采用中联重科上装。",
+      "milestone": "2015年中联重科首批入园。基地于2021年建成，同年展示本地化车型。2023年报道确认中欧班列运来的起重机部件在厂内组装，2025年新华社实地报道装配线及下线设备。",
+      "capacity": "汽车起重机单项产能未核实。",
+      "investment": "2021年披露基地总投资约5,000万美元，未核实实际到位额。",
+      "verification": "企业资料、厂区走访及新华社报道确认组装。与莫吉廖夫车间按厂址区分，产能不相加。",
+      "sources": [
+        {
+          "name": "中联重科 · 中白工业园入园",
+          "url": "https://www.zoomlion.com/content/details18_683.html"
+        },
+        {
+          "name": "第一工程机械网 · 车型与投资",
+          "url": "https://news.d1cm.com/20210609128348.shtml"
+        },
+        {
+          "name": "红网 · 零部件运输和属地组装",
+          "url": "https://hnydyl.rednet.cn/content/646755/55/13250897.html"
+        },
+        {
+          "name": "新华网 · 生产基地实访",
+          "url": "https://www.xinhuanet.com/money/20250828/20cb5ac9a01c45aa8c178ecbf8f7b848/c.html"
+        }
+      ]
+    },
+    {
+      "id": "ir-dongfeng-kx-ckd",
+      "brand": "东风",
+      "country": "伊朗",
+      "region": "中东",
+      "city": "厂址待核（伊朗国别示意）",
+      "lat": 32.43,
+      "lon": 53.69,
+      "verifiedAt": "2026-12-31",
+      "site": "东风天龙旗舰伊朗全散件组装项目",
+      "mode": "CKD",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "东风商用车与伊朗当地KD工厂合作。首车报道未明确组装企业名称。",
+      "models": "东风天龙旗舰 KX 重卡。",
+      "milestone": "2016年东风团队开展散件包装、工装及发运方案准备。2017年2月15日首辆全散件组装的天龙旗舰在伊朗下线，3月3日发布报道。",
+      "capacity": "未披露",
+      "investment": "未披露",
+      "verification": "中英文报道确认首车和CKD方式。尚无充分证据将首车定位到特定工厂，地图仅标示所在国家。持续生产情况待核。",
+      "sources": [
+        {
+          "name": "运输人网 · 东风天龙旗舰首车下线",
+          "url": "https://www.yunshuren.com/article-8291.html"
+        },
+        {
+          "name": "ChinaTrucks · 伊朗 KX 全散件组装",
+          "url": "https://www.chinatrucks.org/news/2017/0303/article_6914.html"
         }
       ]
     }

@@ -149,6 +149,27 @@
       "url": "https://www.giltrap.com/dealer/farizon-grey-lynn",
       "published": null,
       "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "nz-winger-jac-t9",
+      "name": "Winger Motors · T9引入及两地销售地址",
+      "url": "https://winger.co.nz/news/jac-arrive-at-winger-motors/",
+      "published": "2025-04-10",
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "nz-bay-european-jac",
+      "name": "Bay European · 江淮经销授权",
+      "url": "https://www.bayeuropean.nz/",
+      "published": null,
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "nz-bay-european-t9",
+      "name": "Bay European · T9在售及看车地址",
+      "url": "https://www.bayeuropean.nz/vehicle/2026-JAC-T9/1856",
+      "published": null,
+      "verifiedAt": "2026-12-31"
     }
   ],
   "studies": [
@@ -856,6 +877,63 @@
       "text": "2018年初签约协助金龙重返意大利。Dierre 经营客车与商用车配件，罗马为其总部所在地。未核实当前授权关系，不将其配件经营场所计作金龙维修站。",
       "source": "b9f2c37f3427f34b",
       "verifiedAt": "2026-12-27"
+    },
+    {
+      "id": "nz-jac-winger-north-shore",
+      "company": "江淮",
+      "brand": "JAC",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "奥克兰北岸",
+      "operator": "Winger Motors North Shore",
+      "roles": [
+        "销售网点"
+      ],
+      "scope": "实体网点",
+      "status": "已授权",
+      "text": "Winger于2025年4月披露引入T9皮卡，销售地址为 75 Wairau Road, North Shore, Auckland。同年5月当地行业报道确认销售委任。仅记录已披露的销售业务，持续授权期限及售后范围待核。",
+      "source": "nz-winger-jac-t9",
+      "extra": "62bb9196c540ea31",
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "nz-jac-winger-hamilton",
+      "company": "江淮",
+      "brand": "JAC",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "汉密尔顿",
+      "operator": "Winger Motors Hamilton Commercial",
+      "roles": [
+        "销售网点"
+      ],
+      "scope": "实体网点",
+      "status": "已授权",
+      "text": "Winger于2025年4月披露引入T9皮卡，销售地址为 860 Te Rapa Road, Te Rapa, Hamilton。同年5月当地行业报道确认销售委任。仅记录已披露的销售业务，持续授权期限及售后范围待核。",
+      "source": "nz-winger-jac-t9",
+      "extra": "62bb9196c540ea31",
+      "verifiedAt": "2026-12-31"
+    },
+    {
+      "id": "nz-jac-bay-european-napier",
+      "company": "江淮",
+      "brand": "JAC",
+      "countries": [
+        "新西兰"
+      ],
+      "city": "内皮尔",
+      "operator": "Bay European",
+      "roles": [
+        "销售网点"
+      ],
+      "scope": "实体网点",
+      "status": "已授权",
+      "text": "经销商官网明确列示江淮授权，并为T9皮卡提供看车地址 220 Prebensen Drive, Onekawa, Napier。未据此推断维修授权。",
+      "source": "nz-bay-european-jac",
+      "extra": "nz-bay-european-t9",
+      "verifiedAt": "2026-12-31"
     }
   ]
 }
