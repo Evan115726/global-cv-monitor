@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:47:07+00:00",
+  "updatedAt": "2026-12-31T15:45:59+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -1908,6 +1908,53 @@
       ],
       "policy": {
         "phase": "已通过"
+      }
+    },
+    {
+      "id": "7fac8040c8518b2d",
+      "key": "nl-aanzet-ii-nvl-lease-response",
+      "source": {
+        "url": "https://www.internetconsultatie.nl/subsidieregeling_aanzet_ii/reactie/349817/bestand",
+        "name": "Leasing Nederland-NVL",
+        "official": false
+      },
+      "image": "",
+      "title": "荷兰租赁协会就2027年零排放卡车补贴草案提出融资与申领意见",
+      "summary": "荷兰租赁协会NVL于十二月二十九日提交AanZET II意见。草案拟设2027年二亿五千八百万欧元预算，N2仍须至少10,000公斤，拟允许演示车补贴；融资租赁由承租方申领，经营租赁由出租方申领。协会反对预付款由70%降至50%，要求澄清底盘与上装分阶段交付核定、融资租赁发票及单个项目延期触发的其他申领限制。意见征询至2027年一月六日，尚非最终政策。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "documents": [
+        {
+          "name": "荷兰基础设施与水管理部公开征询",
+          "url": "https://www.internetconsultatie.nl/subsidieregeling_aanzet_ii/b1",
+          "official": true,
+          "published": "2026-12-07"
+        },
+        {
+          "name": "荷兰AanZET II补贴草案",
+          "url": "https://www.internetconsultatie.nl/subsidieregeling_aanzet_ii/document/16505",
+          "official": true,
+          "published": "2026-12-07"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "金融租赁",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "公开征询"
       }
     },
     {
