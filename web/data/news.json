@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:45:51+00:00",
+  "updatedAt": "2026-12-31T03:45:41+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -2001,6 +2001,44 @@
       "tags": [
         "供应链",
         "零部件"
+      ]
+    },
+    {
+      "id": "78a2d894014bc768",
+      "key": "pl-chodziez-solaris-electric-midi-origin-score-award",
+      "source": {
+        "url": "https://transinfo.pl/infobus/chodziez-wybiera-solarisa-do-dwoch-elektrobusow-midi-ze-szwajcarskim-wsparciem/",
+        "name": "TransInfo",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰Chodzież纯电公交采购采用原产地加分，Solaris获选",
+      "summary": "据波兰行业媒体TransInfo十二月二十八日报道，Chodzież市于十二月二十一日选定Solaris为纯电MIDI公交供应商，基础采购一辆，另有一辆及充电桩选择权。报价基础标段2,198,009兹罗提（不含税）。欧盟及有资格国家原产产品价值占比超过50%可获10分，并非自动淘汰条件。Solaris为唯一投标人，获得满分100分；尚未确认合同签署。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": "2026-12-21",
+      "related": [],
+      "documents": [
+        {
+          "name": "PrzetargHub（TED 821027-2026公告复现）",
+          "url": "https://przetarghub.pl/przetarg/1270388-dostawa-fabrycznie-nowych-autobusow-elektrycznych/",
+          "official": false,
+          "published": "2026-11-26"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "新能源"
       ]
     },
     {
