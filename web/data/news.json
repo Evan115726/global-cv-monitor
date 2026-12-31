@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:46:15+00:00",
+  "updatedAt": "2026-12-31T14:47:07+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -10059,6 +10059,46 @@
       "tags": [
         "新能源",
         "试运行"
+      ]
+    },
+    {
+      "id": "c64b4b0a3305454f",
+      "key": "sk-ruzomberok-ecitaro-contract-eco-auto",
+      "source": {
+        "url": "https://www.cs-dopravak.cz/prvni-ecitara-na-slovensku-zamiri-do-ruzomberoku/",
+        "name": "Československý Dopravák",
+        "official": false
+      },
+      "image": "",
+      "title": "斯洛伐克Ružomberok签约五辆奔驰纯电公交，金龙代理此前出局",
+      "summary": "斯洛伐克Ružomberok市十二月一日签署五辆奔驰eCitaro采购合同，合同单车不含税518,500欧元，含60个月整车质保及约定定期维护材料，单车质保期年度可用率要求90%。捷克行业媒体称金龙代理Eco Auto曾报价2,444,440欧元，但因未满足参与条件被排除，复核后维持出局；具体条款尚未核实。交付期限自买方书面通知起18个月，车辆尚未交付。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-06",
+      "eventDate": "2026-12-01",
+      "related": [],
+      "documents": [
+        {
+          "name": "Centrálny register zmlúv／Ružomberok市签署合同",
+          "url": "https://crz.gov.sk/data/att/7209317.pdf",
+          "official": true,
+          "published": "2026-12-04"
+        }
+      ],
+      "countries": [
+        "斯洛伐克"
+      ],
+      "companies": [
+        "奔驰卡车",
+        "金龙"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "竞争格局",
+        "售后服务"
       ]
     },
     {
