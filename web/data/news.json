@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:45:55+00:00",
+  "updatedAt": "2027-01-01T17:45:55+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -263,6 +263,46 @@
       "tags": [
         "车队运营"
       ]
+    },
+    {
+      "id": "dbf6e955b7d945ad",
+      "key": "sk-czechtoll-new-ets-operational-2027",
+      "source": {
+        "url": "https://www.emyto.sk/sk/clanok/novy-elektronicky-mytny-system-je-v-prevadzke-prechod-do-noveho-systemu-neodkladajte",
+        "name": "斯洛伐克官方电子收费平台 Mýto SK",
+        "official": true
+      },
+      "image": "",
+      "title": "斯洛伐克新电子道路收费系统投入运行",
+      "summary": "斯洛伐克官方收费平台1月1日确认，新电子道路收费系统已运行，CzechToll提供预付收费，车队可共享预付账户余额。原SkyToll系统仅对截至2026年十二月31日已登记车辆提供有限过渡服务至二月28日，旧设备最晚同期返还。年度收费里程折扣按单车核算，新旧设备里程不合并；原有欧洲电子收费服务（EETS）用户不受本次切换影响。此次为管理和结算方式调整。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "documents": [
+        {
+          "name": "斯洛伐克国家高速公路公司 NDS",
+          "url": "https://ndsas.sk/press/spravy/nds-vyzyva-dopravcov-na-preregistraciu-do-noveho-mytneho-systemu-ostavaju-posledne-dni",
+          "official": true,
+          "published": "2026-12-28"
+        }
+      ],
+      "countries": [
+        "斯洛伐克"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "执行通报",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "314acb6c26d1447d",
