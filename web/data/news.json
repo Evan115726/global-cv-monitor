@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2027-01-01T04:45:49+00:00",
+  "updatedAt": "2027-01-01T08:46:08+00:00",
   "items": [
+    {
+      "id": "400b09662fa7c294",
+      "key": "dhl-waberers-early-electric-truck-durability-2027",
+      "source": {
+        "url": "https://motortransport.co.uk/operator-news/the-first-electric-truck-batteries-survivors-or-write-offs/91671.article",
+        "name": "Motor Transport",
+        "official": false
+      },
+      "image": "",
+      "title": "欧洲早期电动卡车续航与耐久性案例：DHL原装电池累计103,000公里",
+      "summary": "Motor Transport采访车队与车企称，DHL供应链于2020年十一月投运的16吨沃尔沃FL纯电卡车仍在伦敦配送，原装电池累计103,000公里且未更换传动系统部件。匈牙利Waberer’s早期三辆纯电卡车累计超过240,000公里，其中DAF CF牵引车超过80,000公里。车队称续航未明显下降，但未披露实测电池健康度。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国",
+        "匈牙利"
+      ],
+      "companies": [
+        "沃尔沃",
+        "DAF",
+        "雷诺卡车"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营",
+        "售后服务"
+      ]
+    },
     {
       "id": "314acb6c26d1447d",
       "key": "es-autoplus-line2-2026-budget-overrun",
