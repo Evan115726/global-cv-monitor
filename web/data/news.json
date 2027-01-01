@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:46:19+00:00",
+  "updatedAt": "2027-01-01T03:45:51+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -1543,6 +1543,38 @@
         "新能源",
         "项目用车"
       ]
+    },
+    {
+      "id": "dbcebe3503fbd28d",
+      "key": "italy-budget-242-diesel-credit-automated-offset-control-2026-12-30",
+      "source": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf",
+        "name": "意大利政府公报第302号增刊第48号",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利2027年财政法明确商用柴油退税抵扣自动校验",
+      "summary": "意大利十二月三十日正式公布2027年财政法，第242号法律第1条第136款规定，商用柴油消费税退税额度用于抵扣税款时，须按受益人和所属期间与海关向税务局通报的可用额度核对。财政部将制定自动校验、额度更新及超额抵扣申报拒绝等实施办法，税务与海关共同确定数据交换技术细则。实际启用日期待财政部法令明确，并非改变柴油退税税率。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "a8584890ca4a6ae4",
