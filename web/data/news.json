@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:45:03+00:00",
+  "updatedAt": "2027-01-01T11:45:39+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -3180,6 +3180,60 @@
       "tags": [
         "售后服务"
       ]
+    },
+    {
+      "id": "9b21803ec964d457",
+      "key": "nl-2027-mrb-classification",
+      "source": {
+        "url": "https://www.tln.nl/actueel/dit-verandert-er-in-2027-voor-jouw-transport-en-logistiekbedrijf",
+        "name": "Transport en Logistiek Nederland (TLN)",
+        "official": false
+      },
+      "image": "",
+      "title": "荷兰2027年机动车持有税按登记车型分类实施，行政降重不再改变税制类别",
+      "summary": "荷兰运输协会TLN十二月二十八日发布年度实施提示。2027年1月1日起，机动车持有税按RDW登记类别区分N1轻型货车与N2/N3卡车；行政降重至3,500公斤但仍登记为N2的车辆按卡车税制。低于12,000公斤的卡车持有税维持零税率，符合条件的4,250公斤及以下零排放货车另按现行规定免按公里道路收费。企业轻型货车临时持有税减半优惠届满，实际税期可能延至年初。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "荷兰官方公报",
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2026-376.html",
+          "official": true,
+          "published": "2026-11-11"
+        },
+        {
+          "name": "荷兰基础设施与水管理部",
+          "url": "https://zoek.officielebekendmakingen.nl/kst-31305-530.html",
+          "official": true,
+          "published": "2026-01-22"
+        },
+        {
+          "name": "荷兰税务局",
+          "url": "https://fiscaaldienstverleners.belastingdienst.nl/vanaf-1-juli-tijdelijk-minder-motorrijtuigenbelasting-voor-bestelauto-met-ondernemerstarief-en-vrachtautos-update-29-juni-2026/",
+          "official": true,
+          "published": "2026-05-22"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "VAN",
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "75d6cb8642eb303d",
