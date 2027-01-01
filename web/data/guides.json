@@ -5258,6 +5258,147 @@
           "url": "https://www.sustainable-bus.com/news/electrobus-europe-and-the-citypioneer-ebus-prototype-chinese-crrc-in-europe-with-ikarus/"
         }
       ]
+    },
+    {
+      "id": "dz-djelfa-faw",
+      "brand": "一汽解放",
+      "country": "阿尔及利亚",
+      "region": "非洲",
+      "city": "杰勒法省（省会示意）",
+      "lat": 34.67,
+      "lon": 3.25,
+      "verifiedAt": "2027-01-01",
+      "site": "中国一汽与 Algeria FAW Trucks 卡车生产项目",
+      "mode": "本地生产",
+      "status": "签约",
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "partner": "中国一汽集团与其当地独家代表 Algeria FAW Trucks 签署合作协议。",
+      "models": "重型卡车、轻型卡车及小型货运车辆，具体车型待核。",
+      "milestone": "2024年7月4日 Algérie360 报道双方已签约，拟在杰勒法省建厂并开展本地配套和人员培训。7月6日 El Khabar 转述当地代表声明，确认项目合作。尚未核实开工、装配工艺或首车下线。",
+      "capacity": "未核实设计产能或实际产量。",
+      "investment": "未核实投资金额。",
+      "verification": "两家当地媒体可交叉确认省份及合作关系。法文报道写 Benhar，阿文报道指 Aïn Oussera 地区，图示仅定位至省会，具体地块待核。未将拟建工厂计为已投产或具体 KD 方式。",
+      "sources": [
+        {
+          "name": "Algérie360 · 合作协议与建厂目标",
+          "url": "https://www.algerie360.com/china-faw-group-algeria-faw-trucks-inaugurent-une-usine-de-camions-a-djelfa/"
+        },
+        {
+          "name": "El Khabar · 驻地代表声明",
+          "url": "https://www.elkhabar.com/economie/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D9%84%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%AC%D9%84%D9%81%D8%A9-246554"
+        }
+      ]
+    },
+    {
+      "id": "vn-chulai-thaco-sinotruk",
+      "brand": "中国重汽",
+      "country": "越南",
+      "region": "东南亚",
+      "city": "朱莱（Chu Lai）",
+      "lat": 15.47,
+      "lon": 108.65,
+      "verifiedAt": "2027-01-01",
+      "site": "THACO 朱莱卡车厂",
+      "mode": "本地组装",
+      "status": "投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "THACO AUTO 负责越南生产装配，Sinotruk-Howo 为该厂技术转让方之一。与福田共用 THACO 卡车厂，区别于兴安省 TMT 项目。",
+      "models": "SINOTRUK 重卡。当地目录包括 HOWO TX D600、D800 自卸车，未核定具体本地装配版本。品牌页明确的进口 4×2 和 6×4 牵引车不计入组装。",
+      "milestone": "THACO 卡车厂于2020年3月设立，在朱莱工业园设有重卡装配线。厂方将 SINOTRUK 列作本地产品，品牌页面确认在越南生产组装。建厂时间不代表该品牌开线时间。",
+      "capacity": "厂方标示年产5万辆，为多品牌全厂口径，不重复分配给重汽或福田，重汽专属产能未披露。",
+      "investment": "未核实重汽项目单独投资额。",
+      "verification": "厂方资料核实工厂、技术合作和品牌装配。地图与同厂福田项目共用园区示意坐标，未见足以区分 CKD 与 SKD 的材料。",
+      "sources": [
+        {
+          "name": "THACO AUTO · 卡车厂及本地产品",
+          "url": "https://thacoauto.vn/en/thaco-truck-plant"
+        },
+        {
+          "name": "THACO AUTO · 重汽品牌和进口车型",
+          "url": "https://www.thacoauto.vn/thuong-hieu/sinotruck"
+        },
+        {
+          "name": "THACO AUTO · 朱莱生产园区",
+          "url": "https://www.thacoauto.vn/gioi-thieu?q=%2Fgioi-thieu"
+        },
+        {
+          "name": "THACO TRUCK · 生产技术转让方",
+          "url": "https://www.thacoauto.vn/thuong-hieu/thaco-truck"
+        }
+      ]
+    },
+    {
+      "id": "br-botucatu-caio-byd",
+      "brand": "比亚迪",
+      "country": "巴西",
+      "region": "拉美",
+      "city": "博图卡图（Botucatu）",
+      "lat": -22.89,
+      "lon": -48.44,
+      "verifiedAt": "2027-01-01",
+      "site": "Caio 博图卡图电动公交车身配套项目",
+      "mode": "车身制造",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "比亚迪供应电动底盘，Caio Induscar 在圣保罗州博图卡图完成车身制造，已披露客户包括 Transwolff。",
+      "models": "Millennium 纯电动公交车，采用比亚迪底盘。",
+      "milestone": "2019年9月5日 Caio 披露为 Transwolff 制造9辆纯电动公交车，用于圣保罗南部。同期当地行业媒体核实车身厂址。2026年3月13日 Caio 又披露圣保罗95辆车身批次涉及比亚迪等多个底盘品牌。",
+      "capacity": "9辆是历史客户批次，95辆为多品牌合计，均非比亚迪产能。新批次未按底盘品牌拆分。",
+      "investment": "未核实单独投资额。",
+      "verification": "厂商及行业媒体确认历史车身制造，地图为城市级示意。此处为合作方车身厂，与比亚迪坎皮纳斯底盘厂分列，未据后续多品牌交付推定本站当前排产。",
+      "sources": [
+        {
+          "name": "Caio · Transwolff 九辆车身项目",
+          "url": "https://caio.com.br/noticias/transwolff-adquire-nove-onibus-urbanos-millennium-100-eletricos-da-caio--233.html"
+        },
+        {
+          "name": "Diário do Transporte · 底盘与车身生产地点",
+          "url": "https://diariodotransporte.com.br/2019/09/05/caio-vende-nove-onibus-urbanos-millennium-100-eletricos-para-a-transwolff/"
+        },
+        {
+          "name": "Caio · 圣保罗多品牌车身交付",
+          "url": "https://caio.com.br/noticias/caio%2Bentaega%2Bmais%2B95%2Bd4nibus%2Belc9taicos%2Bc0%2Bcidade%2Bde%2Bsc3o%2Bpaulo%2Be%2Baefoac7a%2Blideaanc7a%2Bnacional%2Bem%2Beletaomobilidade-669.html"
+        }
+      ]
+    },
+    {
+      "id": "mx-garcia-byd-marcopolo",
+      "brand": "比亚迪",
+      "country": "墨西哥",
+      "region": "拉美",
+      "city": "新莱昂州加西亚（García）",
+      "lat": 25.81,
+      "lon": -100.59,
+      "verifiedAt": "2027-01-01",
+      "site": "Marcopolo 加西亚 Torino 电动公交车身项目",
+      "mode": "车身制造",
+      "status": "规划",
+      "products": [
+        "客车"
+      ],
+      "partner": "Marcopolo México 负责车身及组装方案，比亚迪供应底盘，与 Enel X 合作为蒙特雷公共交通系统 Metrorrey 交付首具底盘。",
+      "models": "Torino 高地板纯电动公交方案，车长12米，采用比亚迪刀片电池，底盘轴距按招标要求调整。",
+      "milestone": "2023年6月14日 Marcopolo 墨西哥团队披露中标21辆公交车项目并计划在加西亚工厂组装。11月6日比亚迪确认首具纯电动底盘已交付，未在该公告确认整批车身已下线。",
+      "capacity": "21辆为中标批量，非工厂产能。未核实厂区专属产能。",
+      "investment": "未核实项目投资额。",
+      "verification": "项目中标及首具底盘交付可核。地点来自厂方高管采访，地图为城市级示意。按车身制造计划归类，整车批量完工和投运日期待核。",
+      "sources": [
+        {
+          "name": "Revista TyT · Marcopolo 墨西哥负责人访谈",
+          "url": "https://www.tyt.com.mx/nota/marcopolo-mexico-marca-su-presencia-en-el-segmento-de-buses-electricos"
+        },
+        {
+          "name": "比亚迪 · 首具底盘交付及合作方式",
+          "url": "https://www.byd.com/us/news-list/BYD-Delivers-Electric-Bus-Chassis-to-Transform-Green-Transportation-in-Nuevo-Leon-Mexico.html"
+        }
+      ]
     }
   ],
   "laws": [

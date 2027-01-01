@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:45:39+00:00",
+  "updatedAt": "2027-01-01T12:36:16+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -75,6 +75,193 @@
         "新能源",
         "金融租赁",
         "试运行"
+      ]
+    },
+    {
+      "id": "382d8e59e2c4401e",
+      "key": "gb-dft-england-fare-cap-routes-2027",
+      "source": {
+        "url": "https://www.gov.uk/guidance/2-national-bus-fare-cap",
+        "name": "英国交通部",
+        "official": true
+      },
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "title": "英格兰公交票价上限为2英镑，交通部公布参与线路",
+      "summary": "英国交通部公布英格兰公交票价上限计划的运营商和线路名单，执行期为2027年1月1日至12月31日。计划将参与线路票价上限设为2英镑，按地区列明适用与排除的线路。东米德兰兹地区的Arriva Derby旗下X38线列入名单。部分地区仍在汇集线路资料，乘客可向当地运营商查询。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "Arriva"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "8b998db8870fb4e6",
+      "key": "nl-ford-pro-lcv-share-fy2026",
+      "source": {
+        "url": "https://www.transport-online.nl/150013/ford-pro-opnieuw-marktleider-in-nederland-transit-custom-bestverkochte-bedrijfswagen-van-2026/",
+        "name": "Transport Online",
+        "official": false
+      },
+      "image": "https://www.transport-online.nl/wp-content/uploads/2027/01/Ford-PRO-01.jpg",
+      "title": "福特披露荷兰轻型商用车年度份额超23%，Transit Custom蝉联畅销车型",
+      "summary": "据荷兰Transport Online报道，福特Pro在2026年荷兰轻型商用车市场的份额超过23%，销量居品牌首位。Transit Custom继续位居畅销车型榜首，提供柴油、插电混动和纯电动版本。同期Ranger在荷兰皮卡市场的份额为80%，该比例以皮卡细分市场为统计范围。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "福特"
+      ],
+      "products": [
+        "VAN",
+        "皮卡"
+      ],
+      "tags": [
+        "市场销量",
+        "竞争格局"
+      ]
+    },
+    {
+      "id": "9bf9e84001d04514",
+      "key": "tr-maxus-t60-dogan-preview-2027",
+      "source": {
+        "url": "https://www.lojiport.com/pick-up-segmentinin-yeni-oyuncusu-maxus-t60-subatta-turkiyede-120573h.htm",
+        "name": "LOJİPORT",
+        "official": false
+      },
+      "image": "https://www.lojiport.com/d/news/46124.jpg",
+      "title": "上汽大通计划二月在土耳其推出T60皮卡",
+      "summary": "土耳其经销商Doğan Trend Otomotiv计划于二月引入上汽大通T60皮卡，目标用户包括农业、建筑业及中小企业车队。当地公布的配置包括涡轮增压柴油机、采埃孚八速自动变速箱及两驱、四驱版本。部分配置载重量超过一吨，带制动拖车的最大牵引能力可达三点五吨。此次披露的是上市安排，尚未确认客户交付。",
+      "region": "中东",
+      "outbound": true,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "土耳其"
+      ],
+      "companies": [
+        "上汽大通",
+        "Doğan Trend Otomotiv"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品发布",
+        "渠道拓展"
+      ]
+    },
+    {
+      "id": "54c8e5643ce73c63",
+      "key": "ar-caba-cng-electric-new-bus-rule-effective-20270101",
+      "source": {
+        "url": "https://revistacolectibondi.com.ar/2027/01/01/comienza-una-nueva-era-desde-hoy-los-colectivos-0-km-de-la-ciudad-de-buenos-aires-deberan-ser-a-gnc-o-electricos/",
+        "name": "Colectibondi",
+        "official": false
+      },
+      "image": "https://revistacolectibondi.com.ar/wp-content/uploads/2026/11/Linea106-GNC.jpg",
+      "title": "布宜诺斯艾利斯市辖公交线路新增全新车辆须采用压缩天然气或电力",
+      "summary": "阿根廷布宜诺斯艾利斯市自2027年1月1日起，要求在市辖公交线路新登记的全新客车采用压缩天然气或电力驱动。该要求依据市交通部门此前发布的第111/SECT/25号决议执行。已获运营许可的柴油公交车可继续使用至规定车龄上限，途经该市但由其他辖区管理的线路不直接适用此项市级要求。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "countries": [
+        "阿根廷"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "a913485c578c46b6",
+      "key": "my-smart-selangor-nine-boarding-202701",
+      "source": {
+        "url": "https://paultan.org/2027/01/01/smart-selangor-bus-nine-app-scan-to-ride-replaces-cepat/",
+        "name": "Paul Tan",
+        "official": false
+      },
+      "image": "https://paultan.org/image/2027/01/Smart-Selangor-bus-passengers-boarding-1200x687.jpg",
+      "title": "马来西亚雪兰莪州Smart Selangor公交切换扫码乘车应用",
+      "summary": "雪兰莪州Smart Selangor公交自2027年1月1日起将扫码乘车服务从CEPat迁移至NINE应用。乘客每次上车都需扫码，使用前要完成账号及电子钱包设置并开启定位。马来西亚公民继续免费乘车，无需预先充值，其他乘客通过电子钱包按次支付90仙，票价不随乘坐距离变化。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "Rantaian Mesra"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
+    {
+      "id": "98aba186e4b7f9aa",
+      "key": "br-sptrans-management-amendment-202701",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2027/01/01/prefeitura-de-sao-paulo-reduz-em-r-89-milhoes-contrato-de-gerenciamento-dos-onibus-pela-sptrans-valor-cai-para-r-61276-milhoes/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "圣保罗市调减SPTrans公交管理服务合同金额约12.69%",
+      "summary": "巴西圣保罗市调整与SPTrans签订的市政交通系统管理合同，金额由701,823,828雷亚尔降至612,766,656雷亚尔，降幅约12.69%。披露的合同期限为12个月，工作包括运营监管、行政管理和交通工程。此次调整涉及管理机构的服务报酬，公交运营商获得的票价补贴另行核算。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "SPTrans"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
       ]
     },
     {
@@ -860,6 +1047,97 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "32e4f688ae62d987",
+      "key": "br-antt-6097-road-freight-coefficients-20261230",
+      "source": {
+        "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9230&cod_modulo=623&numeroAto=00006097&orgao=DG%2FANTT%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+        "name": "巴西国家陆路运输局（ANTT）",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西更新公路货运最低运价系数，按货类和载重轴数分档",
+      "summary": "巴西国家陆路运输局于十二月三十日作出第6.097号决议，次日刊登，调整公路货运最低运价系数表。以整车运输表中六个载重轴的普通货物组合车辆为例，里程系数为每公里7.4424雷亚尔，另按趟计入固定的装卸费用。决议规定自公布后经过三个工作日生效。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布"
+      }
+    },
+    {
+      "id": "a5bcc85c2307ec1f",
+      "key": "ro-teleorman-electric-school-tender-911646-2026",
+      "source": {
+        "url": "https://ted.europa.eu/ro/notice/-/detail/911646-2026",
+        "name": "欧盟 TED · 911646-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "罗马尼亚特莱奥尔曼县招标采购两辆电动校车，续航与质保分别计分",
+      "summary": "罗马尼亚特莱奥尔曼县公开招标采购两辆16+1座纯电动学生接送小巴，估算金额为1,778,610罗马尼亚列伊，投标截止日为2027年2月9日。价格占40分，整车标准质保、电池质保和续航各占20分。续航达到200公里最低要求即合格，但该项得分为零，超过门槛后按评标规则计分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "罗马尼亚"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "d4c7aa64e29a8c9a",
+      "key": "es-valencia-sgise-iturri-34-bfp-20261229",
+      "source": {
+        "url": "https://ted.europa.eu/es/notice/-/detail/910848-2026",
+        "name": "欧盟 TED · 910848-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙瓦伦西亚签订34辆重型森林消防车采购合同",
+      "summary": "欧盟采购公告显示，西班牙瓦伦西亚自治区森林消防服务机构通过紧急程序采购34辆重型森林消防车，供应商为ITURRI，合同金额为10,979,586欧元。项目于十二月三日作出授标决定，十二月二十九日签约。车辆用于逐步替换老旧装备并补充作业后备力量，公告未确认车辆已交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "ITURRI"
+      ],
+      "products": [
+        "专用车",
+        "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "项目用车"
       ]
     },
     {
@@ -2613,6 +2891,106 @@
       }
     },
     {
+      "id": "10d7172882613165",
+      "key": "kz-shymkent-turkestan-buses-35-202612",
+      "source": {
+        "url": "https://www.gov.kz/org/shymkent/press/news/details/1358593?lang=ru",
+        "name": "奇姆肯特市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "奇姆肯特公交车队再接收35辆新车，拟用于三条线路",
+      "summary": "哈萨克斯坦奇姆肯特市政府通报，突厥斯坦运输公司车队新接收35辆公交车，拟用于27路、74路和84路，尚未披露各线首班运营日期。按本次市政府公布的车队更新计划，全市计划引进447辆公共交通车辆，已有397辆公交车到货，其余50辆仍在分批交付。",
+      "region": "中亚及独联体",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "Туркестанская транспортная компания"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "a1e1124d9a50341a",
+      "key": "pl-jurajska-routes-operators-202701",
+      "source": {
+        "url": "https://www.komunikacjajurajska.pl/przewoznicy-obslugujacy-linie-komunikacji-jurajskiej-od-01012027-n128.html",
+        "name": "Komunikacja Jurajska 公共交通联合体",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰Jurajska公交联合体公布新年线路承运商分工",
+      "summary": "波兰Jurajska公交联合体公布自2027年1月1日起的线路分工，承运商包括Ekspress-Bus、Jurabus、PKS Częstochowa和Bus Premium Robert Opara。其中121路交由Ekspress-Bus运营，151路和501路由PKS Częstochowa运营。公告同时列明各承运商售票点及票证续期方式，未披露新增配车数量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Ekspress-Bus",
+        "Jurabus",
+        "PKS Częstochowa",
+        "Bus Premium Robert Opara"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
+    {
+      "id": "38adf170f6a1d42c",
+      "key": "pl-pt-klosok-uokik-appeal-intent-202612",
+      "source": {
+        "url": "https://www.pless.pl/wiadomosci/98334-kara-uokik-dla-przewoznika-ktory-obsluguje-linie-powiatowe-czy-wplynie-na-kursy-i-ceny-biletow-pszczyna",
+        "name": "pless.pl",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰公交承运商Kłosok拟就串标处罚申诉，普什奇纳县确认当地合同仍在履行",
+      "summary": "波兰竞争与消费者保护局就大都会交通管理局公交招标中的串标行为，对承运商PT Kłosok处以一千八百二十一万二千五百兹罗提罚款。当地媒体报道，处罚决定尚未最终确定，企业表示拟向法院申诉。普什奇纳县政府另行确认，该公司承担的县域公交服务合同仍在履行，期限至2028年12月31日。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "波兰竞争与消费者保护局（UOKiK）",
+          "url": "https://www.uokik.gov.pl/public/wspolny-kurs-na-zmowe-w-przetargu-wartym-ponad-miliard-zlotych",
+          "official": true,
+          "published": "2026-12-17"
+        }
+      ],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "PT Kłosok"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "竞争格局"
+      ]
+    },
+    {
       "id": "f6724692332be83b",
       "key": "kz-turkistan-yutong-dmt-first-week-consumption",
       "source": {
@@ -3024,18 +3402,34 @@
       "id": "371fce8c8739b9fa",
       "key": "tr-talay-truckstore-used-50-actros-l-handover-202612",
       "source": {
-        "url": "https://www.kamyonum.com.tr/haber/Talay-Logistics-Neden-Ilk-Kez-Ikinci-El-Cekici-Aldi/47634",
-        "name": "Kamyonum",
-        "official": false
+        "url": "https://medya.tr.mercedes-benz-trucks.com/truckstoredan-talay-logisticse-50-adet-mercedes-benz-actros-teslimat/",
+        "name": "梅赛德斯-奔驰土耳其",
+        "official": true,
+        "published": "2026-12-29"
       },
       "image": "",
-      "title": "土耳其Talay首次采购二手牵引车，接收50辆奔驰Actros L",
-      "summary": "土耳其物流商Talay Logistics在伊斯坦布尔接收从TruckStore购入的50辆二手奔驰Actros L，均为2022款。公司财务负责人称，这是车队首次采购二手车，新车交期延长和尽快发车的需要影响了采购决定。车辆将主要用于中东线路，本批交付后公司牵引车总数达到450辆。",
+      "title": "土耳其Talay首次采购二手牵引车，接收50辆奔驰Actros 1848 LSnRL",
+      "summary": "土耳其物流商Talay Logistics于十二月二十八日在伊斯坦布尔接收从TruckStore购入的50辆二手奔驰Actros L，均为2022款。奔驰土耳其确认具体型号为Actros 1848 LSnRL，由阿克萨赖工厂生产。公司财务负责人称，这是车队首次采购二手车，新车交期延长和尽快发车的需要影响了采购决定。车辆将主要用于中东线路，交付后牵引车总数达到450辆。",
       "region": "中东",
       "outbound": false,
       "published": "2026-12-28",
-      "eventDate": null,
-      "related": [],
+      "eventDate": "2026-12-28",
+      "related": [
+        {
+          "url": "https://www.kamyonum.com.tr/haber/Talay-Logistics-Neden-Ilk-Kez-Ikinci-El-Cekici-Aldi/47634",
+          "name": "Kamyonum",
+          "official": false,
+          "published": "2026-12-28"
+        }
+      ],
+      "documents": [
+        {
+          "name": "Kamyonum",
+          "url": "https://www.kamyonum.com.tr/haber/Talay-Logistics-Neden-Ilk-Kez-Ikinci-El-Cekici-Aldi/47634",
+          "official": false,
+          "published": "2026-12-28"
+        }
+      ],
       "countries": [
         "土耳其"
       ],
@@ -3373,6 +3767,37 @@
       "policy": {
         "phase": "方案公布"
       }
+    },
+    {
+      "id": "bc94b22ace3c9630",
+      "key": "cz-csad-liberec-man-mercus-contracts-202612",
+      "source": {
+        "url": "https://zdopravy.cz/minibusy-z-polska-na-horskou-linku-man-csad-liberec-vybralo-dodavatele-dvou-typu-autobusu-313576/",
+        "name": "Zdopravy.cz",
+        "official": false
+      },
+      "image": "",
+      "title": "捷克利贝雷茨公交采购签约，MAN标准车与Mercus小巴分别供货",
+      "summary": "捷克运营商ČSAD Liberec完成两类客车供应合同签署。MAN捷克公司将供应最多10辆三门客车，拟用于计划在2028年开通、兼顾市内接驳的山区线路。波兰Mercus PSQ获得小巴合同，基础订单为七辆，另有五辆选购权，采用曼恩底盘和发动机。选购部分尚不能计入确定采购量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-27",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "捷克"
+      ],
+      "companies": [
+        "ČSAD Liberec",
+        "MAN",
+        "Mercus PSQ"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单"
+      ]
     },
     {
       "id": "a46661586a835fa1",
@@ -4918,6 +5343,36 @@
       ],
       "tags": [
         "客户订单",
+        "新能源"
+      ]
+    },
+    {
+      "id": "23052a99ccfa1c4d",
+      "key": "de-zwickau-rvw-charge-depot-buergerschacht-202612",
+      "source": {
+        "url": "https://www.landkreis-zwickau.de/neuer-elektrobus-ladepark-in-zwickau-staerkt-nachhaltigen-oepnv",
+        "name": "茨维考县政府",
+        "official": true
+      },
+      "image": "",
+      "title": "德国茨维考启用电动公交充电场，设24个充电位",
+      "summary": "德国茨维考县政府公布，区域公交运营商RVW在茨维考市Bürgerschachtstraße建成充电场，可供二十辆单体客车和四辆铰接客车使用。场内以七台双枪和十台单枪HYC200充电机提供24个充电位，单机最高功率200千瓦。场站配有变压设施，按车辆需求动态分配充电负荷。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "RVW"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "充换电",
         "新能源"
       ]
     },
@@ -9111,6 +9566,36 @@
       }
     },
     {
+      "id": "9cbd6297e4c7dbfe",
+      "key": "ar-rosario-movi-gnc-line115-22-202612",
+      "source": {
+        "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/758766/title/La-Municipalidad-contin%C3%BAa-con-la-renovaci%C3%B3n-del-transporte%3A-la-l%C3%ADnea-115-suma-22-coches-a-GNC",
+        "name": "罗萨里奥市政府",
+        "official": true
+      },
+      "image": "",
+      "title": "罗萨里奥启用22辆天然气公交车，115路成为当地第四条应用线路",
+      "summary": "阿根廷罗萨里奥市政府于十二月十五日展示新一批压缩天然气公交车，并宣布启用22辆新车，用于115路。这是全市第四条采用这种动力的公交线路。本批车辆是市内公交系统采购的93辆新车中的最后一批，整轮采购可更新全市约15%的公交车队，更新比例涵盖此前批次。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "countries": [
+        "阿根廷"
+      ],
+      "companies": [
+        "Movi"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "车辆交付"
+      ]
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -12423,6 +12908,38 @@
       "local": true
     },
     {
+      "id": "225f07caf77558da",
+      "key": "nl-egala-mercedes-175-handover-202610",
+      "source": {
+        "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/major-order-from-the-netherlands-egala-orders-175-mercedes-benz-trucks-for-its-european-fleet-53639669",
+        "name": "戴姆勒卡车",
+        "official": true
+      },
+      "image": "https://www.daimlertruck.com/fileadmin/_processed_/6/f/csm_screenview_681a49fb0e.jpeg",
+      "title": "荷兰Egala接收175辆奔驰卡车，其中20辆为纯电动重卡",
+      "summary": "荷兰运输外包服务商Egala接收175辆奔驰卡车，包含155辆Actros 1845 LS半挂牵引车和20辆纯电动eActros 600。Egala向运输及物流企业提供车辆、驾驶员和配套运营服务。奔驰卡车披露，本批车辆将扩充其在欧洲运营的车队，纯电动车辆仅占本次交付的一部分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-10-20",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "Egala",
+        "奔驰卡车"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源",
+        "车队运营"
+      ]
+    },
+    {
       "id": "2378cf9ead42b478",
       "key": "br-sany-campinas-trial-assembly-2026",
       "source": {
@@ -12616,6 +13133,38 @@
       "tags": [
         "战略合作",
         "属地化生产"
+      ]
+    },
+    {
+      "id": "6a69eecc30ffcf66",
+      "key": "ca-ottawa-oc-transpo-nova-lfse-120-add-202609",
+      "source": {
+        "url": "https://novabus.com/en/blog/2026/09/23/nova-bus-to-supply-120-additional-electric-buses-to-oc-transpo-for-the-ottawa-region/",
+        "name": "Nova Bus",
+        "official": true
+      },
+      "image": "https://novabus.com/wp-content/uploads/2026/09/capture-decran-oct-final.jpg",
+      "title": "渥太华OC Transpo增订120辆Nova纯电动公交车",
+      "summary": "沃尔沃集团旗下Nova Bus确认，加拿大渥太华公交运营商OC Transpo追加订购120辆LFSe+纯电动公交车，向该厂商订购的电动客车累计达到175辆。新增车辆将在加拿大境内完成制造和装配，按公告计划分批交付至2027年第三季度。累计订单包含此前订购的车辆。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-09-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "加拿大"
+      ],
+      "companies": [
+        "Nova Bus",
+        "沃尔沃",
+        "OC Transpo"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -13126,6 +13675,38 @@
       "image": "",
       "outbound": true,
       "id": "f1f8c8d59f6f8f95"
+    },
+    {
+      "id": "52fb579fce904913",
+      "key": "br-jac-caminhoes-initial-dealer-shipments-202607",
+      "source": {
+        "url": "https://blogdocaminhoneiro.com/2026/07/jac-caminhoes-desembarca-tres-modelos-de-caminhoes-para-marcar-inicio-das-operacoes-no-brasil/",
+        "name": "Blog do Caminhoneiro",
+        "official": false
+      },
+      "image": "",
+      "title": "江淮卡车首批车辆抵达巴西，启动经销网络铺货",
+      "summary": "江淮卡车巴西公司披露，首批卡车已运抵巴西并开始向授权经销商分拨，初期车型技术总质量覆盖9至25吨。当地业务由中国总部直接管理，启动阶段拟通过15家经销集团和至少30个销售点组织销售及售后服务。此次到港车辆用于全国销售准备，未披露终端客户接车数量。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-07-30",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "江淮"
+      ],
+      "products": [
+        "中轻卡",
+        "重卡"
+      ],
+      "tags": [
+        "市场进入",
+        "渠道拓展",
+        "车辆发运"
+      ]
     },
     {
       "key": "smmt-uk-hgv-q2-2026",
@@ -15665,6 +16246,37 @@
       ]
     },
     {
+      "id": "8591022d719eeb07",
+      "key": "ca-york-region-nova-80-lfse-202501",
+      "source": {
+        "url": "https://novabus.com/blog/2025/01/21/nova-bus-remporte-un-contrat-pour-la-livraison-de-80-autobus-electriques-lfse-a-la-municipalite-regionale-de-york/",
+        "name": "Nova Bus",
+        "official": true
+      },
+      "image": "https://novabus.com/wp-content/uploads/2024/11/nova-bus-banner-final-02-1.png",
+      "title": "加拿大约克区订购80辆Nova Bus纯电动城市客车",
+      "summary": "沃尔沃集团旗下Nova Bus宣布获得加拿大安大略省约克区的纯电动城市客车合同，涉及80辆LFSe+。按签约时披露的生产安排，这批车辆将由魁北克省圣厄斯塔什工厂制造，预计自2026年起交付。公告没有列出首批交车数量或车辆正式投入线路运营的日期。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2025-01-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "加拿大"
+      ],
+      "companies": [
+        "Nova Bus",
+        "沃尔沃"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
+      ]
+    },
+    {
       "key": "farizon-jameel-distribution-au",
       "source": {
         "url": "https://alj.com/en/news/jameel-motors-and-geely-farizon-enter-australian-market-with-distribution-of-new-energy-vehicles/",
@@ -16009,6 +16621,36 @@
       "id": "e9ca352f82e8a8f5"
     },
     {
+      "id": "0da59ea653de5143",
+      "key": "es-tabor-king-long-u13x-202409",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/17226-tabor-group-apuesta-por-los-autocares-king-long/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2024/09/KingLongU13xTaborBus.jpg",
+      "title": "西班牙Tabor车队引入两辆金龙U13x公路客车",
+      "summary": "西班牙客运集团Tabor已将两辆金龙U13x Hi-Tech纳入车队。车辆长13米，采用康明斯10.5升发动机，功率为298千瓦，可兼容加氢处理植物油燃料，配备采埃孚EcoLife CoachLine变速箱及独立前桥。披露的燃料兼容性属于车辆技术配置，未确认运营商实际加注情况。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-09-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "金龙",
+        "Tabor Group"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
       "key": "tr-victory-electric-100-handover",
       "published": "2024-08-21",
       "eventDate": "2024-08-20",
@@ -16130,6 +16772,38 @@
         "新能源"
       ],
       "id": "44e448b05c0e4d0f"
+    },
+    {
+      "id": "674e4bde3cc063b9",
+      "key": "dz-djelfa-faw-trucks-production-agreement-202407",
+      "source": {
+        "url": "https://www.algerie360.com/china-faw-group-algeria-faw-trucks-inaugurent-une-usine-de-camions-a-djelfa/",
+        "name": "Algérie360",
+        "official": false
+      },
+      "image": "https://www.algerie360.com/wp-content/uploads/2024/07/Customer-Relations-Facebook-Post-in-Dark-Green-Pastel-Orange-Simple-Vibrant-Minimalism-Style-2024-07-04T130232.329.jpg",
+      "title": "中国一汽与阿尔及利亚合作方签署杰勒法省卡车生产项目协议",
+      "summary": "据阿尔及利亚媒体报道，中国一汽集团与当地独家代表Algeria FAW Trucks签署合作协议，计划在杰勒法省建设工厂，生产重型卡车、轻型卡车和小型货运车辆。合作内容包括提升当地配套能力及人员培训。报道披露的是双方就工厂项目签约的情况，未证实生产线已建成或有车辆下线。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2024-07-04",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "阿尔及利亚"
+      ],
+      "companies": [
+        "一汽解放",
+        "Algeria FAW Trucks"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "海外建厂",
+        "战略合作"
+      ]
     },
     {
       "key": "byd-azerbaijan-bus-framework",
@@ -16330,6 +17004,37 @@
       "key": "policy-2024-04-12-欧盟"
     },
     {
+      "id": "80e2c7d5c597eeaf",
+      "key": "gb-national-express-stansted-yutong-gte14-trial-202402",
+      "source": {
+        "url": "https://bus-news.com/national-express-trials-yutongs-gte14-electric-coach/",
+        "name": "Bus-News",
+        "official": false
+      },
+      "image": "https://bus-news.com/wp-content/uploads/sites/4/2024/02/Yutong-GTe14-workshop.jpg",
+      "title": "英国National Express计划在机场线路试用宇通GTe14纯电动客车",
+      "summary": "英国长途客运商National Express宣布，将在驾驶员完成培训和车辆熟悉后，安排宇通GTe14三轴纯电动客车在伦敦与斯坦斯特德机场间开展为期四周的载客试验。该公司曾于2020年在机场至斯特拉特福线路试用尺寸较小的TCe12。新一轮测试车型增加了座位和行李空间，未披露采购合同。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2024-02-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "宇通",
+        "National Express"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
+    },
+    {
       "id": "4a086208989282dc",
       "key": "eg-sadat-tvd-gb-auto-jmc-pickup-202402",
       "source": {
@@ -16395,6 +17100,37 @@
       "outbound": false,
       "id": "90905c4f4220c1b8",
       "key": "policy-2024-02-08-美国"
+    },
+    {
+      "id": "7dc46a6bba33f1e6",
+      "key": "my-ams-maju-40-auman-est-202402",
+      "source": {
+        "url": "https://www.truckandbusnews.net/angka-tan-motor-hands-over-40-foton-auman-prime-movers-to-a-m-s-maju-transport/",
+        "name": "Truck & Bus News 马来西亚",
+        "official": false
+      },
+      "image": "",
+      "title": "马来西亚建材运输商接收40辆福田欧曼EST牵引车",
+      "summary": "马来西亚Warisan TC旗下Angka-Tan Motor向A.M.S. Maju Transport交付40辆福田欧曼EST牵引车。该客户在马来半岛承运混凝土桩和采石场物料，此前车队一直使用二手或翻新卡车。此次公布的是建材运输客户的实际接车数量，报道未披露旧车退出规模。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2024-02-08",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "马来西亚"
+      ],
+      "companies": [
+        "福田",
+        "Angka-Tan Motor",
+        "A.M.S. Maju Transport"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
     },
     {
       "key": "foton-indomobil-indonesia-deal",
@@ -16588,6 +17324,38 @@
       ]
     },
     {
+      "id": "160236c60c0fdc2c",
+      "key": "mx-monterrey-marcopolo-byd-21-torino-award-202306",
+      "source": {
+        "url": "https://www.tyt.com.mx/nota/marcopolo-mexico-marca-su-presencia-en-el-segmento-de-buses-electricos",
+        "name": "Revista TyT",
+        "official": false
+      },
+      "image": "https://www.tyt.com.mx/wp-content/uploads/2023/06/marcopolo-mexico-electrico-1024x597.jpg",
+      "title": "Marcopolo与比亚迪底盘方案中标蒙特雷21辆电动公交车项目",
+      "summary": "墨西哥车身厂Marcopolo披露，采用比亚迪底盘的方案中标蒙特雷公共交通项目，涉及21辆纯电动公交车。公司计划在新莱昂州加西亚工厂组装Torino电动客车。为满足招标规定的整车长度，比亚迪工程团队对底盘轴距作了调整。此次披露的项目阶段为中标和生产准备。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2023-06-14",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "比亚迪",
+        "Marcopolo"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "属地化生产"
+      ]
+    },
+    {
       "id": "bb633ff0211617a1",
       "key": "it-cremona-arriva-byd-six-presentation-20230512",
       "source": {
@@ -16647,6 +17415,38 @@
       ],
       "tags": [
         "海外建厂",
+        "新能源"
+      ]
+    },
+    {
+      "id": "f0a7012f24cacd70",
+      "key": "gb-west-midlands-national-express-170-enviro400ev-202304",
+      "source": {
+        "url": "https://www.alexander-dennis.com/repeat-national-express-electric-bus-order-takes-west-midlands-byd-alexander-dennis-enviro400ev-fleet-to-over-300/",
+        "name": "Alexander Dennis",
+        "official": true
+      },
+      "image": "https://www.alexander-dennis.com/site-content/uploads/2023/06/BYD–Alexander-Dennis-Enviro400EV-for-National-Express-West-Midlands-1.jpg",
+      "title": "英国西米德兰兹运营商再订170辆比亚迪与亚历山大丹尼斯双层电动公交车",
+      "summary": "比亚迪英国与亚历山大丹尼斯联合宣布，收到英国西米德兰兹地区运营商National Express追加的170辆Enviro400EV双层纯电动公交车确定订单。双方在公告中预计于2024年底前交付，届时该运营商使用的同型车将超过300辆。车队规模为当时按交付计划计算的预期值。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2023-04-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "比亚迪",
+        "Alexander Dennis",
+        "National Express West Midlands"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
         "新能源"
       ]
     },
