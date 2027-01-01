@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:45:33+00:00",
+  "updatedAt": "2027-01-01T14:45:55+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -11528,6 +11528,51 @@
         "新能源",
         "试运行"
       ]
+    },
+    {
+      "id": "4f8e6eada15c7375",
+      "key": "eu-afir-2027-new-charger-communication-standard",
+      "source": {
+        "url": "https://www.logistiekbereikbaar.nl/nieuws/dit-verandert-er-2027-voor-bedrijven-met-bestel-en-vrachtwagens",
+        "name": "Logistiek Bereikbaar",
+        "official": false
+      },
+      "image": "",
+      "title": "欧盟新装或重大改造充电桩实施ISO 15118-20通信要求",
+      "summary": "荷兰物流服务平台十二月提示AFIR充电桩技术实施节点。依据欧盟2025/656号授权法规，自2027年1月1日起，轻重型电动车新装或重大改造的公共交流及直流充电桩须满足EN ISO 15118-20:2022；如提供即插即充须支持-2及-20。私有场站Mode 3/4同样适用-20，Mode 2按EN IEC 61851-1:2019。并非所有存量桩必须立即更换或车辆强制双向充电。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-07",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟官方公报",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1788718095301&uri=OJ%3AL_202500656",
+          "official": true,
+          "published": "2025-06-18"
+        }
+      ],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "充换电",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "c64b4b0a3305454f",
