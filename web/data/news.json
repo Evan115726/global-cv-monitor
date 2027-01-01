@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:46:08+00:00",
+  "updatedAt": "2027-01-01T09:45:03+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -34,6 +34,47 @@
         "新能源",
         "车队运营",
         "售后服务"
+      ]
+    },
+    {
+      "id": "6aaa1026d52cde0f",
+      "key": "de-rhenus-electric-fleet-size-2027",
+      "source": {
+        "url": "https://www.hellwegeranzeiger.de/holzwickede/rhenus-e-lkw-flotte-ausbau-batterieantrieb-logistik-e-mobilitaet-2027-verkehr-gueter-w1291760-1001855786/",
+        "name": "Hellweger Anzeiger",
+        "official": false
+      },
+      "image": "",
+      "title": "Rhenus披露德国电动车队规模，长途电动卡车已超过25辆",
+      "summary": "据德国地方媒体一月一日报道及Rhenus向媒体提供的回复，其德国电动车队约有300辆短途车辆和超过25辆长途电动卡车，未披露其在总车队中的占比。此前Rhenus与JUNA已签署按公里付费试用意向书，杜塞尔多夫已有一辆斯堪尼亚纯电卡车投入使用，2027年底前可能扩至十二辆，并非确定采购。企业强调长途公共补能、装卸点充电及可预测的低价绿电仍是扩张条件。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Rhenus",
+          "url": "https://www.rhenus.group/news-media/de/rhenus-and-juna-partner-to-lower-barriers-to-electric-truck-adoption-in-road-freight/",
+          "official": true,
+          "published": "2026-11-10"
+        }
+      ],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "斯堪尼亚"
+      ],
+      "products": [
+        "综合商用车",
+        "重卡"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源",
+        "金融租赁",
+        "试运行"
       ]
     },
     {
