@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:45:55+00:00",
+  "updatedAt": "2027-01-01T18:45:43+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -303,6 +303,36 @@
         "phase": "执行通报",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "40101d62840ec891",
+      "key": "norway-ofv-2026-van-full-year-registrations",
+      "source": {
+        "url": "https://ofv.no/aktuelt/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar",
+        "name": "挪威道路交通信息委员会（OFV）",
+        "official": true
+      },
+      "image": "",
+      "title": "挪威2026年轻型货车注册量下降12.5%，纯电份额首次超过半数",
+      "summary": "挪威道路交通信息委员会公布2026年全年新注册轻型货车25,936辆，同比下降12.5%；纯电14,787辆，份额由45.2%升至57.0%，首次过半。十二月纯电占55%，协会认为部分燃油车在加税前提前注册。大众ID. Buzz Cargo以5,028辆居首。新年起燃油轻型货车一次性登记税再增加约30,000挪威克朗，三月起纯电轻型货车交通保险税豁免范围扩大。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "大众"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "市场销量",
+        "新能源"
+      ]
     },
     {
       "id": "314acb6c26d1447d",
