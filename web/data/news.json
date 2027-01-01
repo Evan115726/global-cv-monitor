@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:46:35+00:00",
+  "updatedAt": "2027-01-01T00:32:33+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -405,6 +405,284 @@
       }
     },
     {
+      "id": "aec740c964393c8a",
+      "key": "us-hr8730-connected-vehicle-signed-20261230",
+      "source": {
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+        "name": "美国白宫",
+        "official": true
+      },
+      "image": "",
+      "title": "白宫确认美国总统签署网联汽车安全法，重型整车进口不享受专项延期",
+      "summary": "白宫12月31日确认，总统于12月30日签署H.R. 8730《网联汽车安全法》。依国会誊清文本，整车条款自2027年1月1日起限制受关注外国实体直接或通过第三方进口车辆，也涵盖主要在受限国家或由此类实体设计或制造的车辆。额定总质量超过4,536公斤的车辆，整车进口不适用延至2032年12月31日的专项安排。公法编号待核。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "documents": [
+        {
+          "name": "美国政府出版局 · H.R. 8730 国会誊清文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+          "official": true,
+          "published": "2026-12-22"
+        }
+      ],
+      "countries": [
+        "美国"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
+    },
+    {
+      "id": "16b6560be146c544",
+      "key": "us-fmcsa-cdl-grants-20261231",
+      "source": {
+        "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-invests-188-million-strengthen-cdl",
+        "name": "美国交通部",
+        "official": true
+      },
+      "image": "",
+      "title": "美国交通部公布144项商用驾驶证管理和道路执法投资",
+      "summary": "美国交通部宣布，联邦机动车运输安全管理局将向全国144个项目投入超过一亿八千八百万美元，其中九千三百二十万美元用于加强商用驾驶证核发管理。南达科他州将获得一千万美元用于系统升级和防范欺诈，密歇根州将获得二百一十万美元加强合规监测和驾驶考试管理。北卡罗来纳州的资金则用于商用车辆道路执法。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "9f4a1de93d43ae97",
+      "key": "pl-komorniki-urbino-maxi-diesel-opening-20261229",
+      "source": {
+        "url": "https://transinfo.pl/infobus/solaris-bez-konkurencji-w-komornikach-ale-spalinowy-urbino-12-przekroczyl-budzet/",
+        "name": "TransInfo · InfoBus",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰科莫尔尼基柴油公交开标，Solaris唯一报价超预算11.38%",
+      "summary": "波兰科莫尔尼基市政服务公司十二月二十九日为一辆全新柴油城市公交开标，拟由运营商自筹资金采购。Solaris是唯一投标方，为Urbino 12报出含税价2,004,752.40兹罗提。采购方公布的含税预算为1,800,000兹罗提，报价高出11.38%。当前尚未确认追加预算或签约。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "Solaris",
+        "PUK Komorniki"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "03c2f4bd252a3e72",
+      "key": "br-mtur-43-cadastur-coaches-202612",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2026/12/31/governo-federal-regulamenta-cadastro-de-empresas-de-fretamento-turistico-identificacao-dos-onibus-e-divulgacao-de-viagens-por-plataformas-digitais/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西公布旅游包车登记规则，平台须公示服务商有效登记号",
+      "summary": "巴西旅游部十二月二十九日签发第43号令，规定旅游包车企业须保持有效登记，以Renavam车辆登记号识别车辆，已登记客车须在车外张贴标识。数字代理平台须在显著位置公示服务商的有效登记号，供消费者核验。法令自公布后180天生效，平台系统改造期限为自公布起12个月。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "运输准入",
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "030847a2d13367b1",
+      "key": "br-mdic-397-mover-bonus-malus-202612",
+      "source": {
+        "url": "https://atlaspublico.com.br/regulacao/dou/portaria-gm-mdic-n-397-de-30-de-dezembro-de-2026-1084006",
+        "name": "巴西联邦公报 · 第397号令（Atlas Público 转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西细化Mover奖惩核算规则，多阶段制造按整车最终配置计算",
+      "summary": "巴西发展、工业、贸易和服务部十二月三十日签发第397号令，次日公布生效，相关规定自2027年一月一日起适用。计算负外部性的参照金额按车辆销售收入确定，2027年四个季度的比例依次为5%、10%、15%和20%，2028年一月起为25%。这些比例用于核算，并非新增税率。底盘和车身分阶段制造时，须按实际工序追溯，按最终整车配置合并核算，避免重复申报。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "documents": [
+        {
+          "name": "Diário do Transporte",
+          "url": "https://diariodotransporte.com.br/2026/12/31/em-primeira-mao-governo-federal-regulamenta-sistema-de-bonus-e-malus-para-fabricantes-e-importadores-de-onibus-micro-onibus-e-outros-veiculos-a-partir-de-1o-de-janeiro-de-2027/",
+          "official": false,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车",
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "属地化生产",
+        "供应链"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "8cfca158fa69532d",
+      "key": "br-sao-luis-viacao-estrela-pac-1859-202612",
+      "source": {
+        "url": "https://atlaspublico.com.br/regulacao/dou/portaria-mcid-n-1-859-de-29-de-dezembro-de-2026-1084050",
+        "name": "巴西联邦公报 · 第1859号令（Atlas Público 转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西圣路易斯公交更新项目入选Novo PAC融资计划",
+      "summary": "巴西城市部十二月二十九日签署的法令显示，马拉尼昂州圣路易斯市运营商Viação Estrela的城市公交购置项目入选Novo PAC私营部门车队更新计划。公告列明融资金额为一千零五十万雷亚尔，金融机构为巴西梅赛德斯奔驰银行。该文件没有披露采购数量、车型或整车供货商，也未确认贷款已发放。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "documents": [
+        {
+          "name": "Diário do Transporte",
+          "url": "https://diariodotransporte.com.br/2026/12/31/viacao-estrela-de-sao-luis-ma-e-selecionada-para-financiamento-de-r-105-milhoes-para-compra-de-onibus-urbanos-pelo-novo-pac/",
+          "official": false,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Viação Estrela",
+        "Banco Mercedes-Benz do Brasil"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
+    },
+    {
+      "id": "86c87e1068c78061",
+      "key": "pl-rokbus-six-electric-tender-912767-2026",
+      "source": {
+        "url": "https://ted.europa.eu/pl/notice/-/detail/912767-2026",
+        "name": "欧盟 TED · 912767-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "波兰ROKBUS招标采购6辆纯电公交，分批交付承诺可获加分",
+      "summary": "波兰公交运营商ROKBUS公开招标采购6辆全新单节纯电城市公交，投标截止日为2027年一月十五日。评标中价格占60分，技术占20分，质保和交付各占10分。承诺在2027年十二月二十三日前交付至少3辆、余车在签约后12个月内交付，可拿到交期满分。仅承诺全部车辆在签约后12个月内交付，该项不得分。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "ROKBUS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "91df6bc4e6379857",
+      "key": "se-malmo-leasing-agnesfrid-3894-202612",
+      "source": {
+        "url": "https://ted.europa.eu/sv/notice/-/detail/910598-2026",
+        "name": "欧盟 TED · 910598-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "沃尔沃瑞典经销企业获马尔默四辆教学重卡合同",
+      "summary": "瑞典马尔默租赁公司Malmö Leasing公布教学用重卡采购结果，合同由Volvo Truckcenter Sweden获得，金额为一千五百万瑞典克朗。项目面向Agnesfrid高中教学，要求提供四辆全新三轴重卡，每辆车分别配置定制上装及设备。公告列出一份投标，尚未确认车辆交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "瑞典"
+      ],
+      "companies": [
+        "Malmö Leasing",
+        "Volvo Truckcenter Sweden",
+        "沃尔沃"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "项目用车"
+      ]
+    },
+    {
       "id": "dddc5d6b4c28b193",
       "key": "es-dgt-public-statement-gradual-registration-resumption-dec30",
       "source": {
@@ -708,18 +986,33 @@
       "id": "e29ff5e0b636dc62",
       "key": "br-sjc-caio-eletra-first-articulated-arrival-2026",
       "source": {
-        "url": "https://diariodotransporte.com.br/2026/12/30/videos-sao-jose-dos-campos-sp-recebe-primeiro-onibus-articulado-eletrico-de-fabricacao-da-caio-e-tecnologia-eletra/",
-        "name": "Diário do Transporte",
-        "official": false
+        "url": "https://www.sjc.sp.gov.br/noticias/2026/dezembro/30/sao-jose-recebe-mais-10-onibus-eletricos-para-o-transporte-publico/",
+        "name": "圣若泽杜斯坎普斯市政府",
+        "official": true
       },
       "image": "",
-      "title": "巴西圣若泽杜斯坎普斯首辆纯电铰接公交到场",
-      "summary": "圣若泽杜斯坎普斯市长于十二月三十日确认，采用Caio车身和Eletra电驱技术的首辆纯电铰接公交已抵达，并公布车辆在充电站的照片。当地15年租赁合同共覆盖400辆公交，其中铰接车24辆，另有212辆Padron型和164辆基础型。首批车辆预计于2027年一月开始运营。",
+      "title": "巴西圣若泽杜斯坎普斯再接收10辆电动公交，含首辆纯电铰接车",
+      "summary": "圣若泽杜斯坎普斯市政府确认，十二月二十三日至三十日再接收10辆电动公交，含首辆可载141人的纯电铰接车。市长三十日公布了采用Caio车身和Eletra电驱的铰接车在充电站的照片。当地15年租赁合同共覆盖400辆公交，其中铰接车24辆，另有212辆Padron型和164辆基础型。媒体称首批车辆预计于2027年一月开始运营，市府称已有20辆在运行，铰接车载客日待核。",
       "region": "拉美",
       "outbound": false,
       "published": "2026-12-30",
       "eventDate": "2026-12-30",
-      "related": [],
+      "related": [
+        {
+          "url": "https://diariodotransporte.com.br/2026/12/30/videos-sao-jose-dos-campos-sp-recebe-primeiro-onibus-articulado-eletrico-de-fabricacao-da-caio-e-tecnologia-eletra/",
+          "name": "Diário do Transporte",
+          "official": false,
+          "published": "2026-12-30"
+        }
+      ],
+      "documents": [
+        {
+          "name": "Diário do Transporte",
+          "url": "https://diariodotransporte.com.br/2026/12/30/videos-sao-jose-dos-campos-sp-recebe-primeiro-onibus-articulado-eletrico-de-fabricacao-da-caio-e-tecnologia-eletra/",
+          "official": false,
+          "published": "2026-12-30"
+        }
+      ],
       "countries": [
         "巴西"
       ],
@@ -1108,6 +1401,44 @@
         "phase": "实施日期已公布",
         "effective": "2027-01-05"
       }
+    },
+    {
+      "id": "5efce06aa7929b35",
+      "key": "cz-kromeriz-kts-tender-p26v00007382",
+      "source": {
+        "url": "https://ted.europa.eu/cs/notice/-/detail/910093-2026",
+        "name": "欧盟 TED · 910093-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "捷克克罗梅日什市政技术公司招标采购两辆同款电动公交",
+      "summary": "捷克克罗梅日什市政技术公司发布城市公交车队更新招标，要求一次采购两辆相同的全新电动公交。采购档案列明项目预计金额为不含税二千六百万捷克克朗，采用公开程序，未分标段，也不采用框架协议。投标截止日为2027年一月十四日。公告尚未确定供货商或实际合同金额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-30",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "捷克采购平台 · KTS 采购档案 P26V00007382",
+          "url": "https://www.vhodne-uverejneni.cz/zakazka/modernizace-vozoveho-parku-mhd-kromeriz-mf-1",
+          "official": true,
+          "published": "2026-12-30"
+        }
+      ],
+      "countries": [
+        "捷克"
+      ],
+      "companies": [
+        "Kroměřížské technické služby"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "项目用车"
+      ]
     },
     {
       "id": "a8584890ca4a6ae4",
@@ -3022,6 +3353,36 @@
       ],
       "tags": [
         "车队运营"
+      ]
+    },
+    {
+      "id": "a4e372123cca9684",
+      "key": "mm-ybs57-four-electric-preparation-20261224",
+      "source": {
+        "url": "https://elevenmyanmar.com/news/four-electric-buses-to-begin-operating-on-ybs-57-route-from-january-1",
+        "name": "Eleven Media Group",
+        "official": false
+      },
+      "image": "",
+      "title": "缅甸仰光检查四辆纯电公交，拟投放YBS 57路",
+      "summary": "仰光地区政府官员于十二月二十四日检查了拟投入YBS 57路的四辆纯电公交，并听取运营准备情况介绍。车辆包括两辆8米车和两辆10.8米车，计划由Golden Yangon City Transportation自2027年1月1日起运营。报道披露的是检查和排班计划，未确认首日载客情况。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-25",
+      "eventDate": "2026-12-24",
+      "related": [],
+      "countries": [
+        "缅甸"
+      ],
+      "companies": [
+        "Golden Yangon City Transportation"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
       ]
     },
     {
@@ -9518,6 +9879,37 @@
       ]
     },
     {
+      "id": "d1aca9949e362155",
+      "key": "se-dagab-balsta-mcs-charging-scania-202612",
+      "source": {
+        "url": "https://www.scania.com/group/en/home/electrification/e-mobility-hub/dagab-scania-electric-trucks-megawatt-charging.html",
+        "name": "斯堪尼亚",
+        "official": true
+      },
+      "image": "",
+      "title": "瑞典食品物流企业Dagab在博尔斯塔安装双接口兆瓦充电设备",
+      "summary": "斯堪尼亚披露，食品物流企业Dagab在斯德哥尔摩西北部的博尔斯塔物流中心安装新充电设备，采用MCS接口时最高功率为1.2兆瓦，采用CCS接口时最高为560千瓦，实际输出取决于车辆接口和工况。该公司接近40辆纯电重卡中，有十三辆从这一场站出发配送食品。原文未说明每辆车的受电能力。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞典"
+      ],
+      "companies": [
+        "斯堪尼亚",
+        "Dagab"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "车队运营"
+      ]
+    },
+    {
       "id": "f39980e0c2b93f9b",
       "published": "2026-12-09",
       "eventDate": "2026-12-08",
@@ -10709,6 +11101,37 @@
       "tags": [
         "车队运营",
         "充换电"
+      ]
+    },
+    {
+      "id": "77c90783f498acd4",
+      "key": "de-stadtwerke-augsburg-man-lions-city-18e-202612",
+      "source": {
+        "url": "https://press.mantruckandbus.com/deutschland/premiere-man-gewinnt-erste-ebus-ausschreibung-in-augsburg/",
+        "name": "MAN",
+        "official": true
+      },
+      "image": "",
+      "title": "德国奥格斯堡首轮电动公交采购选定MAN，订购15辆铰接车",
+      "summary": "德国奥格斯堡市政公用事业公司在首次电动公交招标中订购15辆MAN Lion’s City 18 E纯电铰接公交，按公告计划于2028年交付。MAN称，公司在谈判程序中与另外三家供应商竞争，采购方综合考量车辆价格、全生命周期成本、技术和服务方案后作出选择。公告未披露合同金额。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "MAN",
+        "Stadtwerke Augsburg"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
@@ -12468,6 +12891,39 @@
       "id": "a5b5ef1d4b5ec6ad"
     },
     {
+      "id": "8742a75cf28d72e1",
+      "key": "au-volgren-malaga-pta-volvo-electric-articulated-202606",
+      "source": {
+        "url": "https://volgren.com.au/volgren-delivers-australias-first-electric-articulated-bus-in-western-australia/",
+        "name": "Volgren",
+        "official": true
+      },
+      "image": "https://volgren.com.au/wp-content/themes/volgren/assets/img/logo.png",
+      "title": "Volgren在西澳大利亚完成沃尔沃纯电铰接公交车身制造",
+      "summary": "澳大利亚车身制造商Volgren披露，公司在西澳大利亚州马拉加工厂展示为该州公共交通管理局打造的18米纯电铰接公交。沃尔沃提供零排放底盘技术，Volgren在当地完成车身设计、工程开发与制造，以适应当地运营条件、乘客需求及公交网络要求。该公告未列出后续批量采购规模。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2026-06-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "Volgren",
+        "沃尔沃",
+        "PTA"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源",
+        "产品发布"
+      ]
+    },
+    {
       "key": "yutong-mexico-tournament-fleet-2026",
       "source": {
         "url": "https://en.yutong.com/pressmedia/news/2065008340664193024.shtml",
@@ -12679,6 +13135,37 @@
       "related": [],
       "image": "",
       "id": "d1d5151794e32642"
+    },
+    {
+      "id": "2626d8d98f66db3a",
+      "key": "co-mova-bogota-dfac-capitan-w-gnv-202605",
+      "source": {
+        "url": "https://www.revistaturbo.com/dfac-dongfeng-movilidad-limpia-capitan-w-gnv/",
+        "name": "Revista Turbo",
+        "official": false
+      },
+      "image": "https://www.revistaturbo.com/wp-content/uploads/2026/05/DFAC-Dongfeng-acelera-su-estrategia-de-movilidad-limpia-con-el-Capitán-W-GNV.jpg",
+      "title": "哥伦比亚经销商Mova购入10辆东风天然气轻卡",
+      "summary": "位于哥伦比亚波哥大丰蒂邦区的经销商Mova购入10辆东风DFAC Capitán W GNV轻卡，扩充门店城市配送车型。该款天然气轻卡功率为117马力，可匹配长3.8米的上装，额定载荷为一千七百五十公斤，面向食品配送、快递等运输场景。报道披露的是经销商采购，未列出终端车队签收记录。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-05-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "东风",
+        "Mova"
+      ],
+      "products": [
+        "中轻卡"
+      ],
+      "tags": [
+        "渠道拓展",
+        "客户订单"
+      ]
     },
     {
       "key": "foton-winning-zenobe-partnership",
@@ -13190,6 +13677,40 @@
       "id": "b577ea658b4bbe27"
     },
     {
+      "id": "504a366e665cce05",
+      "key": "ng-lagos-chisco-yutong-sinotruk-assembly-202602",
+      "source": {
+        "url": "https://dailytimesng.com/chisco-transport-begins-yutong-sinotruk-assembly-in-lagos/",
+        "name": "Daily Times Nigeria",
+        "official": false
+      },
+      "image": "https://dailytimesng.com/wp-content/uploads/2026/02/Chisco-Transport-Limited.jpg",
+      "title": "尼日利亚Chisco在拉各斯组装宇通客车和中国重汽卡车",
+      "summary": "尼日利亚运输企业Chisco披露，位于拉各斯苏鲁莱雷区伊蓬里的工厂已开始组装宇通大型客车和中国重汽卡车。公司同步推出Drive-To-Own经营计划，由筛选并培训合格的司机按约定条件运营车辆，客运覆盖拉各斯至阿克拉等线路。首批运营车队包括80辆客车和40辆卡车，报道未逐车确认组装来源，也未披露工厂年产能。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-02-06",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "尼日利亚"
+      ],
+      "companies": [
+        "宇通",
+        "中国重汽",
+        "Chisco Transport"
+      ],
+      "products": [
+        "客车",
+        "重卡"
+      ],
+      "tags": [
+        "属地化生产",
+        "商业模式",
+        "车队运营"
+      ]
+    },
+    {
       "key": "dz-yutong-650-shipped",
       "published": "2026-02-01",
       "eventDate": null,
@@ -13593,6 +14114,36 @@
       "image": "",
       "outbound": true,
       "id": "795507f006a389ff"
+    },
+    {
+      "id": "0c6a2dc2d6a59eb1",
+      "key": "uz-gulistan-yutong-zk6890hgq-20251204",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1998593068386881536.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通向乌兹别克斯坦古利斯坦交付52辆天然气公交",
+      "summary": "宇通十二月四日向乌兹别克斯坦锡尔河州古利斯坦市交付52辆ZK6890HGQ天然气公交，总统米尔济约耶夫出席交接仪式并查看车辆。该车型采用低地板设计，配备轮椅坡道和专用座位。按照交接时的运营方案，这批车拟投入七条线路，覆盖23个社区，预计发车间隔缩短一半。实际班次变化尚需以运营记录为准。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2025-12-04",
+      "eventDate": "2025-12-04",
+      "related": [],
+      "countries": [
+        "乌兹别克斯坦"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营"
+      ]
     },
     {
       "id": "809c429f34e47fb1",
@@ -14044,6 +14595,38 @@
       "related": [],
       "image": "",
       "id": "0a82d81612925bf1"
+    },
+    {
+      "id": "6b963195df78c7b2",
+      "key": "pk-yutong-wil-electric-bus-deal-lahore-202507",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1950873144642375680.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在巴基斯坦与运营商WIL签订400辆纯电客车协议",
+      "summary": "宇通披露，公司在拉合尔举行技术发布活动，与巴基斯坦当地运营商WIL签订400辆纯电客车协议。现场同时展示了H9、H12、E9和E12PRO四款车型，介绍新一代DMT和YEA技术及升级后的EnRoute+服务品牌。签约消息没有列明协议内各车型数量，现场展车清单不能直接作为订单明细。",
+      "region": "南亚",
+      "outbound": true,
+      "published": "2025-07-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴基斯坦"
+      ],
+      "companies": [
+        "宇通",
+        "WIL"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "产品发布"
+      ]
     },
     {
       "key": "deepway-etrucks-nz",
@@ -15828,6 +16411,37 @@
       "tags": [
         "客户订单",
         "商业模式"
+      ]
+    },
+    {
+      "id": "08d7d8c1dba8a0ed",
+      "key": "cl-andes-motor-maxus-t90ev-launch-202212",
+      "source": {
+        "url": "https://www.rutamotor.com/lanzamientos/maxus-ahora-va-a-la-conquista-de-las-camionetas-electricas-con-la-et90/",
+        "name": "Rutamotor",
+        "official": false
+      },
+      "image": "https://www.rutamotor.com/wp-content/uploads/2022/12/Maxus-eT90-Rutamotor-4.jpg",
+      "title": "上汽大通T90 EV在智利从测试用车转入市场销售",
+      "summary": "智利当地媒体报道，Andes Motor代理的上汽大通T90 EV在当地上市。该车此前以测试车型进入智利，上市版采用后轮驱动，载重一吨，离地间隙为187毫米。报道列出的2023年一月指导价为不含增值税五万五千美元、含税六万五千四百五十美元。上述价格对应当时的上市报价，未披露车队成交价。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2022-12-16",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "智利"
+      ],
+      "companies": [
+        "上汽大通",
+        "Andes Motor"
+      ],
+      "products": [
+        "皮卡"
+      ],
+      "tags": [
+        "产品上市",
+        "新能源"
       ]
     },
     {

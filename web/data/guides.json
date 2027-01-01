@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2026-12-31",
+  "plantsReviewed": "2027-01-01",
   "plants": [
     {
       "brand": "福田",
@@ -5112,6 +5112,150 @@
         {
           "name": "上汽集团 · 泰国新工厂投产",
           "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2017/49588.shtml"
+        }
+      ]
+    },
+    {
+      "id": "ng-iponri-chisco-yutong",
+      "brand": "宇通",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "拉各斯苏鲁莱雷区伊蓬里",
+      "lat": 6.484,
+      "lon": 3.357,
+      "verifiedAt": "2027-01-01",
+      "site": "Chisco 伊蓬里组装厂 · 宇通",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "尼日利亚客运及物流企业 Chisco Transport 在同一厂区组装宇通客车和中国重汽卡车，按品牌分列。",
+      "models": "宇通大型公路客车，具体车型及动力配置未披露。",
+      "milestone": "2026年2月6日当地媒体披露两类车辆均已开始组装，配套 Chisco 的 Drive-To-Own 运营计划。首批运营车队包括80辆客车和40辆卡车，未逐车确认组装来源。",
+      "capacity": "未披露。首批运营车辆数不代表产能或各品牌产量。",
+      "investment": "未披露",
+      "verification": "当地媒体引述企业负责人并报道车辆交接，印尼驻拉各斯贸易促进中心转载当地报道。已确认组装活动，散件方式、当前开工率及品牌授权文件待核。地图为片区示意。",
+      "sources": [
+        {
+          "name": "Daily Times Nigeria · Chisco 工厂与车型",
+          "url": "https://dailytimesng.com/chisco-transport-begins-yutong-sinotruk-assembly-in-lagos/"
+        },
+        {
+          "name": "Independent Nigeria · 伊蓬里装配与运营计划",
+          "url": "https://independent.ng/chisco-begins-local-assembly-of-yutong-luxury-buses-sinotruk-trucks-unveils-drive-to-own-transport-franchise/"
+        },
+        {
+          "name": "印尼驻拉各斯贸易促进中心 · 转载 The Sun",
+          "url": "https://itpclagos.org/news-item/chisco-begins-yutong-sinotruk-assembly-in-lagos-rolls-out-80-luxury-buses-40-trucks-for-new-drive-to-own-franchise-735"
+        }
+      ]
+    },
+    {
+      "id": "ng-iponri-chisco-sinotruk",
+      "brand": "中国重汽",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "拉各斯苏鲁莱雷区伊蓬里",
+      "lat": 6.484,
+      "lon": 3.357,
+      "verifiedAt": "2027-01-01",
+      "site": "Chisco 伊蓬里组装厂 · 中国重汽",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "尼日利亚客运及物流企业 Chisco Transport 在同一厂区组装宇通客车和中国重汽卡车，按品牌分列。",
+      "models": "中国重汽重型卡车，具体车型及动力配置未披露。",
+      "milestone": "2026年2月6日当地媒体披露两类车辆均已开始组装，配套 Chisco 的 Drive-To-Own 运营计划。首批运营车队包括80辆客车和40辆卡车，未逐车确认组装来源。",
+      "capacity": "未披露。首批运营车辆数不代表产能或各品牌产量。",
+      "investment": "未披露",
+      "verification": "当地媒体引述企业负责人并报道车辆交接，印尼驻拉各斯贸易促进中心转载当地报道。已确认组装活动，散件方式、当前开工率及品牌授权文件待核。地图为片区示意。",
+      "sources": [
+        {
+          "name": "Daily Times Nigeria · Chisco 工厂与车型",
+          "url": "https://dailytimesng.com/chisco-transport-begins-yutong-sinotruk-assembly-in-lagos/"
+        },
+        {
+          "name": "Independent Nigeria · 伊蓬里装配与运营计划",
+          "url": "https://independent.ng/chisco-begins-local-assembly-of-yutong-luxury-buses-sinotruk-trucks-unveils-drive-to-own-transport-franchise/"
+        },
+        {
+          "name": "印尼驻拉各斯贸易促进中心 · 转载 The Sun",
+          "url": "https://itpclagos.org/news-item/chisco-begins-yutong-sinotruk-assembly-in-lagos-rolls-out-80-luxury-buses-40-trucks-for-new-drive-to-own-franchise-735"
+        }
+      ]
+    },
+    {
+      "id": "zw-mutare-quest-jac",
+      "brand": "江淮",
+      "country": "津巴布韦",
+      "region": "非洲",
+      "city": "穆塔雷",
+      "lat": -18.97,
+      "lon": 32.67,
+      "verifiedAt": "2027-01-01",
+      "site": "Quest 穆塔雷江淮皮卡组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "皮卡"
+      ],
+      "partner": "Quest Motor Manufacturing 在穆塔雷工厂组装江淮皮卡，与同厂福田、宇通项目分列。",
+      "models": "江淮 JAC T9 双排皮卡。",
+      "milestone": "Quest 总经理在工厂参访中介绍了 T9 的组装计划。2026年6月18日当地汽车媒体确认该车型已由 Quest 在穆塔雷组装，未明确首辆下线日期。",
+      "capacity": "未披露车型专属产能。",
+      "investment": "未披露",
+      "verification": "厂方访谈支持合作和工厂转型计划，本地组装进展依据当地汽车媒体。全厂从 CKD 向 SKD 调整的表述不足以确认 T9 散件方式。持续排产待核，地图为城市示意。",
+      "sources": [
+        {
+          "name": "Eastern Times · Quest 总经理访谈",
+          "url": "https://easterntimeszim.org/rebranded-quest-motor-manufacturing-on-revival-mode-with-new-chinese-partnerships/"
+        },
+        {
+          "name": "DriveTorque · 江淮 T9 本地组装进展",
+          "url": "https://drivetorque.com/v.php?article=237"
+        }
+      ]
+    },
+    {
+      "id": "hu-szekesfehervar-crrc-ikarus",
+      "brand": "中车",
+      "country": "匈牙利",
+      "region": "欧洲",
+      "city": "塞克什白堡",
+      "lat": 47.19,
+      "lon": 18.41,
+      "verifiedAt": "2027-01-01",
+      "site": "Electrobus Europe 中车与伊卡鲁斯样车项目",
+      "mode": "合资制造",
+      "status": "试装",
+      "products": [
+        "客车"
+      ],
+      "partner": "中车城市交通与匈牙利 Ikarus 组建 Electrobus Europe Zrt.，中车电动和当地工厂协作开发。",
+      "models": "CityPioneer IC 1211 U 型12米纯电公交样车。",
+      "milestone": "2018年12月18日合资公司在塞克什白堡展示首辆样车。中车提供基础车型及驱动技术，伊卡鲁斯参与结构和内饰开发、电器装配及欧洲认证。市政府当时提出根据试运行评估决定量产安排。",
+      "capacity": "未核实量产规模。",
+      "investment": "未披露",
+      "verification": "市政府、合资公司和中车资料支持样车合作，地图为城市示意。限于样车阶段，未确认该型号在匈牙利实现批量生产，不将后续 Ikarus 120e 交付计入本项目。",
+      "sources": [
+        {
+          "name": "塞克什白堡市政府 · 样车及试运营安排",
+          "url": "https://www.szekesfehervar.hu/citypioneer-200-260km-a-hatotavolsaga-az-ikarus-es-a-crrc-elektromos-buszanak"
+        },
+        {
+          "name": "中车电动 · 车型及分工",
+          "url": "https://www.crrcgc.cc/zcdden/2018-12/21/article_78en_cmszcdd.html"
+        },
+        {
+          "name": "Electrobus Europe · 公司介绍",
+          "url": "https://www.electrobus.hu/en/rolunk"
+        },
+        {
+          "name": "Sustainable Bus · 样车技术合作",
+          "url": "https://www.sustainable-bus.com/news/electrobus-europe-and-the-citypioneer-ebus-prototype-chinese-crrc-in-europe-with-ikarus/"
         }
       ]
     }
