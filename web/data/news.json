@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:32:33+00:00",
+  "updatedAt": "2027-01-01T00:46:19+00:00",
   "items": [
     {
       "id": "314acb6c26d1447d",
@@ -680,6 +680,110 @@
       "tags": [
         "客户订单",
         "项目用车"
+      ]
+    },
+    {
+      "id": "9ccfb94f16f1b13e",
+      "key": "italy-2027-traffic-ban-gazette-published-2026-12-31",
+      "source": {
+        "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261231&edizione=0&estensione=pdf&home=true&numeroGazzetta=303&numeroSupplemento=0&progressivo=0&tipoSerie=SG&tipoSupplemento=GU",
+        "name": "意大利政府公报第303号",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利2027年重型货车限行法令正式刊登生效",
+      "summary": "意大利政府公报于十二月三十一日正式刊登十二月十一日签署的2027年货车限行法令，并于刊登当日生效。最大允许总质量超过7.5吨的普通货运车辆须遵守附件所列城外道路限行日期和时段，普通7.5吨及以下不受该年度日历限制，危险品运输另有规定。纯电货车未获普遍豁免，跨境运输符合证明等条件时可适用时间调整。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效"
+      }
+    },
+    {
+      "id": "f9ed46c2127540f8",
+      "key": "lt-via-toll-2027-ready-electric-discount-2026-12-31",
+      "source": {
+        "url": "https://viatoll.lt/en/2026/12/31/via-toll-launch-this-friday-95000-vehicles-have-been-registered-in-the-system/",
+        "name": "Via Lietuva官方收费平台",
+        "official": true
+      },
+      "image": "",
+      "title": "立陶宛公布新里程收费上线准备情况，纯电及氢能车辆自动享受50%折扣",
+      "summary": "立陶宛Via Toll十二月三十一日公告，新里程收费系统将于2027年1月1日零时启用，已有95,000辆货运及客运车辆加入收费系统，不代表新车上牌。首家燃油卡服务商E100已完成接入，首批欧洲电子收费服务商预计一月完成。官方另确认登记证注明仅使用电力或氢能的车辆自动享受50%收费折扣，无需额外申报，混动车不适用。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Via Lietuva官方折扣指引",
+          "url": "https://viatoll.lt/en/2026/12/29/reduced-via-toll-rates-who-is-eligible-and-how-to-benefit-from-them/",
+          "official": true,
+          "published": "2026-12-29"
+        }
+      ],
+      "countries": [
+        "立陶宛"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "实施日期已公布"
+      }
+    },
+    {
+      "id": "943080445d21a841",
+      "key": "nl-van-der-linden-hillegom-first-scania-electric-delivery-2026-12-31",
+      "source": {
+        "url": "https://www.transport-online.nl/149929/na-ruim-125-jaar-transportgeschiedenis-zet-van-der-linden-hillegom-eerste-stap-naar-elektrisch-vrachtvervoer/",
+        "name": "Transport Online",
+        "official": false
+      },
+      "image": "",
+      "title": "荷兰运输企业Van der Linden Hillegom接收首辆斯堪尼亚纯电卡车",
+      "summary": "荷兰运输企业Van der Linden Hillegom接收首辆斯堪尼亚纯电卡车，配备加长BDF交换箱系统，公布续航约500公里，尚无实测数据。该公司车队约45辆，负责人表示现有客户并未直接要求电动运输，此次投资旨在提前应对城市零排放区等变化。计划2027年一月首周建设自有小型充电场站，实际运营和充电设施建成情况仍待确认。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [
+        "斯堪尼亚"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
       ]
     },
     {
@@ -9907,6 +10011,34 @@
       "tags": [
         "充换电",
         "车队运营"
+      ]
+    },
+    {
+      "id": "b56dfcdeab50203d",
+      "key": "pl-gorzow-midi-two-electric-bus-tender-2026-12-10",
+      "source": {
+        "url": "https://procuris.pl/notice/966588",
+        "name": "TED 858877-2026公告公开转录 · Procuris",
+        "official": false
+      },
+      "image": "",
+      "title": "波兰Gorzów市招标两辆电动中巴，明确允许非GPA第三国投标",
+      "summary": "波兰Gorzów市招标两辆约8米纯电MIDI城市公交，公告明确允许非欧盟、非GPA及其他无对等协定第三国的企业投标并使用相关分包商。供货安全评分15分，供应链组织与必要备件的当前及预计可获得性各占7.5分；可用电池容量超过250千瓦时可得10分。投标截止为2027年一月十一日当地10时，尚无实际投标或授标结果。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "竞争格局",
+        "新能源"
       ]
     },
     {
