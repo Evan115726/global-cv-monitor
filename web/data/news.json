@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:36:16+00:00",
+  "updatedAt": "2027-01-01T13:45:33+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -6720,6 +6720,45 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "ede6a1ea1d5fb690",
+      "key": "no-transferd-scania-asko-cold-chain-delivery",
+      "source": {
+        "url": "https://kommunikasjon.ntb.no/pressemelding/19182117/fem-elektriske-i-rekordfart-til-transferd?publisherId=17848957",
+        "name": "Norsk Scania",
+        "official": true
+      },
+      "image": "",
+      "title": "挪威Transferd五辆斯堪尼亚纯电冷链车投入ASKO配送",
+      "summary": "斯堪尼亚披露Transferd四月签约采购的五辆40 G纯电配送卡车首批四辆圣诞节前交付，承运商随后确认五辆均投入运营。车辆可用电量480 kWh，双温区货厢共21个托盘位，纯电制冷，服务ASKO门店及餐饮客户。ASKO自二〇二七年一月一日起要求该承运商零排放运输。Transferd负责人指出，前期投资及电力容量费用仍是成本挑战，未公布实测运营成本。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Transferd",
+          "url": "https://no.linkedin.com/posts/transferd_fem-elektriske-i-rekordfart-til-transferd-activity-7540821321400770560-vtsP",
+          "official": true,
+          "published": "2026-12-21"
+        }
+      ],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "斯堪尼亚"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付",
+        "车队运营",
+        "新能源"
       ]
     },
     {
