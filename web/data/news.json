@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:45:34+00:00",
+  "updatedAt": "2027-01-02T15:45:48+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -10957,6 +10957,41 @@
         "供应链",
         "战略合作"
       ]
+    },
+    {
+      "id": "e9c491a0923a3371",
+      "key": "switzerland-co2-ordinance-amendment-as-2026-760",
+      "source": {
+        "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2026/760/de/pdf-a/fedlex-data-admin-ch-eli-oc-2026-760-de-pdf-a.pdf",
+        "name": "瑞士联邦公报",
+        "official": true
+      },
+      "image": "",
+      "title": "瑞士商用车碳排放核算新规生效，特定专用重型车辆豁免",
+      "summary": "瑞士修订二氧化碳条例，自2027年1月1日起，符合欧盟定义的越野车、专用车辆及越野专用车辆不纳入重型车辆碳排放目标；重型车辆分类核算基准同步更新。已在境外注册的车辆进口报关须申报境外注册日期和里程，注册超过360天，或超过180天且不超过360天并达到5000公里者，不按首次注册新车计算。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "瑞士"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "专用车"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "028821206e9a987e",
