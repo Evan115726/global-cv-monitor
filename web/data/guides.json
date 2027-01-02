@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-17",
-  "plantsReviewed": "2027-01-01",
+  "plantsReviewed": "2027-01-02",
   "plants": [
     {
       "brand": "福田",
@@ -5397,6 +5397,110 @@
         {
           "name": "比亚迪 · 首具底盘交付及合作方式",
           "url": "https://www.byd.com/us/news-list/BYD-Delivers-Electric-Bus-Chassis-to-Transform-Green-Transportation-in-Nuevo-Leon-Mexico.html"
+        }
+      ]
+    },
+    {
+      "id": "mx-sahagun-shacman",
+      "brand": "陕汽",
+      "country": "墨西哥",
+      "region": "拉美",
+      "city": "萨阿贡城（伊达尔戈州）",
+      "lat": 19.77,
+      "lon": -98.58,
+      "verifiedAt": "2027-01-02",
+      "site": "SHACMAN México · Ciudad Sahagún 装配线",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "重卡"
+      ],
+      "partner": "SHACMAN México 当地团队，实际代工主体未核实",
+      "models": "首车为 X3000 柴油牵引车。L3000 列入计划，未证实该厂已装配。",
+      "milestone": "2021 年 5 月墨西哥媒体报道萨阿贡城首车完成装配。陕汽同年 6 月确认首辆 X3000 在伊达尔戈州下线。与普埃布拉 SKD 项目分列。",
+      "capacity": "未披露。早期销售目标不计作工厂产能。",
+      "investment": "未核实",
+      "verification": "厂商及当地媒体分别确认车型和地点。坐标为城镇示意，散件深度、持续生产情况未确认。",
+      "sources": [
+        {
+          "name": "陕汽 · 墨西哥首辆 X3000 下线",
+          "url": "https://www.global.shacman.com/news/offline-ceremony-of-the-first-shacman-heavy-du-47299626.html"
+        },
+        {
+          "name": "Revista TyT · 萨阿贡城装配线",
+          "url": "https://www.tyt.com.mx/nota/shacman-ensambla-su-primera-unidad-en-mexico"
+        }
+      ]
+    },
+    {
+      "id": "mx-puebla-shacman",
+      "brand": "陕汽",
+      "country": "墨西哥",
+      "region": "拉美",
+      "city": "普埃布拉州（州府示意）",
+      "lat": 19.04,
+      "lon": -98.2,
+      "verifiedAt": "2027-01-02",
+      "site": "SHACMAN México · 普埃布拉 SKD 项目",
+      "mode": "SKD",
+      "status": "规划",
+      "products": [
+        "重卡"
+      ],
+      "partner": "SHACMAN México、Sparta Motors 与物流组装企业 Sesé",
+      "models": "拟先组装 X6000、X5000 重卡",
+      "milestone": "2025 年 11 月运输展公布半散件组装计划，原预计 2026 年上半年启动。2026 年 4 月当地采访改称年底。6 月出口商网站称已投产，未获厂方、合作方或当地政府印证。",
+      "capacity": "拟从每年 1,000 辆起步，第三年目标为每年 4,000 辆，实际产能未核实。",
+      "investment": "初期计划 500 万美元，另列的售后及备件投入未计入。",
+      "verification": "项目、合作方与计划有具名采访。开工、下线日期及实际厂址待核实，按已确认的规划阶段展示，州府坐标仅作示意。",
+      "sources": [
+        {
+          "name": "Revista TyT · 项目及车型",
+          "url": "https://www.tyt.com.mx/nota/shacman-mexico-anuncia-planta-de-ensamble-en-puebla-para-2026"
+        },
+        {
+          "name": "T21 · 规划投资与合作方",
+          "url": "https://t21.com.mx/shacman-anuncia-planta-de-ensamble-en-puebla-y-fortalece-su-ecosistema-de-postventa/"
+        },
+        {
+          "name": "Alianza Flotillera · 2026 年 4 月采访",
+          "url": "https://alianzaflotillera.com/shacman-abre-nuevo-punto-de-venta-en-toluca-estado-de-mexico/"
+        },
+        {
+          "name": "出口商网站 · 投产说法待核",
+          "url": "https://www.shacmanexport.com/news/shacman-s-mexico-skd-assembly-plant-officially-goes-into-production-accelerating-local-layout-across-north-america/"
+        }
+      ]
+    },
+    {
+      "id": "cu-guanajay-yutong",
+      "brand": "宇通",
+      "country": "古巴",
+      "region": "拉美",
+      "city": "瓜纳哈伊（Guanajay）",
+      "lat": 22.93,
+      "lon": -82.69,
+      "verifiedAt": "2027-01-02",
+      "site": "Evelio Prieto 客车厂 · 宇通组装项目",
+      "mode": "本地组装",
+      "status": "历史投产",
+      "products": [
+        "客车"
+      ],
+      "partner": "古巴冶金机械工业部 UNECAMOTO 集团下属 Evelio Prieto 客车厂",
+      "models": "ZK6120 HB 省际客车",
+      "milestone": "2005 年 6 月启动首批 50 辆客车装配，至 2006 年底已完成 300 辆。2008 年中方另报道在古巴以 CKD 方式完成 200 辆，未明确具体厂址及是否重叠，不累加。",
+      "capacity": "历史批次为完工数量，未确认设计年产能。",
+      "investment": "未核实",
+      "verification": "古巴《格拉玛报》确认厂名、车型与批次。中方报道确认古巴委托 CKD 模式，未逐批说明散件深度。城镇坐标仅作示意，现状待核。",
+      "sources": [
+        {
+          "name": "Granma · 瓜纳哈伊厂生产记录",
+          "url": "https://www.granma.cu/granmad/2008/04/12/nacional/artic01.html"
+        },
+        {
+          "name": "齐鲁晚报（新浪转载）· 古巴 CKD 合作",
+          "url": "https://auto.sina.com.cn/news/2008-12-19/0745441638.shtml"
         }
       ]
     }

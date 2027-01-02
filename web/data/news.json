@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:45:43+00:00",
+  "updatedAt": "2027-01-02T00:36:01+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -332,6 +332,108 @@
       "tags": [
         "市场销量",
         "新能源"
+      ]
+    },
+    {
+      "id": "dc0aead41aa7b596",
+      "key": "lt-via-toll-go-live-20270101",
+      "source": {
+        "url": "https://viatoll.lt/en/2027/01/01/via-toll-goes-live-on-1-january-a-new-road-toll-system-and-more-funding-for-lithuanias-roads/",
+        "name": "Via Toll / Via Lietuva",
+        "official": true
+      },
+      "image": "",
+      "title": "立陶宛启用 Via Toll，货车和客车按收费路段行驶里程缴费",
+      "summary": "立陶宛于2027年1月1日零时启用 Via Toll，原电子通行票由按收费道路实际行驶里程计费的系统取代。适用范围仍为N1、N2、N3类货车和M2、M3类客车，M1类乘用车不收费。上线前，四家车载设备服务商已完成接入，燃油卡服务商E100也已接通。欧洲电子收费服务商Telepass已签约，技术接入尚待完成。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "countries": [
+        "立陶宛"
+      ],
+      "companies": [
+        "Via Lietuva",
+        "Telepass"
+      ],
+      "products": [
+        "综合商用车",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "495f3b4c669ceb7f",
+      "key": "br-rio-smtr-inspections-jae-2027",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2027/01/01/rio-de-janeiro-estabelece-regras-de-vistoria-de-vans-cabritinhos-veiculos-de-transporte-escolar-fretamento-e-servicos-complementares-para-2027-veja-os-calendarios/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "里约热内卢公布客运车辆年检安排，部分小巴须安装Jaé票务设备",
+      "summary": "巴西里约热内卢市交通局通过五项决议，确定2027年地方公共客运、社区接驳、校车和市内包车等车辆的检查要求。地方公交厢式车与社区接驳小巴送检时须装妥Jaé电子票务设备。地方公交厢式车每年检查一次，社区服务中的Kombi车型和校车每年检查两次。检查还涵盖驾驶员证件、运营资质和保险。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "里约热内卢市交通局"
+      ],
+      "products": [
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "运输准入",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "方案公布"
+      }
+    },
+    {
+      "id": "4f4c5c9e26baac72",
+      "key": "in-cummins-b-l85-l10-powertrain-priorities-2027",
+      "source": {
+        "url": "https://commercialvehicle.in/cummins-puts-next-generation-engines-at-the-centre-of-its-india-roadmap/",
+        "name": "Commercial Vehicle India",
+        "official": false
+      },
+      "image": "https://commercialvehicle.in/wp-content/uploads/2027/01/IMG_20260915_121412092-1024x461.jpg",
+      "title": "康明斯披露印度动力平台优先级，新一代柴油机与后处理同步开发",
+      "summary": "康明斯在印度商用车技术路线中，将近期研发重点放在新一代B系列、更高功率的L8.5和L10发动机，以及与柴油机集成的尾气后处理系统。企业同时推进多燃料动力方案，氢内燃机和纯电动方案分别处于验证、示范或客户试点等不同环节。此次披露说明了各技术方向的进度，未确认上述替代动力平台已批量装车。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "康明斯"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "零部件",
+        "供应链"
       ]
     },
     {
@@ -1204,6 +1306,107 @@
       "products": [
         "专用车",
         "重卡"
+      ],
+      "tags": [
+        "客户订单",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "beb80adf47e4fac2",
+      "key": "br-ldo-2027-message-1035-veto-bus-gas",
+      "source": {
+        "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-1035-26.htm",
+        "name": "巴西总统府",
+        "official": true
+      },
+      "image": "",
+      "title": "巴西总统部分否决预算指导法案，涉及公交票价补贴和燃气重卡支持条款",
+      "summary": "巴西总统在2027年预算指导法案中否决了将部分燃油专项征费收入用于公共客运票价补贴等用途的条款。另被否决的第144条拟把天然气及其与经认证生物甲烷的混合使用纳入气候基金支持方向，重点涉及重型货运和公交。总统府认为，该年度预算指导法不宜为基金设定长期用途。此次否决未规定禁售燃气车辆。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [],
+      "products": [
+        "客车",
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴"
+      ]
+    },
+    {
+      "id": "0074294ef13d8e55",
+      "key": "pt-madeira-sesaram-isothermal-truck-lease-2026",
+      "source": {
+        "url": "https://ted.europa.eu/pt/notice/-/detail/912209-2026",
+        "name": "欧盟 TED · 912209-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "葡萄牙马德拉卫生机构签订保温厢式货车经营租赁合同",
+      "summary": "葡萄牙马德拉自治区卫生服务机构SESARAM与CENTROLIDER签订重型保温厢式货车经营租赁合同，期限48个月，合同金额为77076.96欧元。欧盟采购公告显示，该项目收到一份报价，十二月十一日作出授标决定，二十九日签约，三十一日公布结果。公告确认的是租赁服务合同，未披露车辆交接日期和底盘品牌。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "葡萄牙"
+      ],
+      "companies": [
+        "SESARAM",
+        "CENTROLIDER"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "金融租赁",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "dd4333d44d850cf4",
+      "key": "pt-lotacor-cpi8-2026-cold-chain-two-awards",
+      "source": {
+        "url": "https://ted.europa.eu/pt/notice/-/detail/912187-2026",
+        "name": "欧盟 TED · 912187-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "葡萄牙亚速尔群岛冷藏车项目分轻重两组签约",
+      "summary": "葡萄牙亚速尔群岛鱼市运营商Lotaçor公布圣米格尔、皮库和圣若热三岛冷藏车采购结果。轻型车部分由Ambienti D’Interni于十二月二十九日签约，金额为173340欧元。重型车部分由VECOAÇORES于十二月二十三日签约，金额为290000欧元。两组车辆均需配备保温厢体和制冷设备，公告金额为各自合同总额，未确认实际交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "documents": [
+        {
+          "name": "欧盟 TED · 911648-2026",
+          "url": "https://ted.europa.eu/pt/notice/-/detail/911648-2026",
+          "official": true,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "葡萄牙"
+      ],
+      "companies": [
+        "Lotaçor",
+        "Ambienti D’Interni",
+        "VECOAÇORES"
+      ],
+      "products": [
+        "中轻卡",
+        "专用车"
       ],
       "tags": [
         "客户订单",
@@ -3059,6 +3262,40 @@
         "车队运营",
         "竞争格局"
       ]
+    },
+    {
+      "id": "4104d324468ccf03",
+      "key": "es-bizkaia-2027-toll-freeze-trucks",
+      "source": {
+        "url": "https://www.rutadeltransporte.com/noticias-transporte/vizcaya-mantiene-el-precio-de-los-peajes-a-los-camiones-para-2027.html",
+        "name": "Ruta del Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙比斯开省冻结重型车辆2027年通行费，保留减排优惠",
+      "summary": "西班牙比斯开省政府批准维持2027年重型车辆通行费标准。适用路段包括AP-8、AP-68、南部绕城高速、阿尔钱达隧道和五组按使用付费的货运道路。原有通行频次折扣及能效、减排优惠继续执行，部分符合条件的车辆减免幅度最高可达50%。轻型车辆费率另行调整，平均上调约1.8%。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "比斯开省政府"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "f6724692332be83b",
@@ -5444,6 +5681,37 @@
       "tags": [
         "充换电",
         "新能源"
+      ]
+    },
+    {
+      "id": "987d007fddc4c32e",
+      "key": "co-dfac-mansion-lago-bigvan-handover-dec26",
+      "source": {
+        "url": "https://revistaautosmas.com/2026/12/23/dfac-dongfeng-y-greccomotors-entregan-flota-de-big-van-a-hospedaje-mansion-del-lago/",
+        "name": "Revista Autosmás",
+        "official": false
+      },
+      "image": "",
+      "title": "东风向哥伦比亚就医接送服务商交付七辆 Big Van",
+      "summary": "哥伦比亚进口商Magma Automotive与合作商GreccoMotors于十二月二十二日在桑坦德省向Hospedaje Mansión del Lago交付七辆东风Big Van客运版。客户为异地就医人员及陪同者提供住宿、餐饮和出行服务，接送业务涉及布卡拉曼加和巴兰基亚。车辆可搭载驾驶员及15名乘客，用于人员接送，报道未涉及救护车改装。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-12-23",
+      "eventDate": "2026-12-22",
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "东风",
+        "Magma Automotive",
+        "GreccoMotors"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "车辆交付"
       ]
     },
     {
@@ -9705,6 +9973,49 @@
       ]
     },
     {
+      "id": "afbe2d135224ba73",
+      "key": "mx-dana-paccar-escobedo-jv-formation",
+      "source": {
+        "url": "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/",
+        "name": "Dana",
+        "official": true
+      },
+      "image": "",
+      "title": "Dana与PACCAR合组车桥企业，拟在墨西哥配套北美中重卡",
+      "summary": "Dana与PACCAR宣布成立合资企业，股比分别为51%和49%。Dana投入墨西哥埃斯科贝多工厂并负责合并财务报表，PACCAR向合资企业出资。双方将为北美组装的肯沃斯和彼得比尔特Class 5至Class 8商用车制造及供应驱动桥、转向桥和传动系统。合资业务预计于2027年年中启动，公告未披露实际供货量。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "related": [],
+      "documents": [
+        {
+          "name": "PACCAR",
+          "url": "https://investors.paccar.com/financial-news/news-details/2026/PACCAR-and-Dana-Form-Joint-Venture-to-Strengthen-Axle-Manufacturing-and-Supply/default.aspx",
+          "official": true,
+          "published": "2026-12-15"
+        }
+      ],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "Dana",
+        "PACCAR",
+        "肯沃斯",
+        "彼得比尔特"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "零部件",
+        "供应链",
+        "战略合作"
+      ]
+    },
+    {
       "id": "028821206e9a987e",
       "published": "2026-12-14",
       "eventDate": "2026-12-13",
@@ -11164,6 +11475,36 @@
       ]
     },
     {
+      "id": "e00dffa2d04d9811",
+      "key": "pl-gdansk-pks-stogi-t8-2027-award",
+      "source": {
+        "url": "https://transinfo.pl/infobus/pks-gdansk-nadal-bedzie-wozic-pasazerow-na-stogi-dziesiecioma-przegubowcami/",
+        "name": "TransInfo · InfoBus",
+        "official": false
+      },
+      "image": "",
+      "title": "格但斯克选定T8替代公交运营商，投标方案配备十辆铰接车",
+      "summary": "波兰格但斯克市选定唯一投标人PKS Gdańsk承接2027年通往斯托吉的T8有轨电车替代公交服务。运营商承诺安排十辆铰接客车，其中两辆为2026年生产，另八辆为2020年生产。基础服务覆盖上半年，下半年延长运营及追加班次均为可选项。市方采购的是含车辆和人员的运输服务，未直接订购新车。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-09",
+      "eventDate": "2026-12-07",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "PKS Gdańsk"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "项目用车"
+      ]
+    },
+    {
       "id": "57f1ee1998118cb7",
       "key": "奔驰GenH2氢燃料电池重卡完成客户运营测试",
       "source": {
@@ -12102,6 +12443,35 @@
       "tags": [
         "客户订单",
         "新能源"
+      ]
+    },
+    {
+      "id": "1c2a0a8787ce8215",
+      "key": "dz-higer-assembly-restart-plan-2027",
+      "source": {
+        "url": "https://www.autonews-dz.com/higer-mise-sur-le-montage-et-lintegration-locale/",
+        "name": "AutoNews DZ",
+        "official": false
+      },
+      "image": "https://www.autonews-dz.com/online/wp-content/uploads/2025/04/HIGER-Algerie.jpg",
+      "title": "苏州金龙计划于2027年重启阿尔及利亚客车组装业务",
+      "summary": "据阿尔及利亚汽车媒体报道，苏州金龙海格客车计划与当地合作伙伴于2027年重启客车组装业务，面向阿尔及利亚市场供应公交和公路客车。报道将当地投资、技术转移和就业列为项目目标，未披露重启后的车型清单、年产能及具体投产日期。现有信息只支持复产计划，尚不能据此确认已恢复生产。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-12-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "阿尔及利亚"
+      ],
+      "companies": [
+        "苏州金龙"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产"
       ]
     },
     {
@@ -14297,6 +14667,37 @@
       ]
     },
     {
+      "id": "833750effa6eff7c",
+      "key": "mx-shacman-grupo-innova-toluca-branch-2026",
+      "source": {
+        "url": "https://alianzaflotillera.com/shacman-abre-nuevo-punto-de-venta-en-toluca-estado-de-mexico/",
+        "name": "Revista TyT",
+        "official": false
+      },
+      "image": "https://alianzaflotillera.com/wp-content/uploads/2026/04/IMG_6754.jpg",
+      "title": "陕汽在墨西哥托卢卡增设销售服务网点，Grupo Innova负责运营",
+      "summary": "陕汽在墨西哥州托卢卡开设销售网点，由Grupo Innova运营，选址于墨西哥城至托卢卡公路沿线，服务往返该走廊的货运客户。陕汽墨西哥团队表示，新网点按四个维修工位起步，计划扩至八个，并将整车销售、售后服务及备件供应结合。扩建后的工位数量属于开业时的计划。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-04-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "陕汽",
+        "Grupo Innova"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "渠道拓展",
+        "售后服务"
+      ]
+    },
+    {
       "key": "chery-delivan-birmingham-debut-2026",
       "source": {
         "url": "https://www.delivan.global/news/detail-270.shtml",
@@ -14577,6 +14978,37 @@
       "id": "028507337f5e287f"
     },
     {
+      "id": "9b7c8a72ffb195cb",
+      "key": "it-atv-verona-byd-b12-k9ud-service-2026",
+      "source": {
+        "url": "https://www.electrive.com/2026/02/24/34-battery-electric-buses-by-byd-enter-service-in-verona/",
+        "name": "electrive",
+        "official": false
+      },
+      "image": "https://www.electrive.com/media/2026/02/byd-elektrobus-verona-atv.jpeg",
+      "title": "比亚迪34辆纯电动公交在意大利维罗纳投入运营",
+      "summary": "意大利维罗纳公共交通运营商ATV已将34辆比亚迪纯电动公交投入运营。车队以12米长的B12为主，另有少量同等长度的K9UD。该报道将本次运营列为B12在意大利常规公交线路上的首次应用。B12采用比亚迪磷酸铁锂刀片电池并将其集成到底盘，报道未分别列出两款车型的确切数量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-02-24",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "比亚迪",
+        "ATV"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
       "id": "2dd68291e7028c6d",
       "key": "in-tgsrtc-evey-olectra-1085-gcc-awards-20260223",
       "source": {
@@ -14674,6 +15106,37 @@
       "related": [],
       "image": "",
       "id": "d9e374ef27ec7039"
+    },
+    {
+      "id": "b3ddbfdff32b6c2e",
+      "key": "br-green-cargo-jac-q7-gas-fleet-test-2026",
+      "source": {
+        "url": "https://transportemoderno.com.br/2026/02/13/jac-motors-entra-na-disputa-por-caminhoes-a-gas-no-brasil-conheca-a-estrategia/",
+        "name": "Transporte Moderno",
+        "official": false
+      },
+      "image": "",
+      "title": "江淮燃气重卡在巴西开展车队测试，进口商提供租赁和燃料配套",
+      "summary": "巴西进口商Green Cargo引入江淮燃气重卡，披露压缩天然气及液化天然气车辆已在当地开展实际运输测试，场景包括纸浆用木材运输及圣保罗州内陆至桑托斯港的货运。中国进口的Q7提供两种驱动形式。进口商将整车销售或租赁与维修、气源对接相结合，按客户线路、燃料可得性和货运量评估成本。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2026-02-13",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "江淮",
+        "Green Cargo"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "商业模式"
+      ]
     },
     {
       "key": "solaris-warsaw-mza-option-79-2026",
@@ -15317,6 +15780,46 @@
       "key": "policy-2025-11-17-欧盟"
     },
     {
+      "id": "c257bcf7eb010cbe",
+      "key": "mx-shacman-puebla-sese-skd-announcement-2025",
+      "source": {
+        "url": "https://www.tyt.com.mx/nota/shacman-mexico-anuncia-planta-de-ensamble-en-puebla-para-2026",
+        "name": "Revista TyT",
+        "official": false
+      },
+      "image": "https://www.tyt.com.mx/wp-content/uploads/2025/11/Shacman_mexico-1024x597.jpg",
+      "title": "陕汽披露墨西哥普埃布拉SKD组装计划，首批拟导入X6000和X5000",
+      "summary": "陕汽墨西哥团队在2025年ANPACT运输展披露与物流及组装企业Sesé合作的普埃布拉项目，拟以半散件方式组装X6000和X5000。按当时规划，初始投资五百万美元，起步规模为每年一千辆，第三年目标为四千辆。企业当时预计2026年上半年启动，报道未确认投产或实际产量。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2025-11-14",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "T21",
+          "url": "https://t21.com.mx/shacman-anuncia-planta-de-ensamble-en-puebla-y-fortalece-su-ecosistema-de-postventa/",
+          "official": false,
+          "published": "2025-11-14"
+        }
+      ],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "陕汽",
+        "Sesé",
+        "Sparta Motors"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "海外建厂",
+        "属地化生产"
+      ]
+    },
+    {
       "id": "b32292a4af0f1d4a",
       "key": "it-asf-como-yutong-e10-e12-seven-2025",
       "source": {
@@ -15505,6 +16008,41 @@
       "id": "28341e13b325496c"
     },
     {
+      "id": "f8d91cb06445f510",
+      "key": "au-arena-mondo-laverton-north-charging-commitment-2025",
+      "source": {
+        "url": "https://afma.org.au/australias-first-shared-truck-charging-hub-secures-12-3-million-funding/",
+        "name": "Australasian Fleet Management Association",
+        "official": true
+      },
+      "image": "https://afma.org.au/wp-content/uploads/2024/09/iStock-1507964350.jpg",
+      "title": "澳大利亚承诺为墨尔本西部共享重卡充电站提供资金",
+      "summary": "澳大利亚可再生能源署承诺向Mondo Power提供约一千二百三十万澳元，用于开发、建设及运营墨尔本西部拉弗顿北区的共享电动重卡充电站。项目规划配置14台双枪充电设备，通过会员服务向车队提供场地使用、约定价格、司机设施和安全停车。报道披露的是资金承诺及站点设计，尚未确认开站。",
+      "region": "澳新",
+      "outbound": false,
+      "published": "2025-09-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "Mondo Power",
+        "ARENA"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "充换电",
+        "新能源",
+        "补贴"
+      ],
+      "policy": {
+        "phase": "项目获批"
+      }
+    },
+    {
       "key": "sinotruk-vietnam-800truck-orders",
       "source": {
         "url": "https://www.cnhtc.com.cn/sinotruk/2025-09/23/article_2025092313294647689.html",
@@ -15534,6 +16072,102 @@
       "image": "",
       "outbound": true,
       "id": "b60d4db87c060bd6"
+    },
+    {
+      "id": "f749d562d65e27f4",
+      "key": "es-tenerife-sierra-gonzalez-c9-c10-fleet-2025",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/18384-sierra-y-gonzalez-apuesta-por-king-long-con-4-midibuses-hi-tech/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2025/09/KingLong.SierrayGonzalez_1.jpg",
+      "title": "西班牙特内里费运营商引入四辆金龙中型客车",
+      "summary": "西班牙客运企业Sierra y González将四辆金龙Hi-Tech系列中型客车纳入车队，计划在特内里费岛运营。两款车型分别为9米的C9和10米的C10，座位数分别为35座和41座。车辆使用后置康明斯发动机，配备坡道辅助、数字后视镜及胎压和胎温监测设备。报道未说明各车型分别交付多少辆。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-09-17",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "金龙",
+        "Sierra y González"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
+      "id": "9596fed2a02da790",
+      "key": "ke-basigo-kinglong-kl9-ckd-launch-2025",
+      "source": {
+        "url": "https://www.basi-go.com/in-the-news/basigo-partners-with-king-long-bus-company-to-launch-the-kl-9-a-next-generation-electric-city-bus-for-the-kenyan-market",
+        "name": "BasiGo",
+        "official": true
+      },
+      "image": "",
+      "title": "金龙与BasiGo在肯尼亚推出KL-9，提出每月组装20辆的目标",
+      "summary": "金龙与BasiGo在内罗毕推出面向肯尼亚市场的KL-9纯电动城市客车。双方与肯尼亚车辆制造商KVM合作，计划将该车型的全散件组装规模提升至每月20辆。车辆采用宁德时代电池，发布资料列出的电池质保为十年或一百万公里。月度组装目标只针对KL-9，公告未披露当月实际下线量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2025-09-11",
+      "eventDate": "2025-09-11",
+      "related": [],
+      "countries": [
+        "肯尼亚"
+      ],
+      "companies": [
+        "金龙",
+        "BasiGo",
+        "KVM",
+        "宁德时代"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "产品上市",
+        "属地化生产",
+        "新能源"
+      ]
+    },
+    {
+      "id": "b564c44fdf55b4e0",
+      "key": "hu-bkk-ikarus-yutong-trolley-award-2025",
+      "source": {
+        "url": "https://www.ikarus.hu/hu/post/az-ikarus-%C3%A9s-a-yutong-nyerte-budapest-160-trolibuszra-ki%C3%ADrt-tender%C3%A9t",
+        "name": "Ikarus",
+        "official": true
+      },
+      "image": "",
+      "title": "伊卡鲁斯与宇通联合中标布达佩斯无轨电车项目，招标上限160辆",
+      "summary": "伊卡鲁斯披露，其与宇通的联合报价在布达佩斯交通中心BKK组织的无轨电车采购中胜出。招标总规模上限为160辆，其中基础部分为40辆，包括16辆单车和24辆铰接车。联合体另提供36个月附加质保。披露时采购结果尚须经过签约等待期，上限数量不能直接计入正式订单或交付量。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-09-05",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "匈牙利"
+      ],
+      "companies": [
+        "宇通",
+        "伊卡鲁斯",
+        "BKK"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "框架中标",
+        "新能源"
+      ]
     },
     {
       "id": "34e4e5fc8119bd5d",
@@ -15916,6 +16550,36 @@
       "id": "48d3b52135383c3a"
     },
     {
+      "id": "1c8d49c8bb7d9263",
+      "key": "de-uitp-hamburg-yutong-ic12e-debut-2025",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1935958160464547840.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在汉堡展示面向欧洲城际线路的IC12E电动客车",
+      "summary": "宇通在德国汉堡举行的2025年国际公共交通协会峰会上展示新一代纯电动城际客车IC12E及城市公交U12。IC12E面向欧洲高频城际运营，企业披露其在SORT2工况下最大续航为610公里，最大爬坡度为20%。续航数据有特定测试条件，不能直接作为满载、冬季或高速线路的实测里程。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-06-20",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "产品发布",
+        "新能源"
+      ]
+    },
+    {
       "key": "yutong-ncg-sri-lanka-cc",
       "source": {
         "url": "https://en.yutong.com/pressmedia/news/1934852867890483200.shtml",
@@ -16243,6 +16907,35 @@
       "image": "",
       "outbound": true,
       "id": "e7e0ab5731448b97"
+    },
+    {
+      "id": "139e03d64fd730fa",
+      "key": "tz-yutong-d14-front-engine-launch-2025",
+      "source": {
+        "url": "https://bus-news.com/yutong-bus-launches-new-d14-front-engine-coach/",
+        "name": "Bus-News",
+        "official": false
+      },
+      "image": "https://bus-news.com/wp-content/uploads/sites/4/2025/03/Yutong-Bus-Launches-New-D14-Front-Engine-Coach.jpg",
+      "title": "宇通在坦桑尼亚发布D14前置发动机公路客车",
+      "summary": "宇通于三月十五日在坦桑尼亚发布前置发动机公路客车D14，型号为ZK6139D。按发布资料，车辆最多可搭载77名乘客，采用贯通式行李舱，最大容积为15.5立方米，便于放置不规则行李。车辆还配有空气悬架驾驶座和防腐设计，本次发布未披露当地客户的确定采购数量。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2025-03-25",
+      "eventDate": "2025-03-15",
+      "related": [],
+      "countries": [
+        "坦桑尼亚"
+      ],
+      "companies": [
+        "宇通"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "产品发布"
+      ]
     },
     {
       "key": "byd-azerbaijan-aeaf-plant-plans",
@@ -17123,6 +17816,36 @@
       "key": "policy-2024-05-13-欧盟"
     },
     {
+      "id": "a7cef32c6e780204",
+      "key": "br-cascavel-higer-articulated-arrival-2024",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2024/04/30/onibus-eletricos-articulados-chineses-da-higer-chegam-a-cascavel-pr-motoristas-passarao-por-treinamento/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "海格两辆18米纯电铰接公交抵达巴西卡斯卡韦尔",
+      "summary": "巴西巴拉那州卡斯卡韦尔市采购的两辆海格Azure A 18 BR纯电动铰接公交于2024年4月29日抵达当地。这批18米车辆属于市政府招标的15辆电动公交项目，另含13辆12米标准车。当地尚须完成驾驶员培训、车辆检查、登记以及乘客信息和验票设备安装等工作，报道时未确定正式运营日期。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2024-04-30",
+      "eventDate": "2024-04-29",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "苏州金龙"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "新能源"
+      ]
+    },
+    {
       "source": {
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/04/12/euro-7-council-adopts-new-rules-on-emission-limits-for-cars-vans-and-trucks/",
         "name": "欧盟理事会",
@@ -17284,6 +18007,38 @@
       ],
       "tags": [
         "车辆交付"
+      ]
+    },
+    {
+      "id": "838c46728164ad17",
+      "key": "ke-basigo-kvm-chtc-e9-kubwa-first-assembly-2024",
+      "source": {
+        "url": "https://www.basi-go.com/in-the-news/basigo-completes-first-locally-assembled-electric-buses-in-kenya",
+        "name": "BasiGo",
+        "official": true
+      },
+      "image": "",
+      "title": "BasiGo与KVM组装首批肯尼亚本地E9 Kubwa电动客车，恒天供件",
+      "summary": "肯尼亚电动客车企业BasiGo披露，已与当地整车装配商KVM完成首批E9 Kubwa电动客车的本地组装，车辆按零部件形式由中国恒天汽车供货。双方计划建设专用装配线，当时提出未来三年向肯尼亚运营商交付1000辆本地组装电动客车、创造300个制造岗位的目标。首批完工数量未披露。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2024-02-07",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "肯尼亚"
+      ],
+      "companies": [
+        "BasiGo",
+        "恒天汽车",
+        "KVM"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "新能源"
       ]
     },
     {
@@ -17911,6 +18666,36 @@
       "tags": [
         "车辆交付",
         "新能源"
+      ]
+    },
+    {
+      "id": "fcb1ad2f0e2ce307",
+      "key": "mx-shacman-sahagun-first-assembly-2021",
+      "source": {
+        "url": "https://www.tyt.com.mx/nota/shacman-ensambla-su-primera-unidad-en-mexico",
+        "name": "Revista TyT",
+        "official": false
+      },
+      "image": "https://www.tyt.com.mx/wp-content/uploads/2021/05/shacman1-1024x597.jpg",
+      "title": "陕汽在墨西哥伊达尔戈州完成首辆卡车本地组装",
+      "summary": "据墨西哥行业媒体报道，陕汽于2020年进入墨西哥市场后，在伊达尔戈州萨阿贡城的装配线完成首辆卡车组装。当地团队当时将X3000和L3000列为拟组装车型，初期人员规模预计约30人，计划逐步建立本地供应商名单。报道确认的是首车组装节点，未披露产线稳定运行时的年产量。",
+      "region": "拉美",
+      "outbound": true,
+      "published": "2021-05-10",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "墨西哥"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "属地化生产"
       ]
     },
     {
