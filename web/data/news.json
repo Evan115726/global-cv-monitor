@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:46:15+00:00",
+  "updatedAt": "2027-01-02T03:45:09+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -7285,6 +7285,37 @@
         "车队运营",
         "新能源"
       ]
+    },
+    {
+      "id": "3cd5e7c93f953e57",
+      "key": "eu-iaa-public-procurement-lithuania-indicative-agenda-2026-12-21",
+      "source": {
+        "url": "https://www.ft.dk/samling/20261/almdel/euu/bilag/171/3254206/index.htm",
+        "name": "欧盟理事会秘书处（丹麦议会存档）",
+        "official": true
+      },
+      "image": "",
+      "title": "立陶宛轮值主席国暂定二月25日通报IAA进展、五月21日讨论公共采购立场",
+      "summary": "欧盟理事会秘书处十二月21日文件ST 17440/26列出立陶宛轮值主席国上半年暂定会议议程。2027年二月25日竞争力理事会拟由主席国通报IAA等在审法案的进展，未列为正式谈判授权议题；五月21日拟就公共采购法案达成一般立场。该议程为暂定安排，工作组和常驻代表委员会仍可在此前推进协商，不代表两部法案的决定日期。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-21",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "欧盟"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "审议中"
+      }
     },
     {
       "id": "6221bbd2569b94a0",
