@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:36:01+00:00",
+  "updatedAt": "2027-01-02T00:46:06+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -434,6 +434,108 @@
       "tags": [
         "零部件",
         "供应链"
+      ]
+    },
+    {
+      "id": "df61d0bb91eb9fff",
+      "key": "norway-ofv-2026-chinese-van-registrations-models",
+      "source": {
+        "url": "https://ofv.no/statistikk",
+        "name": "挪威道路交通信息委员会（OFV）",
+        "official": true
+      },
+      "image": "",
+      "title": "挪威2026年轻型货车：上汽大通注册636辆，eTerron 9十二月66辆",
+      "summary": "OFV全年品牌及车型注册榜显示，2026年上汽大通新注册轻型货车636辆、份额2.5%，十二月76辆；eTerron 9全年121辆、十二月66辆，e-Deliver 3全年162辆，比亚迪T3全年140辆。行业媒体另据截至十二月27日的纯电货车数据披露远程SuperVan 26辆、江淮T9 EV 77辆及M3 EV 14辆，后三项不是全年最终值。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "Anlegg & Transport",
+          "url": "https://www.at.no/transport/over-30000-mer-i-avgift-pa-fossil-varebil/1387066",
+          "official": false,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "挪威"
+      ],
+      "companies": [
+        "上汽大通",
+        "比亚迪",
+        "吉利远程",
+        "江淮"
+      ],
+      "products": [
+        "VAN",
+        "皮卡"
+      ],
+      "tags": [
+        "市场销量",
+        "新能源"
+      ]
+    },
+    {
+      "id": "9104b7841ba2442e",
+      "key": "poland-mzk-skyworth-eight-year-contract-effective",
+      "source": {
+        "url": "https://mzkjastrzebie.com/komunikat/974",
+        "name": "波兰MZK公交管理机构",
+        "official": true
+      },
+      "image": "",
+      "title": "创维纯电客车参与波兰八年公交运营合同正式启动",
+      "summary": "波兰公交管理机构MZK确认，2027年1月1日起Kłosok与Jutrans联合体的八年公交服务合同正式生效，覆盖沃济斯瓦夫地区多个市镇。创维超过12米的纯电低地板客车已在线路运营，并非首次上线；同一项目亦有Güleryüz柴油客车。合同要求运营商提供至少16辆总计客车，制造年份不早于2025年，创维纯电车实际数量未公布。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "countries": [
+        "波兰"
+      ],
+      "companies": [
+        "创维"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营",
+        "新能源"
+      ]
+    },
+    {
+      "id": "35dda9d8b758c67f",
+      "key": "italy-puglia-consip-112-bus-orders-completed",
+      "source": {
+        "url": "https://www.immediato.net/2027/01/01/trasporti-la-puglia-acquista-112-nuovi-autobus-per-oltre-40-milioni-mezzi-elettrici-anche-nel-foggiano/",
+        "name": "l’Immediato",
+        "official": false
+      },
+      "image": "",
+      "title": "意大利普利亚完成112辆公交车采购，含96辆依维柯天然气客车",
+      "summary": "普利亚大区在十二月31日前通过Consip完成最后一批采购订单的接受手续，总计112辆公交车、投资超过四千万欧元。96辆依维柯12米天然气车面向城际线路；另购16辆纯电客车及配套独立充电设备，投入七百一十六万三千欧元，纯电客车供应商尚未确认。此次为完成采购订单而非车辆交付，巴里另行获批的车辆更新项目不计入本次数量。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2026-12-31",
+      "related": [],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [
+        "依维柯"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源"
       ]
     },
     {
