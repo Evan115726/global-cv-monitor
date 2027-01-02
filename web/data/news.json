@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:46:52+00:00",
+  "updatedAt": "2027-01-02T11:45:44+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -1678,6 +1678,49 @@
       ],
       "policy": {
         "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "f863cdf6fbd23d9d",
+      "key": "italy-mit-highway-toll-revision-2027",
+      "source": {
+        "url": "https://www.mit.gov.it/comunicazione/news/autostrade-pedaggi-adeguamento-ordinario-limitato-allinflazione-programmata",
+        "name": "意大利交通部（MIT）",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利官宣2027年高速通行费调整，常规上调2.10%",
+      "summary": "意大利交通部与财政部确认自2027年1月1日起，符合条件的高速特许经营路段单位通行费上调2.10%，与预定通胀目标一致。附表显示七个经营主体或路段费率不变；Brennero上调2.06%，伦巴第Pedemontana上调6.62%，米兰Tangenziale Esterna上调12.96%。SAT上调7.10%，Tarquinia至Civitavecchia的14.6公里路段也将全程收费。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "意大利交通部费率附表",
+          "url": "https://www.mit.gov.it/nfsmitgov/files/media/notizia/2026-12/Copia%20di%20Adeguamenti%20autostradali%201gen2027.docx",
+          "official": true,
+          "published": "2026-12-31"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
         "effective": "2027-01-01"
       }
     },
