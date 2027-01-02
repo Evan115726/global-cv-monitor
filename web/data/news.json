@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2027-01-02T11:45:44+00:00",
+  "updatedAt": "2027-01-02T12:39:54+00:00",
   "items": [
+    {
+      "id": "45bb171ea16b8faf",
+      "key": "kz-shymkent-ankai-route-reassignment-jan27",
+      "source": {
+        "url": "https://airpress.kz/auto/sud-rastorg-dogovory-perevozchik-marshruty-shymkent/",
+        "name": "AIR Press",
+        "official": false
+      },
+      "image": "",
+      "title": "奇姆肯特15条公交线路更换运营商，原承运商的安凯客车退出这些线路",
+      "summary": "哈萨克斯坦奇姆肯特市交通部门称，原承运商因未履行义务被法院解除线路合同，其安凯客车自一月一日起停止在15条市内线路运行。包括NomadBus和T-BUS在内的四家企业临时调入大容量公交车，沿用原时刻表。正式承运商将通过招标确定。主管部门未披露具体违约事项，也未将解约归因于车辆质量。",
+      "region": "中亚及独联体",
+      "outbound": true,
+      "published": "2027-01-02",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "documents": [
+        {
+          "name": "Informburo",
+          "url": "https://informburo.kz/novosti/ne-ispolnial-obiazatelstva-v-symkente-cerez-sud-rastorgli-dogovor-s-odnim-iz-gorodskix-perevozcikov",
+          "official": false,
+          "published": "2027-01-02"
+        }
+      ],
+      "countries": [
+        "哈萨克斯坦"
+      ],
+      "companies": [
+        "安凯",
+        "NomadBus",
+        "T-BUS"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
+    {
+      "id": "f213da8b82a37721",
+      "key": "de-ifeu-truck-tco-duty-cycles-jan27",
+      "source": {
+        "url": "https://www.electrive.net/2027/01/02/ifeu-analyse-e-lkw/",
+        "name": "electrive 德国",
+        "official": false
+      },
+      "image": "https://www.electrive.net/media/2026/12/ws-live58-juliapelzeter.png",
+      "title": "德国ifeu测算长途电动牵引车成本，短途场景减小电池可降本",
+      "summary": "据德国媒体electrive介绍，海德堡能源与环境研究所ifeu以柴油净价每升1.70欧元、场站电价每千瓦时18欧分及Milence公共充电价格测算，年行驶十万公里的长途电动牵引车在没有额外购车补贴时也可与柴油车竞争。短途场景中，将电池容量从600降至400千瓦时，每公里成本可下降约八欧分。上述结果来自情景测算。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-02",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "德国"
+      ],
+      "companies": [
+        "ifeu",
+        "Milence"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "新能源",
+        "充换电",
+        "车队运营"
+      ]
+    },
+    {
+      "id": "f18b229660bd099b",
+      "key": "br-aresc-447-448-intermunicipal-fare-2026",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2027/01/02/onibus-intermunicipais-de-santa-catarina-terao-reajustes-de-ate-1629-a-partir-de-janeiro/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西圣卡塔琳娜州批准两家跨市客运商调价，涨幅按线路类型区分",
+      "summary": "巴西圣卡塔琳娜州监管机构Aresc的第447和448号决议于十二月三十日刊登州公报。Içarense的城市型跨市线路获准调价13.84%，Rainha的城市型跨市线路和公路客运线路分别获准调价16.29%和15.89%。两家企业最早可于一月二十九日执行，决议未列出各线路最终票价，授权也不覆盖全州所有客运企业。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2027-01-02",
+      "eventDate": "2026-12-30",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "Expresso Coletivo Içarense",
+        "Transportes Coletivos Rainha"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
+    },
+    {
+      "id": "8c1f6fe89dc47a4d",
+      "key": "br-sbc-br7-service-strike-jan02",
+      "source": {
+        "url": "https://diariodotransporte.com.br/2027/01/02/greve-de-onibus-de-sao-bernardo-do-campo-sp-entra-no-terceiro-dia-neste-sabado-2-e-amplia-incertezas-de-passageiros-e-trabalhadores/",
+        "name": "Diário do Transporte",
+        "official": false
+      },
+      "image": "",
+      "title": "巴西圣贝尔纳多杜坎普公交罢工进入第三天，运营商与市政府对拨款有分歧",
+      "summary": "巴西圣保罗州圣贝尔纳多杜坎普的公交罢工一月二日进入第三天。司机、售票员和维修人员要求解决餐券及一月休假款支付问题，元旦部分车辆恢复运行，服务班次仍受限。运营商BR7 Mobilidade称市政府自2026年七月起延迟拨款，市政府则称已按期履约。截至报道时，全面恢复运营的时间尚未确定。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2027-01-02",
+      "eventDate": "2027-01-02",
+      "related": [],
+      "countries": [
+        "巴西"
+      ],
+      "companies": [
+        "BR7 Mobilidade"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
+    },
     {
       "id": "400b09662fa7c294",
       "key": "dhl-waberers-early-electric-truck-durability-2027",
@@ -630,6 +764,64 @@
         "phase": "已生效",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "94cc9d8982382a6e",
+      "key": "in-mahindra-lcv-dec26-domestic",
+      "source": {
+        "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-auto-clocks-62612-suvs-and-110940-total-vehicle-sales-in-december-2026",
+        "name": "Mahindra & Mahindra",
+        "official": true
+      },
+      "image": "",
+      "title": "马恒达十二月印度轻型商用车销量增长25%，两吨以下车型同比下降",
+      "summary": "马恒达公布的十二月印度国内销售数据中，3.5吨以下轻型商用车销量为30,859辆，同比增长25%。其中，2至3.5吨组销售28,344辆，同比增长28%；低于2吨组销售2,515辆，同比下降8%，该组统计包含子公司Mahindra Last Mile Mobility的销量。三轮车和出口车辆另行列示，未计入上述轻型商用车总量。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [
+        "马恒达"
+      ],
+      "products": [
+        "中轻卡",
+        "微卡"
+      ],
+      "tags": [
+        "市场销量"
+      ]
+    },
+    {
+      "id": "06c38d5e822789f3",
+      "key": "in-up-gcc-electric-bus-technical-panel-dec26",
+      "source": {
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/govt-sets-up-panel-for-1225-e-bus-deal/articleshow/137210017.cms",
+        "name": "The Times of India",
+        "official": false
+      },
+      "image": "",
+      "title": "印度北方邦为1,225辆电动公交项目组建技术评标小组",
+      "summary": "据《印度时报》报道，北方邦城市发展部门十二月二十八日通知成立跨部门五人委员会，负责评审覆盖18座城市、涉及1,225辆电动公交的技术投标文件。项目采用总成本合同模式，拟选定私营运营商负责购车、运营和维护。此次公布的是评审安排，尚不能据此确定中标运营商、车辆品牌或实际采购数量。",
+      "region": "南亚",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2026-12-28",
+      "related": [],
+      "countries": [
+        "印度"
+      ],
+      "companies": [],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车队运营"
+      ]
     },
     {
       "id": "314acb6c26d1447d",
@@ -1714,6 +1906,70 @@
         "中轻卡",
         "VAN",
         "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "46df24c6d1c923d9",
+      "key": "es-torrelavega-container-washer-contract-202612",
+      "source": {
+        "url": "https://ted.europa.eu/es/notice/-/detail/911942-2026",
+        "name": "欧盟 TED · 911942-2026",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙托雷拉韦加签订后装式垃圾桶清洗车合同，金额224,500欧元",
+      "summary": "欧盟招标公报披露，西班牙托雷拉韦加水务公司与Global Mediambiente Industrial y Servicios签订后装式热水垃圾桶清洗车合同，金额224,500欧元。车辆供生活垃圾收集部门使用，评标除报价外还考虑延长质保及非循环清水的容积。项目于十一月二十日授标，十二月二十九日签约，公告未确认车辆已交付。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "Aguas de Torrelavega",
+        "Global Mediambiente Industrial y Servicios"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "客户订单",
+        "项目用车"
+      ]
+    },
+    {
+      "id": "f4d290c8d3cf47d6",
+      "key": "it-fr-montblanc-frejus-rates-2027",
+      "source": {
+        "url": "https://www.trasportoeuropa.it/notizie/infrastrutture/aumentano-nel-2027-i-pedaggi-di-monte-bianco-e-frejus/",
+        "name": "TrasportoEuropa",
+        "official": false
+      },
+      "image": "",
+      "title": "法意勃朗峰和弗雷瑞斯隧道通行费上调2.82%，重卡费率按入口侧区分",
+      "summary": "据TrasportoEuropa报道，法意政府间委员会决定自2027年一月一日起将勃朗峰和弗雷瑞斯隧道通行费上调2.82%。以勃朗峰隧道为例，至少三轴且车高超过三米的第四类车辆，从意大利侧出发的单程票为423.20欧元，往返票为664.70欧元；从法国侧出发则分别为416.30和653.80欧元。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "意大利",
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡"
       ],
       "tags": [
         "政策法规",
@@ -3694,6 +3950,38 @@
       }
     },
     {
+      "id": "e6a6d1c3edf5422b",
+      "key": "mm-kimlong-gamt-batch-two-hue-dealer-dec26",
+      "source": {
+        "url": "https://en.baochinhphu.vn/kim-long-motor-hands-over-additional-100-electric-buses-to-myanmars-gamt-111261229202615873.htm",
+        "name": "越南政府新闻网",
+        "official": true
+      },
+      "image": "",
+      "title": "越南Kim Long在顺化向缅甸GAMT移交第二批100辆电动公交并签经销协议",
+      "summary": "越南Kim Long Motor十二月二十九日在顺化与缅甸GAMT签署经销协议，并移交600辆合同项下的第二批100辆电动公交。该批包括B30-EV、B40-EV、B60-EV和B80-EV四款车型，载客量为30至80人。双方经销安排覆盖销售和售后服务。其余车辆预计于一月底前交付，报道没有确认本批车辆已在缅甸投运。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "countries": [
+        "缅甸"
+      ],
+      "companies": [
+        "Kim Long Motor",
+        "GAMT"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆交付",
+        "渠道拓展",
+        "新能源"
+      ]
+    },
+    {
       "id": "f6724692332be83b",
       "key": "kz-turkistan-yutong-dmt-first-week-consumption",
       "source": {
@@ -4331,6 +4619,104 @@
         "phase": "已生效",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "890863258d91cda1",
+      "key": "us-illinois-tollway-semi-rate-jan27",
+      "source": {
+        "url": "https://agency.illinoistollway.com/documents/20184/1702814/2027%2BToll%2BRate%2BAdvisory.pdf/352cbc11-520a-bfc0-5e8a-32cea6ffac5d?download=true&t=1798497868946&version=1.0",
+        "name": "Illinois Tollway",
+        "official": true
+      },
+      "image": "",
+      "title": "美国伊利诺伊收费公路公布新费率，多处收费站上调重型半挂车日间通行费",
+      "summary": "伊利诺伊收费公路管理机构公告，乘用车及商用车新通行费标准自2027年一月一日起适用。以大型半挂车为例，在该路网多处收费站，日间使用I-PASS的单次收费从8.45美元提高到11.00美元。实际通行费仍需按路径和车型查表。管理机构还表示，自2029年起，各类费率将按通胀情况每隔一年调整一次。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "Illinois Tollway"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "d18bd557dc6dfa69",
+      "key": "es-r2-guadalajara-norte-toll-extension-2026",
+      "source": {
+        "url": "https://www.europapress.es/economia/transportes-00343/noticia-transportes-prorroga-bonificaciones-100-determinados-trayectos-autopista-peaje-20261228133341.html",
+        "name": "Europa Press",
+        "official": false
+      },
+      "image": "",
+      "title": "西班牙批准延长R-2瓜达拉哈拉路段通行费全免安排，执行取决于补偿协议",
+      "summary": "西班牙交通部授权国有公路运营机构SEITT，将A-2与R-2连接处至瓜达拉哈拉北收费站之间的通行费减免延长两年。减免比例为100%，适用于包括货车在内的所有车型。延期安排自2027年一月一日起至2028年十二月三十一日止，实际执行以SEITT与卡斯蒂利亚－拉曼恰自治区续签收入损失补偿协议为条件。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [
+        "SEITT"
+      ],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "b651a78b27b603da",
+      "key": "co-cartagena-transcaribe-electric-funding-review-202612",
+      "source": {
+        "url": "https://mintransporte.gov.co/publicaciones/12479/gobierno-evalua-financiar-la-renovacion-de-flotas-de-transporte-masivo-con-buses-electricos-para-aliviar-el-deficit-de-los-sistemas/",
+        "name": "哥伦比亚交通部",
+        "official": true
+      },
+      "image": "",
+      "title": "哥伦比亚交通部与卡塔赫纳市讨论共同出资为Transcaribe换购电动公交",
+      "summary": "哥伦比亚交通部正在评估由中央政府分担城市公交车队电动化更新费用的方案，卡塔赫纳是首批接洽的城市之一。交通部长与市长讨论了另签协议、共同出资为Transcaribe更换电动公交的可能性。市政府此前采购的55辆公交中已有六辆电动车，这批采购与尚在讨论的新协议分属不同事项。新方案的出资比例和车数尚未公布。",
+      "region": "拉美",
+      "outbound": false,
+      "published": "2026-12-28",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "哥伦比亚"
+      ],
+      "companies": [
+        "Transcaribe"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "新能源",
+        "车辆融资"
+      ]
     },
     {
       "id": "75d6cb8642eb303d",
@@ -9172,6 +9558,36 @@
       ]
     },
     {
+      "id": "2205ac0cdf668877",
+      "key": "ph-nfa-20-trucks-regions-1-5-dec26",
+      "source": {
+        "url": "https://www.da.gov.ph/nfa-adds-20-trucks-to-boost-palay-procurement-and-rice-buffer/",
+        "name": "菲律宾农业部",
+        "official": true
+      },
+      "image": "",
+      "title": "菲律宾国家粮食局接收20辆运粮卡车，用于吕宋岛等地稻谷收购",
+      "summary": "菲律宾农业部披露，国家粮食局十二月十七日在甲万那端举行20辆卡车的移交仪式，车辆交给第一至第五区的分支机构，用于收获旺季从农户向政府仓库运送稻谷。本批属于总计150辆定制车辆的采购项目，整项预算内中标金额为七亿零三百五十万菲律宾比索。车辆满足欧四标准，配套保险、三年登记和质保。",
+      "region": "东南亚",
+      "outbound": false,
+      "published": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "related": [],
+      "countries": [
+        "菲律宾"
+      ],
+      "companies": [
+        "菲律宾国家粮食局"
+      ],
+      "products": [
+        "专用车"
+      ],
+      "tags": [
+        "车辆交付",
+        "项目用车"
+      ]
+    },
+    {
       "id": "5cd9fceae508cae2",
       "key": "欧盟重型车辆重量尺寸修订临时协议202612",
       "source": {
@@ -10995,6 +11411,39 @@
       }
     },
     {
+      "id": "e8af8941be229c52",
+      "key": "ng-ukana-jampur-picng-goldendragon-sign-2026",
+      "source": {
+        "url": "https://pci.gov.ng/news/jampur-group-mou-akwa-ibom-bus-assembly-2026.html",
+        "name": "尼日利亚 Pi-CNG & EV",
+        "official": true
+      },
+      "image": "",
+      "title": "尼日利亚乌卡纳客车组装项目签约，厦门金旅为技术合作方",
+      "summary": "尼日利亚总统专项计划Pi-CNG & EV与Jampur Automobile于十二月十三日签署合作协议，在阿夸伊博姆州乌卡纳启动客车组装项目。厦门金旅为技术合作方。项目拟在四年内投资四亿美元，压缩天然气和电动客车合计年组装目标上限为1,000辆，并计划建设区域维修中心。公告未披露实际到资或首车下线情况。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2026-12-13",
+      "eventDate": "2026-12-13",
+      "related": [],
+      "countries": [
+        "尼日利亚"
+      ],
+      "companies": [
+        "厦门金旅",
+        "Jampur Automobile",
+        "Pi-CNG & EV"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "属地化生产",
+        "战略合作",
+        "新能源"
+      ]
+    },
+    {
       "id": "94772dace6620683",
       "key": "荷兰EBS泽兰73辆比亚迪公交全部到场项目启动202612",
       "source": {
@@ -11325,6 +11774,40 @@
         "车辆发运",
         "新能源",
         "属地化生产"
+      ]
+    },
+    {
+      "id": "0e5381e381d25a66",
+      "key": "us-greenpower-lance-lancaster-partnership-dec26",
+      "source": {
+        "url": "https://greenpowermotor.com/greenpower-strategic-partnership-manufacturing-lance-group/",
+        "name": "GreenPower Motor",
+        "official": true
+      },
+      "image": "",
+      "title": "GreenPower拟将生产转至加州兰开斯特，公布与Lance Motor的合作框架",
+      "summary": "GreenPower Motor公布与Vision Kore旗下Lance Motor的战略合作框架，范围涉及纯电动商用车及校车的制造、营销、销售和售后。GreenPower计划将制造环节转至加州兰开斯特的Lance厂区。该园区约二十万平方英尺的空间还包括加工和仓储设施，公告未说明具体车型的专用产能或转产完成时间。",
+      "region": "北美",
+      "outbound": false,
+      "published": "2026-12-11",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "美国"
+      ],
+      "companies": [
+        "GreenPower Motor",
+        "Lance Motor",
+        "Vision Kore"
+      ],
+      "products": [
+        "客车",
+        "中轻卡"
+      ],
+      "tags": [
+        "战略合作",
+        "属地化生产",
+        "新能源"
       ]
     },
     {
@@ -14125,6 +14608,39 @@
       ]
     },
     {
+      "id": "4bc352dd6a373485",
+      "key": "es-pt-higer-mobilitybus-remo-fiaa-2026",
+      "source": {
+        "url": "https://revistaviajeros.com/noticia/19561-higer-llega-a-fiaa-con-sus-dos-distribuidoeres/",
+        "name": "Revista Viajeros",
+        "official": false
+      },
+      "image": "https://revistaviajeros.com/wp-content/uploads/2026/09/HIGER.jpg",
+      "title": "海格在西班牙和葡萄牙分设柴油客车与电动车经销渠道",
+      "summary": "据西班牙客运媒体Viajeros在FIAA展会前披露，海格在西班牙和葡萄牙通过Mobility Bus经销柴油公路客车，电动车则由REMO负责分销。Mobility Bus此前已展示V10，此次介绍的V13为双轴柴油公路客车，车长13米，可布置59个乘客座位，另有导游和驾驶员座位，并提供无障碍升降平台选项。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-09-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙",
+        "葡萄牙"
+      ],
+      "companies": [
+        "苏州金龙",
+        "Mobility Bus",
+        "REMO"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "渠道拓展",
+        "产品发布"
+      ]
+    },
+    {
       "id": "6a69eecc30ffcf66",
       "key": "ca-ottawa-oc-transpo-nova-lfse-120-add-202609",
       "source": {
@@ -15323,6 +15839,35 @@
       "key": "policy-2026-03-25-英国"
     },
     {
+      "id": "915d621b42bf5591",
+      "key": "vn-north-shacman-h3000s-launch-2026",
+      "source": {
+        "url": "https://www.truckandbusnews.net/shacman-h3000s-300hp-4x2-tractor-launch-northern-vietnam-2026/",
+        "name": "Truck & Bus News 马来西亚",
+        "official": false
+      },
+      "image": "",
+      "title": "陕汽在越南北部推出升级版H3000S牵引车，面向港口集装箱及跨境运输",
+      "summary": "据Truck and Bus News报道，陕汽在越南北部推出升级版H3000S牵引车，发布车型采用300马力动力和4×2驱动形式。厂家将港口集装箱运输和跨境货运列为这款牵引车的目标应用场景。超过300名当地物流及运输行业代表参加发布活动，报道未披露签约客户或车辆交付数量。",
+      "region": "东南亚",
+      "outbound": true,
+      "published": "2026-03-25",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "越南"
+      ],
+      "companies": [
+        "陕汽"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "产品上市"
+      ]
+    },
+    {
       "id": "ca68d0324a8d3809",
       "key": "id-faw-jiefang-ln4x4-first-kd-rollout-2026",
       "source": {
@@ -16316,6 +16861,38 @@
       ]
     },
     {
+      "id": "903b5f2602a7e7aa",
+      "key": "au-net-windrose-picton-beresfield-demo-2025",
+      "source": {
+        "url": "https://www.australianmanufacturing.com.au/new-energy-transport-powers-manufacturing-milestone-with-record-single-charge-electric-truck-delivery/",
+        "name": "Australian Manufacturing",
+        "official": false
+      },
+      "image": "https://www.australianmanufacturing.com.au/wp-content/uploads/2025/10/IMG_5994-1.jpg",
+      "title": "澳大利亚New Energy Transport与苇渡等完成单次充电480公里重卡货运示范",
+      "summary": "澳大利亚New Energy Transport披露，该公司与Multiquip和苇渡科技合作开展电动重卡运输示范，车辆从悉尼以南的皮克顿出发，往返猎人谷地区的贝雷斯菲尔德，全程480公里，单次充电完成。公司披露的运输总重量为36吨，未将这一数字列为净载货量。该次示范记录对应具体线路和任务。",
+      "region": "澳新",
+      "outbound": true,
+      "published": "2025-10-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "澳大利亚"
+      ],
+      "companies": [
+        "New Energy Transport",
+        "Multiquip",
+        "苇渡科技"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "试运行",
+        "新能源"
+      ]
+    },
+    {
       "source": {
         "url": "https://www.gov.za/news/media-statements/western-cape-mobility-invites-applications-smart-truck-permits-carry-higher",
         "name": "南非西开普省政府",
@@ -17015,6 +17592,37 @@
       "id": "48d3b52135383c3a"
     },
     {
+      "id": "fc5abb0eecfe8e8e",
+      "key": "za-alpine-dpworld-sitrak-deliveries-jun25",
+      "source": {
+        "url": "https://focusontransport.co.za/success-for-sinotruk-with-dp-world/",
+        "name": "Focus on Transport",
+        "official": false
+      },
+      "image": "https://focusontransport.co.za/wp-content/uploads/2025/06/sinotruk_2.jpg",
+      "title": "南非Alpine披露过去一年向DP World交付逾300辆中国重汽卡车",
+      "summary": "南非商用车媒体Focus on Transport披露，截至报道时，Alpine Truck and Bus在过去十二个月内向DP World累计交付超过300辆中国重汽卡车，涉及汕德卡C7和C9系列，动力包括480和540马力。报道按客户汇总一年内的交付规模，未列明不同车系的分配数量，也未说明这些车辆是否来自同一份采购合同。",
+      "region": "非洲",
+      "outbound": true,
+      "published": "2025-06-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "南非"
+      ],
+      "companies": [
+        "中国重汽",
+        "Alpine Truck and Bus",
+        "DP World"
+      ],
+      "products": [
+        "重卡"
+      ],
+      "tags": [
+        "车辆交付"
+      ]
+    },
+    {
       "id": "1c8d49c8bb7d9263",
       "key": "de-uitp-hamburg-yutong-ic12e-debut-2025",
       "source": {
@@ -17107,6 +17715,38 @@
       "outbound": false,
       "id": "f2b6a530e649ef21",
       "key": "policy-2025-05-27-欧盟"
+    },
+    {
+      "id": "1d926eb8fa6ef1dd",
+      "key": "uk-pelican-yutong-2000-registration-gt12-2025",
+      "source": {
+        "url": "https://en.yutong.com/pressmedia/news/1932755010488242176.shtml",
+        "name": "宇通客车",
+        "official": true
+      },
+      "image": "",
+      "title": "宇通在英国累计注册达2,000辆，里程碑车辆为First Bus的GT12",
+      "summary": "英国经销商Pelican Bus and Coach为宇通在当地累计第2,000辆车办理注册。该车是First Bus为履行FlixBus合同订购的21辆客车之一，车型为GT12，按计划将编入英格兰西部车队。First Bus此前在2018年已订购43辆宇通TC12，GT12为其后继车型。累计注册量涵盖宇通在英国的不同客户。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2025-05-26",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "宇通",
+        "Pelican Bus and Coach",
+        "First Bus",
+        "FlixBus"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车队运营"
+      ]
     },
     {
       "id": "62bb9196c540ea31",
@@ -17209,6 +17849,38 @@
       "tags": [
         "车辆交付",
         "售后服务"
+      ]
+    },
+    {
+      "id": "d61a9e5c431e52b6",
+      "key": "uk-go-coach-rightech-drt-order-2025",
+      "source": {
+        "url": "https://cbwmagazine.com/first-rightech-e-buses-ordered-by-go-coach/",
+        "name": "Coach & Bus Week",
+        "official": false
+      },
+      "image": "https://cbwmagazine.com/wp-content/uploads/2025/04/Go-Coach-Rightech-Large.jpg",
+      "title": "英国Go-Coach订购首批Rightech小型电动公交，拟投入肯特郡预约出行服务",
+      "summary": "据英国行业媒体CBW报道，Wrightbus确认其Rightech小型纯电动公交系列获得首份订单，客户为Go-Coach。按当时公布的安排，六米级车辆将用于肯特郡埃布斯弗利特花园城的需求响应式公交网络，既可在车场充电，也可使用公共充电设施。客户还提到按需调往固定线路的灵活性，报道没有给出这批车辆的实际投运时间。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2025-04-23",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "Wrightbus",
+        "Go-Coach"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "客户订单",
+        "新能源",
+        "充换电"
       ]
     },
     {

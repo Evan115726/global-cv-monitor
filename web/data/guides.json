@@ -5503,6 +5503,140 @@
           "url": "https://auto.sina.com.cn/news/2008-12-19/0745441638.shtml"
         }
       ]
+    },
+    {
+      "id": "ng-ukana-golden-dragon",
+      "brand": "厦门金旅",
+      "country": "尼日利亚",
+      "region": "非洲",
+      "city": "阿夸伊博姆州埃辛乌迪姆地方政府区乌卡纳（聚落示意）",
+      "lat": 5.124,
+      "lon": 7.773,
+      "verifiedAt": "2027-01-02",
+      "site": "乌卡纳天然气及电动客车组装项目",
+      "mode": "本地组装",
+      "status": "签约",
+      "products": [
+        "客车"
+      ],
+      "partner": "尼日利亚总统专项计划 Pi-CNG & EV 与 Jampur Automobile Limited 签约，厦门金旅（Xiamen Golden Dragon Bus Company Limited）为技术合作方。",
+      "models": "压缩天然气客车、电动客车。具体车型及散件组装深度未披露。",
+      "milestone": "2026年12月13日签署战略合作协议并举行项目启动仪式。后续拟开展当地零部件采购、培训及区域维修服务，尚未核实开工进度或下线日期。",
+      "capacity": "目标每年最多组装1,000辆，两种动力合计。尚无实际产量。",
+      "investment": "拟四年投资4亿美元，每年计划投入1亿美元，非中方单独出资额。",
+      "verification": "政府项目公告确认签约、技术合作方及规划口径，当地媒体印证启动仪式。未核实实际到资、厂界、股比或CKD/SKD方式。",
+      "sources": [
+        {
+          "name": "Pi-CNG & EV · 合作方及投资计划",
+          "url": "https://pci.gov.ng/news/jampur-group-mou-akwa-ibom-bus-assembly-2026.html"
+        },
+        {
+          "name": "The PUNCH · 项目启动",
+          "url": "https://punchng.com/akpabio-aibom-cng-plant-to-boost-local-bus-manufacturing/"
+        },
+        {
+          "name": "The Nation · 州政府表态",
+          "url": "https://thenationonlineng.net/eno-hails-akpabio-for-facilitating-cng-assembly-plant-for-aibom/amp/"
+        },
+        {
+          "name": "Mapcarta · 乌卡纳聚落位置",
+          "url": "https://mapcarta.com/26492486"
+        }
+      ]
+    },
+    {
+      "id": "ru-yelabuga-sollers-jac",
+      "brand": "江淮",
+      "country": "俄罗斯",
+      "region": "中亚及独联体",
+      "city": "鞑靼斯坦共和国叶拉布加（城市示意）",
+      "lat": 55.82,
+      "lon": 52.05,
+      "verifiedAt": "2027-01-02",
+      "site": "阿拉布加经济特区 Sollers Alabuga 轻型商用车项目",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "VAN",
+        "中轻卡",
+        "客车"
+      ],
+      "partner": "俄方 Sollers Alabuga 在原福特合资厂区生产自有品牌车型。按江淮技术来源收录，未核实江淮持股。",
+      "models": "Atlant 厢式车及小客车源于江淮星锐（Sunray），SF5 为其衍生车型；早期还组装江淮平台 Argo 轻卡。",
+      "milestone": "2022年11月26日启动 Atlant 和 Argo 生产。2023年7月31日公布第5,000辆 Atlant 下线，已含焊装与涂装。同年9月 Argo 转至乌里扬诺夫斯克 Sollers Cargo。2025年5月30日宣布自动挡 SF5 全工序量产。",
+      "capacity": "Sollers 公布该厂整车年产能8.5万辆，涵盖多款车型。已转出的 Argo 不在此重复计量。",
+      "investment": "未核实江淮平台车型单独投资额。",
+      "verification": "生产阶段、工艺与全厂产能据 Sollers；平台源流据当地汽车媒体和国际文传电讯社。不能将厂内全部产品归属江淮。",
+      "sources": [
+        {
+          "name": "Sollers · 工厂名录与产能",
+          "url": "https://www.sollers-auto.com/en/about/assets/"
+        },
+        {
+          "name": "Sollers · Atlant 第5,000辆",
+          "url": "https://sollers-auto.com/press-center/news/na-zavode-sollers-alabuga-vypushchen-5000-y-sollers-atlant/"
+        },
+        {
+          "name": "Sollers · SF5 量产",
+          "url": "https://sollers-auto.com/press-center/news/gruppa-sollers-nachala-proizvodstvo-legkikh-kommercheskikh-avtomobiley-sollers-sf5-s-akpp/"
+        },
+        {
+          "name": "Interfax · 叶拉布加复产与车型批准",
+          "url": "https://interfax.com/newsroom/top-stories/85424/"
+        },
+        {
+          "name": "Motorpage · 江淮车型来源",
+          "url": "https://www.motorpage.ru/magazine/news/sollers_perezapustil_svoj_zavod_v_elabuge.html"
+        },
+        {
+          "name": "Wroom · SF5 平台沿革",
+          "url": "https://wroom.ru/news/18244"
+        },
+        {
+          "name": "Vedomosti · Argo 产线转移",
+          "url": "https://www.vedomosti.ru/auto/articles/2023/09/07/994047-sollers-zapustil-sborku-furgonov-na-baze-jac"
+        }
+      ]
+    },
+    {
+      "id": "ru-ulyanovsk-sollers-argo",
+      "brand": "江淮",
+      "country": "俄罗斯",
+      "region": "中亚及独联体",
+      "city": "乌里扬诺夫斯克（城市示意）",
+      "lat": 54.32,
+      "lon": 48.4,
+      "verifiedAt": "2027-01-02",
+      "site": "UAZ 工业园 Sollers Cargo 轻卡生产线（江淮平台）",
+      "mode": "整车制造",
+      "status": "投产",
+      "products": [
+        "中轻卡"
+      ],
+      "partner": "Sollers Cargo 负责生产，乌里扬诺夫斯克汽车厂（UAZ）提供驾驶室涂装。与 ST6 皮卡同园区，按不同产线立档。",
+      "models": "Sollers Argo 平头轻卡，车型批准资料经媒体披露采用江淮底盘。",
+      "milestone": "此前在叶拉布加以大总成方式组装。2023年9月7日 Sollers 宣布乌里扬诺夫斯克新厂投产，配置驾驶室焊装线和整车装配车间，利用 UAZ 既有涂装设施。",
+      "capacity": "投产时披露五年期规划年产超过1万辆，未核实达产情况。不与 UAZ 整厂产能或原组装地产量相加。",
+      "investment": "Sollers 披露项目总投资超过10亿卢布，未核实中方出资。",
+      "verification": "集团投产公告和资产名录确认制造主体及生产方式，车型技术来源依据 Interfax 转述的车型批准资料。未确认江淮持股。",
+      "sources": [
+        {
+          "name": "Sollers · 投产、工艺及投资",
+          "url": "https://sollers-auto.com/press-center/news/gruppa-sollers-otkryla-novyy-zavod-po-proizvodstvu-malotonnazhnykh-gruzovikov-sollers-argo-v-ulyanov/"
+        },
+        {
+          "name": "Sollers · 工业园企业名录",
+          "url": "https://www.sollers-auto.com/en/about/assets/"
+        },
+        {
+          "name": "Vedomosti · 原组装地与转产",
+          "url": "https://www.vedomosti.ru/auto/articles/2023/09/07/994047-sollers-zapustil-sborku-furgonov-na-baze-jac"
+        },
+        {
+          "name": "Interfax · Argo 底盘来源",
+          "url": "https://interfax.com/newsroom/top-stories/85424/"
+        }
+      ]
     }
   ],
   "laws": [
