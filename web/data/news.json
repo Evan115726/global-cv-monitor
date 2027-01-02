@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:46:31+00:00",
+  "updatedAt": "2027-01-02T09:46:34+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -575,6 +575,52 @@
       "products": [
         "皮卡",
         "VAN",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "65b065cbe3876de7",
+      "key": "fr-alsace-r-pass-effective-2027-01-01",
+      "source": {
+        "url": "https://www.tf1info.fr/transports/alsace-trois-questions-sur-la-taxe-camion-qui-vient-d-entrer-en-vigueur-2485960.html",
+        "name": "TF1 Info",
+        "official": false
+      },
+      "image": "",
+      "title": "法国阿尔萨斯正式启用R-PASS货车公里收费",
+      "summary": "法国媒体1月1日报道，阿尔萨斯R-PASS货车公里收费已生效，覆盖超过3.5吨的货运车辆及指定道路，外国车辆同样适用。欧六车辆按允许列车总质量收取每公里7.4至14.6欧分（12吨以下至超过32吨）。官方豁免附件列入4.25吨及以下的零排放车辆；更重零排放车辆豁免执行仍待核实。运输业提出的诉讼不影响当前收费实施。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "L’Officiel des transporteurs",
+          "url": "https://www.lofficieldestransporteurs.fr/actualites/r-pass-les-demarches-a-preparer-avant-le-1er-janvier-976213.php",
+          "official": false,
+          "published": "2026-12-30"
+        },
+        {
+          "name": "阿尔萨斯欧洲集体议会决议附件3",
+          "url": "https://www.alsace.eu/delib-cea/13357.5.0.pdf",
+          "official": true,
+          "published": "2025-10-20"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
         "中轻卡"
       ],
       "tags": [
@@ -1561,6 +1607,37 @@
         "客户订单",
         "项目用车"
       ]
+    },
+    {
+      "id": "769f2a77632d944e",
+      "key": "es-state-motorway-toll-revision-2027",
+      "source": {
+        "url": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/261231-np-revision-tarifas-autopistas-2027.pdf",
+        "name": "西班牙交通与可持续交通部",
+        "official": true
+      },
+      "image": "",
+      "title": "西班牙国家收费高速公路2027年费率上调",
+      "summary": "西班牙交通部十二月三十一日公告，自2027年1月1日起，国家特许经营收费高速公路按各路段上调4.54%至5.67%，临时平抑涨幅补贴全面退出。国家直接管理的SEITT收费高速所有车型上调2%，继续每日0:00至6:00免费通行；阿利坎特环城高速仍免费。现有常客优惠继续保留，不是所有高速统一涨价。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "西班牙"
+      ],
+      "companies": [],
+      "products": [
+        "综合商用车"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "dddc5d6b4c28b193",
