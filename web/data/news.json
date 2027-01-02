@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:45:41+00:00",
+  "updatedAt": "2027-01-02T06:46:31+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -537,6 +537,53 @@
         "客户订单",
         "新能源"
       ]
+    },
+    {
+      "id": "c0cee1b18e0a76c4",
+      "key": "nl-bpm-fiscal-body-requirements-effective",
+      "source": {
+        "url": "https://www.autoblog.nl/nieuws/grijs-kenteken-gaat-op-de-schop-dit-verandert-er-in-2027",
+        "name": "Autoblog",
+        "official": false
+      },
+      "image": "",
+      "title": "荷兰取消轻型货车额外税务车身要求，双排皮卡受益",
+      "summary": "荷兰汽车媒体一月一日报道，2027年1月1日起，轻型货车注册税BPM及持有税MRB的税务车型认定与欧盟车辆登记类别衔接，取消货厢长度、隔板及驾驶室高度等额外税务车身要求。总质量不超过3,500公斤且按N1登记的原厂车型可直接按货车认定，双排皮卡不再仅为满足此类税务要求而改装。燃油皮卡仍按货车税制缴纳BPM，车辆认证与其他税收条件照常适用。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "related": [],
+      "documents": [
+        {
+          "name": "荷兰财政部官方公报",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40996.html",
+          "official": true,
+          "published": "2026-12-03"
+        },
+        {
+          "name": "荷兰财政部旧版税务车身要求",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-6352.html",
+          "official": true,
+          "published": "2024-03-06"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "皮卡",
+        "VAN",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "314acb6c26d1447d",
