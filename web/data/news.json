@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:46:09+00:00",
+  "updatedAt": "2027-01-02T13:45:34+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -6548,6 +6548,53 @@
       "tags": [
         "车辆交付"
       ]
+    },
+    {
+      "id": "c98967a21e463735",
+      "key": "latvia-light-goods-vignette-deferral-july-2027",
+      "source": {
+        "url": "https://www.vestnesis.lv/op/2026/247.6",
+        "name": "拉脱维亚官方公报",
+        "official": true
+      },
+      "image": "",
+      "title": "拉脱维亚3,001至3,500公斤货车道路费涨幅延期至2027年7月",
+      "summary": "拉脱维亚十二月二十三日公布道路使用费法修订，3,001至3,500公斤总质量货车的费率上调延期至2027年7月1日。指定收费路段Euro VI车型上半年仍为5欧元/天、260欧元/年，现行法规定下半年调整为7欧元/天、360欧元/年。零排放货车仍为零费率，其他货车类别全年费率不变。交通部正研究七月起完全取消该轻型货车收费，尚未通过。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-23",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "拉脱维亚交通部",
+          "url": "https://www.sam.gov.lv/lv/jaunums/lidzsinejas-vinjesu-likmes-kravas-transportlidzekliem-ar-pilnu-masu-no-3001-lidz-3500-kilogramiem-saglabasies-lidz-2027-gada-30-junijam",
+          "official": true,
+          "published": "2026-12-18"
+        },
+        {
+          "name": "拉脱维亚道路使用费法原修订及费率附表",
+          "url": "https://m.likumi.lv/ta/id/366193-grozijumi-autocelu-lietosanas-nodevas-likuma",
+          "official": true,
+          "published": "2026-02-04"
+        }
+      ],
+      "countries": [
+        "拉脱维亚"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN",
+        "皮卡"
+      ],
+      "tags": [
+        "政策法规",
+        "车队运营"
+      ],
+      "policy": {
+        "phase": "已通过"
+      }
     },
     {
       "id": "f225b81c8eff8ab8",
