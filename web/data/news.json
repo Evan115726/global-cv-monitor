@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:45:48+00:00",
+  "updatedAt": "2027-01-02T16:45:48+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -821,6 +821,51 @@
       "tags": [
         "新能源",
         "车队运营"
+      ]
+    },
+    {
+      "id": "f5b3651ca6cc6718",
+      "key": "higer-belgrade-expo-2027-koper-arrival-25",
+      "source": {
+        "url": "https://www.tanjug.rs/expo-2027/vesti/311221/u-beograd-stize-25-elektricnih-kineskih-autobusa-za-ekspo-2027-nalaze-se-u-luci-koper/vest",
+        "name": "塞尔维亚通讯社 Tanjug",
+        "official": false
+      },
+      "image": "",
+      "title": "海格25辆电动客车到达科佩尔港，将服务贝尔格莱德世博会",
+      "summary": "塞尔维亚通讯社元旦确认，海格25辆纯电客车已从张家港运抵斯洛文尼亚科佩尔港，港方此前于十二月二十九日披露到港消息。该批车辆属于海格与Chariot Motors、DAT Holding联合中标的50辆电动客车及八套快充设备项目，计划服务贝尔格莱德EXPO 2027，展会结束后纳入常规公交。车辆尚未确认抵达客户或完成运营验收。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2027-01-01",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "N1 贝尔格莱德",
+          "url": "https://n1info.rs/vesti/luka-koper-stigli-elektricni-autobusi-za-expo/",
+          "official": false,
+          "published": "2026-12-29"
+        },
+        {
+          "name": "N1 / eKapija",
+          "url": "https://n1info.rs/english/news/expo-2027-awards-332-million-contract-for-electric-buses-and-fast-chargers/",
+          "official": false,
+          "published": "2026-05-15"
+        }
+      ],
+      "countries": [
+        "塞尔维亚",
+        "斯洛文尼亚"
+      ],
+      "companies": [
+        "苏州金龙"
+      ],
+      "products": [
+        "客车"
+      ],
+      "tags": [
+        "车辆发运",
+        "新能源"
       ]
     },
     {
