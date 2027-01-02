@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:46:06+00:00",
+  "updatedAt": "2027-01-02T01:46:15+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -3397,6 +3397,91 @@
       ],
       "policy": {
         "phase": "已通过"
+      }
+    },
+    {
+      "id": "2c8f1ce396cdee87",
+      "key": "czech-toll-regulation-318-2026-published",
+      "source": {
+        "url": "https://www.zakonyprolidi.cz/cs/2026-318",
+        "name": "捷克318/2026号政府条例（法规原文转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "捷克公布商用车道路收费新规，货车新费率2027年七月实施",
+      "summary": "捷克318/2026号条例十二月二十九日公布，2027年1月1日起按欧盟重型车排放标准定义零排放重型车，七月1日起调整高速及一级公路超过3.5吨货车费率，客车不在本次费率调整范围。以至少12吨、五轴及以上车型高速费率为例，Euro VI/CO₂类别1从5.9644升至7.0691捷克克朗/公里，零排放类别5从4.7262升至4.9955捷克克朗/公里。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": "2026-12-29",
+      "related": [],
+      "documents": [
+        {
+          "name": "捷克327/2025号政府条例（法规原文转载）",
+          "url": "https://www.zakonyprolidi.cz/cs/2025-327",
+          "official": false,
+          "published": "2025-09-03"
+        }
+      ],
+      "countries": [
+        "捷克"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "已通过",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "6cd5e556099a2064",
+      "key": "netherlands-ilt-adblue-emission-enforcement-2027",
+      "source": {
+        "url": "https://www.transport-online.nl/149722/ilt-gaat-vanaf-1-januari-2027-handhaven-op-adblue-fraude-boetes-van-honderden-tot-duizenden-euros/",
+        "name": "Transport Online",
+        "official": false
+      },
+      "image": "",
+      "title": "荷兰ILT自2027年1月起加入排放控制系统及AdBlue路检",
+      "summary": "荷兰行业媒体十二月二十九日披露，环境与运输监察局ILT从2027年1月1日起参与排放控制系统及AdBlue使用检查，警方自2026年七月1日起已开展相关执法。适用装有SCR或类似系统的柴油、天然气、氢内燃机卡车、客车及中轻型商用车，优先检查重型车，覆盖外国车辆。违规可被罚款或禁止继续行驶直至故障解除，此次是执法扩围而非新排放标准。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "荷兰政府公报2026年第14085号",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-14085.html",
+          "official": true,
+          "published": "2026-04-24"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "客车",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "排放标准"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
       }
     },
     {
