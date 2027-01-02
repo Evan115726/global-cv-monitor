@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:46:34+00:00",
+  "updatedAt": "2027-01-02T10:46:52+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -1633,6 +1633,48 @@
       ],
       "tags": [
         "政策法规"
+      ],
+      "policy": {
+        "phase": "已生效",
+        "effective": "2027-01-01"
+      }
+    },
+    {
+      "id": "62b4b95ee2b71884",
+      "key": "fr-budget-2027-alternative-fuel-deduction-zev-infrastructure-2026-12-31",
+      "source": {
+        "url": "https://politique.pappers.fr/document/loi-n-2026-1330-30-decembre-2026-finances-2027-1-JORFTEXT000055398620",
+        "name": "法国官方公报原文（Pappers转载）",
+        "official": false
+      },
+      "image": "",
+      "title": "法国财政法收紧替代燃料车税前扣除并授权零排放路费豁免",
+      "summary": "法国2027年财政法正式文本第81条规定，天然气、生物甲烷及指定生物燃料等车辆在2027至2030年购置时，额外税前扣除改按同类车辆购置差价计算，2.6至不足3.5吨、3.5至16吨及超过16吨分别为20%、60%、40%。纯电及氢能车辆不属该项变更。第82条允许地方主管机构对所有零排放车辆免收基础设施费，授权至2031年七月一日前，地方执行仍需核实。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-31",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "法国税法第39 decies A条既有文本（LibreJustice转载）",
+          "url": "https://librejustice.fr/norm/fr/code-general-des-impots/39-decies-a/2026-07-09",
+          "official": false,
+          "published": "2026-07-09"
+        }
+      ],
+      "countries": [
+        "法国"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡",
+        "VAN"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
       ],
       "policy": {
         "phase": "已生效",
