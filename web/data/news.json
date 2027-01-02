@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:45:09+00:00",
+  "updatedAt": "2027-01-02T05:45:41+00:00",
   "items": [
     {
       "id": "400b09662fa7c294",
@@ -12403,6 +12403,44 @@
       "tags": [
         "新能源",
         "车队运营"
+      ]
+    },
+    {
+      "id": "2a049062c066ba1f",
+      "key": "uk-harris-three-commercial-vehicle-sites-acquisition-2026-12",
+      "source": {
+        "url": "https://transportoperator.co.uk/2026/12/04/harris-group-expands-rental-sales-and-service-footprint-with-three-new-sites/",
+        "name": "Transport Operator",
+        "official": false
+      },
+      "image": "",
+      "title": "Harris收购英国三处商用车场地，拟服务重汽、大通及海格",
+      "summary": "进口及分销商Harris Group已收购英国Bathgate、Stevenage、Tamworth三处商用车经营场地，计划2027年第二季度完成改造并运营。三处以Harris Rentals租赁及合同租赁为主，同时计划提供中国重汽、上汽大通及海格的销售、售后支持和维修服务。重汽7.5吨SITRAK计划于2027年三月上市，场地收购不代表车辆已交付或网点已正式运营。",
+      "region": "欧洲",
+      "outbound": true,
+      "published": "2026-12-04",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "英国"
+      ],
+      "companies": [
+        "中国重汽",
+        "上汽大通",
+        "苏州金龙"
+      ],
+      "products": [
+        "综合商用车",
+        "中轻卡",
+        "重卡",
+        "VAN",
+        "客车"
+      ],
+      "tags": [
+        "渠道拓展",
+        "投资并购",
+        "金融租赁",
+        "售后服务"
       ]
     },
     {
