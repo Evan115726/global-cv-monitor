@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:39:54+00:00",
+  "updatedAt": "2027-01-02T12:46:09+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -3980,6 +3980,59 @@
         "渠道拓展",
         "新能源"
       ]
+    },
+    {
+      "id": "fcbd1fc1d95b5ba9",
+      "key": "nl-milieulijst-2027-truck-tax-incentive",
+      "source": {
+        "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-41703.pdf",
+        "name": "荷兰政府公报（Staatscourant）",
+        "official": true
+      },
+      "image": "",
+      "title": "荷兰2027环保投资清单新增新能源卡车空车质量门槛",
+      "summary": "荷兰政府公报十二月二十九日发布2027环保投资清单，自1月1日起实施。普通纯电及氢能N2/N3货车新增空车质量超过4,250公斤的门槛，计税优惠基数为合格投资额的90%。纯电卡车仍可享36%环境投资额外税前扣除（MIA）；符合要求的氢能卡车可享45% MIA及75%灵活折旧（Vamil）。同一交通类投资如已获补贴，不能再享上述税惠，并非按车价直接返现。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-29",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "荷兰企业署RVO（纯电卡车）",
+          "url": "https://www.rvo.nl/milieu-en-energielijst-2027/3122",
+          "official": true,
+          "published": "2026-12-29"
+        },
+        {
+          "name": "荷兰企业署RVO（氢能卡车）",
+          "url": "https://www.rvo.nl/milieu-en-energielijst-2027/3123",
+          "official": true,
+          "published": "2026-12-29"
+        },
+        {
+          "name": "荷兰政府公报（2026环保投资清单）",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40676.html",
+          "official": true,
+          "published": "2025-12-30"
+        }
+      ],
+      "countries": [
+        "荷兰"
+      ],
+      "companies": [],
+      "products": [
+        "重卡",
+        "中轻卡"
+      ],
+      "tags": [
+        "政策法规",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "实施日期已公布",
+        "effective": "2027-01-01"
+      }
     },
     {
       "id": "f6724692332be83b",
