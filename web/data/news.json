@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:45:48+00:00",
+  "updatedAt": "2027-01-02T20:45:46+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -11037,6 +11037,36 @@
         "phase": "已生效",
         "effective": "2027-01-01"
       }
+    },
+    {
+      "id": "5da5fd7a863e3d28",
+      "key": "fr-renault-trafic-etech-december-2026-credit-bail",
+      "source": {
+        "url": "https://sopromag.fr/trafic-van-e-tech-electrique-prix-aides/",
+        "name": "雷诺经销商Sopromag",
+        "official": true
+      },
+      "image": "",
+      "title": "法国雷诺纯电Trafic融资租赁报价每月479.99欧元",
+      "summary": "法国雷诺经销商Sopromag公布Trafic E-Tech纯电VAN融资租赁样本，适用L1 3T2 Advance长续航无选装车型。期限60个月、总里程75,000公里，首期8,859欧元可由符合条件企业的CEE补贴抵扣，之后59期每月479.99欧元，期末选择买断价14,552欧元。金额均未含增值税，包含救援服务，须经Diac审批。优惠截至2027年一月四日，非实际成交。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-15",
+      "eventDate": null,
+      "related": [],
+      "countries": [
+        "法国"
+      ],
+      "companies": [
+        "雷诺"
+      ],
+      "products": [
+        "VAN"
+      ],
+      "tags": [
+        "金融租赁",
+        "新能源"
+      ]
     },
     {
       "id": "028821206e9a987e",
