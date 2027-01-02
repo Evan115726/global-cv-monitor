@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:45:48+00:00",
+  "updatedAt": "2027-01-02T19:45:48+00:00",
   "items": [
     {
       "id": "45bb171ea16b8faf",
@@ -12593,6 +12593,48 @@
         "车队运营",
         "项目用车"
       ]
+    },
+    {
+      "id": "cab46677d67303b5",
+      "key": "it-lazio-g17174-n1-n2-grant-increase-extension",
+      "source": {
+        "url": "https://www.lazioeuropa.it/app/uploads/2026/12/DD_G17174_02_12_2026.pdf",
+        "name": "拉齐奥大区官方公报",
+        "official": true
+      },
+      "image": "",
+      "title": "意大利拉齐奥提高商用车置换补贴，纯电N2最高两万欧元",
+      "summary": "意大利拉齐奥大区公布商用车置换补贴调整，总预算9,700,000.00欧元不变。纯电N1、N2分别每辆14,000.00和20,000.00欧元，合规Euro 6插混、混动及燃气车分别为7,000.00和10,000.00欧元。罗马等六市镇合格企业最多置换五辆，须注销符合条件旧车；允许融资租赁，不支持普通租赁。申请延至2027年十二月三十一日，资金耗尽可提前关闭。",
+      "region": "欧洲",
+      "outbound": false,
+      "published": "2026-12-09",
+      "eventDate": null,
+      "related": [],
+      "documents": [
+        {
+          "name": "拉齐奥大区修订版申请规则",
+          "url": "https://www.lazioinnova.it/app/uploads/2026/12/DD_G17174_02_12_2026_Bando_dicembre_2026.pdf",
+          "official": true,
+          "published": "2026-12-09"
+        }
+      ],
+      "countries": [
+        "意大利"
+      ],
+      "companies": [],
+      "products": [
+        "中轻卡",
+        "VAN",
+        "皮卡"
+      ],
+      "tags": [
+        "政策法规",
+        "补贴",
+        "新能源"
+      ],
+      "policy": {
+        "phase": "开放申请"
+      }
     },
     {
       "id": "57f1ee1998118cb7",
